@@ -267,6 +267,59 @@ fn interrupted_and_negative_writes_are_traced_without_retry() {
 }
 
 #[test]
+fn restore_recovers_undecodable_tpms_readback_and_backs_up_raw_bytes() {
+    let target = Target::lookup(OVERLAY, "tpms-main").unwrap();
+    let mut vehicle = stationary(Some(CodingFault::IncorrectReadback));
+    let original = target.read(&mut vehicle).unwrap();
+    let files = Artifacts::new();
+    let backup = files.0.join("backup.json");
+    let error = target
+        .write(
+            &mut vehicle,
+            Change::TpmsIds(&[1, 2, 3, 4, 5]),
+            Evidence {
+                backup: &backup,
+                trace: &files.0.join("write.trace"),
+            },
+            |_, _| true,
+        )
+        .unwrap_err();
+    assert!(error.to_string().contains("readback mismatch"));
+    assert!(target
+        .read(&mut vehicle)
+        .unwrap_err()
+        .to_string()
+        .contains("invalid TPMS IDs"));
+
+    let mut recovery = stationary(None).with_coding_state(vehicle.coding_state().clone());
+    let before_restore = files.0.join("before-restore.json");
+    let corrupted: Vec<u8> = [2u32, 2, 3, 4, 5]
+        .into_iter()
+        .flat_map(u32::to_be_bytes)
+        .collect();
+    let outcome = target
+        .restore(
+            &mut recovery,
+            &Backup::load(&backup).unwrap(),
+            Evidence {
+                backup: &before_restore,
+                trace: &files.0.join("restore.trace"),
+            },
+            |current, _| {
+                assert!(current
+                    .decode_warning
+                    .as_deref()
+                    .unwrap()
+                    .contains("invalid TPMS IDs"));
+                assert_eq!(Backup::load(&before_restore).unwrap().raw, corrupted);
+                true
+            },
+        )
+        .unwrap();
+    assert_eq!(outcome, Outcome::Verified(original));
+}
+
+#[test]
 fn pending_ack_and_five_sensor_export_leave_the_other_bank_unchanged() {
     let main = Target::lookup(OVERLAY, "tpms-main").unwrap();
     let alternate = Target::lookup(OVERLAY, "tpms-alternate").unwrap();

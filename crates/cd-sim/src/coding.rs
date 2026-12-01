@@ -167,7 +167,11 @@ impl Vehicle {
         }
         data.copy_from_slice(&bytes);
         if fault == Some(Fault::IncorrectReadback) {
-            data[0] ^= 0x80;
+            if matches!(did, MAIN | ALTERNATE) {
+                data.copy_within(4..8, 0);
+            } else {
+                data[0] ^= 0x80;
+            }
         }
         if fault == Some(Fault::PowerLossAfterWrite) {
             self.extended = None;

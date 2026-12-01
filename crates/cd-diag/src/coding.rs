@@ -35,6 +35,8 @@ pub struct Backup {
     pub did: u16,
     pub raw: Vec<u8>,
     pub timestamp_unix_seconds: u64,
+    #[serde(skip)]
+    pub decode_warning: Option<String>,
 }
 
 #[derive(Clone, Copy)]
@@ -108,7 +110,7 @@ impl Target {
         confirm: impl FnOnce(&Backup, &[u8]) -> bool,
     ) -> Result<Outcome> {
         self.validate(change)?;
-        self.execute(vehicle, evidence, confirm, |backup| {
+        self.execute(vehicle, evidence, confirm, false, |backup| {
             layout::apply(self.procedure, &backup.raw, change)
         })
     }
@@ -137,7 +139,7 @@ impl Target {
         confirm: impl FnOnce(&Backup, &[u8]) -> bool,
     ) -> Result<Outcome> {
         self.validate_backup(saved)?;
-        self.execute(vehicle, evidence, confirm, |current| {
+        self.execute(vehicle, evidence, confirm, true, |current| {
             if saved.vin != current.vin {
                 return Err("backup VIN does not match the current vehicle".into());
             }
@@ -150,6 +152,7 @@ impl Target {
         vehicle: &mut Vehicle,
         evidence: Evidence<'_>,
         confirm: impl FnOnce(&Backup, &[u8]) -> bool,
+        allow_undecodable_current: bool,
         desired: impl FnOnce(&Backup) -> Result<Vec<u8>>,
     ) -> Result<Outcome> {
         let trace_parent = open_evidence_parent(evidence.trace)?;
@@ -158,7 +161,11 @@ impl Target {
         let mut link = SimulatedCoding::open(vehicle, Some(trace))?;
         let vin = check_preconditions(&mut link)?;
         let raw = link.read(self.address, self.procedure.did)?;
-        let old = layout::decode(self.procedure, &raw)?;
+        let decode_warning = match layout::decode(self.procedure, &raw) {
+            Ok(_) => None,
+            Err(err) if allow_undecodable_current => Some(err.to_string()),
+            Err(err) => return Err(err),
+        };
         let saved = Backup {
             version: 1,
             vin,
@@ -171,6 +178,7 @@ impl Target {
             did: self.procedure.did,
             raw,
             timestamp_unix_seconds: SystemTime::now().duration_since(UNIX_EPOCH)?.as_secs(),
+            decode_warning,
         };
         let desired = desired(&saved)?;
         let backup_parent = open_evidence_parent(evidence.backup)?;
@@ -182,7 +190,10 @@ impl Target {
             return Err("coding cancelled after backup; no write sent".into());
         }
         if desired == saved.raw {
-            return Ok(Outcome::Unchanged(old));
+            return Ok(Outcome::Unchanged(layout::decode(
+                self.procedure,
+                &desired,
+            )?));
         }
         if check_preconditions(&mut link)? != saved.vin
             || link.read(self.address, self.procedure.did)? != saved.raw

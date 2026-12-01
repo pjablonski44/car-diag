@@ -11,7 +11,7 @@ Coding is **simulator only**. The bundled ECU addresses, DIDs, value encodings a
 
 Coding does not send downloads or transfers (`0x34`, `0x36`), routines (`0x31`, empty allowlist), security access (`0x27`), or programming-session requests. A security denial stops the operation. A response-pending NRC can be followed by an acknowledgement in the same adapter exchange; the application does not resend. An interruption, missing final response, or failed readback leaves the outcome uncertain. Keep the backup and trace, read the current value, and do not blindly repeat.
 
-Restore is a separate confirmed operation with its own backup and trace. It requires matching VIN, ECU, bus, DID and procedure. It is not automatic rollback or a guarantee against interruption.
+Restore is a separate confirmed operation with its own backup and trace. It requires matching VIN, ECU, bus, DID and procedure. If the current value cannot be decoded, restore saves its exact raw bytes and warns before confirmation. It is not automatic rollback or a guarantee against interruption.
 
 ### Simulator walkthrough
 
