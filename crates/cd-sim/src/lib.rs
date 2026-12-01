@@ -1,6 +1,8 @@
 use cd_transport::{MemoryTransport, Transport};
 use std::{collections::BTreeSet, io};
 
+pub mod tpms;
+
 pub const PCM: u16 = 0x7e0;
 pub const TCM: u16 = 0x7e1;
 pub const ABS: u16 = 0x7b0;

@@ -1,0 +1,242 @@
+use crate::{Sample, SensorId, SpeedSample};
+use std::{
+    collections::{BTreeMap, BTreeSet},
+    io::{self, Write},
+};
+
+const WINDOW_SECONDS: f64 = 120.0;
+const MOVING_KMH: f64 = 25.0;
+const IDLE_KMH: f64 = 5.0;
+
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub enum WheelCount {
+    Four,
+    Five,
+}
+
+impl WheelCount {
+    fn count(self) -> usize {
+        match self {
+            Self::Four => 4,
+            Self::Five => 5,
+        }
+    }
+}
+
+#[derive(Debug)]
+pub struct SensorStats {
+    pub id: SensorId,
+    pub model: String,
+    pub protocol: Option<u64>,
+    pub frames: usize,
+    pub first_seen: f64,
+    pub last_seen: f64,
+    pub pressure_kpa: Option<(f64, f64)>,
+    pub temperature_c: Option<(f64, f64)>,
+    pub mean_rssi_db: Option<f64>,
+    pub observed_windows: usize,
+    pub moving_windows: usize,
+    pub idle_windows: usize,
+    pub persistence: f64,
+    pub speed_association: Option<f64>,
+    pub co_occurrence: f64,
+    pub continuity: f64,
+    pub confidence: f64,
+    pub stationary_nearby: bool,
+}
+
+#[derive(Debug, Default)]
+pub struct Analysis {
+    pub duration_seconds: f64,
+    pub observation_windows: usize,
+    pub moving_windows: usize,
+    pub idle_windows: usize,
+    pub sensors: Vec<SensorStats>,
+    pub suggestions: Vec<SensorId>,
+}
+
+#[derive(Default)]
+struct MotionWindow {
+    first: Option<f64>,
+    last: Option<f64>,
+    moving: usize,
+    idle: usize,
+    total: usize,
+}
+
+impl MotionWindow {
+    fn record(&mut self, sample: &SpeedSample) {
+        self.first = Some(self.first.map_or(sample.time, |first| first.min(sample.time)));
+        self.last = Some(self.last.map_or(sample.time, |last| last.max(sample.time)));
+        self.total += 1;
+        self.moving += usize::from(sample.kmh >= MOVING_KMH);
+        self.idle += usize::from(sample.kmh < IDLE_KMH);
+    }
+
+    fn classified(&self) -> Option<bool> {
+        if self.total < 3 || self.last? - self.first? < 20.0 { return None; }
+        if self.moving * 3 >= self.total * 2 { Some(true) }
+        else if self.idle * 3 >= self.total * 2 { Some(false) }
+        else { None }
+    }
+}
+
+struct Candidate {
+    stats: SensorStats,
+    active: BTreeSet<u64>,
+}
+
+pub fn rank(samples: &[Sample], speed: &[SpeedSample], wheels: WheelCount) -> Analysis {
+    if samples.is_empty() { return Analysis::default(); }
+    let first = samples.iter().map(|sample| sample.time).fold(f64::INFINITY, f64::min);
+    let last = samples.iter().map(|sample| sample.time).fold(0.0, f64::max);
+    let mut speed_windows = BTreeMap::<u64, MotionWindow>::new();
+    for sample in speed {
+        if (first..=last).contains(&sample.time) {
+            speed_windows.entry(window(sample.time, first)).or_default().record(sample);
+        }
+    }
+    let (mut moving, mut idle) = (BTreeSet::new(), BTreeSet::new());
+    for (key, speed) in speed_windows {
+        match speed.classified() {
+            Some(true) => { moving.insert(key); }
+            Some(false) => { idle.insert(key); }
+            None => {}
+        }
+    }
+    let use_motion = !moving.is_empty();
+    let observations = if use_motion { moving.len() } else { window(last, first) as usize + 1 };
+    let mut by_id = BTreeMap::<SensorId, Vec<&Sample>>::new();
+    for sample in samples { by_id.entry(sample.id).or_default().push(sample); }
+    let mut candidates: Vec<_> = by_id.into_iter().map(|(id, mut frames)| {
+        frames.sort_unstable_by(|a, b| a.time.total_cmp(&b.time));
+        let hits: BTreeSet<_> = frames.iter().map(|sample| window(sample.time, first)).collect();
+        let moving_windows = hits.intersection(&moving).count();
+        let idle_windows = hits.intersection(&idle).count();
+        let active = if use_motion { hits.intersection(&moving).copied().collect() } else { hits.clone() };
+        let persistence = fraction(active.len(), observations);
+        let speed_association = (use_motion && !idle.is_empty())
+            .then(|| persistence - fraction(idle_windows, idle.len()));
+        let stationary_nearby = use_motion && idle_windows >= 2 && moving_windows == 0;
+        let pressure_kpa = range(&frames, |frame| frame.pressure_kpa);
+        let temperature_c = range(&frames, |frame| frame.temperature_c);
+        let rssi = frames.iter().filter_map(|sample| sample.rssi_db);
+        let n = rssi.clone().count();
+        let mean_rssi_db = (n > 0).then(|| rssi.sum::<f64>() / n as f64);
+        let mut provenance = BTreeMap::<(&str, Option<u64>), usize>::new();
+        for frame in &frames { *provenance.entry((&frame.model, frame.protocol)).or_default() += 1; }
+        let ((model, protocol), _) = provenance.into_iter().max_by_key(|&(_, count)| count).unwrap();
+        let continuity = continuity(&frames);
+        Candidate {
+            stats: SensorStats {
+                id, model: model.into(), protocol, frames: frames.len(),
+                first_seen: frames[0].time, last_seen: frames[frames.len() - 1].time,
+                pressure_kpa, temperature_c, mean_rssi_db,
+                observed_windows: hits.len(), moving_windows, idle_windows, persistence, speed_association,
+                co_occurrence: 0.0, continuity, confidence: 0.0, stationary_nearby,
+            },
+            active,
+        }
+    }).collect();
+
+    // Compare with a bounded group of persistent peers rather than bursty nearby IDs.
+    candidates.sort_by(|a, b| b.stats.persistence.total_cmp(&a.stats.persistence).then_with(|| a.stats.id.cmp(&b.stats.id)));
+    let peers: Vec<_> = candidates.iter().filter(|candidate| candidate.active.len() >= 3)
+        .take(wheels.count() * 2).map(|candidate| (candidate.stats.id, candidate.active.clone())).collect();
+    let evidence = (observations as f64 / 12.0).sqrt().min(1.0);
+    for candidate in &mut candidates {
+        let mut overlaps: Vec<_> = peers.iter().filter(|(id, _)| *id != candidate.stats.id)
+            .map(|(_, peer)| {
+                let shared = peer.intersection(&candidate.active).count();
+                fraction(shared, peer.len() + candidate.active.len() - shared)
+            }).collect();
+        overlaps.sort_by(|a, b| b.total_cmp(a));
+        let peer_count = wheels.count() - 1;
+        let stats = &mut candidate.stats;
+        stats.co_occurrence = overlaps.into_iter().take(peer_count).sum::<f64>() / peer_count as f64;
+        let association = stats.speed_association.map_or(0.5, |association| (1.0 + association) * 0.5);
+        let score = 0.55 * stats.persistence
+            + 0.20 * stats.co_occurrence
+            + 0.15 * stats.continuity
+            + 0.10 * association;
+        let motion_cap = if !use_motion { 0.59 } else if idle.is_empty() { 0.84 } else { 1.0 };
+        stats.confidence = (score * evidence).min(motion_cap);
+    }
+    candidates.sort_by(|a, b| b.stats.confidence.total_cmp(&a.stats.confidence).then_with(|| a.stats.id.cmp(&b.stats.id)));
+    let suggestions = candidates.iter()
+        .filter(|candidate| candidate.active.len() >= 3 && candidate.stats.confidence >= 0.45 && !candidate.stats.stationary_nearby)
+        .take(wheels.count())
+        .map(|candidate| candidate.stats.id)
+        .collect();
+    Analysis {
+        duration_seconds: last - first,
+        observation_windows: observations,
+        moving_windows: moving.len(),
+        idle_windows: idle.len(),
+        sensors: candidates.into_iter().map(|candidate| candidate.stats).collect(),
+        suggestions,
+    }
+}
+
+fn range(samples: &[&Sample], value: impl Fn(&Sample) -> Option<f64>) -> Option<(f64, f64)> {
+    let mut values = samples.iter().filter_map(|sample| value(sample));
+    let first = values.next()?;
+    Some(values.fold((first, first), |(lo, hi), value| (lo.min(value), hi.max(value))))
+}
+
+fn continuity(samples: &[&Sample]) -> f64 {
+    let measurements = samples.iter().filter(|sample| sample.pressure_kpa.is_some() || sample.temperature_c.is_some()).count();
+    let plausible = samples.iter().filter(|sample| {
+        sample.pressure_kpa.is_none_or(|pressure| (100.0..=500.0).contains(&pressure))
+            && sample.temperature_c.is_none_or(|temp| (-50.0..=125.0).contains(&temp))
+    }).count();
+    let mut comparisons = 0;
+    let mut stable = 0;
+    for pair in samples.windows(2) {
+        let (a, b) = (pair[0], pair[1]);
+        let gap = b.time - a.time;
+        if !(1.0..=600.0).contains(&gap) { continue; }
+        let pressure = a.pressure_kpa.zip(b.pressure_kpa).map(|(x, y)| (x - y).abs() <= 20.0 + 0.05 * gap);
+        let temperature = a.temperature_c.zip(b.temperature_c).map(|(x, y)| (x - y).abs() <= 8.0 + 0.05 * gap);
+        if pressure.is_some() || temperature.is_some() {
+            comparisons += 1;
+            stable += usize::from(pressure.unwrap_or(true) && temperature.unwrap_or(true));
+        }
+    }
+    0.55 * fraction(plausible, measurements)
+        + 0.45 * if comparisons == 0 { 0.5 } else { fraction(stable, comparisons) }
+}
+
+fn window(time: f64, origin: f64) -> u64 { ((time - origin) / WINDOW_SECONDS).floor() as u64 }
+
+fn fraction(n: usize, total: usize) -> f64 {
+    if total == 0 { 0.0 } else { n as f64 / total as f64 }
+}
+
+pub fn write_suggestions_csv(analysis: &Analysis, mut output: impl Write) -> io::Result<()> {
+    writeln!(output, "id_hex,id_decimal,confidence")?;
+    for id in &analysis.suggestions {
+        if let Some(sensor) = analysis.sensors.iter().find(|sensor| sensor.id == *id) {
+            writeln!(output, "{:08X},{},{:.3}", id, id.0, sensor.confidence)?;
+        }
+    }
+    output.flush()
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn one_burst_cannot_become_a_suggestion_and_empty_is_valid() {
+        let samples: Vec<_> = (0..500).map(|i| Sample {
+            time: 1730000000.0 + f64::from(i) / 1000.0,
+            id: SensorId(1), model: "Toyota".into(), protocol: None,
+            pressure_kpa: Some(220.0), temperature_c: Some(22.0), rssi_db: None,
+        }).collect();
+        let analysis = rank(&samples, &[], WheelCount::Four);
+        assert_eq!(analysis.sensors[0].observed_windows, 1);
+        assert!(analysis.suggestions.is_empty());
+        assert!(rank(&[], &[], WheelCount::Five).sensors.is_empty());
+    }
+}

@@ -5,6 +5,7 @@ members = [
     "crates/cd-protocol",
     "crates/cd-db",
     "crates/cd-sim",
+    "crates/cd-tpms",
     "crates/car-diag-cli",
 ]
 resolver = "2"
@@ -19,6 +20,7 @@ cd-adapter = { path = "crates/cd-adapter" }
 cd-protocol = { path = "crates/cd-protocol" }
 cd-db = { path = "crates/cd-db" }
 cd-sim = { path = "crates/cd-sim" }
+cd-tpms = { path = "crates/cd-tpms" }
 serialport = { version = "4.8", default-features = false }
 clap = { version = "4.5", features = ["derive"] }
 serde = { version = "1", features = ["derive"] }

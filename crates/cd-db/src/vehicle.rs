@@ -14,6 +14,8 @@ pub struct VehicleProfile {
     pub vin_prefixes: Vec<String>,
     #[serde(default)]
     pub engine_codes: Vec<String>,
+    #[serde(default)]
+    pub tpms_market: Option<cd_tpms::Market>,
     pub ecus: Vec<EcuProfile>,
 }
 
