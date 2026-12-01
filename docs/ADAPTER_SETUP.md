@@ -1,0 +1,32 @@
+# Choose and connect an adapter on Ubuntu
+
+## Choose an OBD-II dongle
+
+- **USB (recommended for first use):** Pick an ELM327-compatible or STN adapter that exposes a Linux serial port. Viaken STN1170 USB is an intended example, not a hardware-certified model.
+- **Bluetooth:** Choose Bluetooth Classic with Serial Port Profile (SPP), not a BLE-only model. Check the exact variant before buying.
+- **Wi-Fi:** Look for an ELM-compatible dongle with a documented raw TCP endpoint.
+- **DIY:** Use a documented vehicle-rated ELM/STN interface board with automotive power protection and proper bus transceivers. Match the USB-to-serial adapter's logic voltage on the bench first. Never connect a bare UART directly to the OBD-II connector.
+
+## TPMS receiver and antenna
+
+To listen for wheel sensors, buy an **RTL-SDR Blog V3 or V4**, or an equivalent receiver covering 315 and 433.92 MHz. The V4 needs a V4-capable librtlsdr; V3 is often simpler on older Ubuntu. Visit the [V4 driver guide](https://www.rtl-sdr.com/v4/) for supported packages.
+
+Use a 315 or 433 MHz receive antenna or build a simple dipole: start with two approximately 24 cm elements for 315 MHz, or two 17 cm elements for 433.92 MHz. Match the fitted sensors' frequency. Secure the antenna and laptop away from airbags. Set up while parked and do not operate the equipment while driving. A compatible 125 kHz trigger can wake some spares; the SDR is receive-only. The desktop TPMS tab is a placeholder until capture is integrated.
+
+## Connect and test
+
+1. Park, plug in the adapter, and switch the ignition on with the engine off if the vehicle manual permits it. Close other diagnostic apps.
+2. For **USB**, use **Scan ports** in the connection wizard. Prefer the stable path under /dev/serial/by-id when available. CLI equivalent: car-diag-cli scan-ports, then car-diag-cli --serial /dev/ttyUSB0 connect-test (substitute your path).
+3. For **Bluetooth Classic**, pair the adapter in Ubuntu Bluetooth Settings with the vendor's instructions. Follow its Linux instructions to expose an SPP serial TTY such as /dev/rfcomm0, then scan or enter that path. Pairing alone may not create a TTY. If none is available, try USB. The app does not pair devices directly.
+4. For **Wi-Fi**, join the dongle's network and enter the host and port from its manual. CLI equivalent: car-diag-cli --tcp HOST:PORT connect-test. Do not expose the port to the internet.
+5. Run the read-only connection test. Check the adapter identity, voltage, vehicle protocol, and the list of responding ECUs. Select a matching installed vehicle profile to test named modules. An unconfirmed response does not establish a module fault.
+
+## Troubleshoot
+
+- **No USB serial port:** Replug the adapter and check lsusb. Try a data-capable cable and another port. If USB can see the device but no port appears, check the vendor's Ubuntu driver instructions.
+- **Permission denied:** Run ls -l /dev/ttyUSB0 with your path. If the device belongs to dialout, run sudo usermod -aG dialout "$USER", then log out and back in. Do not run the app as root or make the device world-writable.
+- **Port busy:** Close other diagnostic apps, then run fuser /dev/ttyUSB0 with your path. If the app or logs identify ModemManager or brltty, follow Ubuntu or adapter-vendor instructions for that device. Do not disable an accessibility or modem service you rely on. Unprivileged checks may not see every process.
+- **No prompt or identity:** Check power, path, and Bluetooth pairing or Wi-Fi endpoint. The connection test tries common fallback baud rates; if needed, enter the baud rate from the adapter manual and retry.
+- **Adapter replies but the vehicle does not:** Confirm ignition, plug seating, and protocol support. The app does not switch HS-CAN/MS-CAN; follow the exact Viaken model manual rather than assuming all buses were tested.
+
+Try **Simulator mode** without hardware to see the diagnostic flow. This does not prove real hardware compatibility.
