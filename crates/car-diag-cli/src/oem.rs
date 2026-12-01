@@ -216,20 +216,23 @@ impl Run {
                         let [min, max] = watch.expected;
                         match data {
                             Ok(bytes) => {
-                                let reading = fields
+                                if let Some(reading) = fields
                                     .get(watch.field)
                                     .and_then(|field| field.decode(&bytes))
-                                    .ok_or("reply data does not match recipe field")?;
-                                let status = if (min..=max).contains(&reading.value) {
-                                    "within range"
+                                {
+                                    let status = if (min..=max).contains(&reading.value) {
+                                        "within range"
+                                    } else {
+                                        "outside range"
+                                    };
+                                    println!(
+                                        "{} {name}: {} = {:.3} {} ({status}; expected {min}–{max})",
+                                        ecu.name, reading.label, reading.value, reading.unit
+                                    );
+                                    successes += 1;
                                 } else {
-                                    "outside range"
-                                };
-                                println!(
-                                    "{} {name}: {} = {:.3} {} ({status}; expected {min}–{max})",
-                                    ecu.name, reading.label, reading.value, reading.unit
-                                );
-                                successes += 1;
+                                    println!("{} {name}: unavailable (reply data does not match recipe field)", ecu.name);
+                                }
                             }
                             Err(
                                 err @ (cd_adapter::Error::NoData | cd_adapter::Error::Protocol(_)),
@@ -315,4 +318,36 @@ fn hex(value: &str) -> std::result::Result<u16, String> {
         return Err(format!("invalid hexadecimal identifier {value:?}"));
     }
     u16::from_str_radix(digits, 16).map_err(|err| err.to_string())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use cd_transport::MemoryTransport;
+
+    #[test]
+    fn short_positive_did_does_not_abort_the_recipe() {
+        let mut vehicle = cd_sim::Vehicle::default();
+        let mut later_read = false;
+        let transport = MemoryTransport::new(|command: &[u8]| {
+            if command == b"22E110" {
+                return Ok(b"7E9 04 62 E1 10 01\r>".to_vec());
+            }
+            if command == b"22E111" {
+                later_read = true;
+            }
+            vehicle.respond(command)
+        });
+        let mut adapter = Adapter::new(transport, Duration::from_millis(250));
+        adapter.initialize().unwrap();
+        Run::Recipe {
+            overlay: Overlay::load_bundled("toyota-land-cruiser-2013").unwrap(),
+            name: "transmission".into(),
+            samples: 1,
+            interval_ms: 0,
+        }
+        .execute(&mut adapter)
+        .unwrap();
+        assert!(later_read);
+    }
 }
