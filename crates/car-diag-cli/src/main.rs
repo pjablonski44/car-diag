@@ -433,9 +433,12 @@ fn read_live(
                         continue;
                     }
                 };
-                if let (0x0d, false, [kmh], Some(file)) =
-                    (pid, speed_recorded, data.as_slice(), speed_log.as_deref_mut())
-                {
+                if let (0x0d, false, [kmh], Some(file)) = (
+                    pid,
+                    speed_recorded,
+                    data.as_slice(),
+                    speed_log.as_deref_mut(),
+                ) {
                     let now = SystemTime::now().duration_since(UNIX_EPOCH)?;
                     writeln!(file, "{:.3},{kmh}", now.as_secs_f64())?;
                     speed_recorded = true;
