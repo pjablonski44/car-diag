@@ -111,6 +111,13 @@ impl<T: Transport> UdsSession<'_, T> {
             if response.source != Some(self.target.response_id) {
                 continue;
             }
+            if let Request::ReadDid(expected) = request {
+                if let [0x62, high, low, ..] = response.data.as_slice() {
+                    if u16::from_be_bytes([*high, *low]) != expected {
+                        continue;
+                    }
+                }
+            }
             match request.parse(&response.data) {
                 Ok(_) => return Ok(response.data),
                 Err(err @ ProtocolError::NegativeResponse { code: 0x78, .. }) => {
@@ -182,6 +189,8 @@ mod tests {
                     b"22F191" => "7E8 03 7F 22 78",
                     b"22F192" => "7E8 03 7F 22 22",
                     b"22F193" => "7E8 03 7F 22 31",
+                    b"22F194" => "7E8 04 62 F1 91 55\r7E8 04 62 F1 94 2A",
+                    b"22F195" => "7E8 04 62 F1 91 55",
                     b"190208" => "7E8 07 59 02 FF 01 71 00 08",
                     b"1001" => "7E8 06 50 01 00 32 01 F4",
                     b"1003" => "7E8 06 50 03 00 32 01 F4",
@@ -211,6 +220,8 @@ mod tests {
                 matches!(session.read_did(did), Err(Error::Protocol(ProtocolError::NegativeResponse { service: 0x22, code: actual })) if actual == code)
             );
         }
+        assert_eq!(session.read_did(0xf194).unwrap(), [42]);
+        assert!(matches!(session.read_did(0xf195), Err(Error::NoData)));
         session.set_session(Session::Default).unwrap();
         session.set_session(Session::Extended).unwrap();
         assert_eq!(session.read_dtcs(8).unwrap(), (0xff, vec![[1, 0x71, 0, 8]]));
