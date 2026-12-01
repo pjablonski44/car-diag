@@ -319,7 +319,7 @@ fn dtcs(ui: &mut Ui, model: &mut Model) {
         model.send(Job::Dtcs, "Reading diagnostic trouble codes");
     }
     for dtc in &model.dtcs {
-        ui.label(dtc);
+        ui.label(&dtc.text);
     }
     ui.add_space(16.0);
     section(

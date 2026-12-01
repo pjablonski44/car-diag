@@ -65,7 +65,7 @@ pub(crate) struct Model {
     pub error: Option<String>,
     pub details: Vec<String>,
     pub vin: Option<String>,
-    pub dtcs: Vec<String>,
+    pub dtcs: Vec<crate::worker::DtcRow>,
     pub clear_details: Vec<String>,
     pub backup: String,
     pub confirm_clear: bool,
@@ -203,7 +203,9 @@ impl Model {
             Data::Live(rows) => self.live = rows,
             Data::Clear(report) => {
                 self.clear_details = report.details;
-                self.dtcs.clear();
+                if report.verified || report.reconnect_required {
+                    self.dtcs.retain(|row| row.permanent);
+                }
                 if let Err(err) = report.result {
                     self.error = Some(if report.reconnect_required {
                         self.connected = false;
@@ -384,6 +386,31 @@ pub(crate) mod tests {
         results.send(Err("clear completed".into())).unwrap();
         model.update(0.0);
         assert!(!model.clearing);
+    }
+
+    #[test]
+    fn clear_no_targets_keeps_all_rows_and_verified_clear_keeps_permanent_rows() {
+        let (mut model, _jobs, _results) = fixture();
+        model.dtcs = vec![
+            crate::worker::DtcRow {
+                text: "Stored P0300".into(),
+                permanent: false,
+            },
+            crate::worker::DtcRow {
+                text: "Permanent P0420".into(),
+                permanent: true,
+            },
+        ];
+        for verified in [false, true] {
+            model.apply(Data::Clear(crate::worker::ClearReport {
+                details: Vec::new(),
+                result: Ok(()),
+                reconnect_required: false,
+                verified,
+            }));
+            assert_eq!(model.dtcs.len(), if verified { 1 } else { 2 });
+            assert!(model.dtcs.iter().any(|row| row.text == "Permanent P0420"));
+        }
     }
 
     #[test]

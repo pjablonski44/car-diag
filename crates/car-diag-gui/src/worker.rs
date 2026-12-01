@@ -1,4 +1,4 @@
-use cd_adapter::{Adapter, Protocol};
+use cd_adapter::{Adapter, Protocol, ReadRequest};
 use cd_db::{generic, vehicle::VehicleProfile};
 use cd_diag::{
     read::{self, EcuTarget, ProbeResult},
@@ -52,7 +52,7 @@ pub(crate) enum Data {
     ConnectionFailed(Vec<String>, String),
     Disconnected,
     Vin(String),
-    Dtcs(Vec<String>),
+    Dtcs(Vec<DtcRow>),
     Clear(ClearReport),
     Live(Vec<String>),
 }
@@ -67,6 +67,13 @@ pub(crate) struct ClearReport {
     pub details: Vec<String>,
     pub result: Answer<()>,
     pub reconnect_required: bool,
+    pub verified: bool,
+}
+
+#[derive(Debug)]
+pub(crate) struct DtcRow {
+    pub text: String,
+    pub permanent: bool,
 }
 
 impl Worker {
@@ -144,6 +151,7 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                 Job::Clear { backup } => {
                     let mut details = Vec::new();
                     let mut session_uncertain = false;
+                    let mut verified = false;
                     let result = cd_diag::clear_dtcs(&mut link.adapter, &backup, true, |event| {
                         details.push(match event {
                             ClearEvent::EvidenceSaved => format!("Evidence saved to {}", backup.display()),
@@ -153,7 +161,10 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                                 "Safety checks passed; attempting the clear.".into()
                             }
                             ClearEvent::Acknowledged(id) => format!("{} acknowledged the clear.", source(Some(id))),
-                            ClearEvent::Verified => "Stored and pending readback verified.".into(),
+                            ClearEvent::Verified => {
+                                verified = true;
+                                "Stored and pending readback verified.".into()
+                            }
                             ClearEvent::AddressRestoreFailed => {
                                 session_uncertain = true;
                                 "Could not restore functional addressing.".into()
@@ -168,6 +179,7 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                         details,
                         result,
                         reconnect_required,
+                        verified,
                     }))
                 }
                 _ => unreachable!(),
@@ -283,29 +295,33 @@ fn vin(link: &mut Session) -> Answer<String> {
     }
 }
 
-fn dtcs(link: &mut Session) -> Answer<Vec<String>> {
+fn dtcs(link: &mut Session) -> Answer<Vec<DtcRow>> {
     let mut rows = Vec::new();
     for (mode, request, category) in DTC_CATEGORIES {
+        let row = |text| DtcRow {
+            text,
+            permanent: matches!(request, ReadRequest::PermanentDtcs),
+        };
         let replies = read::dtcs(&mut link.adapter, mode, request, link.protocol)
             .map_err(|err| err.to_string())?;
         if replies.is_empty() {
-            rows.push(format!(
+            rows.push(row(format!(
                 "{category}: no reply (not equivalent to zero codes)"
-            ));
+            )));
         }
         for reply in replies {
             let location = source(reply.source);
             match reply.value {
                 Ok(codes) if codes.is_empty() => {
-                    rows.push(format!("{category} · {location}: no codes"))
+                    rows.push(row(format!("{category} · {location}: no codes")))
                 }
                 Ok(codes) => rows.extend(codes.into_iter().map(|code| {
                     let description = generic()
                         .dtc_description(&code)
                         .unwrap_or("No generic description; consult vehicle documentation.");
-                    format!("{category} · {location}: {code} — {description}")
+                    row(format!("{category} · {location}: {code} — {description}"))
                 })),
-                Err(err) => rows.push(format!("{category} · {location}: {err}")),
+                Err(err) => rows.push(row(format!("{category} · {location}: {err}"))),
             }
         }
     }
@@ -466,7 +482,7 @@ mod tests {
             matches!(execute(&mut session, Job::Vin), Ok(Data::Vin(vin)) if vin == "JTJHY7AX0D4100001")
         );
         assert!(
-            matches!(execute(&mut session, Job::Dtcs), Ok(Data::Dtcs(rows)) if rows.iter().any(|row| row.contains("P0300")))
+            matches!(execute(&mut session, Job::Dtcs), Ok(Data::Dtcs(rows)) if rows.iter().any(|row| row.text.contains("P0300")))
         );
         assert!(
             matches!(execute(&mut session, Job::Live(0x0c)), Ok(Data::Live(rows)) if rows.iter().any(|row| row.contains("rpm")))
