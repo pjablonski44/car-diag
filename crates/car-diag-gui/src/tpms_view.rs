@@ -100,7 +100,11 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
                         "Hex ID",
                         "Decimal ID",
                         "Confidence",
-                        "Frames / drive minute",
+                        if analysis.has_speed {
+                            "Frames / drive minute"
+                        } else {
+                            "Frames / capture minute (no speed data)"
+                        },
                         "Suggested",
                     ] {
                         ui.strong(column);

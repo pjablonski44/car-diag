@@ -49,6 +49,7 @@ pub struct SensorStats {
 #[derive(Debug, Default)]
 pub struct Analysis {
     pub duration_seconds: f64,
+    pub has_speed: bool,
     pub observation_windows: usize,
     pub moving_windows: usize,
     pub idle_windows: usize,
@@ -310,6 +311,7 @@ pub fn rank(samples: &[Sample], speed: &[SpeedSample], wheels: WheelCount) -> An
         .collect();
     Analysis {
         duration_seconds: last - first,
+        has_speed: !speed.is_empty(),
         observation_windows: observations,
         moving_windows: moving.len(),
         idle_windows: idle.len(),

@@ -438,6 +438,7 @@ mod tests {
         model.update();
         assert!(!model.busy && !model.error);
         let analysis = model.analysis.as_ref().unwrap();
+        assert!(analysis.has_speed);
         assert_eq!(analysis.suggestions.len(), 4);
         for id in &analysis.suggestions {
             assert!(cd_sim::tpms::OWN_IDS[..4].contains(&id.0));
@@ -483,6 +484,7 @@ mod tests {
         output.send(Event::Progress(Analysis::default())).unwrap();
         model.update();
         assert!(model.analysis.is_some());
+        assert!(!model.analysis.as_ref().unwrap().has_speed);
         model.stop();
         assert!(stop.load(Ordering::Relaxed));
         assert!(model.busy && !model.can_stop());
