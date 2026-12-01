@@ -1,8 +1,9 @@
 mod layout;
 
 use crate::{new_private_file, open_evidence_parent, Result};
-use cd_adapter::{CanBus, SimulatedCoding, UdsTarget};
+use cd_adapter::{CanBus, ReadRequest, SimulatedCoding, UdsTarget};
 use cd_db::{coding::Procedure, overlay, vehicle::Bus};
+use cd_protocol::obd;
 use cd_sim::{coding::State, Vehicle};
 use serde::{Deserialize, Serialize};
 use std::{
@@ -155,7 +156,7 @@ impl Target {
         let trace = new_private_file(evidence.trace)?;
         trace_parent.sync_all()?;
         let mut link = SimulatedCoding::open(vehicle, Some(trace))?;
-        let vin = link.check_preconditions()?;
+        let vin = check_preconditions(&mut link)?;
         let raw = link.read(self.address, self.procedure.did)?;
         let old = layout::decode(self.procedure, &raw)?;
         let saved = Backup {
@@ -183,7 +184,7 @@ impl Target {
         if desired == saved.raw {
             return Ok(Outcome::Unchanged(old));
         }
-        if link.check_preconditions()? != saved.vin
+        if check_preconditions(&mut link)? != saved.vin
             || link.read(self.address, self.procedure.did)? != saved.raw
         {
             return Err("vehicle or coding value changed after backup; no write sent".into());
@@ -203,6 +204,46 @@ impl Target {
         }
         Ok(Outcome::Verified(layout::decode(self.procedure, &actual)?))
     }
+}
+
+fn check_preconditions(link: &mut SimulatedCoding<'_>) -> Result<String> {
+    if !link.reset_obd()?.reports_stn {
+        return Err("coding requires simulated STN segmentation support".into());
+    }
+    if link.ignition_on()? != Some(true) {
+        return Err("ignition is not on or cannot be verified".into());
+    }
+    let voltage = link.voltage()?;
+    if !voltage.is_finite() || voltage < 12.2 {
+        return Err(format!("adapter voltage is {voltage:.1} V; minimum is 12.2 V").into());
+    }
+    if link.detect_protocol()?.standard_can_id_width() != Some(3) {
+        return Err("coding requires 11-bit CAN".into());
+    }
+    for (pid, zero, label) in [
+        (0x0c, &[0, 0][..], "engine speed"),
+        (0x0d, &[0][..], "vehicle speed"),
+    ] {
+        let replies = link.read_obd(ReadRequest::Live(pid))?;
+        if replies.is_empty()
+            || replies
+                .iter()
+                .any(|r| obd::pid_response(&obd::live(pid), &r.data) != Ok(zero))
+        {
+            return Err(format!("{label} must be confirmed zero").into());
+        }
+    }
+    let replies = link.read_obd(ReadRequest::VehicleInfo(2))?;
+    let mut vin = None;
+    for response in &replies {
+        let current = obd::can_vin(&response.data)?;
+        if vin.is_some_and(|previous| previous != current) {
+            return Err("conflicting VIN replies".into());
+        }
+        vin = Some(current);
+    }
+    vin.map(str::to_owned)
+        .ok_or_else(|| "no VIN response".into())
 }
 
 impl Backup {

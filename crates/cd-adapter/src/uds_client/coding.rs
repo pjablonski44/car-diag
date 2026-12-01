@@ -1,6 +1,6 @@
 use super::{UdsSession, UdsTarget};
-use crate::{Adapter, Error, ReadRequest};
-use cd_protocol::{obd, uds::Session, ProtocolError};
+use crate::{Adapter, Capabilities, Error, Protocol, ReadRequest, Response};
+use cd_protocol::{uds::Session, ProtocolError};
 use cd_sim::Vehicle;
 use cd_transport::{MemoryTransport, RecordingTransport};
 use std::{fmt::Write as _, fs::File, io, io::Write, time::Duration};
@@ -36,50 +36,29 @@ impl<'a> SimulatedCoding<'a> {
         Ok(Self(adapter))
     }
 
-    pub fn check_preconditions(&mut self) -> Result<String, Error> {
+    pub fn reset_obd(&mut self) -> Result<Capabilities, Error> {
         self.0.initialize()?;
-        if !self.0.capabilities().reports_stn {
-            return Err(Error::Rejected(
-                "coding requires simulated STN segmentation support".into(),
-            ));
-        }
-        if self.0.command("ATIGN")? != "ON" {
-            return Err(Error::Rejected(
-                "ignition is not on or cannot be verified".into(),
-            ));
-        }
-        let voltage = self.0.voltage()?;
-        if !voltage.is_finite() || voltage < 12.2 {
-            return Err(Error::Rejected(format!(
-                "adapter voltage is {voltage:.1} V; minimum is 12.2 V"
-            )));
-        }
-        if self.0.detect_protocol()?.protocol.standard_can_id_width() != Some(3) {
-            return Err(Error::Rejected("coding requires 11-bit CAN".into()));
-        }
-        for (pid, zero, label) in [
-            (0x0c, &[0, 0][..], "engine speed"),
-            (0x0d, &[0][..], "vehicle speed"),
-        ] {
-            let replies = self.0.read_only().query(ReadRequest::Live(pid))?;
-            if replies.is_empty()
-                || replies
-                    .iter()
-                    .any(|r| obd::pid_response(&obd::live(pid), &r.data) != Ok(zero))
-            {
-                return Err(Error::Rejected(format!("{label} must be confirmed zero")));
-            }
-        }
-        let reply = self.0.read_only().query(ReadRequest::VehicleInfo(2))?;
-        let mut vin = None;
-        for response in &reply {
-            let current = obd::can_vin(&response.data)?;
-            if vin.is_some_and(|previous| previous != current) {
-                return Err(Error::Rejected("conflicting VIN replies".into()));
-            }
-            vin = Some(current);
-        }
-        vin.map(str::to_owned).ok_or(Error::NoData)
+        Ok(self.0.capabilities())
+    }
+
+    pub fn ignition_on(&mut self) -> Result<Option<bool>, Error> {
+        Ok(match self.0.command("ATIGN")?.as_str() {
+            "ON" => Some(true),
+            "OFF" => Some(false),
+            _ => None,
+        })
+    }
+
+    pub fn voltage(&mut self) -> Result<f32, Error> {
+        self.0.voltage()
+    }
+
+    pub fn detect_protocol(&mut self) -> Result<Protocol, Error> {
+        Ok(self.0.detect_protocol()?.protocol)
+    }
+
+    pub fn read_obd(&mut self, request: ReadRequest) -> Result<Vec<Response>, Error> {
+        self.0.read_only().query(request)
     }
 
     pub fn read(&mut self, target: UdsTarget, did: u16) -> Result<Vec<u8>, Error> {
