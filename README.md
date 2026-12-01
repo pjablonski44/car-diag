@@ -33,6 +33,6 @@ cargo test --workspace
 cargo clippy --workspace --all-targets -- -D warnings
 ```
 
-See [requirements](docs/REQUIREMENTS.md), [architecture](docs/DESIGN.md), [plan](docs/PLAN.md), and [adding vehicles](docs/ADDING_VEHICLES.md).
+See [requirements](docs/REQUIREMENTS.md), [architecture](docs/DESIGN.md), [plan](docs/PLAN.md), [adding vehicles](docs/ADDING_VEHICLES.md), and [coding safety](docs/SAFETY.md).
 
 Renovate opens Cargo and GitHub Actions update PRs and merges eligible updates after CI passes. Major updates and minor updates to 0.x Rust libraries stay manual. This repository follows the same policy as the infrastructure repository; both can be managed from the [Renovate dashboard](https://developer.mend.io/github/pjablonski44).

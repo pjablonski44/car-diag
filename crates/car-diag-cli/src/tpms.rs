@@ -46,6 +46,11 @@ pub(crate) enum Action {
         #[command(flatten)]
         ranking: Ranking,
     },
+    /// Read or update synthetic main/alternate TPMS ID banks.
+    Ids {
+        #[command(subcommand)]
+        action: crate::coding::IdsAction,
+    },
 }
 
 #[derive(Args)]
@@ -96,6 +101,7 @@ pub(crate) enum MarketArg {
 
 pub(crate) fn run(action: Action, sim: bool) -> Result<()> {
     let (recording, speed, ranking) = match action {
+        Action::Ids { .. } => unreachable!(),
         Action::Replay { log, ranking } => {
             if sim {
                 return Err("--sim applies to tpms sniff; tpms replay already runs offline".into());

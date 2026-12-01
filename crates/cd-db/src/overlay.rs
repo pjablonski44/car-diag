@@ -1,4 +1,4 @@
-use crate::{generic, vehicle::Bus, Field};
+use crate::{coding::Procedure, generic, vehicle::Bus, Field};
 use serde::Deserialize;
 use std::{collections::HashSet, io, path::Path, sync::OnceLock};
 
@@ -15,6 +15,8 @@ pub struct Overlay {
     pub ecus: Vec<Ecu>,
     #[serde(default)]
     pub recipes: Vec<Recipe>,
+    #[serde(default)]
+    pub coding: Vec<Procedure>,
 }
 
 #[derive(Debug, Deserialize, Eq, Hash, PartialEq)]
@@ -153,6 +155,19 @@ impl Overlay {
                 {
                     return Err(invalid("invalid recipe signal, range, or interpretation"));
                 }
+            }
+        }
+        let mut coding = HashSet::new();
+        let mut targets = HashSet::new();
+        for procedure in &overlay.coding {
+            if !valid_id(&procedure.id)
+                || !coding.insert(&procedure.id)
+                || !targets.insert((&procedure.ecu, procedure.did))
+                || overlay.ecu(&procedure.ecu).is_none()
+                || !procedure.is_valid()
+                || (procedure.verified && (!overlay.verified || overlay.simulator_only))
+            {
+                return Err(invalid("invalid or duplicate coding procedure or target"));
             }
         }
         Ok(overlay)

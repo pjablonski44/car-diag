@@ -1,6 +1,7 @@
 use cd_transport::{MemoryTransport, Transport};
 use std::{collections::BTreeSet, io};
 
+pub mod coding;
 pub mod tpms;
 
 pub const PCM: u16 = 0x7e0;
@@ -23,6 +24,7 @@ pub enum Fault {
     LowVoltageReset,
     TruncatedVin,
     ResponsePending,
+    Coding(coding::Fault),
 }
 
 pub struct Vehicle {
@@ -39,6 +41,9 @@ pub struct Vehicle {
     cleared_ecus: BTreeSet<u16>,
     stationary: bool,
     tick: u16,
+    coding: coding::State,
+    extended: Option<u16>,
+    ignition: bool,
 }
 
 impl Default for Vehicle {
@@ -63,6 +68,9 @@ impl Vehicle {
             cleared_ecus: BTreeSet::new(),
             stationary: false,
             tick: 0,
+            coding: coding::State::fixture(),
+            extended: None,
+            ignition: true,
         }
     }
 
@@ -80,6 +88,7 @@ impl Vehicle {
         let input = std::str::from_utf8(input).map_err(|_| io::ErrorKind::InvalidData)?;
         let command = input.replace(' ', "").to_ascii_uppercase();
         let echo = self.echo;
+        let mut lost = false;
         let result = match command.as_str() {
             "ATZ" => {
                 self.echo = true;
@@ -90,6 +99,7 @@ impl Vehicle {
                 self.preset = 0;
                 self.filter = None;
                 self.connected = false;
+                self.extended = None;
                 self.ati().into()
             }
             "ATI" => self.ati().into(),
@@ -135,7 +145,11 @@ impl Vehicle {
             }
             "STPR" if self.personality == Personality::Stn1170 => self.preset.to_string(),
             "ATDPN" => if self.connected { "A6" } else { "A0" }.into(),
+            "ATRV" if self.fault == Some(Fault::Coding(coding::Fault::LowVoltage)) => {
+                "12.1V".into()
+            }
             "ATRV" => "12.6V".into(),
+            "ATIGN" => if self.ignition { "ON" } else { "OFF" }.into(),
             "ATCAF1" => "OK".into(),
             "ATCFC1" if self.personality == Personality::Stn1170 => "OK".into(),
             "ATAT0" | "ATSTFF" | "ATFCSD300000" | "ATFCSM1" => "OK".into(),
@@ -161,6 +175,11 @@ impl Vehicle {
                     "?".into()
                 }
             }
+            s if s.starts_with("STPXD:2E") && self.personality == Personality::Stn1170 => {
+                let (reply, interrupted) = self.coding_write(&s[6..]);
+                lost = interrupted;
+                reply
+            }
             s if s.len() >= 2
                 && s.len().is_multiple_of(2)
                 && s.bytes().all(|b| b.is_ascii_hexdigit()) =>
@@ -169,6 +188,9 @@ impl Vehicle {
             }
             _ => "?".into(),
         };
+        if lost {
+            return Ok(Vec::new());
+        }
         let separator = if self.linefeeds { "\r\n" } else { "\r" };
         let echoed = if echo {
             format!("{input}{separator}")
@@ -244,6 +266,9 @@ impl Vehicle {
         {
             return None;
         }
+        if let Some(reply) = self.coding_read(id, command) {
+            return Some(reply);
+        }
         let t = self.tick % 32;
         let codes_cleared = self.cleared_ecus.contains(&id);
         let rpm = (if self.stationary {
@@ -293,9 +318,9 @@ impl Vehicle {
             (PCM, "0A") => vec![0x4a, 1, 0x04, 0x20],
             (_, "0A") => vec![0x4a, 0],
             (PCM, "0900") => vec![0x49, 0, 0x40, 0, 0, 0],
-            (PCM, "0902") => b"\x49\x02\x01JTJHY7AX0D4100001".to_vec(),
+            (PCM, "0902") => [b"\x49\x02\x01".as_slice(), self.vin().as_bytes()].concat(),
             (PCM, "22F190") if self.fault == Some(Fault::ResponsePending) => vec![0x7f, 0x22, 0x78],
-            (PCM, "22F190") => b"\x62\xf1\x90JTJHY7AX0D4100001".to_vec(),
+            (PCM, "22F190") => [b"\x62\xf1\x90".as_slice(), self.vin().as_bytes()].concat(),
             (PCM, "22E100") => vec![0x62, 0xe1, 0x00, 128],
             (TCM, "22E110") => vec![0x62, 0xe1, 0x10, 0x04, 0xe2],
             (TCM, "22E111") => vec![0x62, 0xe1, 0x11, 0, 75],
@@ -320,8 +345,14 @@ impl Vehicle {
                 }
                 result
             }
-            (_, "1001") => vec![0x50, 1, 0, 50, 1, 244],
-            (_, "1003") => vec![0x50, 3, 0, 50, 1, 244],
+            (_, "1001") => {
+                self.extended = None;
+                vec![0x50, 1, 0, 50, 1, 244]
+            }
+            (_, "1003") => {
+                self.extended = Some(id);
+                vec![0x50, 3, 0, 50, 1, 244]
+            }
             (_, "3E00") => vec![0x7e, 0],
             _ => return None,
         };

@@ -1,6 +1,7 @@
 use serde::Deserialize;
 use std::{collections::BTreeMap, sync::OnceLock};
 
+pub mod coding;
 pub mod overlay;
 pub mod vehicle;
 

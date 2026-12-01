@@ -29,6 +29,7 @@ impl fmt::Display for ProtocolError {
                 match code {
                     0x22 => f.write_str(" (conditions not correct)"),
                     0x31 => f.write_str(" (request out of range)"),
+                    0x33 => f.write_str(" (security access denied; no unlock is attempted)"),
                     0x78 => f.write_str(" (response pending; no final response)"),
                     _ => Ok(()),
                 }
@@ -296,6 +297,24 @@ pub mod uds {
             .ok_or(ProtocolError::UnexpectedService)
     }
 
+    pub fn write_data_by_identifier(did: u16, data: &[u8]) -> Result<Vec<u8>, ProtocolError> {
+        if !(1..=64).contains(&data.len()) {
+            return Err(ProtocolError::Malformed);
+        }
+        let [high, low] = did.to_be_bytes();
+        let mut request = vec![0x2e, high, low];
+        request.extend_from_slice(data);
+        Ok(request)
+    }
+
+    pub fn write_data_acknowledgement(did: u16, reply: &[u8]) -> Result<(), ProtocolError> {
+        if positive_response(0x2e, reply)? == did.to_be_bytes() {
+            Ok(())
+        } else {
+            Err(ProtocolError::UnexpectedService)
+        }
+    }
+
     pub fn read_dtcs_by_status(mask: u8) -> [u8; 3] {
         [0x19, 0x02, mask]
     }
@@ -308,6 +327,39 @@ pub mod uds {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn write_did_codec_checks_payload_size_did_and_negative_reply() {
+        assert_eq!(
+            uds::write_data_by_identifier(0xe301, &[2]),
+            Ok(vec![0x2e, 0xe3, 1, 2])
+        );
+        assert_eq!(
+            uds::write_data_by_identifier(0xe301, &[]),
+            Err(ProtocolError::Malformed)
+        );
+        assert_eq!(
+            uds::write_data_by_identifier(0xe301, &[0; 65]),
+            Err(ProtocolError::Malformed)
+        );
+        assert_eq!(
+            uds::write_data_acknowledgement(0xe301, &[0x6e, 0xe3, 1]),
+            Ok(())
+        );
+        for reply in [&[0x6e, 0xe3, 2][..], &[0x6e, 0xe3, 1, 0][..]] {
+            assert_eq!(
+                uds::write_data_acknowledgement(0xe301, reply),
+                Err(ProtocolError::UnexpectedService)
+            );
+        }
+        assert_eq!(
+            uds::write_data_acknowledgement(0xe301, &[0x7f, 0x2e, 0x78]),
+            Err(ProtocolError::NegativeResponse {
+                service: 0x2e,
+                code: 0x78
+            })
+        );
+    }
 
     #[test]
     fn obd_formats_and_parses_can_and_legacy() {

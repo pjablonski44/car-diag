@@ -12,6 +12,7 @@ pub mod read;
 
 type Result<T> = std::result::Result<T, Box<dyn Error + Send + Sync>>;
 
+pub mod coding;
 pub mod recipe;
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]

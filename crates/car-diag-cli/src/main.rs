@@ -15,6 +15,7 @@ use std::{
     time::{Duration, SystemTime, UNIX_EPOCH},
 };
 
+mod coding;
 mod oem;
 mod tpms;
 
@@ -60,6 +61,11 @@ enum Command {
     Recipe {
         #[command(subcommand)]
         action: oem::RecipeAction,
+    },
+    /// List and exercise reversible coding procedures in the simulator.
+    Coding {
+        #[command(subcommand)]
+        action: coding::Action,
     },
     /// Check the adapter and vehicle connection without sending vehicle writes.
     ConnectTest {
@@ -123,7 +129,13 @@ fn main() {
 }
 
 fn run(args: Args) -> Result<()> {
+    if let Command::Coding { action } = args.command {
+        return coding::run(action, args.sim, args.trace.as_deref());
+    }
     if let Command::Tpms { action } = args.command {
+        if let tpms::Action::Ids { action } = action {
+            return coding::run_ids(action, args.sim, args.trace.as_deref());
+        }
         if args.serial.is_some()
             || args.tcp.is_some()
             || args.replay.is_some()
@@ -301,7 +313,7 @@ fn run(args: Args) -> Result<()> {
             )
         }
         Command::ScanPorts | Command::ValidateVehicle { .. } | Command::Tpms { .. }
-        | Command::Uds { .. } | Command::Recipe { .. } => {
+        | Command::Uds { .. } | Command::Recipe { .. } | Command::Coding { .. } => {
             unreachable!()
         }
     }

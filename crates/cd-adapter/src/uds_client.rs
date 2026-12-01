@@ -6,6 +6,8 @@ use cd_protocol::{
 };
 use std::fmt;
 
+pub mod coding;
+
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum CanBus {
     HsCan,

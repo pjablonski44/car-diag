@@ -7,7 +7,7 @@ edition.workspace = true
 cd-adapter.workspace = true
 cd-db.workspace = true
 cd-protocol.workspace = true
-cd-transport.workspace = true
-
-[dev-dependencies]
 cd-sim.workspace = true
+cd-transport.workspace = true
+serde.workspace = true
+serde_json.workspace = true

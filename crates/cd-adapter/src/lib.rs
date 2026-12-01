@@ -7,7 +7,10 @@ use std::{
 };
 
 mod uds_client;
-pub use uds_client::{CanBus, UdsSession, UdsTarget};
+pub use uds_client::{
+    coding::{SimulatedCoding, WriteSession},
+    CanBus, UdsSession, UdsTarget,
+};
 
 #[derive(Debug)]
 pub enum Error {
