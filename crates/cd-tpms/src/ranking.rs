@@ -347,20 +347,17 @@ fn continuity(samples: &[&Sample]) -> f64 {
         .count();
     let mut comparisons = 0;
     let mut stable = 0;
-    for pair in samples.windows(2) {
-        let (a, b) = (pair[0], pair[1]);
-        let gap = b.time - a.time;
-        if !(1.0..=600.0).contains(&gap) {
-            continue;
-        }
-        let pressure = a
-            .pressure_kpa
-            .zip(b.pressure_kpa)
-            .map(|(x, y)| (x - y).abs() <= 20.0 + 0.05 * gap);
-        let temperature = a
-            .temperature_c
-            .zip(b.temperature_c)
-            .map(|(x, y)| (x - y).abs() <= 8.0 + 0.05 * gap);
+    let mut last_pressure = None;
+    let mut last_temperature = None;
+    for sample in samples {
+        let pressure =
+            compare_measurement(&mut last_pressure, sample.time, sample.pressure_kpa, 20.0);
+        let temperature = compare_measurement(
+            &mut last_temperature,
+            sample.time,
+            sample.temperature_c,
+            8.0,
+        );
         if pressure.is_some() || temperature.is_some() {
             comparisons += 1;
             stable += usize::from(pressure.unwrap_or(true) && temperature.unwrap_or(true));
@@ -373,6 +370,20 @@ fn continuity(samples: &[&Sample]) -> f64 {
             } else {
                 fraction(stable, comparisons)
             }
+}
+
+fn compare_measurement(
+    previous: &mut Option<(f64, f64)>,
+    time: f64,
+    value: Option<f64>,
+    tolerance: f64,
+) -> Option<bool> {
+    let value = value?;
+    let (last_time, last_value) = previous.replace((time, value))?;
+    let gap = time - last_time;
+    (1.0..=600.0)
+        .contains(&gap)
+        .then(|| (value - last_value).abs() <= tolerance + 0.05 * gap)
 }
 
 fn window(time: f64, origin: f64) -> u64 {
@@ -400,6 +411,38 @@ pub fn write_suggestions_csv(analysis: &Analysis, mut output: impl Write) -> io:
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn alternating_pressure_and_temperature_frames_count_toward_continuity() {
+        let mut samples = [
+            (Some(220.0), None),
+            (None, Some(20.0)),
+            (Some(220.0), None),
+            (None, Some(20.0)),
+        ]
+        .into_iter()
+        .enumerate()
+        .map(|(i, (pressure_kpa, temperature_c))| Sample {
+            time: i as f64 * 30.0,
+            id: SensorId(1),
+            model: "SmarTire-AM".into(),
+            protocol: None,
+            pressure_kpa,
+            temperature_c,
+            rssi_db: None,
+        })
+        .collect::<Vec<_>>();
+        assert_eq!(
+            rank(&samples, &[], WheelCount::Four).sensors[0].continuity,
+            1.0
+        );
+        samples[2].pressure_kpa = Some(320.0);
+        samples[3].temperature_c = Some(60.0);
+        assert_eq!(
+            rank(&samples, &[], WheelCount::Four).sensors[0].continuity,
+            0.55
+        );
+    }
 
     #[test]
     fn capped_candidates_are_ranked_by_uncapped_evidence() {
