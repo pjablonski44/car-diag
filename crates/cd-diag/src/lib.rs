@@ -19,6 +19,7 @@ pub enum ClearEvent {
     BeforeWrite,
     Acknowledged(u32),
     Verified,
+    AddressRestoreFailed,
 }
 
 pub const DTC_CATEGORIES: [(Mode, ReadRequest, &str); 3] = [
@@ -191,7 +192,6 @@ pub fn clear_dtcs(
         notify(ClearEvent::NoTargets);
         return Ok(());
     }
-    notify(ClearEvent::BeforeWrite);
     let mut failures = Vec::new();
     let mut attempted_clear = false;
     let mut needs_functional_header = false;
@@ -205,6 +205,9 @@ pub fn clear_dtcs(
             needs_functional_header = true;
             adapter.set_header(id - 8)?;
             let location = source(Some(id));
+            if !attempted_clear {
+                notify(ClearEvent::BeforeWrite);
+            }
             attempted_clear = true;
             match adapter.expect_dtc_clear(true).unwrap().clear() {
                 Ok(replies) if replies.iter().any(|reply| reply.source == Some(id)) => {
@@ -255,6 +258,7 @@ pub fn clear_dtcs(
     })();
     let restore_error = if needs_functional_header {
         adapter.set_header(0x7df).err().map(|err| {
+            notify(ClearEvent::AddressRestoreFailed);
             format!("Could not restore functional addressing: {err}; reconnect before reusing the adapter")
         })
     } else {

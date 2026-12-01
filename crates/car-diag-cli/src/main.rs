@@ -261,6 +261,7 @@ fn run(args: Args) -> Result<()> {
             ClearEvent::BeforeWrite => println!("Warning: Mode 04 can erase freeze frames and reset emissions readiness. The backup is diagnostic evidence, not a restore file."),
             ClearEvent::Acknowledged(id) => println!("Clear acknowledged by {}", source(Some(id))),
             ClearEvent::Verified => println!("Verified: no stored emissions DTCs or pending DTCs on the targeted ECUs."),
+            ClearEvent::AddressRestoreFailed => {}
         }).map_err(|err| -> Box<dyn Error> { err }),
         Command::Live {
             pids,

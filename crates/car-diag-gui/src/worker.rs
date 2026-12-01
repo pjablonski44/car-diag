@@ -52,13 +52,20 @@ pub(crate) enum Data {
     Disconnected,
     Vin(String),
     Dtcs(Vec<String>),
-    Clear(Vec<String>, Answer<()>),
+    Clear(ClearReport),
     Live(Vec<String>),
 }
 
 pub(crate) struct Worker {
     pub jobs: mpsc::SyncSender<Job>,
     pub results: mpsc::Receiver<Answer<Data>>,
+}
+
+#[derive(Debug)]
+pub(crate) struct ClearReport {
+    pub details: Vec<String>,
+    pub result: Answer<()>,
+    pub reconnect_required: bool,
 }
 
 impl Worker {
@@ -130,20 +137,32 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                 Job::Live(pid) => live(link, pid).map(Data::Live),
                 Job::Clear { backup } => {
                     let mut details = Vec::new();
+                    let mut session_uncertain = false;
                     let result = cd_diag::clear_dtcs(&mut link.adapter, &backup, true, |event| {
                         details.push(match event {
                             ClearEvent::EvidenceSaved => format!("Evidence saved to {}", backup.display()),
                             ClearEvent::NoTargets => "No stored or pending codes to clear. Permanent codes clear after their monitor passes.".into(),
-                            ClearEvent::BeforeWrite => "Safety checks passed; attempting the clear.".into(),
+                            ClearEvent::BeforeWrite => {
+                                session_uncertain = true;
+                                "Safety checks passed; attempting the clear.".into()
+                            }
                             ClearEvent::Acknowledged(id) => format!("{} acknowledged the clear.", source(Some(id))),
                             ClearEvent::Verified => "Stored and pending readback verified.".into(),
+                            ClearEvent::AddressRestoreFailed => {
+                                session_uncertain = true;
+                                "Could not restore functional addressing.".into()
+                            }
                         });
                     }).map_err(|err| err.to_string());
-                    // A failed write can leave the adapter session uncertain.
-                    if result.is_err() {
+                    let reconnect_required = result.is_err() && session_uncertain;
+                    if reconnect_required {
                         *session = None;
                     }
-                    Ok(Data::Clear(details, result))
+                    Ok(Data::Clear(ClearReport {
+                        details,
+                        result,
+                        reconnect_required,
+                    }))
                 }
                 _ => unreachable!(),
             }

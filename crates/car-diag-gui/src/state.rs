@@ -196,14 +196,16 @@ impl Model {
             Data::Vin(vin) => self.vin = Some(vin),
             Data::Dtcs(codes) => self.dtcs = codes,
             Data::Live(rows) => self.live = rows,
-            Data::Clear(details, result) => {
-                self.clear_details = details;
+            Data::Clear(report) => {
+                self.clear_details = report.details;
                 self.dtcs.clear();
-                if let Err(err) = result {
-                    self.connected = false;
-                    self.error = Some(format!(
-                        "{err}. Reconnect and read the codes before retrying."
-                    ));
+                if let Err(err) = report.result {
+                    self.error = Some(if report.reconnect_required {
+                        self.connected = false;
+                        format!("{err}. Reconnect and read the codes before retrying.")
+                    } else {
+                        err
+                    });
                 }
             }
         }
