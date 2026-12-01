@@ -1,9 +1,11 @@
 use cd_adapter::{Adapter, Error, Protocol, ReadRequest};
+use cd_db::vehicle::Bus;
 use cd_protocol::{obd, Mode, ProtocolError};
 use cd_transport::Transport;
 
 pub struct EcuTarget<'a> {
     pub name: &'a str,
+    pub bus: Bus,
     pub request_id: u32,
     pub response_id: u32,
 }
@@ -11,6 +13,7 @@ pub struct EcuTarget<'a> {
 pub enum ProbeResult<'a> {
     Functional(Option<u32>),
     PhysicalUnsupported,
+    MsCanSkipped(&'a EcuTarget<'a>),
     Physical {
         target: &'a EcuTarget<'a>,
         result: Result<bool, Error>,
@@ -37,6 +40,10 @@ pub fn probe(
     }
     let result = (|| {
         for target in targets {
+            if target.bus == Bus::MsCan {
+                report(ProbeResult::MsCanSkipped(target));
+                continue;
+            }
             if target.request_id == 0x7df {
                 report(ProbeResult::Physical {
                     target,

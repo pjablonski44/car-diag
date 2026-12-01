@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "id": "lexus-lx570-2013",
+  "vehicle": {
+    "make": "Lexus",
+    "model": "LX 570",
+    "year": 2013,
+    "engine": "3UR-FE"
+  },
+  "simulator_only": true,
+  "source": "Toyota Technical Information System, https://techinfo.toyota.com/ (vehicle and diagnostic context only); DID, address and scaling are synthetic cd-sim data, not taken from Toyota service data.",
+  "verified": false,
+  "ecus": [
+    {
+      "id": "engine",
+      "name": "Engine ECU",
+      "bus": "hs-can",
+      "request_id": 2016,
+      "response_id": 2024,
+      "dids": [
+        {
+          "did": 57600,
+          "description": "Example engine coolant temperature",
+          "hints": [
+            "Compare a cold reading with ambient temperature, then watch for a smooth warm-up."
+          ],
+          "source": "Toyota Technical Information System, https://techinfo.toyota.com/ (vehicle and diagnostic context only); DID, address and scaling are synthetic cd-sim data, not taken from Toyota service data.",
+          "verified": false,
+          "fields": [
+            {
+              "label": "Coolant temperature",
+              "unit": "°C",
+              "width": 1,
+              "scale": 1,
+              "bias": -40,
+              "offset": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ect",
+      "name": "ECT / transmission ECU",
+      "bus": "hs-can",
+      "request_id": 2017,
+      "response_id": 2025,
+      "dids": [
+        {
+          "did": 57616,
+          "description": "Example transmission oil temperature",
+          "hints": [
+            "Compare with the workshop procedure at its required operating temperature."
+          ],
+          "source": "Toyota Technical Information System, https://techinfo.toyota.com/ (vehicle and diagnostic context only); DID, address and scaling are synthetic cd-sim data, not taken from Toyota service data.",
+          "verified": false,
+          "fields": [
+            {
+              "label": "Transmission oil temperature",
+              "unit": "°C",
+              "width": 2,
+              "scale": 0.1,
+              "bias": -40,
+              "offset": 0
+            }
+          ]
+        },
+        {
+          "did": 57617,
+          "description": "Example torque-converter slip",
+          "hints": [
+            "Compare slip only when lockup is commanded; use speed, load and temperature for context."
+          ],
+          "source": "Toyota Technical Information System, https://techinfo.toyota.com/ (vehicle and diagnostic context only); DID, address and scaling are synthetic cd-sim data, not taken from Toyota service data.",
+          "verified": false,
+          "fields": [
+            {
+              "label": "Converter slip",
+              "unit": "rpm",
+              "width": 2,
+              "scale": 1,
+              "bias": 0,
+              "offset": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tpms",
+      "name": "TPMS ECU",
+      "bus": "hs-can",
+      "request_id": 1872,
+      "response_id": 1880,
+      "dids": [
+        {
+          "did": 57632,
+          "description": "Example stored wheel-sensor IDs (read-only)",
+          "hints": [
+            "These are stored slots, not proof of sensor position or a reason to program anything."
+          ],
+          "source": "Toyota Technical Information System, https://techinfo.toyota.com/ (vehicle and diagnostic context only); DID, address and scaling are synthetic cd-sim data, not taken from Toyota service data.",
+          "verified": false,
+          "fields": [
+            {
+              "label": "Slot 1",
+              "unit": "sensor ID",
+              "width": 4,
+              "scale": 1,
+              "bias": 0,
+              "offset": 0
+            },
+            {
+              "label": "Slot 2",
+              "unit": "sensor ID",
+              "width": 4,
+              "scale": 1,
+              "bias": 0,
+              "offset": 4
+            },
+            {
+              "label": "Slot 3",
+              "unit": "sensor ID",
+              "width": 4,
+              "scale": 1,
+              "bias": 0,
+              "offset": 8
+            },
+            {
+              "label": "Slot 4",
+              "unit": "sensor ID",
+              "width": 4,
+              "scale": 1,
+              "bias": 0,
+              "offset": 12
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "recipes": []
+}

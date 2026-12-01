@@ -607,6 +607,7 @@ name = "cd-diag"
 version = "0.1.0"
 dependencies = [
  "cd-adapter",
+ "cd-db",
  "cd-protocol",
  "cd-sim",
  "cd-transport",

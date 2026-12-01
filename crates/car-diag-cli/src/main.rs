@@ -15,6 +15,7 @@ use std::{
     time::{Duration, SystemTime, UNIX_EPOCH},
 };
 
+mod oem;
 mod tpms;
 
 type Result<T> = std::result::Result<T, Box<dyn Error>>;
@@ -49,6 +50,16 @@ enum Command {
     Tpms {
         #[command(subcommand)]
         action: tpms::Action,
+    },
+    /// Read data from one explicitly addressed UDS ECU.
+    Uds {
+        #[command(subcommand)]
+        action: oem::UdsAction,
+    },
+    /// Sample a data-driven diagnostic recipe without modifying the vehicle.
+    Recipe {
+        #[command(subcommand)]
+        action: oem::RecipeAction,
     },
     /// Check the adapter and vehicle connection without sending vehicle writes.
     ConnectTest {
@@ -173,6 +184,11 @@ fn run(args: Args) -> Result<()> {
         return Err("DTC clearing is unavailable in replay mode".into());
     }
     let connect_test = matches!(args.command, Command::ConnectTest { .. });
+    let oem = match &args.command {
+        Command::Uds { action } => Some(oem::Run::read(action, args.sim)?),
+        Command::Recipe { action } => Some(oem::Run::recipe(action, args.sim)?),
+        _ => None,
+    };
     let profile = match &args.command {
         Command::ConnectTest { vehicle: Some(id) } => {
             if id == "simulator" && !args.sim && args.replay.is_none() {
@@ -219,6 +235,9 @@ fn run(args: Args) -> Result<()> {
     }
     if args.replay.is_some() {
         println!("Mode: transcript replay (no vehicle connection)");
+    }
+    if let Some(oem) = oem {
+        return oem.execute(&mut adapter);
     }
     if connect_test {
         println!("OK adapter: {}", identity.ati);
@@ -281,7 +300,8 @@ fn run(args: Args) -> Result<()> {
                 speed_log.as_mut(),
             )
         }
-        Command::ScanPorts | Command::ValidateVehicle { .. } | Command::Tpms { .. } => {
+        Command::ScanPorts | Command::ValidateVehicle { .. } | Command::Tpms { .. }
+        | Command::Uds { .. } | Command::Recipe { .. } => {
             unreachable!()
         }
     }
@@ -332,17 +352,25 @@ fn test_connection(
         profile
             .ecus
             .iter()
-            .map(|ecu| (ecu.request_id, ecu.response_id, ecu.name.clone()))
+            .map(|ecu| (ecu.request_id, ecu.response_id, ecu.name.clone(), ecu.bus))
             .collect()
     } else {
         (0x7e0..=0x7e7)
-            .map(|id| (id, id + 8, format!("emissions address {id:03X}")))
+            .map(|id| {
+                (
+                    id,
+                    id + 8,
+                    format!("emissions address {id:03X}"),
+                    cd_db::vehicle::Bus::HsCan,
+                )
+            })
             .collect()
     };
     let targets: Vec<_> = candidates
         .iter()
-        .map(|(request_id, response_id, name)| EcuTarget {
+        .map(|(request_id, response_id, name, bus)| EcuTarget {
             name,
+            bus: *bus,
             request_id: *request_id,
             response_id: *response_id,
         })
@@ -350,6 +378,7 @@ fn test_connection(
     read::probe(adapter, protocol, &targets, |event| match event {
         ProbeResult::Functional(id) => println!("OK functional OBD reply from {}", source(id)),
         ProbeResult::PhysicalUnsupported => println!("Physical ECU probes require a matching addressing profile for this protocol."),
+        ProbeResult::MsCanSkipped(target) => println!("NOT PROBED {}: the emissions connection test only probes HS-CAN; use uds read for an explicit MS-CAN target.", target.name),
         ProbeResult::Physical { target, result } => {
             let label = target.name;
             match result {
@@ -514,6 +543,24 @@ mod tests {
         let mut profile = VehicleProfile::load_named("simulator").unwrap();
         profile.ecus.truncate(1);
         profile.ecus[0].request_id = 0x7df;
+        test_connection(&mut adapter, Protocol::Can11Bit500, Some(&profile)).unwrap();
+    }
+
+    #[test]
+    fn connection_does_not_send_a_physical_probe_to_ms_can_addresses() {
+        let mut vehicle = cd_sim::Vehicle::default();
+        let mut adapter = test_adapter(move |command| {
+            assert_ne!(
+                command, b"ATSH760",
+                "MS-CAN target must not be probed on HS-CAN"
+            );
+            vehicle.respond(command)
+        });
+        let mut profile = VehicleProfile::load_named("simulator").unwrap();
+        profile.ecus.truncate(1);
+        profile.ecus[0].bus = cd_db::vehicle::Bus::MsCan;
+        profile.ecus[0].request_id = 0x760;
+        profile.ecus[0].response_id = 0x768;
         test_connection(&mut adapter, Protocol::Can11Bit500, Some(&profile)).unwrap();
     }
 }

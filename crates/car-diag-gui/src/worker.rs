@@ -244,6 +244,7 @@ fn test_connection(
         .flat_map(|profile| &profile.ecus)
         .map(|ecu| EcuTarget {
             name: &ecu.name,
+            bus: ecu.bus,
             request_id: ecu.request_id,
             response_id: ecu.response_id,
         })
@@ -254,6 +255,10 @@ fn test_connection(
             ProbeResult::PhysicalUnsupported => {
                 "Named physical probes are only available for 11-bit CAN profiles.".into()
             }
+            ProbeResult::MsCanSkipped(target) => format!(
+                "Not probed: {} (MS-CAN; use the CLI's uds read for an explicit target)",
+                target.name,
+            ),
             ProbeResult::Physical { target, result } => match result {
                 Ok(true) => format!("Responded: {} ({:03X})", target.name, target.response_id),
                 Ok(false) => format!(

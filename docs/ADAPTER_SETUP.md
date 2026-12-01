@@ -7,6 +7,8 @@
 - **Wi-Fi:** Look for an ELM-compatible dongle with a documented raw TCP endpoint.
 - **DIY:** Use a documented vehicle-rated ELM/STN interface board with automotive power protection and proper bus transceivers. Match the USB-to-serial adapter's logic voltage on the bench first. Never connect a bare UART directly to the OBD-II connector.
 
+Generic OBD-II success does not prove support for every ECU or bus. For a Viaken unit with HS-CAN/MS-CAN, check whether the exact model supports STN software switching. The CLI's `uds read` command supports [per-ECU bus selection](https://github.com/pjablonski44/car-diag/blob/main/docs/ADDING_VEHICLES.md#can-adapter-support) on compatible adapters. The ordinary connection test does not probe MS-CAN; do not treat an untested bus as a module failure.
+
 ## TPMS receiver and antenna
 
 To listen for wheel sensors, buy an **RTL-SDR Blog V3 or V4**, or an equivalent receiver covering 315 and 433.92 MHz. The V4 needs a V4-capable librtlsdr; V3 is often simpler on older Ubuntu. Visit the [V4 driver guide](https://www.rtl-sdr.com/v4/) for supported packages.

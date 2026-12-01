@@ -43,6 +43,74 @@ fn help_points_to_adapter_setup() {
 }
 
 #[test]
+fn bundled_oem_dids_and_recipes_work_in_simulation() {
+    for overlay in cd_db::overlay::bundled() {
+        for ecu in &overlay.ecus {
+            for did in &ecu.dids {
+                let number = format!("{:04X}", did.did);
+                let reply = output(cli(&[
+                    "--sim",
+                    "uds",
+                    "read",
+                    &number,
+                    "--overlay",
+                    &overlay.id,
+                    "--ecu",
+                    &ecu.id,
+                ]));
+                assert!(reply.contains("unverified") && reply.contains(&did.source));
+                for field in &did.fields {
+                    assert!(reply.contains(&field.label));
+                }
+            }
+        }
+        for recipe in &overlay.recipes {
+            let reply = output(cli(&[
+                "--sim",
+                "recipe",
+                "run",
+                &recipe.id,
+                "--samples",
+                "2",
+                "--interval-ms",
+                "0",
+            ]));
+            assert!(reply.contains("Sample 2") && !reply.contains("unavailable"));
+            assert_eq!(reply.matches("expected ").count(), 2 * recipe.watches.len());
+        }
+    }
+}
+
+#[test]
+fn uds_routes_to_ms_can_and_refuses_simulator_overlays_without_sim_flag() {
+    let reply = output(cli(&[
+        "--sim",
+        "uds",
+        "read",
+        "E300",
+        "--bus",
+        "ms-can",
+        "--request-id",
+        "760",
+        "--response-id",
+        "768",
+    ]));
+    assert!(reply.contains("MS-CAN 768 DID E300: [2A]"));
+
+    let refused = cli(&[
+        "uds",
+        "read",
+        "E120",
+        "--overlay",
+        "lexus-lx570-2013",
+        "--ecu",
+        "tpms",
+    ]);
+    assert!(!refused.status.success());
+    assert!(String::from_utf8_lossy(&refused.stderr).contains("unverified simulator-only overlay"));
+}
+
+#[test]
 fn simulator_cli_basics() {
     assert_eq!(
         output(cli(&["scan-ports", "--sim"])).trim(),

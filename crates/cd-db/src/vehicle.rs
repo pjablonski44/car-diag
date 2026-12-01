@@ -32,9 +32,19 @@ pub struct EcuProfile {
     pub request_id: u32,
     pub response_id: u32,
     #[serde(default)]
+    pub bus: Bus,
+    #[serde(default)]
     pub part_numbers: Vec<String>,
     #[serde(default)]
     pub dids: Vec<DidProfile>,
+}
+
+#[derive(Clone, Copy, Debug, Default, Deserialize, Eq, Hash, PartialEq)]
+#[serde(rename_all = "kebab-case")]
+pub enum Bus {
+    #[default]
+    HsCan,
+    MsCan,
 }
 
 #[derive(Debug, Deserialize)]
@@ -73,8 +83,8 @@ impl VehicleProfile {
         let mut responses = HashSet::new();
         for ecu in &profile.ecus {
             if ecu.name.trim().is_empty()
-                || !requests.insert(ecu.request_id)
-                || !responses.insert(ecu.response_id)
+                || !requests.insert((ecu.bus, ecu.request_id))
+                || !responses.insert((ecu.bus, ecu.response_id))
                 || ecu.request_id == ecu.response_id
                 || ecu.request_id == 0x7df
                 || ecu.request_id > 0x7ff
