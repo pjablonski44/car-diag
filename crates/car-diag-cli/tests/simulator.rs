@@ -279,6 +279,140 @@ fn typed_read_requests_cannot_emit_write_modes() {
 }
 
 #[test]
+fn typed_uds_read_session_only_emits_read_sids_and_non_programming_sessions() {
+    let mut trace = Vec::new();
+    {
+        let transport = RecordingTransport::new(Vehicle::default().transport(), &mut trace);
+        let mut adapter = Adapter::new(transport, SIM_TIMEOUT);
+        adapter.initialize().unwrap();
+        let mut read = adapter
+            .uds(cd_adapter::UdsTarget {
+                bus: cd_adapter::CanBus::HsCan,
+                request_id: 0x7e0,
+                response_id: 0x7e8,
+            })
+            .unwrap();
+        read.set_session(cd_protocol::uds::Session::Extended)
+            .unwrap();
+        read.read_did(0xf190).unwrap();
+        read.read_dtcs(0xff).unwrap();
+        read.tester_present().unwrap();
+        read.set_session(cd_protocol::uds::Session::Default)
+            .unwrap();
+    }
+    let commands: Vec<_> = std::str::from_utf8(&trace)
+        .unwrap()
+        .lines()
+        .map(|line| {
+            let exchange: TraceExchange = serde_json::from_str(line).unwrap();
+            String::from_utf8(exchange.command).unwrap()
+        })
+        .filter(|command| !command.starts_with("AT") && !command.starts_with("STP"))
+        .collect();
+    assert_eq!(
+        commands,
+        ["STI\r", "1003\r", "22F190\r", "1902FF\r", "3E00\r", "1001\r"]
+    );
+    assert!(!std::str::from_utf8(&trace).unwrap().lines().any(|line| {
+        let exchange: TraceExchange = serde_json::from_str(line).unwrap();
+        exchange.command.starts_with(b"STPX")
+    }));
+}
+
+#[test]
+fn coding_dry_run_ignores_unusable_hardware_and_creates_no_evidence() {
+    let adapter = artifact("adapter");
+    let backup = artifact("preview.json");
+    let trace = artifact("preview.trace");
+    let params = [
+        "--serial",
+        adapter.to_str().unwrap(),
+        "--trace",
+        trace.to_str().unwrap(),
+        "coding",
+        "write",
+        "auto-lock",
+        "--overlay",
+        "lexus-lx570-2013",
+        "--value",
+        "off",
+        "--backup",
+        backup.to_str().unwrap(),
+    ];
+    let mut dry_run = params.to_vec();
+    dry_run.push("--dry-run");
+    assert!(output(cli(&dry_run)).contains("no transport opened, no commands sent"));
+    let refused = cli(&params);
+    assert!(!refused.status.success());
+    assert!(String::from_utf8_lossy(&refused.stderr).contains("real hardware is disabled"));
+    assert!(!backup.exists() && !trace.exists());
+}
+
+#[test]
+fn coding_persists_tpms_ranking_ids_and_restores_the_saved_bank() {
+    let csv = artifact("ranked.csv");
+    let state = artifact("coding-state.json");
+    let backup = artifact("coding.json");
+    let undo = artifact("undo.json");
+    let trace = artifact("coding.trace");
+    let undo_trace = artifact("undo.trace");
+    let paths = [&csv, &state, &backup, &undo, &trace, &undo_trace].map(|p| p.to_str().unwrap());
+    let [csv_path, state_path, backup_path, undo_path, trace_path, undo_trace_path] = paths;
+    output(cli(&[
+        "--sim", "tpms", "sniff", "--wheels", "5", "--export", csv_path,
+    ]));
+    let read_args = [
+        "--sim",
+        "tpms",
+        "ids",
+        "read",
+        "--set",
+        "alternate",
+        "--state",
+        state_path,
+    ];
+    let initial = output(cli(&read_args));
+    let written = output(cli(&[
+        "--sim",
+        "--trace",
+        trace_path,
+        "tpms",
+        "ids",
+        "write",
+        "--set",
+        "alternate",
+        "--from",
+        csv_path,
+        "--backup",
+        backup_path,
+        "--state",
+        state_path,
+        "--confirm",
+    ]));
+    assert!(written.contains("Readback verified"));
+    let read = output(cli(&read_args));
+    assert!(read.contains("00A1B205"));
+    assert_ne!(initial, read);
+    output(cli(&[
+        "--sim",
+        "--trace",
+        undo_trace_path,
+        "coding",
+        "restore",
+        backup_path,
+        "--backup",
+        undo_path,
+        "--state",
+        state_path,
+        "--confirm",
+    ]));
+    assert_eq!(initial, output(cli(&read_args)));
+    for path in [&csv, &state, &backup, &undo, &trace, &undo_trace] {
+        std::fs::remove_file(path).unwrap();
+    }
+}
+
+#[test]
 fn simulator_faults_and_clone_behavior() {
     for fault in [Fault::NoData, Fault::BufferFull, Fault::LowVoltageReset] {
         let mut adapter = Adapter::new(

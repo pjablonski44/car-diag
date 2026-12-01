@@ -33,3 +33,13 @@ For a known physical target without decoding metadata, use `uds read DID --reque
 UDS uses adapter-managed ISO-TP flow control and requires CAN receive filtering. The client selects 11-bit CAN at 500 kbit/s on HS-CAN (`STP33` on STN, `ATSP6` on compatible ELM327 adapters). For 125 kbit/s MS-CAN it requires an STN adapter with a wired MS-CAN interface and confirmed `STP53` support. Examples include MS-CAN-equipped Viaken STN1170 units and OBDLink EX or MX+ models. Check the exact hardware and firmware; unsupported presets report “bus unavailable on this adapter” rather than a missing ECU. Generic ELM327 clones are not supported for automatic MS-CAN switching, even if they have a manual switch.
 
 For response-pending NRC `0x78`, the client accepts a final response from the target while the adapter transaction is still open. If the adapter closes the transaction before the final response, it reports the pending error without retransmitting. NRC `0x22` means conditions not correct; `0x31` means request out of range. See [Adapter setup](ADAPTER_SETUP.md) for serial, Bluetooth and connection troubleshooting.
+
+## Add a simulator coding procedure (M5)
+
+Add a `coding` array to a version 1 bundled overlay. Reference an existing ECU by its `ecu` ID; that entry supplies the bus and physical CAN addresses. Each procedure declares a unique `id`, a decimal `did`, the complete response `length` in bytes (1–64), its `source`, and `verified: false` for fixtures. Executable code, security settings and raw request templates are not accepted.
+
+- For `layout.kind: "choice"`, set the zero-based byte `offset`, a nonzero bit `mask`, and a list of labelled `values` entries with `label` and `value`. Values are pre-shifted to their final bit positions and must fit the mask. Bits outside the mask are preserved.
+- For `layout.kind: "tpms-ids"`, set the byte `offset`, `min_ids` and `slots` (four or five). Each slot holds one big-endian 32-bit ID. A trailing zero denotes an empty slot. Use a separate procedure and DID for each bank.
+- Add corresponding synthetic behavior to `cd-sim` and test backup, readback and interrupted writes. The schema test loads every bundled overlay.
+
+See the [Lexus fixture](../crates/cd-db/overlays/lexus-lx570-2013.json) and [coding safety rules](SAFETY.md). Marking data verified does not enable real-vehicle writes.
