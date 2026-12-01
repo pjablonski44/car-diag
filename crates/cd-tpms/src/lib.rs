@@ -1,7 +1,10 @@
 mod ingest;
 mod ranking;
 
-pub use ingest::{read_json_log, read_speed_log, Capture, CaptureOptions, Recording, Sample, SensorId, SpeedSample};
+pub use ingest::{
+    read_json_log, read_speed_log, Capture, CaptureOptions, Recording, Sample, SensorId,
+    SpeedSample,
+};
 pub use ranking::{rank, write_suggestions_csv, Analysis, SensorStats, WheelCount};
 
 use serde::Deserialize;
@@ -51,9 +54,14 @@ impl Market {
 pub fn band_for_profile_vin(vin: &str, prefixes: &[String], market: Market) -> Option<Band> {
     let vin = vin.trim().to_ascii_uppercase();
     let valid = vin.len() == 17
-        && vin.bytes().all(|b| b.is_ascii_digit() || (b.is_ascii_uppercase() && !matches!(b, b'I' | b'O' | b'Q')));
-    (valid && prefixes.iter().any(|prefix| prefix.len() > 3 && vin.starts_with(prefix)))
-        .then(|| market.default_band())
+        && vin.bytes().all(|b| {
+            b.is_ascii_digit() || (b.is_ascii_uppercase() && !matches!(b, b'I' | b'O' | b'Q'))
+        });
+    (valid
+        && prefixes
+            .iter()
+            .any(|prefix| prefix.len() > 3 && vin.starts_with(prefix)))
+    .then(|| market.default_band())
 }
 
 #[cfg(test)]
@@ -66,8 +74,17 @@ mod tests {
         assert_eq!(Market::Europe.default_band(), Band::Mhz433);
         assert_eq!(Market::NorthAmerica.default_band(), Band::Mhz315);
         assert_eq!(Market::Japan.default_band(), Band::Mhz315);
-        assert_eq!(band_for_profile_vin(vin, &["JTJHY7AX".into()], Market::Europe), Some(Band::Mhz433));
-        assert_eq!(band_for_profile_vin(vin, &["JTJ".into()], Market::Japan), None);
-        assert_eq!(band_for_profile_vin(vin, &["JTJ123".into()], Market::Japan), None);
+        assert_eq!(
+            band_for_profile_vin(vin, &["JTJHY7AX".into()], Market::Europe),
+            Some(Band::Mhz433)
+        );
+        assert_eq!(
+            band_for_profile_vin(vin, &["JTJ".into()], Market::Japan),
+            None
+        );
+        assert_eq!(
+            band_for_profile_vin(vin, &["JTJ123".into()], Market::Japan),
+            None
+        );
     }
 }

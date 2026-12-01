@@ -53,10 +53,16 @@ fn ingest(mut reader: impl BufRead, mut log: impl Write) -> io::Result<Recording
     let mut line = Vec::new();
     loop {
         line.clear();
-        let size = (&mut reader).take(MAX_LINE + 1).read_until(b'\n', &mut line)?;
-        if size == 0 { break; }
+        let size = (&mut reader)
+            .take(MAX_LINE + 1)
+            .read_until(b'\n', &mut line)?;
+        if size == 0 {
+            break;
+        }
         if size as u64 > MAX_LINE {
-            if !line.ends_with(b"\n") { reader.skip_until(b'\n')?; }
+            if !line.ends_with(b"\n") {
+                reader.skip_until(b'\n')?;
+            }
             result.malformed_lines += 1;
             continue;
         }
@@ -64,7 +70,10 @@ fn ingest(mut reader: impl BufRead, mut log: impl Write) -> io::Result<Recording
         match sample_from_line(&line) {
             Ok(Some(sample)) => {
                 if result.samples.len() == MAX_SAMPLES {
-                    return Err(io::Error::new(io::ErrorKind::InvalidData, "TPMS log exceeds one million samples"));
+                    return Err(io::Error::new(
+                        io::ErrorKind::InvalidData,
+                        "TPMS log exceeds one million samples",
+                    ));
                 }
                 result.samples.push(sample);
             }
@@ -77,10 +86,14 @@ fn ingest(mut reader: impl BufRead, mut log: impl Write) -> io::Result<Recording
 }
 
 fn sample_from_line(line: &[u8]) -> Result<Option<Sample>, ()> {
-    if line.iter().all(u8::is_ascii_whitespace) { return Ok(None); }
+    if line.iter().all(u8::is_ascii_whitespace) {
+        return Ok(None);
+    }
     let value: Value = serde_json::from_slice(line).map_err(|_| ())?;
     let model = value.get("model").and_then(Value::as_str).unwrap_or("");
-    let tpms_type = value.get("type").and_then(Value::as_str)
+    let tpms_type = value
+        .get("type")
+        .and_then(Value::as_str)
         .is_some_and(|kind| kind.eq_ignore_ascii_case("TPMS"));
     if !tpms_type && !model.to_ascii_lowercase().contains("tpms") {
         return Ok(None);
@@ -89,15 +102,21 @@ fn sample_from_line(line: &[u8]) -> Result<Option<Sample>, ()> {
         return Err(());
     }
     let id = value.get("id").and_then(sensor_id).ok_or(())?;
-    let time = number(value.get("time")).filter(|&time| valid_time(time)).ok_or(())?;
+    let time = number(value.get("time"))
+        .filter(|&time| valid_time(time))
+        .ok_or(())?;
     let pressure_kpa = number(value.get("pressure_kPa"))
         .or_else(|| number(value.get("pressure_bar")).map(|pressure| pressure * 100.0))
         .or_else(|| number(value.get("pressure_PSI")).map(|pressure| pressure * 6.894_757))
         .filter(|pressure| pressure.is_finite());
     let temperature_c = number(value.get("temperature_C"))
-        .or_else(|| number(value.get("temperature_F")).map(|temperature| (temperature - 32.0) * 5.0 / 9.0))
+        .or_else(|| {
+            number(value.get("temperature_F")).map(|temperature| (temperature - 32.0) * 5.0 / 9.0)
+        })
         .filter(|temperature| temperature.is_finite());
-    if pressure_kpa.is_none() && temperature_c.is_none() { return Err(()); }
+    if pressure_kpa.is_none() && temperature_c.is_none() {
+        return Err(());
+    }
     Ok(Some(Sample {
         time,
         id,
@@ -111,33 +130,61 @@ fn sample_from_line(line: &[u8]) -> Result<Option<Sample>, ()> {
 
 fn number(value: Option<&Value>) -> Option<f64> {
     let value = value?;
-    value.as_f64().or_else(|| value.as_str()?.parse().ok()).filter(|num| num.is_finite())
+    value
+        .as_f64()
+        .or_else(|| value.as_str()?.parse().ok())
+        .filter(|num| num.is_finite())
 }
 
 fn sensor_id(value: &Value) -> Option<SensorId> {
-    if let Some(decimal) = value.as_u64() { return Some(SensorId(decimal)); }
+    if let Some(decimal) = value.as_u64() {
+        return Some(SensorId(decimal));
+    }
     let hex = value.as_str()?.trim();
-    let hex = hex.strip_prefix("0x").or_else(|| hex.strip_prefix("0X")).unwrap_or(hex);
-    if hex.len() > 16 || !hex.bytes().all(|b| b.is_ascii_hexdigit()) { return None; }
+    let hex = hex
+        .strip_prefix("0x")
+        .or_else(|| hex.strip_prefix("0X"))
+        .unwrap_or(hex);
+    if hex.len() > 16 || !hex.bytes().all(|b| b.is_ascii_hexdigit()) {
+        return None;
+    }
     u64::from_str_radix(hex, 16).ok().map(SensorId)
 }
 
-fn valid_time(time: f64) -> bool { (0.0..=253_402_300_799.0).contains(&time) }
+fn valid_time(time: f64) -> bool {
+    (0.0..=253_402_300_799.0).contains(&time)
+}
 
 pub fn read_speed_log(reader: impl BufRead) -> io::Result<Vec<SpeedSample>> {
     let mut result = Vec::new();
     for (index, line) in reader.lines().enumerate() {
         let line = line?;
         let line = line.trim();
-        if index == 0 && line == "timestamp_unix_s,speed_kmh" { continue; }
-        if line.is_empty() { continue; }
-        let sample = line.split_once(',').and_then(|(time, kmh)| {
-            let time = time.trim().parse().ok()?;
-            let kmh = kmh.trim().parse().ok()?;
-            (valid_time(time) && (0.0..=400.0).contains(&kmh)).then_some(SpeedSample { time, kmh })
-        }).ok_or_else(|| io::Error::new(io::ErrorKind::InvalidData, format!("invalid speed CSV line {}", index + 1)))?;
+        if index == 0 && line == "timestamp_unix_s,speed_kmh" {
+            continue;
+        }
+        if line.is_empty() {
+            continue;
+        }
+        let sample = line
+            .split_once(',')
+            .and_then(|(time, kmh)| {
+                let time = time.trim().parse().ok()?;
+                let kmh = kmh.trim().parse().ok()?;
+                (valid_time(time) && (0.0..=400.0).contains(&kmh))
+                    .then_some(SpeedSample { time, kmh })
+            })
+            .ok_or_else(|| {
+                io::Error::new(
+                    io::ErrorKind::InvalidData,
+                    format!("invalid speed CSV line {}", index + 1),
+                )
+            })?;
         if result.len() == MAX_SAMPLES {
-            return Err(io::Error::new(io::ErrorKind::InvalidData, "speed log exceeds one million samples"));
+            return Err(io::Error::new(
+                io::ErrorKind::InvalidData,
+                "speed log exceeds one million samples",
+            ));
         }
         result.push(sample);
     }
@@ -157,25 +204,56 @@ impl Capture {
     pub fn new(options: CaptureOptions) -> io::Result<Self> {
         let seconds = options.duration.as_secs();
         if seconds == 0 || seconds > 8 * 3600 || options.protocols.contains(&0) {
-            return Err(io::Error::new(io::ErrorKind::InvalidInput, "capture must run 1–28800 seconds and use positive protocol numbers"));
+            return Err(io::Error::new(
+                io::ErrorKind::InvalidInput,
+                "capture must run 1–28800 seconds and use positive protocol numbers",
+            ));
         }
         Ok(Self(options))
     }
 
     pub fn record(&self, executable: &Path, log: impl Write) -> io::Result<Recording> {
         let mut command = Command::new(executable);
-        command.args(["-f", self.0.band.rtl_frequency(), "-F", "json", "-M", "time:unix:usec", "-M", "level", "-M", "protocol", "-T"]);
+        command.args([
+            "-f",
+            self.0.band.rtl_frequency(),
+            "-F",
+            "json",
+            "-M",
+            "time:unix:usec",
+            "-M",
+            "level",
+            "-M",
+            "protocol",
+            "-T",
+        ]);
         command.arg(self.0.duration.as_secs().to_string());
-        for number in &self.0.protocols { command.arg("-R").arg(number.to_string()); }
-        let mut child = command.stdout(Stdio::piped()).stderr(Stdio::inherit()).spawn().map_err(|err| {
-            io::Error::new(err.kind(), format!("could not start {}: {err}; see the RTL-SDR hardware guide", executable.display()))
-        })?;
+        for number in &self.0.protocols {
+            command.arg("-R").arg(number.to_string());
+        }
+        let mut child = command
+            .stdout(Stdio::piped())
+            .stderr(Stdio::inherit())
+            .spawn()
+            .map_err(|err| {
+                io::Error::new(
+                    err.kind(),
+                    format!(
+                        "could not start {}: {err}; see the RTL-SDR hardware guide",
+                        executable.display()
+                    ),
+                )
+            })?;
         let stdout = child.stdout.take().expect("stdout requested as a pipe");
         let result = ingest(BufReader::new(stdout), log);
-        if result.is_err() { let _ = child.kill(); }
+        if result.is_err() {
+            let _ = child.kill();
+        }
         let status = child.wait()?;
         let result = result?;
-        if !status.success() { return Err(io::Error::other(format!("rtl_433 exited with {status}; check SDR availability, permissions, and decoder options"))); }
+        if !status.success() {
+            return Err(io::Error::other(format!("rtl_433 exited with {status}; check SDR availability, permissions, and decoder options")));
+        }
         Ok(result)
     }
 }
@@ -196,21 +274,34 @@ not json
         assert_eq!((recording.ignored_lines, recording.malformed_lines), (1, 2));
         assert_eq!(recording.samples.len(), 2);
         assert_eq!(recording.samples[0].id, recording.samples[1].id);
-        assert_eq!(recording.samples[0].pressure_kpa, recording.samples[1].pressure_kpa);
+        assert_eq!(
+            recording.samples[0].pressure_kpa,
+            recording.samples[1].pressure_kpa
+        );
         assert_eq!(recording.samples[1].temperature_c, Some(20.0));
         assert_eq!(recording.samples[0].protocol, Some(110));
     }
 
     #[test]
     fn oversized_line_does_not_hide_following_packet() {
-        let recording = read_json_log(format!("{}\n{{\"model\":\"Acme-TPMS\",\"time\":1234,\"id\":2,\"pressure_PSI\":34}}\n", "x".repeat(MAX_LINE as usize)).as_bytes()).unwrap();
+        let recording = read_json_log(
+            format!(
+                "{}\n{{\"model\":\"Acme-TPMS\",\"time\":1234,\"id\":2,\"pressure_PSI\":34}}\n",
+                "x".repeat(MAX_LINE as usize)
+            )
+            .as_bytes(),
+        )
+        .unwrap();
         assert_eq!(recording.malformed_lines, 1);
         assert_eq!(recording.samples[0].id, SensorId(2));
     }
 
     #[test]
     fn speed_csv_validates_values() {
-        assert_eq!(read_speed_log(&b"timestamp_unix_s,speed_kmh\n1730000010.1,37\n"[..]).unwrap()[0].kmh, 37.0);
+        assert_eq!(
+            read_speed_log(&b"timestamp_unix_s,speed_kmh\n1730000010.1,37\n"[..]).unwrap()[0].kmh,
+            37.0
+        );
         assert!(read_speed_log(&b"123,NaN\n"[..]).is_err());
     }
 }

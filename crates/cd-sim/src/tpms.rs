@@ -12,7 +12,10 @@ pub fn write_tpms_drive(
     mut speed_log: impl Write,
 ) -> io::Result<()> {
     if !(4..=5).contains(&own_sensor_count) {
-        return Err(io::Error::new(io::ErrorKind::InvalidInput, "drive needs four or five synthetic wheel sensors"));
+        return Err(io::Error::new(
+            io::ErrorKind::InvalidInput,
+            "drive needs four or five synthetic wheel sensors",
+        ));
     }
     writeln!(speed_log, "timestamp_unix_s,speed_kmh")?;
     for second in 0..3600u64 {
@@ -23,10 +26,19 @@ pub fn write_tpms_drive(
         }
         for (wheel, id) in OWN_IDS[..own_sensor_count].iter().enumerate() {
             let offset = 10 + wheel as u64 * 8;
-            if (!parked && second % 60 == offset && !(second / 60 + wheel as u64).is_multiple_of(11))
+            if (!parked
+                && second % 60 == offset
+                && !(second / 60 + wheel as u64).is_multiple_of(11))
                 || (parked && second % 600 == offset)
             {
-                packet(&mut json_log, second, *id, 218 + wheel as u64 + second / 300, 18 + second / 300, -10.0 - wheel as f64)?;
+                packet(
+                    &mut json_log,
+                    second,
+                    *id,
+                    218 + wheel as u64 + second / 300,
+                    18 + second / 300,
+                    -10.0 - wheel as f64,
+                )?;
             }
         }
         if parked && second.is_multiple_of(10) {
@@ -37,10 +49,21 @@ pub fn write_tpms_drive(
             packet(&mut json_log, second, TRAFFIC_ID, 224, 27, -5.0)?;
         }
         if second % 95 == 7 {
-            packet(&mut json_log, second, 0xf0000000 + second / 95, 203, 11, -28.0)?;
+            packet(
+                &mut json_log,
+                second,
+                0xf0000000 + second / 95,
+                203,
+                11,
+                -28.0,
+            )?;
         }
         if second % 400 == 1 {
-            writeln!(json_log, "{}", json!({"model": "Weather", "id": 12, "time": START + second, "temperature_C": 20}))?;
+            writeln!(
+                json_log,
+                "{}",
+                json!({"model": "Weather", "id": 12, "time": START + second, "temperature_C": 20})
+            )?;
         }
         if second % 500 == 1 {
             writeln!(json_log, "{{incomplete")?;
@@ -54,10 +77,21 @@ fn is_parked(second: u64) -> bool {
     matches!(second, 0..=239 | 1555..=1799 | 3240..=3599)
 }
 
-fn packet(output: &mut impl Write, second: u64, id: u64, pressure: u64, temp: u64, rssi: f64) -> io::Result<()> {
-    writeln!(output, "{}", json!({
-        "model": "Toyota", "type": "TPMS", "id": format!("{id:08X}"),
-        "time": format!("{}.125000", START + second),
-        "pressure_kPa": pressure, "temperature_C": temp, "rssi": rssi, "protocol": 110
-    }))
+fn packet(
+    output: &mut impl Write,
+    second: u64,
+    id: u64,
+    pressure: u64,
+    temp: u64,
+    rssi: f64,
+) -> io::Result<()> {
+    writeln!(
+        output,
+        "{}",
+        json!({
+            "model": "Toyota", "type": "TPMS", "id": format!("{id:08X}"),
+            "time": format!("{}.125000", START + second),
+            "pressure_kPa": pressure, "temperature_C": temp, "rssi": rssi, "protocol": 110
+        })
+    )
 }
