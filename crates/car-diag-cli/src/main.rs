@@ -446,7 +446,7 @@ fn clear_dtcs(
                     if mode == Mode::StoredDtcs {
                         stored_backups.insert(id);
                     }
-                    if !codes.is_empty() {
+                    if mode != Mode::PermanentDtcs && !codes.is_empty() {
                         target_ecus.insert(id);
                     }
                     writeln!(saved, "{label} {}: {codes:?}", source(reply.source))?;
@@ -484,6 +484,7 @@ fn clear_dtcs(
     saved.sync_all()?;
     sync_parent(backup)?;
     println!("Saved pre-clear evidence to {}", backup.display());
+    println!("Permanent DTCs are not erased by Mode 04; the vehicle clears them only after the corresponding monitor passes.");
     if let Some(&id) = target_ecus.difference(&stored_backups).next() {
         return Err(format!(
             "DTC clear refused: {} did not provide a stored-code (Mode 03) backup",
@@ -492,7 +493,7 @@ fn clear_dtcs(
         .into());
     }
     if target_ecus.is_empty() {
-        println!("No emissions DTCs reported; no write sent.");
+        println!("No stored or pending emissions DTCs reported; no write sent.");
         return Ok(());
     }
     println!("Warning: Mode 04 can erase freeze frames and reset emissions readiness. The backup is diagnostic evidence, not a restore file.");
@@ -529,9 +530,7 @@ fn clear_dtcs(
         }
         saved.sync_all()?;
     }
-    println!(
-        "Verified: no stored emissions DTCs or pending DTCs on the targeted ECUs. Permanent DTCs are not erased."
-    );
+    println!("Verified: no stored emissions DTCs or pending DTCs on the targeted ECUs.");
     Ok(())
 }
 
@@ -668,7 +667,7 @@ mod tests {
     }
 
     #[test]
-    fn clear_targets_ecus_with_pending_or_permanent_codes_but_no_stored_codes() {
+    fn clear_targets_pending_only_ecus_but_does_not_write_to_permanent_only_ecus() {
         let mut vehicle = cd_sim::Vehicle::default().stationary(true);
         let mut id = 0x7df;
         let mut adapter = test_adapter(move |command| {
@@ -685,16 +684,10 @@ mod tests {
                     id = 0x7e1;
                     return vehicle.respond(command);
                 }
-                (_, b"ATSH7E2") => {
-                    id = 0x7e2;
-                    b"OK\r>"
-                }
+                (_, b"ATSH7E2") => panic!("must not target an ECU with only permanent DTCs"),
                 (0x7df, b"03") => b"7E8 04 43 01 01 71\r7E9 02 43 00\r7EA 02 43 00\r>",
                 (0x7df, b"07") => b"7E8 02 47 00\r7E9 04 47 01 07 11\r>",
                 (0x7df, b"0A") => b"7EA 04 4A 01 04 20\r>",
-                (0x7e2, b"04") => b"7EA 01 44\r>",
-                (0x7e2, b"03") => b"7EA 02 43 00\r>",
-                (0x7e2, b"07") => b"7EA 02 47 00\r>",
                 _ => return vehicle.respond(command),
             };
             Ok(reply.to_vec())
@@ -705,10 +698,8 @@ mod tests {
         assert!(evidence.contains("Pending ECU 7E9: [\"P0711\"]"));
         assert!(evidence.contains("Permanent ECU 7EA: [\"P0420\"]"));
         assert!(evidence.contains("Mode 04 planned for ECU 7E9"));
-        assert!(evidence.contains("Mode 04 planned for ECU 7EA"));
+        assert!(!evidence.contains("Mode 04 planned for ECU 7EA"));
         assert!(evidence.contains("Verified no Pending emissions DTCs on ECU 7E9"));
-        assert!(evidence.contains("Verified no Stored emissions DTCs on ECU 7EA"));
-        assert!(evidence.contains("Verified no Pending emissions DTCs on ECU 7EA"));
         std::fs::remove_file(backup).unwrap();
     }
 
