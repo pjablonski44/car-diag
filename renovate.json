@@ -36,6 +36,11 @@
     {
       "matchManagers": ["cargo"],
       "matchCurrentVersion": "/^0\\./",
+      "separateMinorPatch": true
+    },
+    {
+      "matchManagers": ["cargo"],
+      "matchCurrentVersion": "/^0\\./",
       "matchUpdateTypes": ["minor"],
       "groupName": null,
       "groupSlug": null,
