@@ -1,5 +1,5 @@
 # car-diag
-Native Linux OBD-II, vehicle diagnostics and TPMS project for Ubuntu. The current foundation includes a CLI and simulator; the desktop interface, enhanced vehicle data and TPMS workflows are planned.
+Native Linux OBD-II, vehicle diagnostics and TPMS project for Ubuntu. The desktop app and CLI support OBD-II diagnostics and simulation. Enhanced vehicle data and desktop TPMS capture are planned.
 
 This project is an experiment in coding with AI bots: Devin sessions collaborated on the design and implementation. Simulator tests do not establish compatibility with real vehicles or adapters.
 
@@ -7,12 +7,13 @@ This project is an experiment in coding with AI bots: Devin sessions collaborate
 
 ```sh
 cargo build --release
+target/release/car-diag-gui
 target/release/car-diag-cli --sim connect-test
 target/release/car-diag-cli --sim dtc read
 target/release/car-diag-cli --sim live 0C 0D 24 --samples 4
 ```
 
-The compiled CLI does not need a Rust, Python or Java runtime. For a real connection, run `scan-ports`, then `--serial /dev/ttyUSB0 connect-test` or `--tcp HOST:PORT connect-test`. USB adapters sometimes require Ubuntu `dialout` group membership; try a stable `/dev/serial/by-id/` path where available. Bluetooth Classic works through an existing Bluetooth serial device; automatic discovery and pairing are not implemented yet.
+The compiled app and CLI do not need a Rust, Python or Java runtime. In the desktop app, enable **Simulator mode** and run the connection test to try the workflow without hardware. For a real connection, use the wizard or follow the [Ubuntu adapter setup guide](docs/ADAPTER_SETUP.md), also available under **Help**. Bluetooth Classic requires an existing RFCOMM serial device; direct pairing and BLE are not implemented yet.
 
 `--trace FILE` records adapter exchanges to a new file; inspect for sensitive vehicle data before sharing it. Use `--replay FILE` with the same diagnostic command to replay a trace offline (for simulator connection traces, use `connect-test --vehicle simulator`). Traces containing a command timeout or a serial baud-rate retry cannot be replayed. If serial fallback succeeds, capture a new trace at the working rate: use the baud reported by `connect-test` as `--baud RATE`, and choose a new trace file.
 
