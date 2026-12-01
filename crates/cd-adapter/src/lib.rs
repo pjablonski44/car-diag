@@ -18,6 +18,7 @@ pub enum Error {
     Malformed(String),
     Protocol(ProtocolError),
     BusUnavailable(CanBus),
+    BusUnconfirmed(CanBus),
     WorkerClosed,
 }
 
@@ -31,6 +32,9 @@ impl fmt::Display for Error {
             Self::Malformed(reply) => write!(f, "invalid adapter reply: {reply}"),
             Self::Protocol(err) => write!(f, "{err}"),
             Self::BusUnavailable(bus) => write!(f, "{bus} bus unavailable on this adapter"),
+            Self::BusUnconfirmed(bus) => {
+                write!(f, "could not confirm bus ({bus}); check adapter firmware")
+            }
             Self::WorkerClosed => f.write_str("adapter worker is closed"),
         }
     }

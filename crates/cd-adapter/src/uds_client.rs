@@ -58,12 +58,20 @@ impl<T: Transport> Adapter<T> {
             self.capabilities.can_flow_control = false;
             self.capabilities.can_rx_filter = false;
             if self.capabilities.reports_stn {
-                let (command, preset) = match target.bus {
-                    CanBus::HsCan => ("STP33", "33"),
-                    CanBus::MsCan => ("STP53", "53"),
+                let command = match target.bus {
+                    CanBus::HsCan => "STP33",
+                    CanBus::MsCan => "STP53",
                 };
-                if !self.probe_ok(command)? || self.command("STPR")? != preset {
+                if !self.probe_ok(command)? {
                     return Err(Error::BusUnavailable(target.bus));
+                }
+                let confirmed = match self.command("STPR") {
+                    Ok(reply) => stn_preset(&reply) == Some(target.bus),
+                    Err(Error::Rejected(_) | Error::NoData | Error::Malformed(_)) => false,
+                    Err(err) => return Err(err),
+                };
+                if !confirmed {
+                    return Err(Error::BusUnconfirmed(target.bus));
                 }
             } else if !self.probe_ok("ATSP6")? {
                 return Err(Error::BusUnavailable(target.bus));
@@ -95,6 +103,20 @@ impl<T: Transport> Adapter<T> {
             adapter: self,
             target,
         })
+    }
+}
+
+fn stn_preset(reply: &str) -> Option<CanBus> {
+    let normalized: String = reply
+        .chars()
+        .filter(|c| !c.is_ascii_whitespace())
+        .map(|c| c.to_ascii_lowercase())
+        .collect();
+    let preset = normalized.strip_prefix("stpr").unwrap_or(&normalized);
+    match preset.trim_start_matches(':') {
+        "33" | "iso15765,11-bittx,500kbps,dlc=8" => Some(CanBus::HsCan),
+        "53" | "iso15765,11-bittx,125kbps,dlc=8" => Some(CanBus::MsCan),
+        _ => None,
     }
 }
 
@@ -184,7 +206,7 @@ mod tests {
                     b"STI" => "?",
                     b"STP53" if ms => "OK",
                     b"STP53" => "?",
-                    b"STPR" => "53",
+                    b"STPR" => " stpr\r ISO 15765, 11-bit Tx, 125kbps, DLC=8 ",
                     b"22F190" => "7E8 03 7F 22 78\r7E8 10 09 62 F1 90 31 32 33\r7E8 21 34 35 36",
                     b"22F191" => "7E8 03 7F 22 78",
                     b"22F192" => "7E8 03 7F 22 22",
@@ -242,5 +264,39 @@ mod tests {
                 Err(Error::BusUnavailable(CanBus::MsCan))
             ));
         }
+    }
+
+    #[test]
+    fn stn_protocol_numbers_and_names_confirm_only_the_documented_presets() {
+        for (reply, expected) in [
+            (" 33 ", Some(CanBus::HsCan)),
+            ("stpr\r\n53", Some(CanBus::MsCan)),
+            (
+                "STPR: ISO 15765, 11-bit Tx, 500kbps, DLC=8",
+                Some(CanBus::HsCan),
+            ),
+            (
+                " iso 15765, 11-bit tx, 125 kbps, dlc=8 ",
+                Some(CanBus::MsCan),
+            ),
+            ("54", None),
+            ("ISO 15765, 29-bit Tx, 125kbps, DLC=8", None),
+            ("unrecognized", None),
+        ] {
+            assert_eq!(stn_preset(reply), expected);
+        }
+
+        let mut adapter = adapter(true, true);
+        adapter.initialize().unwrap();
+        let result = adapter.uds(UdsTarget {
+            bus: CanBus::HsCan,
+            request_id: 0x7e0,
+            response_id: 0x7e8,
+        });
+        assert!(matches!(result, Err(Error::BusUnconfirmed(CanBus::HsCan))));
+        assert_eq!(
+            Error::BusUnconfirmed(CanBus::HsCan).to_string(),
+            "could not confirm bus (HS-CAN); check adapter firmware"
+        );
     }
 }
