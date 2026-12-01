@@ -14,6 +14,8 @@ pub struct VehicleProfile {
     pub vin_prefixes: Vec<String>,
     #[serde(default)]
     pub engine_codes: Vec<String>,
+    #[serde(default)]
+    pub tpms_market: Option<cd_tpms::Market>,
     pub ecus: Vec<EcuProfile>,
 }
 
@@ -87,6 +89,14 @@ impl VehicleProfile {
         Self::parse(&std::fs::read_to_string(path)?)
     }
 
+    pub fn load_installed_file(path: &Path) -> io::Result<Self> {
+        let profile = Self::load(path)?;
+        if path.file_stem().and_then(|stem| stem.to_str()) != Some(profile.id.as_str()) {
+            return Err(invalid("profile ID does not match file name"));
+        }
+        Ok(profile)
+    }
+
     pub fn user_dir() -> Option<std::path::PathBuf> {
         let xdg = std::env::var_os("XDG_DATA_HOME").filter(|path| !path.is_empty());
         let root = xdg.map(std::path::PathBuf::from).or_else(|| {
@@ -104,11 +114,7 @@ impl VehicleProfile {
         }
         let dir =
             Self::user_dir().ok_or_else(|| invalid("cannot determine user data directory"))?;
-        let profile = Self::load(&dir.join(format!("{id}.json")))?;
-        if profile.id != id {
-            return Err(invalid("profile ID does not match file name"));
-        }
-        Ok(profile)
+        Self::load_installed_file(&dir.join(format!("{id}.json")))
     }
 }
 

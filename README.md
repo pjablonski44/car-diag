@@ -1,5 +1,5 @@
 # car-diag
-Native Linux OBD-II, vehicle diagnostics and TPMS project for Ubuntu. The current foundation includes a CLI and simulator; the desktop interface, enhanced vehicle data and TPMS workflows are planned.
+Native Linux OBD-II, vehicle diagnostics and TPMS project for Ubuntu. The current foundation includes a CLI, simulator and receive-only TPMS sniffer; the desktop interface and enhanced vehicle data are planned.
 
 This project is an experiment in coding with AI bots: Devin sessions collaborated on the design and implementation. Simulator tests do not establish compatibility with real vehicles or adapters.
 
@@ -10,13 +10,16 @@ cargo build --release
 target/release/car-diag-cli --sim connect-test
 target/release/car-diag-cli --sim dtc read
 target/release/car-diag-cli --sim live 0C 0D 24 --samples 4
+target/release/car-diag-cli --sim tpms sniff
 ```
 
-The compiled CLI does not need a Rust, Python or Java runtime. For a real connection, run `scan-ports`, then `--serial /dev/ttyUSB0 connect-test` or `--tcp HOST:PORT connect-test`. USB adapters sometimes require Ubuntu `dialout` group membership; try a stable `/dev/serial/by-id/` path where available. Bluetooth Classic works through an existing Bluetooth serial device; automatic discovery and pairing are not implemented yet.
+The compiled CLI does not need a Rust, Python or Java runtime. The [adapter setup guide](docs/ADAPTER_SETUP.md) helps you choose a dongle, connect it over USB, Bluetooth Classic or Wi-Fi, and troubleshoot a failed read-only connection test. Find the guide from `car-diag-cli --help` too.
 
 `--trace FILE` records adapter exchanges to a new file; inspect for sensitive vehicle data before sharing it. Use `--replay FILE` with the same diagnostic command to replay a trace offline (for simulator connection traces, use `connect-test --vehicle simulator`). Traces containing a command timeout or a serial baud-rate retry cannot be replayed. If serial fallback succeeds, capture a new trace at the working rate: use the baud reported by `connect-test` as `--baud RATE`, and choose a new trace file.
 
 Emissions DTC clear requires explicit confirmation, verified stationary/engine-off conditions and a backup path: `--sim dtc clear --confirm --backup before-clear.txt`. Physical addressing and clear readback have been exercised in simulation only; real ECUs may reject this procedure. The opt-in hardware test checks connectivity and does not issue a clear. The evidence file cannot restore emissions readiness, freeze frames or diagnostic history.
+
+Use `tpms sniff` with a supported RTL-SDR and `rtl_433`, or `tpms replay` with a saved JSON-lines capture. The [TPMS hardware guide](docs/TPMS_HARDWARE.md) covers frequencies, OBD speed correlation and exporting suggested IDs. The radio path does not program the ECU.
 
 ## Development
 
