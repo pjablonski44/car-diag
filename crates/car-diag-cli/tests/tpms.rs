@@ -93,7 +93,7 @@ fn simulator_and_replay_export_four_ids_in_both_bases() {
     let csv = fs::read_to_string(&csv_path).unwrap();
     assert_eq!(csv.lines().count(), 5);
     assert_eq!(csv.lines().next(), Some("id_hex,id_decimal,confidence"));
-    for id in OWN_IDS[..4].iter().copied() {
+    for id in &OWN_IDS[..4] {
         assert!(csv.contains(&format!("{id:08X},{id},")), "{csv}");
     }
     for path in [json_path, speed_path, csv_path] {
