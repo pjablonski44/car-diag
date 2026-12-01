@@ -149,3 +149,30 @@ fn capture_requires_band_and_does_not_guess_vin_market_from_wmi() {
     assert!(!result.status.success());
     assert!(String::from_utf8_lossy(&result.stderr).contains("no verified profile matches"));
 }
+
+#[test]
+fn vin_band_lookup_ignores_renamed_profile_copies() {
+    let xdg = artifact("renamed-profile-xdg");
+    let profiles = xdg.join("car-diag/vehicles");
+    fs::create_dir_all(&profiles).unwrap();
+    let backup = profiles.join("backup.json");
+    fs::write(
+        &backup,
+        r#"{"version":1,"id":"test-car","name":"Test car","source":"test","verified":true,
+            "vin_prefixes":["JTJHY7AX"],"tpms_market":"europe",
+            "ecus":[{"name":"PCM","request_id":2016,"response_id":2024}]}"#,
+    )
+    .unwrap();
+    let result = cli()
+        .args(["tpms", "sniff", "--vin", "JTJHY7AX0D4100001"])
+        .env("XDG_DATA_HOME", &xdg)
+        .env("PATH", "")
+        .output()
+        .unwrap();
+    fs::remove_file(backup).unwrap();
+    fs::remove_dir(profiles).unwrap();
+    fs::remove_dir(xdg.join("car-diag")).unwrap();
+    fs::remove_dir(xdg).unwrap();
+    assert!(!result.status.success());
+    assert!(String::from_utf8_lossy(&result.stderr).contains("no verified profile matches"));
+}

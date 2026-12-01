@@ -194,7 +194,7 @@ fn resolve_vin(vin: &str, vehicle: Option<&str>) -> Result<Band> {
         if path.extension().is_none_or(|extension| extension != "json") {
             continue;
         }
-        let Ok(profile) = VehicleProfile::load(&path) else {
+        let Ok(profile) = VehicleProfile::load_installed_file(&path) else {
             continue;
         };
         if let Some(band) = profile_band(vin, &profile) {
