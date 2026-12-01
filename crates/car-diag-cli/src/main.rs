@@ -234,12 +234,14 @@ fn new_private_file(path: &Path) -> io::Result<File> {
     options.open(path)
 }
 
-fn sync_parent(path: &Path) -> io::Result<()> {
+fn open_evidence_parent(path: &Path) -> io::Result<File> {
     let parent = path
         .parent()
         .filter(|parent| !parent.as_os_str().is_empty())
         .unwrap_or_else(|| Path::new("."));
-    File::open(parent)?.sync_all()
+    let directory = File::open(parent)?;
+    directory.sync_all()?;
+    Ok(directory)
 }
 
 fn open_transport(args: &Args, stationary: bool) -> Result<Box<dyn Transport>> {
@@ -429,6 +431,7 @@ fn clear_dtcs(
         );
     }
     let volts = check_dtc_clear_preconditions(adapter)?;
+    let directory = open_evidence_parent(backup)?;
     let mut saved = new_private_file(backup)?;
     writeln!(saved, "car-diag OBD-II pre-clear evidence (not restorable)\nProtocol: {protocol:?}\nAdapter voltage: {volts:.1} V")?;
     let mut target_ecus = std::collections::BTreeSet::new();
@@ -489,7 +492,7 @@ fn clear_dtcs(
         }
     }
     saved.sync_all()?;
-    sync_parent(backup)?;
+    directory.sync_all()?;
     println!("Saved pre-clear evidence to {}", backup.display());
     println!("Permanent DTCs are not erased by Mode 04; the vehicle clears them only after the corresponding monitor passes.");
     if let Some(&id) = target_ecus.difference(&stored_backups).next() {
@@ -714,18 +717,40 @@ mod tests {
 
     #[test]
     fn evidence_sync_handles_relative_and_missing_parent_directories() {
-        sync_parent(Path::new("before-clear.txt")).unwrap();
+        open_evidence_parent(Path::new("before-clear.txt")).unwrap();
         let directory = backup_path("sync-parent");
         let evidence = directory.join("before-clear.txt");
         assert_eq!(
-            sync_parent(&evidence).unwrap_err().kind(),
+            open_evidence_parent(&evidence).unwrap_err().kind(),
             io::ErrorKind::NotFound
         );
         std::fs::create_dir(&directory).unwrap();
         let backup = new_private_file(&evidence).unwrap();
         backup.sync_all().unwrap();
-        sync_parent(&evidence).unwrap();
+        open_evidence_parent(&evidence).unwrap();
         std::fs::remove_dir_all(directory).unwrap();
+    }
+
+    #[cfg(unix)]
+    #[test]
+    fn inaccessible_evidence_directory_does_not_leave_a_backup() {
+        use std::os::unix::fs::PermissionsExt;
+
+        let directory = backup_path("write-only");
+        let backup = directory.join("evidence.txt");
+        std::fs::create_dir(&directory).unwrap();
+        std::fs::set_permissions(&directory, std::fs::Permissions::from_mode(0o300)).unwrap();
+        let mut vehicle = cd_sim::Vehicle::default().stationary(true);
+        let mut adapter = test_adapter(move |command| {
+            assert_ne!(command, b"04");
+            vehicle.respond(command)
+        });
+        let result = clear_dtcs(&mut adapter, &backup, Protocol::Can11Bit500);
+        let leftover = backup.exists();
+        std::fs::set_permissions(&directory, std::fs::Permissions::from_mode(0o700)).unwrap();
+        std::fs::remove_dir_all(directory).unwrap();
+        assert!(result.is_err());
+        assert!(!leftover);
     }
 
     #[test]
