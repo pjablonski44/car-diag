@@ -246,6 +246,10 @@ impl Model {
             .is_some_and(|stop| !stop.load(Ordering::Relaxed))
     }
 
+    pub fn capture_pending(&self) -> bool {
+        self.stop.is_some()
+    }
+
     pub fn stop(&mut self) {
         if let Some(stop) = &self.stop {
             stop.store(true, Ordering::Relaxed);

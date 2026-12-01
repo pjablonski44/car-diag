@@ -69,6 +69,7 @@ pub(crate) struct Model {
     pub clear_details: Vec<String>,
     pub backup: String,
     pub confirm_clear: bool,
+    pub clearing: bool,
     pub pid: u8,
     pub live: Vec<String>,
     pub auto_live: bool,
@@ -107,6 +108,7 @@ impl Model {
             clear_details: Vec::new(),
             backup: String::new(),
             confirm_clear: false,
+            clearing: false,
             pid: 0x0c,
             live: Vec::new(),
             auto_live: false,
@@ -133,6 +135,7 @@ impl Model {
             match self.worker.results.try_recv() {
                 Ok(result) => {
                     self.busy = None;
+                    self.clearing = false;
                     match result {
                         Ok(data) => self.apply(data),
                         Err(err) => {
@@ -144,6 +147,7 @@ impl Model {
                 Err(mpsc::TryRecvError::Empty) => break,
                 Err(mpsc::TryRecvError::Disconnected) => {
                     self.busy = None;
+                    self.clearing = false;
                     self.connected = false;
                     self.error =
                         Some("The connection worker stopped. Restart the application.".into());
@@ -306,6 +310,7 @@ impl Model {
             ) {
                 self.confirm_clear = false;
                 self.clear_details.clear();
+                self.clearing = true;
             }
         }
     }
@@ -343,7 +348,7 @@ pub(crate) mod tests {
 
     #[test]
     fn clear_requires_both_confirmation_and_evidence_path() {
-        let (mut model, jobs, _) = fixture();
+        let (mut model, jobs, results) = fixture();
         model.connected = true;
         model.confirm_and_clear();
         model.confirm_clear = true;
@@ -355,6 +360,10 @@ pub(crate) mod tests {
             matches!(jobs.try_recv(), Ok(Job::Clear { backup }) if backup == std::path::Path::new("evidence.txt"))
         );
         assert!(!model.confirm_clear);
+        assert!(model.clearing);
+        results.send(Err("clear completed".into())).unwrap();
+        model.update(0.0);
+        assert!(!model.clearing);
     }
 
     #[test]

@@ -37,6 +37,20 @@ impl eframe::App for App {
     fn ui(&mut self, ui: &mut egui::Ui, _: &mut eframe::Frame) {
         self.model.update(ui.input(|input| input.time));
         view::show(ui, &mut self.model);
+        let ctx = ui.ctx();
+        if ctx.input(|input| input.viewport().close_requested()) {
+            if self.model.clearing {
+                self.model.error =
+                    Some("Wait for the DTC clear and readback to finish before closing.".into());
+                ctx.send_viewport_cmd(egui::ViewportCommand::CancelClose);
+                ctx.request_repaint();
+            }
+            if self.model.tpms.capture_pending() {
+                self.model.tpms.stop();
+                ctx.send_viewport_cmd(egui::ViewportCommand::CancelClose);
+                ctx.request_repaint();
+            }
+        }
         if self.model.polling() {
             ui.ctx()
                 .request_repaint_after(std::time::Duration::from_millis(200));
