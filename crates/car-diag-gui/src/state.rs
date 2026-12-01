@@ -174,7 +174,20 @@ impl Model {
                     self.serial = first.unwrap_or_default();
                 }
             }
-            Data::Profiles(profiles) => self.profiles = profiles,
+            Data::Profiles(profiles) => {
+                self.profiles = profiles;
+                if self
+                    .profile
+                    .as_ref()
+                    .is_some_and(|id| !self.profiles.iter().any(|profile| &profile.id == id))
+                {
+                    if !self.sim {
+                        self.set_profile(None);
+                    } else {
+                        self.profile = None;
+                    }
+                }
+            }
             Data::Connected(details) => {
                 self.connected = true;
                 self.details = details;
@@ -364,6 +377,20 @@ pub(crate) mod tests {
         results.send(Err("clear completed".into())).unwrap();
         model.update(0.0);
         assert!(!model.clearing);
+    }
+
+    #[test]
+    fn refreshing_removed_profile_connects_with_generic_obd() {
+        let (mut model, jobs, results) = fixture();
+        model.profile = Some("removed".into());
+        model.serial = "/dev/ttyUSB0".into();
+        assert!(model.send(Job::Profiles, "Refreshing profiles"));
+        assert!(matches!(jobs.try_recv(), Ok(Job::Profiles)));
+        results.send(Ok(Data::Profiles(Vec::new()))).unwrap();
+        model.update(0.0);
+        assert!(model.profile.is_none());
+        model.connect();
+        assert!(matches!(jobs.try_recv(), Ok(Job::Connect(_, None))));
     }
 
     #[test]
