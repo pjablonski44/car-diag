@@ -1,7 +1,7 @@
 use crate::{Adapter, Error, Transport};
 use cd_protocol::{
     obd,
-    uds::{Reply, Request, Session},
+    uds::{self, Reply, Request, Session},
     ProtocolError,
 };
 use std::fmt;
