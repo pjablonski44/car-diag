@@ -307,16 +307,36 @@ fn restore_recovers_undecodable_tpms_readback_and_backs_up_raw_bytes() {
             },
             |current, _| {
                 assert!(current
-                    .decode_warning
+                    .reason
                     .as_deref()
                     .unwrap()
                     .contains("invalid TPMS IDs"));
-                assert_eq!(Backup::load(&before_restore).unwrap().raw, corrupted);
+                let saved = Backup::load(&before_restore).unwrap();
+                assert_eq!(saved.raw, corrupted);
+                assert!(!saved.restorable);
+                assert_eq!(saved.reason, current.reason);
                 true
             },
         )
         .unwrap();
     assert_eq!(outcome, Outcome::Verified(original));
+    let error = target
+        .restore(
+            &mut recovery,
+            &Backup::load(&before_restore).unwrap(),
+            Evidence {
+                backup: &files.0.join("rejected.json"),
+                trace: &files.0.join("rejected.trace"),
+            },
+            |_, _| panic!("undecodable backups must not reach confirmation"),
+        )
+        .unwrap_err();
+    assert_eq!(
+        error.to_string(),
+        "backup is not restorable: coding read returned invalid TPMS IDs"
+    );
+    assert!(!files.0.join("rejected.json").exists());
+    assert!(!files.0.join("rejected.trace").exists());
 }
 
 #[test]

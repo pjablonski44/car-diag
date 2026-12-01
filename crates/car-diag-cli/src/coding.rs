@@ -248,7 +248,7 @@ fn update(
         .stationary(true)
         .with_coding_state(previous.clone());
     let confirm = |saved: &Backup, desired: &[u8]| {
-        if let Some(reason) = &saved.decode_warning {
+        if let Some(reason) = &saved.reason {
             eprintln!("Warning: current value could not be decoded ({reason}); exact raw bytes were backed up.");
         }
         println!(

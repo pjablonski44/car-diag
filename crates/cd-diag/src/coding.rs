@@ -35,8 +35,14 @@ pub struct Backup {
     pub did: u16,
     pub raw: Vec<u8>,
     pub timestamp_unix_seconds: u64,
-    #[serde(skip)]
-    pub decode_warning: Option<String>,
+    #[serde(default = "restorable_by_default")]
+    pub restorable: bool,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub reason: Option<String>,
+}
+
+fn restorable_by_default() -> bool {
+    true
 }
 
 #[derive(Clone, Copy)]
@@ -127,6 +133,10 @@ impl Target {
         {
             return Err("backup does not match the selected coding procedure and ECU".into());
         }
+        if !backup.restorable {
+            let reason = backup.reason.as_deref().unwrap_or("no reason recorded");
+            return Err(format!("backup is not restorable: {reason}").into());
+        }
         layout::decode(self.procedure, &backup.raw)?;
         Ok(())
     }
@@ -178,7 +188,8 @@ impl Target {
             did: self.procedure.did,
             raw,
             timestamp_unix_seconds: SystemTime::now().duration_since(UNIX_EPOCH)?.as_secs(),
-            decode_warning,
+            restorable: decode_warning.is_none(),
+            reason: decode_warning,
         };
         let desired = desired(&saved)?;
         let backup_parent = open_evidence_parent(evidence.backup)?;
