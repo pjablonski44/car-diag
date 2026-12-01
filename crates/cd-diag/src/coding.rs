@@ -274,11 +274,11 @@ impl Backup {
     }
 }
 
-pub fn load_simulator_state(path: &Path, evidence: Option<Evidence<'_>>) -> Result<State> {
+pub fn load_simulator_state(path: &Path, evidence_paths: &[&Path]) -> Result<State> {
     let path = &state_destination(path)?;
     match File::open(path) {
         Ok(file) => {
-            reject_state_evidence_alias(path, evidence)?;
+            reject_state_evidence_alias(path, evidence_paths)?;
             Ok(serde_json::from_reader(file)?)
         }
         Err(err) if err.kind() == io::ErrorKind::NotFound => Err(format!(
@@ -307,11 +307,8 @@ pub fn init_simulator_state(path: &Path) -> Result<()> {
     result
 }
 
-fn reject_state_evidence_alias(state: &Path, evidence: Option<Evidence<'_>>) -> Result<()> {
-    let Some(evidence) = evidence else {
-        return Ok(());
-    };
-    for output in [evidence.backup, evidence.trace] {
+fn reject_state_evidence_alias(state: &Path, evidence_paths: &[&Path]) -> Result<()> {
+    for &output in evidence_paths {
         match fs::metadata(output) {
             Ok(_) if same_file(state, output)? => {
                 return Err("--state must not name the same file as --backup or --trace".into());

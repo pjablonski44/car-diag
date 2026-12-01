@@ -349,6 +349,53 @@ fn coding_dry_run_ignores_unusable_hardware_and_creates_no_evidence() {
 }
 
 #[test]
+fn coding_dry_run_validates_supplied_paths_without_changing_files() {
+    let state = artifact("preview-state.json");
+    let trace = artifact("preview-paths.trace");
+    let backup = artifact("preview-paths.json");
+    let [state_path, backup_path, trace_path] =
+        [&state, &backup, &trace].map(|p| p.to_str().unwrap());
+    let preview = |backup| {
+        cli(&[
+            "--sim",
+            "--trace",
+            trace_path,
+            "coding",
+            "write",
+            "auto-lock",
+            "--overlay",
+            "lexus-lx570-2013",
+            "--value",
+            "off",
+            "--state",
+            state_path,
+            "--backup",
+            backup,
+            "--dry-run",
+        ])
+    };
+    let reject = |result: Output, message: &str| {
+        assert!(!result.status.success());
+        let stderr = String::from_utf8_lossy(&result.stderr);
+        assert!(stderr.contains(message), "{stderr}");
+    };
+    reject(preview(backup_path), "simulator state does not exist");
+    assert!(!state.exists());
+    output(cli(&["--sim", "coding", "init", "--state", state_path]));
+    let original = std::fs::read(&state).unwrap();
+    reject(preview(state_path), "same file");
+    reject(preview(trace_path), "must be distinct");
+    std::fs::write(&backup, b"existing backup").unwrap();
+    reject(preview(backup_path), "evidence path already exists");
+    assert_eq!(std::fs::read(&backup).unwrap(), b"existing backup");
+    std::fs::remove_file(&backup).unwrap();
+    assert!(output(preview(backup_path)).contains("no transport opened"));
+    assert_eq!(std::fs::read(&state).unwrap(), original);
+    assert!(!backup.exists() && !trace.exists());
+    std::fs::remove_file(state).unwrap();
+}
+
+#[test]
 fn coding_persists_tpms_ranking_ids_and_restores_the_saved_bank() {
     let csv = artifact("ranked.csv");
     let state = artifact("coding-state.json");

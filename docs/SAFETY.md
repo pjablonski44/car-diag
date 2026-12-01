@@ -2,7 +2,7 @@
 
 ## Reversible coding (M5)
 
-Coding is **simulator only**. The bundled ECU addresses, DIDs, value encodings and TPMS banks are synthetic, not vehicle instructions. A `verified` flag records provenance; it does not enable hardware in this release. `--dry-run` validates proposed values offline, even if an adapter option is supplied. It never opens a connection, reads the car, or writes an evidence file. Coding does not change the separate, nonreversible DTC clear workflow.
+Coding is **simulator only**. The bundled ECU addresses, DIDs, value encodings and TPMS banks are synthetic, not vehicle instructions. A `verified` flag records provenance; it does not enable hardware in this release. `--dry-run` validates proposed values and any supplied state and evidence paths offline, even if an adapter option is supplied. It never opens a connection, reads the car, or writes files. Coding does not change the separate, nonreversible DTC clear workflow.
 
 1. Verify simulated ignition is on, supply is at least 12.2 V, engine and vehicle speeds are zero, and the adapter supports 11-bit CAN, the target bus, and ISO-TP segmentation.
 2. Read VIN and the complete target DID. Save a new private JSON backup with the exact ECU, bus, DID, raw bytes and timestamp. Do not reuse a backup or trace filename. These files can contain VINs and TPMS IDs; keep them private.

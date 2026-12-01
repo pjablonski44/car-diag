@@ -1,10 +1,11 @@
 use crate::Result;
 use cd_db::coding::Layout;
 use cd_diag::coding::{self, Backup, Change, Evidence, Outcome, Target, Value};
-use cd_sim::Vehicle;
+use cd_sim::{coding::State, Vehicle};
 use clap::{Args, Subcommand, ValueEnum};
 use std::{
-    fs::File,
+    fs::{self, File},
+    io,
     path::{Path, PathBuf},
 };
 
@@ -214,7 +215,7 @@ fn read(target: Target, sim: bool, state: Option<&Path>, trace: Option<&Path>) -
     }
     let mut vehicle = Vehicle::default();
     if let Some(state) = state {
-        vehicle = vehicle.with_coding_state(service(coding::load_simulator_state(state, None))?);
+        vehicle = vehicle.with_coding_state(service(coding::load_simulator_state(state, &[]))?);
     }
     describe(&target);
     print_value(&service(target.read(&mut vehicle))?);
@@ -233,7 +234,10 @@ fn update(
         Update::Restore(saved) => service(target.validate_backup(saved))?,
     }
     describe(&target);
+    let backup = options.backup.as_deref();
+    let state = options.state.as_deref();
     if options.dry_run {
+        validate_paths(state, backup, trace)?;
         match change {
             Update::Write(Change::Choice(label)) => println!("Requested value: {label}"),
             Update::Write(Change::TpmsIds(ids)) => print_ids(ids),
@@ -243,20 +247,12 @@ fn update(
         return Ok(());
     }
     require_sim(sim)?;
-    let backup = options
-        .backup
-        .as_deref()
-        .ok_or("coding requires --backup PATH")?;
+    let backup = backup.ok_or("coding requires --backup PATH")?;
     let trace = trace.ok_or("coding requires --trace PATH")?;
-    let state = options
-        .state
-        .as_deref()
-        .ok_or("coding requires --state PATH")?;
-    if absolute_file(backup)? == absolute_file(trace)? {
-        return Err("--backup and --trace must be distinct paths".into());
-    }
+    let state = state.ok_or("coding requires --state PATH")?;
     let evidence = Evidence { backup, trace };
-    let previous = service(coding::load_simulator_state(state, Some(evidence)))?;
+    let previous = validate_paths(Some(state), Some(backup), Some(trace))?
+        .ok_or("coding requires --state PATH")?;
     let mut vehicle = Vehicle::default()
         .stationary(true)
         .with_coding_state(previous.clone());
@@ -292,14 +288,42 @@ fn update(
     Ok(())
 }
 
-fn absolute_file(path: &Path) -> Result<PathBuf> {
+fn validate_paths(
+    state: Option<&Path>,
+    backup: Option<&Path>,
+    trace: Option<&Path>,
+) -> Result<Option<State>> {
+    let evidence: Vec<_> = [backup, trace].into_iter().flatten().collect();
+    let previous = state
+        .map(|path| service(coding::load_simulator_state(path, &evidence)))
+        .transpose()?;
+    let destinations = evidence
+        .iter()
+        .map(|path| new_evidence_path(path))
+        .collect::<Result<Vec<_>>>()?;
+    if let [backup, trace] = destinations.as_slice() {
+        if backup == trace {
+            return Err("--backup and --trace must be distinct paths".into());
+        }
+    }
+    Ok(previous)
+}
+
+fn new_evidence_path(path: &Path) -> Result<PathBuf> {
     let parent = path
         .parent()
         .filter(|parent| !parent.as_os_str().is_empty())
         .unwrap_or_else(|| Path::new("."));
-    Ok(parent
-        .canonicalize()?
-        .join(path.file_name().ok_or("expected a file path")?))
+    let parent = parent.canonicalize()?;
+    if !parent.is_dir() {
+        return Err(format!("evidence parent is not a directory: {}", parent.display()).into());
+    }
+    let destination = parent.join(path.file_name().ok_or("expected a file path")?);
+    match fs::symlink_metadata(&destination) {
+        Ok(_) => Err(format!("evidence path already exists: {}", path.display()).into()),
+        Err(err) if err.kind() == io::ErrorKind::NotFound => Ok(destination),
+        Err(err) => Err(err.into()),
+    }
 }
 
 fn print_value(value: &Value) {
