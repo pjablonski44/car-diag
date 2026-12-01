@@ -426,27 +426,33 @@ fn clear_dtcs(
     let mut saved = new_private_file(backup)?;
     writeln!(saved, "car-diag OBD-II pre-clear evidence (not restorable)\nProtocol: {protocol:?}\nAdapter voltage: {volts:.1} V")?;
     let mut target_ecus = std::collections::BTreeSet::new();
+    let mut replied = std::collections::BTreeMap::<u32, [bool; 2]>::new();
     for &(mode, request, label) in categories(Category::All) {
         match adapter.read_only().query(request) {
             Ok(replies) => {
                 for reply in replies {
                     let codes = obd::dtcs(mode, &reply.data, true)?;
-                    if mode == Mode::StoredDtcs {
-                        let Some(id @ 0x7e8..=0x7ef) = reply.source else {
-                            return Err("DTC clear refused: an unknown ECU address replied".into());
-                        };
-                        if !codes.is_empty() {
-                            target_ecus.insert(id);
-                        }
+                    let Some(id @ 0x7e8..=0x7ef) = reply.source else {
+                        return Err("DTC clear refused: an unknown ECU address replied".into());
+                    };
+                    let supported = replied.entry(id).or_default();
+                    match mode {
+                        Mode::StoredDtcs => supported[0] = true,
+                        Mode::PendingDtcs => supported[1] = true,
+                        _ => {}
+                    }
+                    if !codes.is_empty() {
+                        target_ecus.insert(id);
                     }
                     writeln!(saved, "{label} {}: {codes:?}", source(reply.source))?;
                 }
             }
-            Err(AdapterError::NoData) if mode != Mode::StoredDtcs => {
-                writeln!(saved, "{label}: no reply")?
-            }
+            Err(AdapterError::NoData) => writeln!(saved, "{label}: no reply")?,
             Err(err) => return Err(err.into()),
         }
+    }
+    if replied.is_empty() {
+        return Err("DTC clear refused: no ECU provided a DTC backup".into());
     }
     for (request, label) in [
         (ReadRequest::Live(1), "Readiness"),
@@ -474,7 +480,7 @@ fn clear_dtcs(
     sync_parent(backup)?;
     println!("Saved pre-clear evidence to {}", backup.display());
     if target_ecus.is_empty() {
-        println!("No stored emissions DTCs to clear; no write sent.");
+        println!("No emissions DTCs reported; no write sent.");
         return Ok(());
     }
     println!("Warning: Mode 04 can erase freeze frames and reset emissions readiness. The backup is diagnostic evidence, not a restore file.");
@@ -493,28 +499,30 @@ fn clear_dtcs(
             .into());
         }
         println!("Clear acknowledged by {}", source(Some(id)));
-        let verified = adapter.read_only().query(ReadRequest::StoredDtcs)?;
-        let Some(reply) = verified.iter().find(|response| response.source == Some(id)) else {
-            return Err(format!(
-                "{} did not verify the clear; do not retry blindly",
-                source(Some(id))
-            )
-            .into());
-        };
-        if !obd::dtcs(Mode::StoredDtcs, &reply.data, true)?.is_empty() {
-            return Err(
-                format!("{} still reports stored DTCs after clear", source(Some(id))).into(),
-            );
+        let [stored, pending] = replied[&id];
+        for (index, &(mode, request, label)) in categories(Category::All)[..2].iter().enumerate() {
+            if (index == 0 && !stored && pending) || (index == 1 && !pending) {
+                continue;
+            }
+            let location = source(Some(id));
+            let verified = adapter.read_only().query(request).map_err(|err| {
+                format!("{location} could not verify {label} DTCs: {err}; do not retry blindly")
+            })?;
+            let Some(reply) = verified.iter().find(|response| response.source == Some(id)) else {
+                return Err(format!(
+                    "{location} did not verify {label} DTCs; do not retry blindly"
+                )
+                .into());
+            };
+            if !obd::dtcs(mode, &reply.data, true)?.is_empty() {
+                return Err(format!("{location} still reports {label} DTCs after clear").into());
+            }
+            writeln!(saved, "Verified no {label} emissions DTCs on {location}")?;
         }
-        writeln!(
-            saved,
-            "Verified no stored emissions DTCs on {}",
-            source(Some(id))
-        )?;
         saved.sync_all()?;
     }
     println!(
-        "Verified: no stored emissions DTCs on the targeted ECUs. Permanent DTCs are not erased."
+        "Verified: no stored emissions DTCs or pending DTCs in the supported readbacks. Permanent DTCs are not erased."
     );
     Ok(())
 }
@@ -649,5 +657,48 @@ mod tests {
         backup.sync_all().unwrap();
         sync_parent(&evidence).unwrap();
         std::fs::remove_dir_all(directory).unwrap();
+    }
+
+    #[test]
+    fn clear_targets_ecus_with_pending_or_permanent_codes_but_no_stored_codes() {
+        let mut vehicle = cd_sim::Vehicle::default().stationary(true);
+        let mut id = 0x7df;
+        let mut adapter = test_adapter(move |command| {
+            let reply: &[u8] = match (id, command) {
+                (_, b"ATSH7DF") => {
+                    id = 0x7df;
+                    return vehicle.respond(command);
+                }
+                (_, b"ATSH7E0") => {
+                    id = 0x7e0;
+                    return vehicle.respond(command);
+                }
+                (_, b"ATSH7E1") => {
+                    id = 0x7e1;
+                    return vehicle.respond(command);
+                }
+                (_, b"ATSH7E2") => {
+                    id = 0x7e2;
+                    b"OK\r>"
+                }
+                (0x7df, b"03") => b"7E8 04 43 01 01 71\r7E9 02 43 00\r7EA 02 43 00\r>",
+                (0x7df, b"07") => b"7E8 02 47 00\r7E9 04 47 01 07 11\r>",
+                (0x7df, b"0A") => b"7EA 04 4A 01 04 20\r>",
+                (0x7e2, b"04") => b"7EA 01 44\r>",
+                (0x7e2, b"03") => b"7EA 02 43 00\r>",
+                _ => return vehicle.respond(command),
+            };
+            Ok(reply.to_vec())
+        });
+        let backup = backup_path("pending-and-permanent");
+        clear_dtcs(&mut adapter, &backup, Protocol::Can11Bit500).unwrap();
+        let evidence = std::fs::read_to_string(&backup).unwrap();
+        assert!(evidence.contains("Pending ECU 7E9: [\"P0711\"]"));
+        assert!(evidence.contains("Permanent ECU 7EA: [\"P0420\"]"));
+        assert!(evidence.contains("Mode 04 planned for ECU 7E9"));
+        assert!(evidence.contains("Mode 04 planned for ECU 7EA"));
+        assert!(evidence.contains("Verified no Pending emissions DTCs on ECU 7E9"));
+        assert!(evidence.contains("Verified no Stored emissions DTCs on ECU 7EA"));
+        std::fs::remove_file(backup).unwrap();
     }
 }
