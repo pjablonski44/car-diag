@@ -1,0 +1,12 @@
+[package]
+name = "cd-diag"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+cd-adapter.workspace = true
+cd-protocol.workspace = true
+cd-transport.workspace = true
+
+[dev-dependencies]
+cd-sim.workspace = true

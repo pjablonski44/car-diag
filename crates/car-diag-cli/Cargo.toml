@@ -5,6 +5,7 @@ edition.workspace = true
 
 [dependencies]
 cd-adapter.workspace = true
+cd-diag.workspace = true
 cd-transport.workspace = true
 cd-sim.workspace = true
 cd-db.workspace = true
