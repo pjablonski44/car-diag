@@ -9,7 +9,7 @@
 | Wi-Fi | An ELM-compatible dongle that exposes a raw TCP command interface. Check its manual for the network, host and port; not every Wi-Fi adapter uses the same address. |
 | DIY | Start with a documented, vehicle-rated ELM/STN interface board that includes the appropriate bus transceivers and automotive power protection. Use the board vendor's matching USB-to-serial interface and verify its logic voltage on a bench setup first. A bare USB–UART board or generic CAN dongle is not an ELM/STN adapter; never wire a UART directly to an OBD connector. |
 
-Generic OBD-II success does not prove support for every ECU or bus. For a Viaken unit with HS-CAN/MS-CAN, check the exact model manual for manual or software switching. The current CLI does not switch buses; do not treat an untested bus as a module failure. To **receive TPMS radio**, use a separate [RTL-SDR and antenna](TPMS_HARDWARE.md), not an OBD dongle.
+Generic OBD-II success does not prove support for every ECU or bus. For a Viaken unit with HS-CAN/MS-CAN, check whether the exact model supports STN software switching. The CLI's `uds read` command supports [per-ECU bus selection](ADDING_VEHICLES.md#can-adapter-support) on compatible adapters; the ordinary connection test does not probe MS-CAN. Do not treat an untested bus as a module failure. To **receive TPMS radio**, use a separate [RTL-SDR and antenna](TPMS_HARDWARE.md), not an OBD dongle.
 
 ## Connect and test
 
