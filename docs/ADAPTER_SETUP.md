@@ -1,5 +1,7 @@
 # Choose and connect an adapter on Ubuntu
 
+The examples use the packaged `car-diag` command. From a source checkout, replace `car-diag` with `cargo run -p car-diag-cli --`.
+
 ## Choose a dongle
 
 | Connection | What to look for |
@@ -15,9 +17,9 @@ Generic OBD-II success does not prove support for every ECU or bus. For a Viaken
 
 1. Park safely, plug the adapter into the OBD port and switch the ignition on with the engine off if the vehicle manual permits it. Close any other diagnostics apps that might own the connection.
 2. Choose the transport:
-   - **USB:** Run `car-diag-cli scan-ports` before and after connecting. Use the new port, preferably a stable path from `ls -l /dev/serial/by-id/` when available. Run `car-diag-cli --serial /dev/ttyUSB0 connect-test`, replacing the example path.
-   - **Bluetooth Classic:** Pair the dongle in Ubuntu Bluetooth settings using the vendor's pairing instructions. Follow the adapter's Linux instructions to expose an SPP serial device. Pairing alone may not create a serial device. Once a TTY such as `/dev/rfcomm0` exists, run `car-diag-cli --serial /dev/rfcomm0 connect-test`. If the adapter only works through a vendor app or provides no usable TTY, use USB instead. Automatic pairing and direct BLE access are not implemented in the CLI.
-   - **Wi-Fi:** Join the adapter's network, then run `car-diag-cli --tcp HOST:PORT connect-test` with the values from the manual. Use a trusted local connection; do not expose the dongle's port to the internet.
+   - **USB:** Run `car-diag scan-ports` before and after connecting. Use the new port, preferably a stable path from `ls -l /dev/serial/by-id/` when available. Run `car-diag --serial /dev/ttyUSB0 connect-test`, replacing the example path.
+   - **Bluetooth Classic:** Pair the dongle in Ubuntu Bluetooth settings using the vendor's pairing instructions. Follow the adapter's Linux instructions to expose an SPP serial device. Pairing alone may not create a serial device. Once a TTY such as `/dev/rfcomm0` exists, run `car-diag --serial /dev/rfcomm0 connect-test`. If the adapter only works through a vendor app or provides no usable TTY, use USB instead. Automatic pairing and direct BLE access are not implemented in the CLI.
+   - **Wi-Fi:** Join the adapter's network, then run `car-diag --tcp HOST:PORT connect-test` with the values from the manual. Use a trusted local connection; do not expose the dongle's port to the internet.
 3. Read the output in order. The CLI initializes the adapter (including a serial baud fallback where applicable), reports identity and supply voltage if available, and checks for a vehicle protocol and ECU reply. The connection test sends no vehicle writes.
 
 ## If setup fails
@@ -30,4 +32,4 @@ Generic OBD-II success does not prove support for every ECU or bus. For a Viaken
 | No adapter prompt or identity | Check power, the selected port or TCP endpoint, and that Bluetooth is still connected. If the manual specifies a serial rate, try `--baud RATE`. |
 | Adapter replies but the vehicle does not | Confirm ignition and adapter seating, check the vehicle manual, and verify the adapter supports the protocol. A valid adapter identity alone does not confirm ECU communication. |
 
-Try `car-diag-cli --sim connect-test` without hardware to see the normal diagnostic stages. This checks the simulated workflow, not the real adapter.
+Try `car-diag --sim connect-test` without hardware to see the normal diagnostic stages. This checks the simulated workflow, not the real adapter.
