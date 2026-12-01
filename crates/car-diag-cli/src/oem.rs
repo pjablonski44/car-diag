@@ -1,10 +1,7 @@
 use crate::Result;
 use cd_adapter::{Adapter, CanBus, UdsTarget};
-use cd_db::{
-    overlay::{self, Did, Ecu, Overlay, Signal},
-    vehicle::Bus,
-    Field,
-};
+use cd_db::overlay::{self, Did, Overlay, Signal};
+use cd_diag::recipe;
 use cd_transport::Transport;
 use clap::{Args, Subcommand, ValueEnum};
 use std::{path::PathBuf, time::Duration};
@@ -89,7 +86,7 @@ impl Run {
             if !sim && (!overlay.verified || !definition.verified) {
                 return Err("unverified overlay/DID: use --sim or a verified definition".into());
             }
-            (target(ecu), Some((overlay, ecu_id.clone())))
+            (recipe::target(ecu), Some((overlay, ecu_id.clone())))
         } else {
             (
                 UdsTarget {
@@ -187,67 +184,21 @@ impl Run {
                 print_overlay(&overlay);
                 let recipe = overlay.recipe(&name).ok_or("missing recipe metadata")?;
                 println!("Recipe {}: {}", recipe.id, recipe.description);
-                let mut successes = 0;
-                for index in 0..samples {
-                    println!("Sample {}", index + 1);
-                    for watch in &recipe.watches {
-                        let ecu = overlay.ecu(&watch.ecu).ok_or("missing ECU metadata")?;
-                        let mut session = adapter.uds(target(ecu))?;
-                        let (name, data, fields): (String, _, &[Field]) = match watch.signal {
-                            Signal::Did { id } => {
-                                let definition = ecu.did(id).ok_or("missing DID metadata")?;
-                                print_did(definition);
-                                (
-                                    format!("DID {id:04X}"),
-                                    session.read_did(id),
-                                    &definition.fields,
-                                )
-                            }
-                            Signal::Pid { id } => {
-                                let definition =
-                                    cd_db::generic().pid(id).ok_or("missing PID metadata")?;
-                                (
-                                    format!("PID {id:02X}"),
-                                    session.read_pid(id),
-                                    &definition.fields,
-                                )
-                            }
-                        };
-                        let [min, max] = watch.expected;
-                        match data {
-                            Ok(bytes) => {
-                                if let Some(reading) = fields
-                                    .get(watch.field)
-                                    .and_then(|field| field.decode(&bytes))
-                                {
-                                    let status = if (min..=max).contains(&reading.value) {
-                                        "within range"
-                                    } else {
-                                        "outside range"
-                                    };
-                                    println!(
-                                        "{} {name}: {} = {:.3} {} ({status}; expected {min}–{max})",
-                                        ecu.name, reading.label, reading.value, reading.unit
-                                    );
-                                    successes += 1;
-                                } else {
-                                    println!("{} {name}: unavailable (reply data does not match recipe field)", ecu.name);
-                                }
-                            }
-                            Err(
-                                err @ (cd_adapter::Error::NoData | cd_adapter::Error::Protocol(_)),
-                            ) => println!("{} {name}: unavailable ({err})", ecu.name),
-                            Err(err) => return Err(err.into()),
+                let mut last_sample = 0;
+                recipe::run(
+                    adapter,
+                    &overlay,
+                    recipe,
+                    samples,
+                    Duration::from_millis(interval_ms),
+                    |observation| {
+                        if observation.sample != last_sample {
+                            last_sample = observation.sample;
+                            println!("Sample {last_sample}");
                         }
-                        println!("  {}", watch.interpretation);
-                    }
-                    if index + 1 < samples {
-                        std::thread::sleep(Duration::from_millis(interval_ms));
-                    }
-                }
-                if successes == 0 {
-                    return Err("no recipe signals returned usable data".into());
-                }
+                        print_observation(observation);
+                    },
+                )?;
                 Ok(())
             }
         }
@@ -268,15 +219,40 @@ fn load(selector: &str, sim: bool) -> Result<Overlay> {
     Ok(overlay)
 }
 
-fn target(ecu: &Ecu) -> UdsTarget {
-    UdsTarget {
-        bus: match ecu.bus {
-            Bus::HsCan => CanBus::HsCan,
-            Bus::MsCan => CanBus::MsCan,
-        },
-        request_id: ecu.request_id,
-        response_id: ecu.response_id,
+fn print_observation(observation: recipe::Observation<'_>) {
+    let recipe::Observation {
+        ecu,
+        watch,
+        did,
+        result,
+        ..
+    } = observation;
+    if let Some(did) = did {
+        print_did(did);
     }
+    let name = match watch.signal {
+        Signal::Did { id } => format!("DID {id:04X}"),
+        Signal::Pid { id } => format!("PID {id:02X}"),
+    };
+    match result {
+        Ok(recipe::Measurement {
+            reading,
+            within_range,
+        }) => {
+            let [min, max] = watch.expected;
+            let status = if within_range {
+                "within range"
+            } else {
+                "outside range"
+            };
+            println!(
+                "{} {name}: {} = {:.3} {} ({status}; expected {min}–{max})",
+                ecu.name, reading.label, reading.value, reading.unit,
+            );
+        }
+        Err(error) => println!("{} {name}: unavailable ({error})", ecu.name),
+    }
+    println!("  {}", watch.interpretation);
 }
 
 fn print_overlay(overlay: &Overlay) {
