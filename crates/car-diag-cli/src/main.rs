@@ -374,17 +374,7 @@ fn read_dtcs(
     Ok(())
 }
 
-fn clear_dtcs(
-    adapter: &mut Adapter<Box<dyn Transport>>,
-    backup: &Path,
-    protocol: Protocol,
-) -> Result<()> {
-    if protocol.standard_can_id_width() != Some(3) {
-        return Err(
-            "DTC clear currently requires 11-bit OBD-II CAN so only backed-up ECUs are addressed"
-                .into(),
-        );
-    }
+fn check_dtc_clear_preconditions(adapter: &mut Adapter<Box<dyn Transport>>) -> Result<f32> {
     let volts = adapter.voltage()?;
     if volts < 12.2 {
         return Err(
@@ -410,6 +400,21 @@ fn clear_dtcs(
             return Err(format!("DTC clear refused: {name} could not be verified").into());
         }
     }
+    Ok(volts)
+}
+
+fn clear_dtcs(
+    adapter: &mut Adapter<Box<dyn Transport>>,
+    backup: &Path,
+    protocol: Protocol,
+) -> Result<()> {
+    if protocol.standard_can_id_width() != Some(3) {
+        return Err(
+            "DTC clear currently requires 11-bit OBD-II CAN so only backed-up ECUs are addressed"
+                .into(),
+        );
+    }
+    let volts = check_dtc_clear_preconditions(adapter)?;
     let mut saved = new_private_file(backup)?;
     writeln!(saved, "car-diag OBD-II pre-clear evidence (not restorable)\nProtocol: {protocol:?}\nAdapter voltage: {volts:.1} V")?;
     let mut target_ecus = std::collections::BTreeSet::new();
@@ -465,9 +470,11 @@ fn clear_dtcs(
     }
     println!("Warning: Mode 04 can erase freeze frames and reset emissions readiness. The backup is diagnostic evidence, not a restore file.");
     for id in target_ecus {
-        adapter.set_header(id - 8)?;
-        writeln!(saved, "Attempting Mode 04 on {}", source(Some(id)))?;
+        writeln!(saved, "Mode 04 planned for {}", source(Some(id)))?;
         saved.sync_all()?;
+        adapter.set_header(0x7df)?;
+        check_dtc_clear_preconditions(adapter)?;
+        adapter.set_header(id - 8)?;
         let cleared = adapter.expect_dtc_clear(true).unwrap().clear()?;
         if !cleared.iter().any(|response| response.source == Some(id)) {
             return Err(format!(
@@ -573,4 +580,49 @@ fn parse_pid(pid: &str) -> std::result::Result<u8, String> {
         return Err(format!("invalid hexadecimal PID {pid:?} (example: 0C)"));
     }
     u8::from_str_radix(digits, 16).map_err(|err| err.to_string())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use cd_transport::MemoryTransport;
+
+    fn backup_path(name: &str) -> PathBuf {
+        std::env::temp_dir().join(format!("car-diag-cli-{}-{name}", std::process::id()))
+    }
+
+    fn test_adapter(
+        respond: impl FnMut(&[u8]) -> io::Result<Vec<u8>> + Send + 'static,
+    ) -> Adapter<Box<dyn Transport>> {
+        let transport: Box<dyn Transport> = Box::new(MemoryTransport::new(respond));
+        let mut adapter = Adapter::new(transport, Duration::from_millis(100));
+        adapter.initialize().unwrap();
+        adapter.detect_protocol().unwrap();
+        adapter
+    }
+
+    #[test]
+    fn clear_refuses_when_preconditions_change_during_backup() {
+        let cases: &[(&str, &[u8], &[u8], &str)] = &[
+            ("speed", b"010D", b"7E8 03 41 0D 20\r>", "vehicle speed"),
+            ("rpm", b"010C", b"7E8 04 41 0C 10 00\r>", "engine speed"),
+            ("voltage", b"ATRV", b"11.0V\r>", "voltage is 11.0 V"),
+        ];
+        for &(name, pid, changed, reason) in cases {
+            let mut vehicle = cd_sim::Vehicle::default().stationary(true);
+            let mut seen = false;
+            let mut adapter = test_adapter(move |command| {
+                assert_ne!(command, b"04", "must not clear after preconditions changed");
+                if command == pid && std::mem::replace(&mut seen, true) {
+                    return Ok(changed.to_vec());
+                }
+                vehicle.respond(command)
+            });
+            let backup = backup_path(name);
+            let error = clear_dtcs(&mut adapter, &backup, Protocol::Can11Bit500).unwrap_err();
+            assert!(error.to_string().contains(reason));
+            assert!(std::fs::read_to_string(&backup).unwrap().contains("P0171"));
+            std::fs::remove_file(backup).unwrap();
+        }
+    }
 }
