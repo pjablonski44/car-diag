@@ -5,11 +5,17 @@ use std::{
     io::{self, BufRead, BufReader, Read, Write},
     path::Path,
     process::{Command, Stdio},
-    time::Duration,
+    sync::{
+        atomic::{AtomicBool, Ordering},
+        mpsc,
+    },
+    thread,
+    time::{Duration, Instant},
 };
 
 const MAX_LINE: u64 = 64 * 1024;
 const MAX_SAMPLES: usize = 1_000_000;
+const CAPTURE_SECONDS: &str = "car_diag_capture_seconds";
 
 #[derive(Clone, Copy, Debug, Ord, PartialOrd, Eq, PartialEq, Hash)]
 pub struct SensorId(pub u64);
@@ -42,15 +48,22 @@ pub struct Recording {
     pub samples: Vec<Sample>,
     pub ignored_lines: usize,
     pub malformed_lines: usize,
+    pub observation_duration: Option<Duration>,
 }
 
 pub fn read_json_log(reader: impl BufRead) -> io::Result<Recording> {
-    ingest(reader, io::sink())
+    ingest(reader, io::sink(), None, |_| {})
 }
 
-fn ingest(mut reader: impl BufRead, mut log: impl Write) -> io::Result<Recording> {
+fn ingest(
+    mut reader: impl BufRead,
+    mut log: impl Write,
+    start: Option<Instant>,
+    mut progress: impl FnMut(&Recording),
+) -> io::Result<Recording> {
     let mut result = Recording::default();
     let mut line = Vec::new();
+    let (mut first, mut last) = (f64::INFINITY, 0.0_f64);
     loop {
         line.clear();
         let size = (&mut reader)
@@ -67,7 +80,30 @@ fn ingest(mut reader: impl BufRead, mut log: impl Write) -> io::Result<Recording
             continue;
         }
         log.write_all(&line)?;
-        match sample_from_line(&line) {
+        if start.is_some() && !line.ends_with(b"\n") {
+            log.write_all(b"\n")?;
+        }
+        if line.iter().all(u8::is_ascii_whitespace) {
+            result.ignored_lines += 1;
+            continue;
+        }
+        let Ok(value) = serde_json::from_slice::<Value>(&line) else {
+            result.malformed_lines += 1;
+            continue;
+        };
+        if start.is_none() {
+            if let Some(seconds) = value.get(CAPTURE_SECONDS).and_then(Value::as_f64) {
+                if let Ok(duration) = Duration::try_from_secs_f64(seconds) {
+                    result.observation_duration = Some(duration);
+                    continue;
+                }
+            }
+            if let Some(time) = number(value.get("time")).filter(|&time| valid_time(time)) {
+                first = first.min(time);
+                last = last.max(time);
+            }
+        }
+        match sample_from_value(&value) {
             Ok(Some(sample)) => {
                 if result.samples.len() == MAX_SAMPLES {
                     return Err(io::Error::new(
@@ -76,20 +112,25 @@ fn ingest(mut reader: impl BufRead, mut log: impl Write) -> io::Result<Recording
                     ));
                 }
                 result.samples.push(sample);
+                if let Some(start) = start {
+                    result.observation_duration = Some(start.elapsed());
+                }
+                progress(&result);
             }
             Ok(None) => result.ignored_lines += 1,
             Err(()) => result.malformed_lines += 1,
         }
     }
+    if let Some(start) = start {
+        result.observation_duration = Some(start.elapsed());
+    } else if result.observation_duration.is_none() && first <= last {
+        result.observation_duration = Some(Duration::from_secs_f64(last - first));
+    }
     log.flush()?;
     Ok(result)
 }
 
-fn sample_from_line(line: &[u8]) -> Result<Option<Sample>, ()> {
-    if line.iter().all(u8::is_ascii_whitespace) {
-        return Ok(None);
-    }
-    let value: Value = serde_json::from_slice(line).map_err(|_| ())?;
+fn sample_from_value(value: &Value) -> Result<Option<Sample>, ()> {
     let model = value.get("model").and_then(Value::as_str).unwrap_or("");
     let tpms_type = value
         .get("type")
@@ -218,6 +259,42 @@ impl Capture {
     }
 
     pub fn record(&self, executable: &Path, log: impl Write) -> io::Result<Recording> {
+        self.record_impl(executable, log, None, |_| {})
+    }
+
+    pub fn check_executable(executable: &Path) -> io::Result<()> {
+        let status = Command::new(executable)
+            .arg("-V")
+            .stdin(Stdio::null())
+            .stdout(Stdio::null())
+            .stderr(Stdio::null())
+            .status()?;
+        if status.success() {
+            Ok(())
+        } else {
+            Err(io::Error::other(format!("rtl_433 -V exited with {status}")))
+        }
+    }
+
+    /// Report decoded frames during capture. On stop, retain frames already read or
+    /// buffered in the pipe and flush the log before returning.
+    pub fn record_live(
+        &self,
+        executable: &Path,
+        log: impl Write,
+        stop: &AtomicBool,
+        progress: impl FnMut(&Recording),
+    ) -> io::Result<Recording> {
+        self.record_impl(executable, log, Some(stop), progress)
+    }
+
+    fn record_impl(
+        &self,
+        executable: &Path,
+        mut log: impl Write,
+        stop: Option<&AtomicBool>,
+        progress: impl FnMut(&Recording),
+    ) -> io::Result<Recording> {
         let mut command = Command::new(executable);
         command.args([
             "-c",
@@ -238,7 +315,9 @@ impl Capture {
         for number in &self.0.protocols {
             command.arg("-R").arg(number.to_string());
         }
+        let start = Instant::now();
         let mut child = command
+            .stdin(Stdio::null())
             .stdout(Stdio::piped())
             .stderr(Stdio::inherit())
             .spawn()
@@ -252,14 +331,46 @@ impl Capture {
                 )
             })?;
         let stdout = child.stdout.take().expect("stdout requested as a pipe");
-        let result = ingest(BufReader::new(stdout), log);
-        if result.is_err() {
-            let _ = child.kill();
-        }
-        let status = child.wait()?;
-        let result = result?;
-        if !status.success() {
+        let (result, status, stopped) = if let Some(stop) = stop {
+            thread::scope(|scope| {
+                let (done, completion) = mpsc::channel();
+                let monitor = scope.spawn(move || {
+                    let stopped = loop {
+                        if stop.load(Ordering::Relaxed) {
+                            break child.try_wait()?.is_none() && child.kill().is_ok();
+                        }
+                        match completion.recv_timeout(Duration::from_millis(50)) {
+                            Ok(true) => break false,
+                            Ok(false) | Err(mpsc::RecvTimeoutError::Disconnected) => {
+                                let _ = child.kill();
+                                break false;
+                            }
+                            Err(mpsc::RecvTimeoutError::Timeout) => {}
+                        }
+                    };
+                    child.wait().map(|status| (status, stopped))
+                });
+                let result = ingest(BufReader::new(stdout), &mut log, Some(start), progress);
+                let _ = done.send(result.is_ok());
+                let (status, stopped) = monitor.join().expect("capture monitor panicked")?;
+                Ok::<_, io::Error>((result, status, stopped))
+            })?
+        } else {
+            let result = ingest(BufReader::new(stdout), &mut log, Some(start), progress);
+            if result.is_err() {
+                let _ = child.kill();
+            }
+            (result, child.wait()?, false)
+        };
+        let mut result = result?;
+        if !status.success() && !stopped {
             return Err(io::Error::other(format!("rtl_433 exited with {status}; check SDR availability, permissions, and decoder options")));
+        }
+        let elapsed = start.elapsed();
+        result.observation_duration = Some(elapsed);
+        if !result.samples.is_empty() {
+            writeln!(log, "{{\"{CAPTURE_SECONDS}\":{}}}", elapsed.as_secs_f64())?;
+            log.flush()?;
         }
         Ok(result)
     }

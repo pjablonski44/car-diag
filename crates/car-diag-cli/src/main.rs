@@ -1,7 +1,8 @@
-use cd_adapter::{Adapter, Error as AdapterError, Protocol, ReadRequest, Response};
+use cd_adapter::{Adapter, Protocol, ReadRequest};
 use cd_db::vehicle::VehicleProfile;
+use cd_diag::read::{self, EcuTarget, ProbeResult};
 use cd_diag::{clear_dtcs, new_private_file, source, ClearEvent, DTC_CATEGORIES};
-use cd_protocol::{obd, Mode};
+use cd_protocol::Mode;
 use cd_transport::{
     connect_tcp, replay, scan_ports, RecordingTransport, SerialTransport, Transport,
 };
@@ -279,6 +280,7 @@ fn run(args: Args) -> Result<()> {
             ClearEvent::BeforeWrite => println!("Warning: Mode 04 can erase freeze frames and reset emissions readiness. The backup is diagnostic evidence, not a restore file."),
             ClearEvent::Acknowledged(id) => println!("Clear acknowledged by {}", source(Some(id))),
             ClearEvent::Verified => println!("Verified: no stored emissions DTCs or pending DTCs on the targeted ECUs."),
+            ClearEvent::AddressRestoreFailed => {}
         }).map_err(|err| -> Box<dyn Error> { err }),
         Command::Live {
             pids,
@@ -337,17 +339,6 @@ fn test_connection(
     profile: Option<&VehicleProfile>,
 ) -> Result<()> {
     println!("Capabilities: {:?}", adapter.capabilities());
-    let responses = adapter.read_only().query(ReadRequest::Live(0))?;
-    if !responses.iter().any(supported_pid_reply) {
-        return Err("no ECU confirmed a functional Mode 01 PID 00 request".into());
-    }
-    for response in responses.iter().filter(|reply| supported_pid_reply(reply)) {
-        println!("OK functional OBD reply from {}", source(response.source));
-    }
-    if protocol.standard_can_id_width() != Some(3) {
-        println!("Physical ECU probes require a matching addressing profile for this protocol.");
-        return Ok(());
-    }
     let candidates: Vec<_> = if let Some(profile) = profile {
         println!(
             "Vehicle profile: {} ({})",
@@ -375,31 +366,29 @@ fn test_connection(
             })
             .collect()
     };
-    for (id, rx_id, label, bus) in candidates {
-        if bus == cd_db::vehicle::Bus::MsCan {
-            println!("NOT PROBED {label}: the emissions connection test only probes HS-CAN; use uds read for an explicit MS-CAN target.");
-            continue;
+    let targets: Vec<_> = candidates
+        .iter()
+        .map(|(request_id, response_id, name, bus)| EcuTarget {
+            name,
+            bus: *bus,
+            request_id: *request_id,
+            response_id: *response_id,
+        })
+        .collect();
+    read::probe(adapter, protocol, &targets, |event| match event {
+        ProbeResult::Functional(id) => println!("OK functional OBD reply from {}", source(id)),
+        ProbeResult::PhysicalUnsupported => println!("Physical ECU probes require a matching addressing profile for this protocol."),
+        ProbeResult::MsCanSkipped(target) => println!("NOT PROBED {}: the emissions connection test only probes HS-CAN; use uds read for an explicit MS-CAN target.", target.name),
+        ProbeResult::Physical { target, result } => {
+            let label = target.name;
+            match result {
+                Ok(true) => println!("OK {label}: {:03X} replied to read-only probe", target.response_id),
+                Ok(false) if target.request_id == 0x7df => println!("NOT CONFIRMED {label}: 7DF is a functional broadcast, not a physical address"),
+                Ok(false) => println!("NOT CONFIRMED {label}: no matching reply (module may be absent or use different diagnostics)"),
+                Err(err) => println!("FAIL {label}: {err}"),
+            }
         }
-        if id == 0x7df {
-            println!(
-                "NOT CONFIRMED {label}: 7DF is a functional broadcast, not a physical address"
-            );
-            continue;
-        }
-        adapter.set_header(id)?;
-        match adapter.read_only().query(ReadRequest::Live(0)) {
-            Ok(replies) if replies.iter().any(|r| r.source == Some(rx_id) && supported_pid_reply(r)) =>
-                println!("OK {label}: {rx_id:03X} replied to read-only probe"),
-            Ok(_) | Err(AdapterError::NoData) => println!("NOT CONFIRMED {label}: no matching reply (module may be absent or use different diagnostics)"),
-            Err(err) => println!("FAIL {label}: {err}"),
-        }
-    }
-    adapter.set_header(0x7df)?;
-    Ok(())
-}
-
-fn supported_pid_reply(response: &Response) -> bool {
-    matches!(response.data.as_slice(), [0x41, 0, _, _, _, _])
+    }).map_err(|err| -> Box<dyn Error> { err })
 }
 
 fn categories(category: Category) -> &'static [(Mode, ReadRequest, &'static str)] {
@@ -418,21 +407,13 @@ fn read_dtcs(
 ) -> Result<()> {
     let mut usable = false;
     for &(mode, request, label) in categories(category) {
-        let replies = match adapter.read_only().query(request) {
-            Ok(replies) => replies,
-            Err(AdapterError::NoData) => {
-                println!("{label}: no reply (not equivalent to zero codes)");
-                continue;
-            }
-            Err(err) => return Err(err.into()),
-        };
+        let replies = read::dtcs(adapter, mode, request, protocol)?;
+        if replies.is_empty() {
+            println!("{label}: no reply (not equivalent to zero codes)");
+        }
         for reply in replies {
             let location = source(reply.source);
-            let codes = match obd::dtcs(
-                mode,
-                &reply.data,
-                protocol.standard_can_id_width().is_some(),
-            ) {
+            let codes = match reply.value {
                 Ok(codes) => codes,
                 Err(err) => {
                     println!("{label} {location}: {err}");
@@ -469,33 +450,32 @@ fn read_live(
         let mut speed_recorded = false;
         for &pid in pids {
             let metadata = cd_db::generic().pid(pid);
-            let responses = match adapter.read_only().query(ReadRequest::Live(pid)) {
-                Ok(responses) => responses,
-                Err(AdapterError::NoData) => {
-                    println!("PID {pid:02X}: no reply / unsupported");
-                    continue;
-                }
-                Err(err) => return Err(err.into()),
-            };
+            let responses = read::pid(adapter, pid)?;
+            if responses.is_empty() {
+                println!("PID {pid:02X}: no reply / unsupported");
+            }
             for response in responses {
                 let location = source(response.source);
-                let data = match obd::pid_response(&obd::live(pid), &response.data) {
+                let data = match response.value {
                     Ok(data) => data,
                     Err(err) => {
                         println!("{location} PID {pid:02X}: {err}");
                         continue;
                     }
                 };
-                if let (0x0d, false, [kmh], Some(file)) =
-                    (pid, speed_recorded, data, speed_log.as_deref_mut())
-                {
+                if let (0x0d, false, [kmh], Some(file)) = (
+                    pid,
+                    speed_recorded,
+                    data.as_slice(),
+                    speed_log.as_deref_mut(),
+                ) {
                     let now = SystemTime::now().duration_since(UNIX_EPOCH)?;
                     writeln!(file, "{:.3},{kmh}", now.as_secs_f64())?;
                     speed_recorded = true;
                 }
                 if let Some(metadata) = metadata {
                     let decoded = metadata
-                        .decode(data)
+                        .decode(&data)
                         .ok_or("PID reply is too short for its definition")?;
                     let values = decoded
                         .iter()
@@ -563,6 +543,24 @@ mod tests {
         let mut profile = VehicleProfile::load_named("simulator").unwrap();
         profile.ecus.truncate(1);
         profile.ecus[0].request_id = 0x7df;
+        test_connection(&mut adapter, Protocol::Can11Bit500, Some(&profile)).unwrap();
+    }
+
+    #[test]
+    fn connection_does_not_send_a_physical_probe_to_ms_can_addresses() {
+        let mut vehicle = cd_sim::Vehicle::default();
+        let mut adapter = test_adapter(move |command| {
+            assert_ne!(
+                command, b"ATSH760",
+                "MS-CAN target must not be probed on HS-CAN"
+            );
+            vehicle.respond(command)
+        });
+        let mut profile = VehicleProfile::load_named("simulator").unwrap();
+        profile.ecus.truncate(1);
+        profile.ecus[0].bus = cd_db::vehicle::Bus::MsCan;
+        profile.ecus[0].request_id = 0x760;
+        profile.ecus[0].response_id = 0x768;
         test_connection(&mut adapter, Protocol::Can11Bit500, Some(&profile)).unwrap();
     }
 }

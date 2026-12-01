@@ -1,6 +1,10 @@
 use crate::Pid;
 use serde::Deserialize;
-use std::{collections::HashSet, io, path::Path};
+use std::{
+    collections::{BTreeMap, HashSet},
+    io,
+    path::Path,
+};
 
 #[derive(Debug, Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -14,6 +18,8 @@ pub struct VehicleProfile {
     pub vin_prefixes: Vec<String>,
     #[serde(default)]
     pub engine_codes: Vec<String>,
+    #[serde(default)]
+    pub pid_descriptions: BTreeMap<u8, String>,
     #[serde(default)]
     pub tpms_market: Option<cd_tpms::Market>,
     pub ecus: Vec<EcuProfile>,
@@ -58,6 +64,10 @@ impl VehicleProfile {
             || profile.name.trim().is_empty()
             || profile.source.trim().is_empty()
             || profile.ecus.is_empty()
+            || profile
+                .pid_descriptions
+                .values()
+                .any(|description| description.trim().is_empty())
             || profile.vin_prefixes.iter().any(|prefix| {
                 prefix.is_empty()
                     || prefix.len() > 17
@@ -125,6 +135,30 @@ impl VehicleProfile {
         let dir =
             Self::user_dir().ok_or_else(|| invalid("cannot determine user data directory"))?;
         Self::load_installed_file(&dir.join(format!("{id}.json")))
+    }
+
+    pub fn installed() -> io::Result<Vec<Self>> {
+        let Some(dir) = Self::user_dir() else {
+            return Ok(Vec::new());
+        };
+        let entries = match std::fs::read_dir(dir) {
+            Ok(entries) => entries,
+            Err(err) if err.kind() == io::ErrorKind::NotFound => return Ok(Vec::new()),
+            Err(err) => return Err(err),
+        };
+        let mut profiles = Vec::new();
+        for entry in entries {
+            let path = entry?.path();
+            if path.extension().is_some_and(|ext| ext == "json") {
+                if let Ok(profile) = Self::load_installed_file(&path) {
+                    if profile.id != "simulator" {
+                        profiles.push(profile);
+                    }
+                }
+            }
+        }
+        profiles.sort_by(|a, b| a.id.cmp(&b.id));
+        Ok(profiles)
     }
 }
 

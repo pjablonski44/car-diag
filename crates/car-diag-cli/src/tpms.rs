@@ -1,8 +1,8 @@
 use super::{new_private_file, Result};
 use cd_db::vehicle::VehicleProfile;
 use cd_tpms::{
-    band_for_profile_vin, rank, read_json_log, read_speed_log, write_suggestions_csv, Analysis,
-    Band, Capture, CaptureOptions, Market, Recording, SpeedSample, WheelCount,
+    band_for_profile_vin, rank_recording, read_json_log, read_speed_log, write_suggestions_csv,
+    Analysis, Band, Capture, CaptureOptions, Market, Recording, SpeedSample, WheelCount,
 };
 use clap::{Args, Subcommand, ValueEnum};
 use std::{
@@ -211,10 +211,12 @@ fn resolve_vin(vin: &str, vehicle: Option<&str>) -> Result<Band> {
 }
 
 fn print_analysis(recording: &Recording, speed: &[SpeedSample], options: Ranking) -> Result<()> {
-    let analysis = rank(&recording.samples, speed, options.wheel_count());
+    let analysis = rank_recording(recording, speed, options.wheel_count());
     println!(
-        "{} TPMS frames, {} ignored lines, {} malformed lines; {:.1} minutes between first and last TPMS frames.",
-        recording.samples.len(), recording.ignored_lines, recording.malformed_lines,
+        "{} TPMS frames, {} ignored lines, {} malformed lines; {:.1} minutes of observation.",
+        recording.samples.len(),
+        recording.ignored_lines,
+        recording.malformed_lines,
         analysis.duration_seconds / 60.0
     );
     if analysis.moving_windows > 0 {

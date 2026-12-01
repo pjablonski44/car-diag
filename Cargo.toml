@@ -8,6 +8,7 @@ members = [
     "crates/cd-sim",
     "crates/cd-tpms",
     "crates/car-diag-cli",
+    "crates/car-diag-gui",
 ]
 resolver = "2"
 

@@ -5,7 +5,7 @@ pub use ingest::{
     read_json_log, read_speed_log, Capture, CaptureOptions, Recording, Sample, SensorId,
     SpeedSample,
 };
-pub use ranking::{rank, write_suggestions_csv, Analysis, SensorStats, WheelCount};
+pub use ranking::{rank, rank_recording, write_suggestions_csv, Analysis, SensorStats, WheelCount};
 
 use serde::Deserialize;
 use std::fmt;
