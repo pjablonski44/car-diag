@@ -78,6 +78,7 @@ dependencies = [
  "cd-db",
  "cd-protocol",
  "cd-sim",
+ "cd-tpms",
  "cd-transport",
  "clap",
  "nix 0.30.1",
@@ -98,6 +99,7 @@ name = "cd-db"
 version = "0.1.0"
 dependencies = [
  "cd-protocol",
+ "cd-tpms",
  "serde",
  "serde_json",
 ]
@@ -112,6 +114,15 @@ version = "0.1.0"
 dependencies = [
  "cd-protocol",
  "cd-transport",
+ "serde_json",
+]
+
+[[package]]
+name = "cd-tpms"
+version = "0.1.0"
+dependencies = [
+ "serde",
+ "serde_json",
 ]
 
 [[package]]
