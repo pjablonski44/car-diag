@@ -192,6 +192,11 @@ impl Model {
                 self.connected = true;
                 self.details = details;
             }
+            Data::ConnectionFailed(details, error) => {
+                self.connected = false;
+                self.details = details;
+                self.error = Some(error);
+            }
             Data::Disconnected => (),
             Data::Vin(vin) => self.vin = Some(vin),
             Data::Dtcs(codes) => self.dtcs = codes,

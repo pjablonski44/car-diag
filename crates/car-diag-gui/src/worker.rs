@@ -49,6 +49,7 @@ pub(crate) enum Data {
     Ports(Vec<String>, Vec<String>),
     Profiles(Vec<VehicleProfile>),
     Connected(Vec<String>),
+    ConnectionFailed(Vec<String>, String),
     Disconnected,
     Vin(String),
     Dtcs(Vec<String>),
@@ -119,9 +120,14 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                 .map(VehicleProfile::load_named)
                 .transpose()
                 .map_err(|err| format!("Could not load the selected vehicle profile: {err}"))?;
-            let (connected, details) = connect(endpoint, profile.as_ref())?;
-            *session = Some(connected);
-            Ok(Data::Connected(details))
+            let mut details = Vec::new();
+            match connect(endpoint, profile.as_ref(), &mut details) {
+                Ok(connected) => {
+                    *session = Some(connected);
+                    Ok(Data::Connected(details))
+                }
+                Err(error) => Ok(Data::ConnectionFailed(details, error)),
+            }
         }
         Job::Disconnect => {
             *session = None;
@@ -170,7 +176,11 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
     }
 }
 
-fn connect(endpoint: Endpoint, profile: Option<&VehicleProfile>) -> Answer<(Session, Vec<String>)> {
+fn connect(
+    endpoint: Endpoint,
+    profile: Option<&VehicleProfile>,
+    details: &mut Vec<String>,
+) -> Answer<Session> {
     let transport: Box<dyn Transport> = match &endpoint {
         Endpoint::Serial(path, baud, kind) => Box::new(SerialTransport::open(path, *baud, TRANSPORT_TIMEOUT)
             .map_err(|err| serial_hint(path, *kind, &err))?),
@@ -178,9 +188,17 @@ fn connect(endpoint: Endpoint, profile: Option<&VehicleProfile>) -> Answer<(Sess
             .map_err(|err| format!("Could not connect to {address}: {err}. Join the adapter's Wi-Fi and check its host and port in the manual."))?),
         Endpoint::Simulator => Box::new(cd_sim::Vehicle::default().stationary(true).transport()),
     };
+    test_connection(transport, &endpoint, profile, details)
+}
+
+fn test_connection(
+    transport: Box<dyn Transport>,
+    endpoint: &Endpoint,
+    profile: Option<&VehicleProfile>,
+    details: &mut Vec<String>,
+) -> Answer<Session> {
     let mut adapter = Adapter::new(transport, COMMAND_TIMEOUT);
-    let mut details = Vec::new();
-    let identity = match &endpoint {
+    let identity = match endpoint {
         Endpoint::Serial(path, baud, kind) => {
             let (identity, working_baud) = adapter.initialize_serial(*baud).map_err(|err| {
                 let mut steps = format!("Adapter did not initialize on {}: {err}. Check the adapter's power, close other diagnostics apps, and enter the baud from its manual.", path.display());
@@ -241,7 +259,7 @@ fn connect(endpoint: Endpoint, profile: Option<&VehicleProfile>) -> Answer<(Sess
                 .into(),
         );
     }
-    Ok((Session { adapter, protocol }, details))
+    Ok(Session { adapter, protocol })
 }
 
 fn vin(link: &mut Session) -> Answer<String> {
@@ -396,6 +414,35 @@ fn bluetooth_hint() -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn failed_protocol_detection_preserves_initialized_adapter_details() {
+        let mut vehicle = cd_sim::Vehicle::default();
+        let transport = cd_transport::MemoryTransport::new(move |command| {
+            if command == b"0100" {
+                Ok(b"NO DATA\r>".to_vec())
+            } else {
+                vehicle.respond(command)
+            }
+        });
+        let mut details = Vec::new();
+        let result = test_connection(
+            Box::new(transport),
+            &Endpoint::Simulator,
+            None,
+            &mut details,
+        );
+        assert!(
+            matches!(result, Err(error) if error.contains("vehicle protocol could not be confirmed"))
+        );
+        assert!(details.iter().any(|line| line.starts_with("Adapter:")));
+        assert!(details
+            .iter()
+            .any(|line| line.starts_with("Adapter supply:")));
+        assert!(!details
+            .iter()
+            .any(|line| line.starts_with("Vehicle protocol:")));
+    }
 
     #[test]
     fn simulator_jobs_probe_named_ecus_and_read_vin_codes_and_live_pid() {
