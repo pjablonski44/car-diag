@@ -333,6 +333,9 @@ impl<T: Transport> ElmLink<T> {
         let mut chunk = [0; 128];
         loop {
             if Instant::now() >= deadline {
+                if response.is_some() {
+                    self.transport.record_command_timeout()?;
+                }
                 return Err(Error::Timeout);
             }
             match self.transport.read(&mut chunk) {
@@ -583,6 +586,25 @@ impl<T: Transport + 'static> Worker<T> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn timed_out_probe_is_not_replayed_as_a_successful_late_reply() {
+        let mut trace = Vec::new();
+        {
+            let transport = cd_transport::MemoryTransport::new(|command: &[u8]| match command {
+                b"0100" => Ok(b"41 00 11 22 33 44\r>".to_vec()),
+                b"ATI" => Ok(b"ELM327\r>".to_vec()),
+                _ => panic!("unexpected command: {command:?}"),
+            });
+            let transport = cd_transport::RecordingTransport::new(transport, &mut trace);
+            let mut adapter = Adapter::new(transport, Duration::ZERO);
+            assert!(matches!(adapter.command("0100"), Err(Error::Timeout)));
+            adapter.link.timeout = Duration::from_millis(100);
+            assert_eq!(adapter.command("ATI").unwrap(), "ELM327");
+        }
+        let error = cd_transport::replay(trace.as_slice()).err().unwrap();
+        assert!(error.to_string().contains("command timeout"));
+    }
 
     #[test]
     fn discards_late_clear_reply_before_writing_readback() {

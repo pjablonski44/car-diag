@@ -360,6 +360,10 @@ mod tests {
         let backup = directory.join("evidence.txt");
         std::fs::create_dir(&directory).unwrap();
         std::fs::set_permissions(&directory, std::fs::Permissions::from_mode(0o300)).unwrap();
+        if File::open(&directory).is_ok() {
+            std::fs::remove_dir(&directory).unwrap();
+            return;
+        }
         let mut vehicle = cd_sim::Vehicle::default().stationary(true);
         let mut adapter = test_adapter(move |command| {
             assert_ne!(command, b"04");

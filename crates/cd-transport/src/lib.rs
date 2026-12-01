@@ -11,12 +11,20 @@ use std::{
 pub mod can;
 
 pub trait Transport: Read + Write + Send {
+    fn record_command_timeout(&mut self) -> io::Result<()> {
+        Ok(())
+    }
+
     fn set_baud_rate(&mut self, _baud: u32) -> io::Result<()> {
         Err(io::ErrorKind::Unsupported.into())
     }
 }
 
 impl Transport for Box<dyn Transport> {
+    fn record_command_timeout(&mut self) -> io::Result<()> {
+        (**self).record_command_timeout()
+    }
+
     fn set_baud_rate(&mut self, baud: u32) -> io::Result<()> {
         (**self).set_baud_rate(baud)
     }
@@ -153,6 +161,8 @@ pub struct TraceExchange {
     pub reply: Vec<u8>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub baud_change: Option<u32>,
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub timed_out: bool,
 }
 
 pub struct RecordingTransport<T, W> {
@@ -210,6 +220,7 @@ impl<T: Transport, W: Write> Write for RecordingTransport<T, W> {
                 command: Vec::new(),
                 reply: Vec::new(),
                 baud_change: None,
+                timed_out: false,
             })
             .command
             .extend_from_slice(&buf[..n]);
@@ -222,6 +233,16 @@ impl<T: Transport, W: Write> Write for RecordingTransport<T, W> {
 }
 
 impl<T: Transport, W: Write + Send> Transport for RecordingTransport<T, W> {
+    fn record_command_timeout(&mut self) -> io::Result<()> {
+        if let Some(mut exchange) = self.pending.take() {
+            exchange.timed_out = true;
+            serde_json::to_writer(&mut self.output, &exchange)?;
+            self.output.write_all(b"\n")?;
+            self.output.flush()?;
+        }
+        self.inner.record_command_timeout()
+    }
+
     fn set_baud_rate(&mut self, baud: u32) -> io::Result<()> {
         let mut exchange = self.pending.take().unwrap_or(TraceExchange {
             elapsed_ms: self
@@ -233,6 +254,7 @@ impl<T: Transport, W: Write + Send> Transport for RecordingTransport<T, W> {
             command: Vec::new(),
             reply: Vec::new(),
             baud_change: None,
+            timed_out: false,
         });
         exchange.baud_change = Some(baud);
         serde_json::to_writer(&mut self.output, &exchange)?;
@@ -254,6 +276,12 @@ pub fn replay(reader: impl io::BufRead) -> io::Result<impl Transport> {
         return Err(io::Error::new(
             io::ErrorKind::Unsupported,
             "trace contains a serial baud-rate retry; capture again at the working baud rate to replay",
+        ));
+    }
+    if exchanges.iter().any(|exchange| exchange.timed_out) {
+        return Err(io::Error::new(
+            io::ErrorKind::Unsupported,
+            "trace contains an adapter command timeout and cannot be replayed",
         ));
     }
     Ok(MemoryTransport::new(move |command: &[u8]| {
