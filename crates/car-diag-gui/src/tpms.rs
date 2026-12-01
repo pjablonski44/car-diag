@@ -81,6 +81,35 @@ struct CaptureLog<'a> {
     file: Option<File>,
 }
 
+impl<'a> CaptureLog<'a> {
+    fn new(path: Option<&'a Path>) -> io::Result<Self> {
+        if let Some(path) = path {
+            match path.symlink_metadata() {
+                Ok(_) => {
+                    return Err(io::Error::new(
+                        io::ErrorKind::AlreadyExists,
+                        format!(
+                            "Choose a new capture path; {} already exists",
+                            path.display()
+                        ),
+                    ))
+                }
+                Err(err) if err.kind() == io::ErrorKind::NotFound => {}
+                Err(err) => return Err(err),
+            }
+            let parent = path
+                .parent()
+                .filter(|dir| !dir.as_os_str().is_empty())
+                .unwrap_or_else(|| Path::new("."));
+            if !parent.is_dir() {
+                return Err(io::Error::new(io::ErrorKind::InvalidInput,
+                    format!("Choose an existing capture folder; {} is not a directory or cannot be accessed", parent.display())));
+            }
+        }
+        Ok(Self { path, file: None })
+    }
+}
+
 impl Write for CaptureLog<'_> {
     fn write(&mut self, bytes: &[u8]) -> io::Result<usize> {
         if !bytes.is_empty() {
@@ -115,22 +144,8 @@ fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analy
             raw,
             stop,
         } => {
+            let mut output = CaptureLog::new(raw.as_deref())?;
             check_radio()?;
-            if let Some(path) = &raw {
-                if path.try_exists()? {
-                    return Err(io::Error::new(
-                        io::ErrorKind::AlreadyExists,
-                        format!(
-                            "Choose a new capture path; {} already exists",
-                            path.display()
-                        ),
-                    ));
-                }
-            }
-            let mut output = CaptureLog {
-                path: raw.as_deref(),
-                file: None,
-            };
             let capture = Capture::new(CaptureOptions {
                 band,
                 duration: Duration::from_secs(8 * 3600),
@@ -387,6 +402,35 @@ fn path(value: &str) -> Option<PathBuf> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn capture_rejects_missing_folders_and_existing_logs_before_checking_radio() {
+        let missing = std::env::temp_dir()
+            .join(format!("car-diag-missing-{}", std::process::id()))
+            .join("capture.jsonl");
+        let existing = Path::new(env!("CARGO_MANIFEST_DIR")).join("Cargo.toml");
+        for (raw, kind, message) in [
+            (
+                missing,
+                io::ErrorKind::InvalidInput,
+                "Choose an existing capture folder",
+            ),
+            (existing, io::ErrorKind::AlreadyExists, "already exists"),
+        ] {
+            let error = run(
+                Job::Capture {
+                    band: Band::Mhz315,
+                    protocols: vec![],
+                    raw: Some(raw),
+                    stop: Arc::new(AtomicBool::new(false)),
+                },
+                |_| panic!("capture should not start"),
+            )
+            .unwrap_err();
+            assert_eq!(error.kind(), kind);
+            assert!(error.to_string().contains(message));
+        }
+    }
 
     #[cfg(unix)]
     #[test]
