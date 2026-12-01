@@ -140,6 +140,11 @@ fn sensor_id(value: &Value) -> Option<SensorId> {
     if let Some(decimal) = value.as_u64() {
         return Some(SensorId(decimal));
     }
+    if let Some(signed) = value.as_i64() {
+        return i32::try_from(signed)
+            .ok()
+            .map(|id| SensorId(u64::from(id as u32)));
+    }
     let hex = value.as_str()?.trim();
     let hex = hex
         .strip_prefix("0x")
@@ -262,6 +267,21 @@ impl Capture {
 
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn bmw_signed_ids_preserve_all_32_bits() {
+        let input = br#"{"model":"BMW-GEN3","type":"TPMS","id":-2147483647,"time":1730000010,"pressure_kPa":215}
+{"model":"BMW-GEN3","type":"TPMS","id":2147483649,"time":1730000011,"pressure_kPa":215}
+{"model":"BMW-GEN3","type":"TPMS","id":-2147483649,"time":1730000012,"pressure_kPa":215}
+"#;
+        let recording = read_json_log(input.as_slice()).unwrap();
+        assert_eq!(recording.malformed_lines, 1);
+        assert_eq!(recording.samples.len(), 2);
+        assert!(recording
+            .samples
+            .iter()
+            .all(|sample| sample.id == SensorId(0x80000001)));
+    }
+
     use super::*;
 
     #[test]
