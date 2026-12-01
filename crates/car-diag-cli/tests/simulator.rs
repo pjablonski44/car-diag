@@ -141,6 +141,7 @@ fn mode04_requires_confirmation_and_backup_then_verifies() {
         path,
     ]));
     assert!(result.contains("Verified: no stored emissions DTCs"));
+    assert!(result.contains("only after the corresponding monitor passes"));
     let evidence = std::fs::read_to_string(&backup).unwrap();
     for entry in [
         "P0171",
