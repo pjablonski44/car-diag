@@ -8,7 +8,7 @@ use serde::{Deserialize, Serialize};
 use std::{
     fs::{self, File},
     io,
-    path::Path,
+    path::{Path, PathBuf},
     time::{SystemTime, UNIX_EPOCH},
 };
 
@@ -212,6 +212,7 @@ impl Backup {
 }
 
 pub fn load_simulator_state(path: &Path, evidence: Option<Evidence<'_>>) -> Result<State> {
+    let path = &state_destination(path)?;
     match File::open(path) {
         Ok(file) => {
             reject_state_evidence_alias(path, evidence)?;
@@ -269,6 +270,7 @@ fn same_file(left: &Path, right: &Path) -> io::Result<bool> {
 }
 
 pub fn save_simulator_state(path: &Path, state: &State) -> Result<()> {
+    let path = &state_destination(path)?;
     let parent = open_evidence_parent(path)?;
     let temp = path.with_extension(format!(
         "car-diag-{}-{}.tmp",
@@ -287,4 +289,24 @@ pub fn save_simulator_state(path: &Path, state: &State) -> Result<()> {
         let _ = fs::remove_file(temp);
     }
     result
+}
+
+fn state_destination(path: &Path) -> io::Result<PathBuf> {
+    let mut path = path.to_path_buf();
+    for _ in 0..40 {
+        match fs::canonicalize(&path) {
+            Ok(resolved) => return Ok(resolved),
+            Err(err) if err.kind() == io::ErrorKind::NotFound => {}
+            Err(err) => return Err(err),
+        }
+        match fs::read_link(&path) {
+            Ok(target) => path.set_file_name(target),
+            Err(err) if err.kind() == io::ErrorKind::NotFound => return Ok(path),
+            Err(err) => return Err(err),
+        }
+    }
+    Err(io::Error::new(
+        io::ErrorKind::InvalidInput,
+        "too many state symlinks",
+    ))
 }

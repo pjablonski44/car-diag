@@ -1,5 +1,6 @@
 use cd_diag::coding::{
-    ids_from_export, load_simulator_state, Backup, Change, Evidence, Outcome, Target, Value,
+    ids_from_export, load_simulator_state, save_simulator_state, Backup, Change, Evidence, Outcome,
+    Target, Value,
 };
 use cd_sim::{coding::Fault as CodingFault, Fault, Personality, Vehicle};
 use std::{
@@ -9,6 +10,21 @@ use std::{
 };
 
 const OVERLAY: &str = "lexus-lx570-2013";
+
+#[cfg(unix)]
+#[test]
+fn simulator_state_updates_the_target_of_a_symlink() {
+    let files = Artifacts::new();
+    let target = files.0.join("real-state.json");
+    let link = files.0.join("state.json");
+    std::os::unix::fs::symlink("real-state.json", &link).unwrap();
+    load_simulator_state(&link, None).unwrap();
+    assert!(target.is_file());
+    let next = cd_sim::coding::State::new().unwrap();
+    save_simulator_state(&link, &next).unwrap();
+    assert!(fs::symlink_metadata(&link).unwrap().is_symlink());
+    assert_eq!(load_simulator_state(&target, None).unwrap(), next);
+}
 
 #[test]
 fn state_cannot_alias_an_evidence_file() {
