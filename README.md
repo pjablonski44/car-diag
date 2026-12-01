@@ -1,2 +1,28 @@
 # car-diag
-Linux desktop OBD2 diagnostics, coding and TPMS tool for ELM327/STN adapters
+Native Linux OBD-II, vehicle diagnostics and TPMS project for Ubuntu. The current foundation includes a CLI and simulator; the desktop interface, enhanced vehicle data and TPMS workflows are planned.
+
+This project is an experiment in coding with AI bots: Devin sessions collaborated on the design and implementation. Simulator tests do not establish compatibility with real vehicles or adapters.
+
+## Quick start
+
+```sh
+cargo build --release
+target/release/car-diag-cli --sim connect-test
+target/release/car-diag-cli --sim dtc read
+target/release/car-diag-cli --sim live 0C 0D 24 --samples 4
+```
+
+The compiled CLI does not need a Rust, Python or Java runtime. For a real connection, run `scan-ports`, then `--serial /dev/ttyUSB0 connect-test` or `--tcp HOST:PORT connect-test`. USB adapters sometimes require Ubuntu `dialout` group membership; try a stable `/dev/serial/by-id/` path where available. Bluetooth Classic works through an existing Bluetooth serial device; automatic discovery and pairing are not implemented yet.
+
+`--trace FILE` records adapter exchanges to a new file; inspect for sensitive vehicle data before sharing it. Use `--replay FILE` with the same diagnostic command to replay a trace offline (for simulator connection traces, use `connect-test --vehicle simulator`). Traces containing a command timeout or a serial baud-rate retry cannot be replayed. If serial fallback succeeds, capture a new trace at the working rate: use the baud reported by `connect-test` as `--baud RATE`, and choose a new trace file.
+
+Emissions DTC clear requires explicit confirmation, verified stationary/engine-off conditions and a backup path: `--sim dtc clear --confirm --backup before-clear.txt`. Physical addressing and clear readback have been exercised in simulation only; real ECUs may reject this procedure. The opt-in hardware test checks connectivity and does not issue a clear. The evidence file cannot restore emissions readiness, freeze frames or diagnostic history.
+
+## Development
+
+```sh
+cargo test --workspace
+cargo clippy --workspace --all-targets -- -D warnings
+```
+
+See [requirements](docs/REQUIREMENTS.md), [architecture](docs/DESIGN.md), [plan](docs/PLAN.md), and [adding vehicles](docs/ADDING_VEHICLES.md).

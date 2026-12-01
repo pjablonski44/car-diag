@@ -1,0 +1,18 @@
+[package]
+name = "car-diag-cli"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+cd-adapter.workspace = true
+cd-transport.workspace = true
+cd-sim.workspace = true
+cd-db.workspace = true
+cd-protocol.workspace = true
+clap.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+
+[target.'cfg(target_os = "linux")'.dev-dependencies]
+nix.workspace = true

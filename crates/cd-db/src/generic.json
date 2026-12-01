@@ -1,0 +1,881 @@
+{
+  "version": 1,
+  "source": "SAE J1979 Mode 01 public PID summaries and SAE J2012 generic DTC summaries; selected entries, not a complete OEM database",
+  "verified": false,
+  "pids": [
+    {
+      "id": 4,
+      "name": "Calculated engine load",
+      "description": "Calculated engine load percentage.",
+      "fields": [
+        {
+          "label": "Calculated engine load",
+          "offset": 0,
+          "width": 1,
+          "scale": 0.39215686274509803,
+          "bias": 0,
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Coolant temperature",
+      "description": "Engine coolant temperature.",
+      "fields": [
+        {
+          "label": "Coolant temperature",
+          "offset": 0,
+          "width": 1,
+          "scale": 1,
+          "bias": -40,
+          "unit": "°C"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Short-term fuel trim (bank 1)",
+      "description": "Fuel mixture correction for bank 1. Positive values add fuel; negative values remove it.",
+      "fields": [
+        {
+          "label": "Short-term fuel trim (bank 1)",
+          "offset": 0,
+          "width": 1,
+          "scale": 0.78125,
+          "bias": -100,
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Long-term fuel trim (bank 1)",
+      "description": "Fuel mixture correction for bank 1. Positive values add fuel; negative values remove it.",
+      "fields": [
+        {
+          "label": "Long-term fuel trim (bank 1)",
+          "offset": 0,
+          "width": 1,
+          "scale": 0.78125,
+          "bias": -100,
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Short-term fuel trim (bank 2)",
+      "description": "Fuel mixture correction for bank 2. Positive values add fuel; negative values remove it.",
+      "fields": [
+        {
+          "label": "Short-term fuel trim (bank 2)",
+          "offset": 0,
+          "width": 1,
+          "scale": 0.78125,
+          "bias": -100,
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Long-term fuel trim (bank 2)",
+      "description": "Fuel mixture correction for bank 2. Positive values add fuel; negative values remove it.",
+      "fields": [
+        {
+          "label": "Long-term fuel trim (bank 2)",
+          "offset": 0,
+          "width": 1,
+          "scale": 0.78125,
+          "bias": -100,
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Fuel pressure",
+      "description": "Fuel pressure relative to the atmosphere.",
+      "fields": [
+        {
+          "label": "Fuel pressure",
+          "offset": 0,
+          "width": 1,
+          "scale": 3,
+          "bias": 0,
+          "unit": "kPa"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Intake manifold pressure",
+      "description": "Absolute pressure in the intake manifold; not gauge boost pressure.",
+      "fields": [
+        {
+          "label": "Intake manifold pressure",
+          "offset": 0,
+          "width": 1,
+          "scale": 1,
+          "bias": 0,
+          "unit": "kPa"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Engine speed",
+      "description": "Crankshaft rotation speed.",
+      "fields": [
+        {
+          "label": "Engine speed",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.25,
+          "bias": 0,
+          "unit": "rpm"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Vehicle speed",
+      "description": "Speed reported by the responding ECU.",
+      "fields": [
+        {
+          "label": "Vehicle speed",
+          "offset": 0,
+          "width": 1,
+          "scale": 1,
+          "bias": 0,
+          "unit": "km/h"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Timing advance",
+      "description": "Ignition timing advance relative to top dead center.",
+      "fields": [
+        {
+          "label": "Timing advance",
+          "offset": 0,
+          "width": 1,
+          "scale": 0.5,
+          "bias": -64,
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Intake air temperature",
+      "description": "Air temperature measured at the intake.",
+      "fields": [
+        {
+          "label": "Intake air temperature",
+          "offset": 0,
+          "width": 1,
+          "scale": 1,
+          "bias": -40,
+          "unit": "°C"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Mass airflow",
+      "description": "Air mass passing through the intake airflow sensor per second.",
+      "fields": [
+        {
+          "label": "Mass airflow",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.01,
+          "bias": 0,
+          "unit": "g/s"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Throttle position",
+      "description": "Absolute throttle position percentage.",
+      "fields": [
+        {
+          "label": "Throttle position",
+          "offset": 0,
+          "width": 1,
+          "scale": 0.39215686274509803,
+          "bias": 0,
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Engine runtime",
+      "description": "Time elapsed since engine start.",
+      "fields": [
+        {
+          "label": "Engine runtime",
+          "offset": 0,
+          "width": 2,
+          "scale": 1,
+          "bias": 0,
+          "unit": "s"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Distance with MIL on",
+      "description": "Distance traveled while the malfunction indicator lamp was on.",
+      "fields": [
+        {
+          "label": "Distance with MIL on",
+          "offset": 0,
+          "width": 2,
+          "scale": 1,
+          "bias": 0,
+          "unit": "km"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Fuel rail pressure (relative)",
+      "description": "Fuel rail pressure relative to manifold vacuum.",
+      "fields": [
+        {
+          "label": "Fuel rail pressure (relative)",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.079,
+          "bias": 0,
+          "unit": "kPa"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Fuel rail gauge pressure",
+      "description": "Gauge rail pressure for diesel and gasoline direct injection systems.",
+      "fields": [
+        {
+          "label": "Fuel rail gauge pressure",
+          "offset": 0,
+          "width": 2,
+          "scale": 10,
+          "bias": 0,
+          "unit": "kPa"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Wide-range oxygen sensor 1",
+      "description": "Measured air–fuel equivalence ratio and sensor 1 output voltage. A ratio of 1 is stoichiometric.",
+      "fields": [
+        {
+          "label": "Equivalence ratio",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.000030517578125,
+          "bias": 0,
+          "unit": "ratio"
+        },
+        {
+          "label": "Voltage",
+          "offset": 2,
+          "width": 2,
+          "scale": 0.0001220703125,
+          "bias": 0,
+          "unit": "V"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Wide-range oxygen sensor 2",
+      "description": "Measured air–fuel equivalence ratio and sensor 2 output voltage. A ratio of 1 is stoichiometric.",
+      "fields": [
+        {
+          "label": "Equivalence ratio",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.000030517578125,
+          "bias": 0,
+          "unit": "ratio"
+        },
+        {
+          "label": "Voltage",
+          "offset": 2,
+          "width": 2,
+          "scale": 0.0001220703125,
+          "bias": 0,
+          "unit": "V"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Wide-range oxygen sensor 3",
+      "description": "Measured air–fuel equivalence ratio and sensor 3 output voltage. A ratio of 1 is stoichiometric.",
+      "fields": [
+        {
+          "label": "Equivalence ratio",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.000030517578125,
+          "bias": 0,
+          "unit": "ratio"
+        },
+        {
+          "label": "Voltage",
+          "offset": 2,
+          "width": 2,
+          "scale": 0.0001220703125,
+          "bias": 0,
+          "unit": "V"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Wide-range oxygen sensor 4",
+      "description": "Measured air–fuel equivalence ratio and sensor 4 output voltage. A ratio of 1 is stoichiometric.",
+      "fields": [
+        {
+          "label": "Equivalence ratio",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.000030517578125,
+          "bias": 0,
+          "unit": "ratio"
+        },
+        {
+          "label": "Voltage",
+          "offset": 2,
+          "width": 2,
+          "scale": 0.0001220703125,
+          "bias": 0,
+          "unit": "V"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Wide-range oxygen sensor 5",
+      "description": "Measured air–fuel equivalence ratio and sensor 5 output voltage. A ratio of 1 is stoichiometric.",
+      "fields": [
+        {
+          "label": "Equivalence ratio",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.000030517578125,
+          "bias": 0,
+          "unit": "ratio"
+        },
+        {
+          "label": "Voltage",
+          "offset": 2,
+          "width": 2,
+          "scale": 0.0001220703125,
+          "bias": 0,
+          "unit": "V"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Wide-range oxygen sensor 6",
+      "description": "Measured air–fuel equivalence ratio and sensor 6 output voltage. A ratio of 1 is stoichiometric.",
+      "fields": [
+        {
+          "label": "Equivalence ratio",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.000030517578125,
+          "bias": 0,
+          "unit": "ratio"
+        },
+        {
+          "label": "Voltage",
+          "offset": 2,
+          "width": 2,
+          "scale": 0.0001220703125,
+          "bias": 0,
+          "unit": "V"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Wide-range oxygen sensor 7",
+      "description": "Measured air–fuel equivalence ratio and sensor 7 output voltage. A ratio of 1 is stoichiometric.",
+      "fields": [
+        {
+          "label": "Equivalence ratio",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.000030517578125,
+          "bias": 0,
+          "unit": "ratio"
+        },
+        {
+          "label": "Voltage",
+          "offset": 2,
+          "width": 2,
+          "scale": 0.0001220703125,
+          "bias": 0,
+          "unit": "V"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Wide-range oxygen sensor 8",
+      "description": "Measured air–fuel equivalence ratio and sensor 8 output voltage. A ratio of 1 is stoichiometric.",
+      "fields": [
+        {
+          "label": "Equivalence ratio",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.000030517578125,
+          "bias": 0,
+          "unit": "ratio"
+        },
+        {
+          "label": "Voltage",
+          "offset": 2,
+          "width": 2,
+          "scale": 0.0001220703125,
+          "bias": 0,
+          "unit": "V"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Commanded EGR",
+      "description": "Commanded exhaust gas recirculation opening.",
+      "fields": [
+        {
+          "label": "Commanded EGR",
+          "offset": 0,
+          "width": 1,
+          "scale": 0.39215686274509803,
+          "bias": 0,
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "EGR error",
+      "description": "Reported deviation from commanded exhaust gas recirculation.",
+      "fields": [
+        {
+          "label": "EGR error",
+          "offset": 0,
+          "width": 1,
+          "scale": 0.78125,
+          "bias": -100,
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Fuel tank level",
+      "description": "Fuel level as a percentage of tank capacity.",
+      "fields": [
+        {
+          "label": "Fuel tank level",
+          "offset": 0,
+          "width": 1,
+          "scale": 0.39215686274509803,
+          "bias": 0,
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Distance since codes cleared",
+      "description": "Distance traveled since diagnostic codes were last cleared.",
+      "fields": [
+        {
+          "label": "Distance since codes cleared",
+          "offset": 0,
+          "width": 2,
+          "scale": 1,
+          "bias": 0,
+          "unit": "km"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Barometric pressure",
+      "description": "Absolute ambient atmospheric pressure.",
+      "fields": [
+        {
+          "label": "Barometric pressure",
+          "offset": 0,
+          "width": 1,
+          "scale": 1,
+          "bias": 0,
+          "unit": "kPa"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Wide-range oxygen sensor 1 current",
+      "description": "Measured air–fuel equivalence ratio and sensor 1 current. A ratio of 1 is stoichiometric.",
+      "fields": [
+        {
+          "label": "Equivalence ratio",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.000030517578125,
+          "bias": 0,
+          "unit": "ratio"
+        },
+        {
+          "label": "Current",
+          "offset": 2,
+          "width": 2,
+          "scale": 0.00390625,
+          "bias": -128,
+          "unit": "mA"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Wide-range oxygen sensor 2 current",
+      "description": "Measured air–fuel equivalence ratio and sensor 2 current. A ratio of 1 is stoichiometric.",
+      "fields": [
+        {
+          "label": "Equivalence ratio",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.000030517578125,
+          "bias": 0,
+          "unit": "ratio"
+        },
+        {
+          "label": "Current",
+          "offset": 2,
+          "width": 2,
+          "scale": 0.00390625,
+          "bias": -128,
+          "unit": "mA"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Wide-range oxygen sensor 3 current",
+      "description": "Measured air–fuel equivalence ratio and sensor 3 current. A ratio of 1 is stoichiometric.",
+      "fields": [
+        {
+          "label": "Equivalence ratio",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.000030517578125,
+          "bias": 0,
+          "unit": "ratio"
+        },
+        {
+          "label": "Current",
+          "offset": 2,
+          "width": 2,
+          "scale": 0.00390625,
+          "bias": -128,
+          "unit": "mA"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Wide-range oxygen sensor 4 current",
+      "description": "Measured air–fuel equivalence ratio and sensor 4 current. A ratio of 1 is stoichiometric.",
+      "fields": [
+        {
+          "label": "Equivalence ratio",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.000030517578125,
+          "bias": 0,
+          "unit": "ratio"
+        },
+        {
+          "label": "Current",
+          "offset": 2,
+          "width": 2,
+          "scale": 0.00390625,
+          "bias": -128,
+          "unit": "mA"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Wide-range oxygen sensor 5 current",
+      "description": "Measured air–fuel equivalence ratio and sensor 5 current. A ratio of 1 is stoichiometric.",
+      "fields": [
+        {
+          "label": "Equivalence ratio",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.000030517578125,
+          "bias": 0,
+          "unit": "ratio"
+        },
+        {
+          "label": "Current",
+          "offset": 2,
+          "width": 2,
+          "scale": 0.00390625,
+          "bias": -128,
+          "unit": "mA"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Wide-range oxygen sensor 6 current",
+      "description": "Measured air–fuel equivalence ratio and sensor 6 current. A ratio of 1 is stoichiometric.",
+      "fields": [
+        {
+          "label": "Equivalence ratio",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.000030517578125,
+          "bias": 0,
+          "unit": "ratio"
+        },
+        {
+          "label": "Current",
+          "offset": 2,
+          "width": 2,
+          "scale": 0.00390625,
+          "bias": -128,
+          "unit": "mA"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Wide-range oxygen sensor 7 current",
+      "description": "Measured air–fuel equivalence ratio and sensor 7 current. A ratio of 1 is stoichiometric.",
+      "fields": [
+        {
+          "label": "Equivalence ratio",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.000030517578125,
+          "bias": 0,
+          "unit": "ratio"
+        },
+        {
+          "label": "Current",
+          "offset": 2,
+          "width": 2,
+          "scale": 0.00390625,
+          "bias": -128,
+          "unit": "mA"
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Wide-range oxygen sensor 8 current",
+      "description": "Measured air–fuel equivalence ratio and sensor 8 current. A ratio of 1 is stoichiometric.",
+      "fields": [
+        {
+          "label": "Equivalence ratio",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.000030517578125,
+          "bias": 0,
+          "unit": "ratio"
+        },
+        {
+          "label": "Current",
+          "offset": 2,
+          "width": 2,
+          "scale": 0.00390625,
+          "bias": -128,
+          "unit": "mA"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "name": "Control module voltage",
+      "description": "Voltage as seen by the responding ECU, not the adapter input.",
+      "fields": [
+        {
+          "label": "Control module voltage",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.001,
+          "bias": 0,
+          "unit": "V"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "name": "Absolute load",
+      "description": "Normalized air mass per intake stroke.",
+      "fields": [
+        {
+          "label": "Absolute load",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.39215686274509803,
+          "bias": 0,
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "name": "Commanded air–fuel equivalence ratio",
+      "description": "A target air–fuel ratio normalized to stoichiometry, not an oxygen sensor measurement.",
+      "fields": [
+        {
+          "label": "Commanded air–fuel equivalence ratio",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.000030517578125,
+          "bias": 0,
+          "unit": "ratio"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "name": "Ambient air temperature",
+      "description": "Outside air temperature as reported by the ECU.",
+      "fields": [
+        {
+          "label": "Ambient air temperature",
+          "offset": 0,
+          "width": 1,
+          "scale": 1,
+          "bias": -40,
+          "unit": "°C"
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "name": "Ethanol fuel percentage",
+      "description": "Estimated ethanol content of the fuel.",
+      "fields": [
+        {
+          "label": "Ethanol fuel percentage",
+          "offset": 0,
+          "width": 1,
+          "scale": 0.39215686274509803,
+          "bias": 0,
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "name": "Fuel rail absolute pressure",
+      "description": "Rail pressure measured relative to vacuum.",
+      "fields": [
+        {
+          "label": "Fuel rail absolute pressure",
+          "offset": 0,
+          "width": 2,
+          "scale": 10,
+          "bias": 0,
+          "unit": "kPa"
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "name": "Engine oil temperature",
+      "description": "Temperature of engine oil; not transmission oil temperature.",
+      "fields": [
+        {
+          "label": "Engine oil temperature",
+          "offset": 0,
+          "width": 1,
+          "scale": 1,
+          "bias": -40,
+          "unit": "°C"
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "name": "Engine fuel rate",
+      "description": "Reported fuel volume consumed per hour.",
+      "fields": [
+        {
+          "label": "Engine fuel rate",
+          "offset": 0,
+          "width": 2,
+          "scale": 0.05,
+          "bias": 0,
+          "unit": "L/h"
+        }
+      ]
+    }
+  ],
+  "dtcs": {
+    "P0010": "Intake camshaft position actuator circuit (bank 1)",
+    "P0030": "Heated oxygen sensor heater control circuit (bank 1, sensor 1)",
+    "P0087": "Fuel rail/system pressure too low",
+    "P0101": "Mass or volume airflow circuit range/performance",
+    "P0106": "Manifold absolute pressure/barometric pressure circuit range/performance",
+    "P0118": "Engine coolant temperature sensor circuit high",
+    "P0128": "Coolant temperature below thermostat regulating temperature",
+    "P0130": "Oxygen sensor circuit (bank 1, sensor 1)",
+    "P0133": "Oxygen sensor circuit slow response (bank 1, sensor 1)",
+    "P0171": "System too lean (bank 1)",
+    "P0172": "System too rich (bank 1)",
+    "P0174": "System too lean (bank 2)",
+    "P0191": "Fuel rail pressure sensor circuit range/performance",
+    "P0201": "Injector circuit/open (cylinder 1)",
+    "P0299": "Turbocharger/supercharger underboost",
+    "P0300": "Random/multiple cylinder misfire detected",
+    "P0301": "Cylinder 1 misfire detected",
+    "P0380": "Glow plug/heater circuit A",
+    "P0401": "Exhaust gas recirculation flow insufficient",
+    "P0420": "Catalyst system efficiency below threshold (bank 1)",
+    "P0442": "Evaporative emission system small leak detected",
+    "P0455": "Evaporative emission system large leak detected",
+    "P0500": "Vehicle speed sensor A",
+    "P0562": "System voltage low",
+    "P0671": "Cylinder 1 glow plug circuit/open",
+    "P0700": "Transmission control system (MIL request)",
+    "P0711": "Transmission fluid temperature sensor A circuit range/performance",
+    "P0730": "Incorrect gear ratio",
+    "P0741": "Torque converter clutch circuit performance or stuck off",
+    "P0841": "Transmission fluid pressure sensor/switch A circuit range/performance",
+    "P2453": "Diesel particulate filter pressure sensor A circuit range/performance",
+    "P2563": "Turbocharger boost control position sensor A circuit range/performance",
+    "C0061": "Lateral acceleration sensor",
+    "B0001": "Driver frontal stage 1 deployment control",
+    "U0001": "High speed CAN communication bus",
+    "U0100": "Lost communication with ECM/PCM A",
+    "U0101": "Lost communication with TCM",
+    "U0121": "Lost communication with ABS control module",
+    "U0140": "Lost communication with body control module"
+  }
+}
