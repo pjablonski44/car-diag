@@ -434,7 +434,7 @@ mod tests {
     #[test]
     fn failed_protocol_detection_preserves_initialized_adapter_details() {
         let mut vehicle = cd_sim::Vehicle::default();
-        let transport = cd_transport::MemoryTransport::new(move |command| {
+        let transport = cd_transport::MemoryTransport::new(move |command: &[u8]| {
             if command == b"0100" {
                 Ok(b"NO DATA\r>".to_vec())
             } else {

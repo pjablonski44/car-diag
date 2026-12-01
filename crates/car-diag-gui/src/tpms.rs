@@ -327,7 +327,7 @@ mod tests {
         let (jobs, input) = mpsc::sync_channel(1);
         let (output, events) = mpsc::channel();
         let mut model = Model::default();
-        model.worker = Some(Worker { jobs, events });
+        model.worker.replace(Worker { jobs, events });
         model.start(true);
         assert!(model.busy && !model.can_stop());
         let job = input.try_recv().unwrap();
@@ -362,7 +362,7 @@ mod tests {
         let (jobs, input) = mpsc::sync_channel(1);
         let (output, events) = mpsc::channel();
         let mut model = Model::default();
-        model.worker = Some(Worker { jobs, events });
+        model.worker.replace(Worker { jobs, events });
         model.band = Band::Mhz315;
         model.raw_path = "capture.jsonl".into();
         model.start(false);
