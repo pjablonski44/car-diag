@@ -6,6 +6,8 @@ pub mod tpms;
 pub const PCM: u16 = 0x7e0;
 pub const TCM: u16 = 0x7e1;
 pub const ABS: u16 = 0x7b0;
+const TPMS: u16 = 0x750;
+const MS_MODULE: u16 = 0x760;
 
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
 pub enum Personality {
@@ -31,6 +33,7 @@ pub struct Vehicle {
     spaces: bool,
     headers: bool,
     header: u16,
+    preset: u8,
     filter: Option<u16>,
     connected: bool,
     cleared_ecus: BTreeSet<u16>,
@@ -54,6 +57,7 @@ impl Vehicle {
             spaces: true,
             headers: false,
             header: 0x7df,
+            preset: 0,
             filter: None,
             connected: false,
             cleared_ecus: BTreeSet::new(),
@@ -83,6 +87,7 @@ impl Vehicle {
                 self.spaces = true;
                 self.headers = false;
                 self.header = 0x7df;
+                self.preset = 0;
                 self.filter = None;
                 self.connected = false;
                 self.ati().into()
@@ -112,13 +117,30 @@ impl Vehicle {
                 "OK".into()
             }
             "ATSP0" => {
+                self.preset = 0;
                 self.connected = false;
                 "OK".into()
             }
+            "ATSP6" => {
+                self.preset = 33;
+                "OK".into()
+            }
+            "STP33" if self.personality == Personality::Stn1170 => {
+                self.preset = 33;
+                "OK".into()
+            }
+            "STP53" if self.personality == Personality::Stn1170 => {
+                self.preset = 53;
+                "OK".into()
+            }
+            "STPR" if self.personality == Personality::Stn1170 => self.preset.to_string(),
             "ATDPN" => if self.connected { "A6" } else { "A0" }.into(),
             "ATRV" => "12.6V".into(),
             "ATCAF1" => "OK".into(),
             "ATCFC1" if self.personality == Personality::Stn1170 => "OK".into(),
+            "ATAT0" | "ATSTFF" | "ATFCSD300000" | "ATFCSM1" => "OK".into(),
+            "STPTO5000" if self.personality == Personality::Stn1170 => "OK".into(),
+            s if s.strip_prefix("ATFCSH").and_then(parse_id).is_some() => "OK".into(),
             "ATCRA" if self.personality == Personality::Stn1170 => {
                 self.filter = None;
                 "OK".into()
@@ -202,10 +224,24 @@ impl Vehicle {
     }
 
     fn ecu(&mut self, id: u16, command: &str) -> Option<Vec<u8>> {
-        if !matches!(id, PCM | TCM | ABS) {
+        if (self.preset == 53 && id != MS_MODULE)
+            || (self.preset != 53 && !matches!(id, PCM | TCM | ABS | TPMS))
+        {
             return None;
         }
-        if id == ABS && command != "0100" && !command.starts_with("19") && command != "3E00" {
+        if id == ABS
+            && command != "0100"
+            && !command.starts_with("19")
+            && command != "3E00"
+            && !command.starts_with("10")
+        {
+            return None;
+        }
+        if matches!(id, TPMS | MS_MODULE)
+            && !["22", "19", "10", "3E"]
+                .iter()
+                .any(|prefix| command.starts_with(prefix))
+        {
             return None;
         }
         let t = self.tick % 32;
@@ -260,7 +296,32 @@ impl Vehicle {
             (PCM, "0902") => b"\x49\x02\x01JTJHY7AX0D4100001".to_vec(),
             (PCM, "22F190") if self.fault == Some(Fault::ResponsePending) => vec![0x7f, 0x22, 0x78],
             (PCM, "22F190") => b"\x62\xf1\x90JTJHY7AX0D4100001".to_vec(),
-            (_, "1902FF") => vec![0x59, 2, 0xff],
+            (PCM, "22E100") => vec![0x62, 0xe1, 0x00, 128],
+            (TCM, "22E110") => vec![0x62, 0xe1, 0x10, 0x04, 0xe2],
+            (TCM, "22E111") => vec![0x62, 0xe1, 0x11, 0, 75],
+            (TPMS, "22E120") => {
+                let mut reply = vec![0x62, 0xe1, 0x20];
+                for id in &tpms::OWN_IDS[..4] {
+                    reply.extend_from_slice(&(*id as u32).to_be_bytes());
+                }
+                reply
+            }
+            (PCM, "22E200") => vec![0x62, 0xe2, 0x00, 0, 88],
+            (PCM, "22E201") => vec![0x62, 0xe2, 0x01, 0x01, 0x18],
+            (PCM, "22E202") => vec![0x62, 0xe2, 0x02, 0x04, 0x4c],
+            (TCM, "22E210") => vec![0x62, 0xe2, 0x10, 0x04, 0xe2],
+            (MS_MODULE, "22E300") => vec![0x62, 0xe3, 0x00, 42],
+            (_, s) if s.starts_with("22") => vec![0x7f, 0x22, 0x31],
+            (_, s) if s.starts_with("1902") && s.len() == 6 => {
+                let mask = u8::from_str_radix(&s[4..], 16).ok()?;
+                let mut result = vec![0x59, 2, 0xff];
+                if id == PCM && mask & 0x08 != 0 {
+                    result.extend_from_slice(&[0x01, 0x71, 0x00, 0x08]);
+                }
+                result
+            }
+            (_, "1001") => vec![0x50, 1, 0, 50, 1, 244],
+            (_, "1003") => vec![0x50, 3, 0, 50, 1, 244],
             (_, "3E00") => vec![0x7e, 0],
             _ => return None,
         };

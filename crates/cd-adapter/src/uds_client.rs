@@ -32,7 +32,6 @@ impl<T: Transport> Adapter<T> {
     /// Switch to a physical 11-bit CAN diagnostic target. Reinitialize before
     /// returning to functional OBD diagnostics.
     pub fn uds(&mut self, target: UdsTarget) -> Result<UdsSession<'_, T>, Error> {
-        use CanBus::*;
         if target.request_id > 0x7ff
             || target.response_id > 0x7ff
             || target.request_id == target.response_id
@@ -47,8 +46,8 @@ impl<T: Transport> Adapter<T> {
                 "initialize the adapter before selecting a UDS target".into(),
             ));
         }
-        if target.bus == MsCan && !self.capabilities.reports_stn {
-            return Err(Error::BusUnavailable(MsCan));
+        if target.bus == CanBus::MsCan && !self.capabilities.reports_stn {
+            return Err(Error::BusUnavailable(CanBus::MsCan));
         }
         if self.uds_bus != Some(target.bus) {
             // A fixed bus, filter and physical header cannot be reused by the
@@ -56,13 +55,18 @@ impl<T: Transport> Adapter<T> {
             self.protocol = None;
             self.header_width = None;
             self.uds_bus = None;
-            match target.bus {
-                MsCan => {
-                    if !self.probe_ok("STP53")? || self.command("STPR")? != "53" {
-                        return Err(Error::BusUnavailable(MsCan));
-                    }
+            self.capabilities.can_flow_control = false;
+            self.capabilities.can_rx_filter = false;
+            if self.capabilities.reports_stn {
+                let (command, preset) = match target.bus {
+                    CanBus::HsCan => ("STP33", "33"),
+                    CanBus::MsCan => ("STP53", "53"),
+                };
+                if !self.probe_ok(command)? || self.command("STPR")? != preset {
+                    return Err(Error::BusUnavailable(target.bus));
                 }
-                HsCan => self.expect_ok("ATSP6")?,
+            } else if !self.probe_ok("ATSP6")? {
+                return Err(Error::BusUnavailable(target.bus));
             }
             for command in ["ATCAF1", "ATH1", "ATCFC1", "ATAT0"] {
                 self.expect_ok(command)?;
@@ -72,9 +76,12 @@ impl<T: Transport> Adapter<T> {
             } else {
                 self.expect_ok("ATSTFF")?;
             }
+            if !self.probe_ok("ATCRA")? {
+                return Err(Error::Rejected("CAN receive filter unavailable".into()));
+            }
             self.header_width = Some(3);
             self.capabilities.can_flow_control = true;
-            self.capabilities.can_rx_filter = self.probe_ok("ATCRA")?;
+            self.capabilities.can_rx_filter = true;
             self.uds_bus = Some(target.bus);
         }
         // The adapter sends flow control to the physical request ID, even
@@ -130,6 +137,9 @@ impl<T: Transport> UdsSession<'_, T> {
         }
     }
 
+    /// Only select an extended session when the target's documentation confirms
+    /// it is appropriate for read-only diagnostics. This client never selects
+    /// a programming session.
     pub fn set_session(&mut self, session: Session) -> Result<(), Error> {
         self.exchange(Request::Session(session)).map(|_| ())
     }
@@ -172,7 +182,9 @@ mod tests {
                     b"22F191" => "7E8 03 7F 22 78",
                     b"22F192" => "7E8 03 7F 22 22",
                     b"22F193" => "7E8 03 7F 22 31",
+                    b"190208" => "7E8 07 59 02 FF 01 71 00 08",
                     b"1001" => "7E8 06 50 01 00 32 01 F4",
+                    b"1003" => "7E8 06 50 03 00 32 01 F4",
                     b"3E00" => "7E8 02 7E 00",
                     _ => "OK",
                 };
@@ -200,6 +212,8 @@ mod tests {
             );
         }
         session.set_session(Session::Default).unwrap();
+        session.set_session(Session::Extended).unwrap();
+        assert_eq!(session.read_dtcs(8).unwrap(), (0xff, vec![[1, 0x71, 0, 8]]));
         session.tester_present().unwrap();
     }
 

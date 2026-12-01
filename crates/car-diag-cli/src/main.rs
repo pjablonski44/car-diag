@@ -14,6 +14,7 @@ use std::{
     time::{Duration, SystemTime, UNIX_EPOCH},
 };
 
+mod oem;
 mod tpms;
 
 type Result<T> = std::result::Result<T, Box<dyn Error>>;
@@ -48,6 +49,16 @@ enum Command {
     Tpms {
         #[command(subcommand)]
         action: tpms::Action,
+    },
+    /// Read data from one explicitly addressed UDS ECU.
+    Uds {
+        #[command(subcommand)]
+        action: oem::UdsAction,
+    },
+    /// Sample a data-driven diagnostic recipe without modifying the vehicle.
+    Recipe {
+        #[command(subcommand)]
+        action: oem::RecipeAction,
     },
     /// Check the adapter and vehicle connection without sending vehicle writes.
     ConnectTest {
@@ -172,6 +183,11 @@ fn run(args: Args) -> Result<()> {
         return Err("DTC clearing is unavailable in replay mode".into());
     }
     let connect_test = matches!(args.command, Command::ConnectTest { .. });
+    let oem = match &args.command {
+        Command::Uds { action } => Some(oem::Run::read(action, args.sim)?),
+        Command::Recipe { action } => Some(oem::Run::recipe(action, args.sim)?),
+        _ => None,
+    };
     let profile = match &args.command {
         Command::ConnectTest { vehicle: Some(id) } => {
             if id == "simulator" && !args.sim && args.replay.is_none() {
@@ -218,6 +234,9 @@ fn run(args: Args) -> Result<()> {
     }
     if args.replay.is_some() {
         println!("Mode: transcript replay (no vehicle connection)");
+    }
+    if let Some(oem) = oem {
+        return oem.execute(&mut adapter);
     }
     if connect_test {
         println!("OK adapter: {}", identity.ati);
@@ -279,7 +298,8 @@ fn run(args: Args) -> Result<()> {
                 speed_log.as_mut(),
             )
         }
-        Command::ScanPorts | Command::ValidateVehicle { .. } | Command::Tpms { .. } => {
+        Command::ScanPorts | Command::ValidateVehicle { .. } | Command::Tpms { .. }
+        | Command::Uds { .. } | Command::Recipe { .. } => {
             unreachable!()
         }
     }
@@ -341,14 +361,25 @@ fn test_connection(
         profile
             .ecus
             .iter()
-            .map(|ecu| (ecu.request_id, ecu.response_id, ecu.name.clone()))
+            .map(|ecu| (ecu.request_id, ecu.response_id, ecu.name.clone(), ecu.bus))
             .collect()
     } else {
         (0x7e0..=0x7e7)
-            .map(|id| (id, id + 8, format!("emissions address {id:03X}")))
+            .map(|id| {
+                (
+                    id,
+                    id + 8,
+                    format!("emissions address {id:03X}"),
+                    cd_db::vehicle::Bus::HsCan,
+                )
+            })
             .collect()
     };
-    for (id, rx_id, label) in candidates {
+    for (id, rx_id, label, bus) in candidates {
+        if bus == cd_db::vehicle::Bus::MsCan {
+            println!("NOT PROBED {label}: the emissions connection test only probes HS-CAN; use uds read for an explicit MS-CAN target.");
+            continue;
+        }
         if id == 0x7df {
             println!(
                 "NOT CONFIRMED {label}: 7DF is a functional broadcast, not a physical address"

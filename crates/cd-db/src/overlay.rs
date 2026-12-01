@@ -75,6 +75,14 @@ pub enum Signal {
 }
 
 impl Overlay {
+    pub fn load_bundled(id: &str) -> io::Result<Self> {
+        let index = bundled()
+            .iter()
+            .position(|overlay| overlay.id == id)
+            .ok_or_else(|| io::Error::new(io::ErrorKind::NotFound, "unknown bundled overlay"))?;
+        Self::parse(BUNDLED[index])
+    }
+
     pub fn parse(json: &str) -> io::Result<Self> {
         let overlay: Self = serde_json::from_str(json)?;
         let key = &overlay.vehicle;
