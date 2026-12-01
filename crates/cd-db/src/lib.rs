@@ -1,6 +1,7 @@
 use serde::Deserialize;
 use std::{collections::BTreeMap, sync::OnceLock};
 
+pub mod overlay;
 pub mod vehicle;
 
 #[derive(Debug, Deserialize)]
@@ -33,33 +34,37 @@ impl Pid {
         !self.name.trim().is_empty()
             && !self.description.trim().is_empty()
             && !self.fields.is_empty()
-            && self.fields.iter().all(|field| {
-                (1..=4).contains(&field.width)
-                    && field
-                        .offset
-                        .checked_add(field.width)
-                        .is_some_and(|end| end <= 4095)
-                    && field.scale.is_finite()
-                    && field.bias.is_finite()
-            })
+            && self.fields.iter().all(Field::is_valid)
     }
 
     pub fn decode(&self, data: &[u8]) -> Option<Vec<Reading<'_>>> {
-        self.fields
+        self.fields.iter().map(|field| field.decode(data)).collect()
+    }
+}
+
+impl Field {
+    pub fn is_valid(&self) -> bool {
+        (1..=4).contains(&self.width)
+            && self
+                .offset
+                .checked_add(self.width)
+                .is_some_and(|end| end <= 4095)
+            && self.scale.is_finite()
+            && self.bias.is_finite()
+    }
+
+    pub fn decode(&self, data: &[u8]) -> Option<Reading<'_>> {
+        let end = self.offset.checked_add(self.width)?;
+        let bytes = data.get(self.offset..end)?;
+        let raw = bytes
             .iter()
-            .map(|field| {
-                let end = field.offset.checked_add(field.width)?;
-                let bytes = data.get(field.offset..end)?;
-                let raw = bytes
-                    .iter()
-                    .fold(0u32, |raw, &byte| (raw << 8) | u32::from(byte));
-                Some(Reading {
-                    label: &field.label,
-                    value: f64::from(raw) * field.scale + field.bias,
-                    unit: &field.unit,
-                })
-            })
-            .collect()
+            .fold(0u32, |raw, &byte| (raw << 8) | u32::from(byte));
+        let value = f64::from(raw) * self.scale + self.bias;
+        value.is_finite().then_some(Reading {
+            label: &self.label,
+            value,
+            unit: &self.unit,
+        })
     }
 }
 
