@@ -3,13 +3,36 @@ use cd_diag::coding::{
     Target, Value,
 };
 use cd_sim::{coding::Fault as CodingFault, Fault, Personality, Vehicle};
+use cd_transport::TraceExchange;
 use std::{
     fs,
-    path::PathBuf,
+    io::BufReader,
+    path::{Path, PathBuf},
     sync::atomic::{AtomicUsize, Ordering},
 };
 
 const OVERLAY: &str = "lexus-lx570-2013";
+
+fn trace_rows(path: &Path) -> Vec<TraceExchange> {
+    fs::read_to_string(path)
+        .unwrap()
+        .lines()
+        .map(|line| serde_json::from_str(line).unwrap())
+        .collect()
+}
+
+fn trace_text(path: &Path) -> String {
+    trace_rows(path)
+        .into_iter()
+        .map(|row| {
+            format!(
+                "TX {}\nRX {}\n",
+                String::from_utf8(row.command).unwrap(),
+                String::from_utf8(row.reply).unwrap()
+            )
+        })
+        .collect()
+}
 
 #[cfg(unix)]
 #[test]
@@ -109,7 +132,7 @@ fn backup_precedes_confirmation_and_restore_checks_identity() {
                 assert_eq!(current.request_id, 0x760);
                 assert_eq!(current.did, 0xe301);
                 assert_eq!(desired, [0xa5, 0x82]);
-                assert!(!fs::read_to_string(&trace).unwrap().contains("STPX d:2E"));
+                assert!(!trace_text(&trace).contains("STPX d:2E"));
                 true
             },
         )
@@ -119,7 +142,8 @@ fn backup_precedes_confirmation_and_restore_checks_identity() {
         target.read(&mut vehicle).unwrap(),
         Value::Choice("20 km/h".into())
     );
-    let wire = fs::read_to_string(&trace).unwrap();
+    let wire = trace_text(&trace);
+    assert!(cd_transport::replay(BufReader::new(fs::File::open(&trace).unwrap())).is_ok());
     assert!(wire.contains("STPX d:2EE301A582"));
     assert!(wire.contains("6E E3 01"));
     assert!(wire.contains("62 E3 01 A5 82"));
@@ -182,7 +206,7 @@ fn refusal_and_preconditions_never_open_a_write_session() {
             )
             .unwrap_err();
         assert!(error.to_string().contains(expected), "{error}");
-        let text = fs::read_to_string(&trace).unwrap();
+        let text = trace_text(&trace);
         assert!(!text.contains("TX 1003") && !text.contains("STPX d:2E"));
         assert_eq!(backup.exists(), expected == "cancelled");
     }
@@ -226,12 +250,18 @@ fn interrupted_and_negative_writes_are_traced_without_retry() {
         assert!(err.to_string().contains(expected), "{err}");
         assert_eq!(vehicle.coding_state() != &before, changed);
         assert_eq!(Backup::load(&backup).unwrap().raw, [0xa5, 0x81]);
+        let rows = trace_rows(&trace);
+        let writes: Vec<_> = rows
+            .iter()
+            .filter(|row| row.command.starts_with(b"STPX d:2E"))
+            .collect();
+        assert_eq!(writes.len(), 1);
         assert_eq!(
-            fs::read_to_string(&trace)
-                .unwrap()
-                .matches("STPX d:2E")
-                .count(),
-            1
+            writes[0].timed_out,
+            matches!(
+                fault,
+                CodingFault::PowerLossBeforeWrite | CodingFault::PowerLossAfterWrite
+            )
         );
     }
 }
@@ -263,5 +293,5 @@ fn pending_ack_and_five_sensor_export_leave_the_other_bank_unchanged() {
     assert_eq!(changed, Outcome::Verified(Value::TpmsIds(ids)));
     assert_eq!(main.read(&mut vehicle).unwrap(), first_bank);
     assert_eq!(Backup::load(&backup).unwrap().raw.len(), 20);
-    assert!(fs::read_to_string(trace).unwrap().contains("7F 2E 78"));
+    assert!(trace_text(&trace).contains("7F 2E 78"));
 }

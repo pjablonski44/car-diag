@@ -7,7 +7,7 @@ Coding is **simulator only**. The bundled ECU addresses, DIDs, value encodings a
 1. Verify simulated ignition is on, supply is at least 12.2 V, engine and vehicle speeds are zero, and the adapter supports 11-bit CAN, the target bus, and ISO-TP segmentation.
 2. Read VIN and the complete target DID. Save a new private JSON backup with the exact ECU, bus, DID, raw bytes and timestamp. Do not reuse a backup or trace filename. These files can contain VINs and TPMS IDs; keep them private.
 3. Explicitly authorize the change with `--confirm`. Before writing, the application checks that the preconditions, VIN and original bytes still match. An already-set value needs no write.
-4. Open the extended diagnostic session (`0x10 03`), make a single `0x2E` write, and read the complete DID back. The trace records adapter exchanges, including each returned frame and the transmit command. It is not a physical CAN capture.
+4. Open the extended diagnostic session (`0x10 03`), make a single `0x2E` write, and read the complete DID back. The trace uses the same JSON-lines format as diagnostic traces; it records adapter commands and replies, not a physical CAN capture. Coding commands still require a simulator state and do not accept CLI replay as a substitute.
 
 Coding does not send downloads or transfers (`0x34`, `0x36`), routines (`0x31`, empty allowlist), security access (`0x27`), or programming-session requests. A security denial stops the operation. A response-pending NRC can be followed by an acknowledgement in the same adapter exchange; the application does not resend. An interruption, missing final response, or failed readback leaves the outcome uncertain. Keep the backup and trace, read the current value, and do not blindly repeat.
 

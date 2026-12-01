@@ -2,53 +2,36 @@ use super::{UdsSession, UdsTarget};
 use crate::{Adapter, Error, ReadRequest};
 use cd_protocol::{obd, uds::Session, ProtocolError};
 use cd_sim::Vehicle;
-use cd_transport::MemoryTransport;
-use std::{
-    fmt::Write as _,
-    fs::File,
-    io,
-    io::Write as _,
-    time::{Duration, Instant},
-};
+use cd_transport::{MemoryTransport, RecordingTransport};
+use std::{fmt::Write as _, fs::File, io, io::Write, time::Duration};
 
 type Responder<'a> = Box<dyn FnMut(&[u8]) -> io::Result<Vec<u8>> + Send + 'a>;
-type Link<'a> = MemoryTransport<Responder<'a>>;
+type Link<'a> = RecordingTransport<MemoryTransport<Responder<'a>>, Box<dyn Write + Send>>;
+
+struct DurableTrace(File);
+
+impl Write for DurableTrace {
+    fn write(&mut self, data: &[u8]) -> io::Result<usize> {
+        self.0.write(data)
+    }
+
+    fn flush(&mut self) -> io::Result<()> {
+        self.0.sync_all()
+    }
+}
 
 pub struct SimulatedCoding<'a>(Adapter<Link<'a>>);
 
 impl<'a> SimulatedCoding<'a> {
     pub fn open(vehicle: &'a mut Vehicle, trace: Option<File>) -> Result<Self, Error> {
         vehicle.prepare_coding()?;
-        let mut trace = trace;
-        let started = Instant::now();
-        let responder: Responder<'a> = Box::new(move |command| {
-            if let Some(file) = &mut trace {
-                writeln!(
-                    file,
-                    "{}ms TX {}",
-                    started.elapsed().as_millis(),
-                    String::from_utf8_lossy(command)
-                )?;
-                file.sync_all()?;
-            }
-            let result = vehicle.respond(command);
-            if let Some(file) = &mut trace {
-                match &result {
-                    Ok(reply) => writeln!(
-                        file,
-                        "{}ms RX {:?}",
-                        started.elapsed().as_millis(),
-                        String::from_utf8_lossy(reply)
-                    )?,
-                    Err(err) => {
-                        writeln!(file, "{}ms RX error: {err}", started.elapsed().as_millis())?
-                    }
-                }
-                file.sync_all()?;
-            }
-            result
-        });
-        let mut adapter = Adapter::new(MemoryTransport::new(responder), Duration::from_millis(200));
+        let responder: Responder<'a> = Box::new(move |command| vehicle.respond(command));
+        let output: Box<dyn Write + Send> = match trace {
+            Some(file) => Box::new(DurableTrace(file)),
+            None => Box::new(io::sink()),
+        };
+        let transport = RecordingTransport::new(MemoryTransport::new(responder), output);
+        let mut adapter = Adapter::new(transport, Duration::from_millis(200));
         adapter.initialize()?;
         Ok(Self(adapter))
     }
