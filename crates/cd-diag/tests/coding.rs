@@ -1,6 +1,6 @@
 use cd_diag::coding::{
-    ids_from_export, init_simulator_state, load_simulator_state, save_simulator_state, Backup,
-    Change, Evidence, Outcome, Target, Value,
+    ids_from_export, init_simulator_state, preflight_paths, Backup, Change, Evidence, Outcome,
+    Target, Value,
 };
 use cd_sim::{coding::Fault as CodingFault, Fault, Personality, Vehicle};
 use cd_transport::TraceExchange;
@@ -44,9 +44,20 @@ fn simulator_state_updates_the_target_of_a_symlink() {
     init_simulator_state(&link).unwrap();
     assert!(target.is_file());
     let next = cd_sim::coding::State::new().unwrap();
-    save_simulator_state(&link, &next).unwrap();
+    let validated = preflight_paths(Some(&link), None, None)
+        .unwrap()
+        .state
+        .unwrap();
+    validated.save(&next).unwrap();
     assert!(fs::symlink_metadata(&link).unwrap().is_symlink());
-    assert_eq!(load_simulator_state(&target, &[]).unwrap(), next);
+    assert_eq!(
+        preflight_paths(Some(&target), None, None)
+            .unwrap()
+            .state
+            .unwrap()
+            .state,
+        next
+    );
 }
 
 #[test]
@@ -57,12 +68,16 @@ fn state_cannot_alias_an_evidence_file() {
     let trace = files.0.join("trace.jsonl");
     init_simulator_state(&state).unwrap();
     let previous = fs::read(&state).unwrap();
-    let error = load_simulator_state(&state, &[&state, &trace]).unwrap_err();
+    let error = preflight_paths(Some(&state), Some(&state), Some(&trace))
+        .err()
+        .unwrap();
     assert!(error.to_string().contains("same file"));
     assert_eq!(previous, fs::read(&state).unwrap());
 
     fs::hard_link(&state, &backup).unwrap();
-    let error = load_simulator_state(&state, &[&backup, &trace]).unwrap_err();
+    let error = preflight_paths(Some(&state), Some(&backup), Some(&trace))
+        .err()
+        .unwrap();
     assert!(error.to_string().contains("same file"));
     assert_eq!(previous, fs::read(&backup).unwrap());
     assert!(!trace.exists());

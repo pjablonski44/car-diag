@@ -355,7 +355,7 @@ fn coding_dry_run_validates_supplied_paths_without_changing_files() {
     let backup = artifact("preview-paths.json");
     let [state_path, backup_path, trace_path] =
         [&state, &backup, &trace].map(|p| p.to_str().unwrap());
-    let preview = |backup| {
+    let run = |backup, mode| {
         cli(&[
             "--sim",
             "--trace",
@@ -371,9 +371,10 @@ fn coding_dry_run_validates_supplied_paths_without_changing_files() {
             state_path,
             "--backup",
             backup,
-            "--dry-run",
+            mode,
         ])
     };
+    let preview = |backup| run(backup, "--dry-run");
     let reject = |result: Output, message: &str| {
         assert!(!result.status.success());
         let stderr = String::from_utf8_lossy(&result.stderr);
@@ -383,6 +384,14 @@ fn coding_dry_run_validates_supplied_paths_without_changing_files() {
     assert!(!state.exists());
     output(cli(&["--sim", "coding", "init", "--state", state_path]));
     let original = std::fs::read(&state).unwrap();
+    let trailing_slash = format!("{backup_path}/");
+    let trailing_dot = format!("{backup_path}/.");
+    let missing_parent = format!("{backup_path}/child.json");
+    for mode in ["--dry-run", "--confirm"] {
+        reject(run(&trailing_slash, mode), "trailing slash");
+        reject(run(&trailing_dot, mode), "trailing slash");
+        reject(run(&missing_parent, mode), "cannot resolve parent");
+    }
     reject(preview(state_path), "same file");
     reject(preview(trace_path), "must be distinct");
     std::fs::write(&backup, b"existing backup").unwrap();

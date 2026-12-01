@@ -51,6 +51,82 @@ pub struct Evidence<'a> {
     pub trace: &'a Path,
 }
 
+pub struct CodingPaths {
+    pub state: Option<SimulatorStateFile>,
+    pub backup: Option<PathBuf>,
+    pub trace: Option<PathBuf>,
+}
+
+pub struct SimulatorStateFile {
+    path: PathBuf,
+    pub state: State,
+}
+
+impl SimulatorStateFile {
+    pub fn save(&self, state: &State) -> Result<()> {
+        save_state_at(&self.path, state)
+    }
+}
+
+pub fn preflight_paths(
+    state: Option<&Path>,
+    backup: Option<&Path>,
+    trace: Option<&Path>,
+) -> Result<CodingPaths> {
+    let backup = backup.map(file_destination).transpose()?;
+    let trace = trace.map(file_destination).transpose()?;
+    if backup.is_some() && backup == trace {
+        return Err("--backup and --trace must be distinct paths".into());
+    }
+    let state = state
+        .map(|path| -> Result<_> {
+            let path = state_destination(&file_destination(path)?)?;
+            for output in [backup.as_deref(), trace.as_deref()].into_iter().flatten() {
+                reject_state_evidence_alias(&path, output)?;
+            }
+            let state = read_state_at(&path)?;
+            Ok(SimulatorStateFile { path, state })
+        })
+        .transpose()?;
+    for output in [backup.as_deref(), trace.as_deref()].into_iter().flatten() {
+        match fs::symlink_metadata(output) {
+            Ok(_) => {
+                return Err(format!("evidence path already exists: {}", output.display()).into())
+            }
+            Err(err) if err.kind() == io::ErrorKind::NotFound => {}
+            Err(err) => return Err(err.into()),
+        }
+    }
+    Ok(CodingPaths {
+        state,
+        backup,
+        trace,
+    })
+}
+
+fn file_destination(path: &Path) -> Result<PathBuf> {
+    let raw = path.as_os_str().as_encoded_bytes();
+    if raw.ends_with(b"/") || raw.ends_with(b"/.") {
+        return Err(format!(
+            "expected a file path without a trailing slash or /.: {}",
+            path.display()
+        )
+        .into());
+    }
+    let name = path.file_name().ok_or("expected a file path")?;
+    let parent = path
+        .parent()
+        .filter(|p| !p.as_os_str().is_empty())
+        .unwrap_or_else(|| Path::new("."));
+    let parent = parent
+        .canonicalize()
+        .map_err(|err| format!("cannot resolve parent of {}: {err}", path.display()))?;
+    if !parent.is_dir() {
+        return Err(format!("path parent is not a directory: {}", parent.display()).into());
+    }
+    Ok(parent.join(name))
+}
+
 #[derive(Debug, Eq, PartialEq)]
 pub enum Outcome {
     Unchanged(Value),
@@ -274,13 +350,9 @@ impl Backup {
     }
 }
 
-pub fn load_simulator_state(path: &Path, evidence_paths: &[&Path]) -> Result<State> {
-    let path = &state_destination(path)?;
+fn read_state_at(path: &Path) -> Result<State> {
     match File::open(path) {
-        Ok(file) => {
-            reject_state_evidence_alias(path, evidence_paths)?;
-            Ok(serde_json::from_reader(file)?)
-        }
+        Ok(file) => Ok(serde_json::from_reader(file)?),
         Err(err) if err.kind() == io::ErrorKind::NotFound => Err(format!(
             "simulator state does not exist: {}; create it explicitly with --sim coding init --state PATH",
             path.display()
@@ -290,7 +362,7 @@ pub fn load_simulator_state(path: &Path, evidence_paths: &[&Path]) -> Result<Sta
 }
 
 pub fn init_simulator_state(path: &Path) -> Result<()> {
-    let path = &state_destination(path)?;
+    let path = &state_destination(&file_destination(path)?)?;
     let state = State::new()?;
     let parent = open_evidence_parent(path)?;
     let mut file = new_private_file(path)?;
@@ -307,16 +379,14 @@ pub fn init_simulator_state(path: &Path) -> Result<()> {
     result
 }
 
-fn reject_state_evidence_alias(state: &Path, evidence_paths: &[&Path]) -> Result<()> {
-    for &output in evidence_paths {
-        match fs::metadata(output) {
-            Ok(_) if same_file(state, output)? => {
-                return Err("--state must not name the same file as --backup or --trace".into());
-            }
-            Ok(_) => {}
-            Err(err) if err.kind() == io::ErrorKind::NotFound => {}
-            Err(err) => return Err(err.into()),
+fn reject_state_evidence_alias(state: &Path, output: &Path) -> Result<()> {
+    match same_file(state, output) {
+        Ok(true) => {
+            return Err("--state must not name the same file as --backup or --trace".into());
         }
+        Ok(false) => {}
+        Err(err) if err.kind() == io::ErrorKind::NotFound => {}
+        Err(err) => return Err(err.into()),
     }
     Ok(())
 }
@@ -334,8 +404,7 @@ fn same_file(left: &Path, right: &Path) -> io::Result<bool> {
     Ok(left.canonicalize()? == right.canonicalize()?)
 }
 
-pub fn save_simulator_state(path: &Path, state: &State) -> Result<()> {
-    let path = &state_destination(path)?;
+fn save_state_at(path: &Path, state: &State) -> Result<()> {
     let parent = open_evidence_parent(path)?;
     let temp = path.with_extension(format!(
         "car-diag-{}-{}.tmp",

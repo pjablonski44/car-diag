@@ -1,11 +1,10 @@
 use crate::Result;
 use cd_db::coding::Layout;
 use cd_diag::coding::{self, Backup, Change, Evidence, Outcome, Target, Value};
-use cd_sim::{coding::State, Vehicle};
+use cd_sim::Vehicle;
 use clap::{Args, Subcommand, ValueEnum};
 use std::{
-    fs::{self, File},
-    io,
+    fs::File,
     path::{Path, PathBuf},
 };
 
@@ -215,7 +214,9 @@ fn read(target: Target, sim: bool, state: Option<&Path>, trace: Option<&Path>) -
     }
     let mut vehicle = Vehicle::default();
     if let Some(state) = state {
-        vehicle = vehicle.with_coding_state(service(coding::load_simulator_state(state, &[]))?);
+        let paths = service(coding::preflight_paths(Some(state), None, None))?;
+        vehicle =
+            vehicle.with_coding_state(paths.state.ok_or("coding requires --state PATH")?.state);
     }
     describe(&target);
     print_value(&service(target.read(&mut vehicle))?);
@@ -236,8 +237,14 @@ fn update(
     describe(&target);
     let backup = options.backup.as_deref();
     let state = options.state.as_deref();
+    if !options.dry_run {
+        require_sim(sim)?;
+        backup.ok_or("coding requires --backup PATH")?;
+        trace.ok_or("coding requires --trace PATH")?;
+        state.ok_or("coding requires --state PATH")?;
+    }
+    let paths = service(coding::preflight_paths(state, backup, trace))?;
     if options.dry_run {
-        validate_paths(state, backup, trace)?;
         match change {
             Update::Write(Change::Choice(label)) => println!("Requested value: {label}"),
             Update::Write(Change::TpmsIds(ids)) => print_ids(ids),
@@ -246,16 +253,19 @@ fn update(
         println!("Dry run: no transport opened, no commands sent, and no files written.");
         return Ok(());
     }
-    require_sim(sim)?;
-    let backup = backup.ok_or("coding requires --backup PATH")?;
-    let trace = trace.ok_or("coding requires --trace PATH")?;
-    let state = state.ok_or("coding requires --state PATH")?;
+    let backup = paths
+        .backup
+        .as_deref()
+        .ok_or("coding requires --backup PATH")?;
+    let trace = paths
+        .trace
+        .as_deref()
+        .ok_or("coding requires --trace PATH")?;
+    let state = paths.state.ok_or("coding requires --state PATH")?;
     let evidence = Evidence { backup, trace };
-    let previous = validate_paths(Some(state), Some(backup), Some(trace))?
-        .ok_or("coding requires --state PATH")?;
     let mut vehicle = Vehicle::default()
         .stationary(true)
-        .with_coding_state(previous.clone());
+        .with_coding_state(state.state.clone());
     let confirm = |saved: &Backup, desired: &[u8]| {
         if let Some(reason) = &saved.reason {
             eprintln!("Warning: current value could not be decoded ({reason}); exact raw bytes were backed up.");
@@ -272,8 +282,8 @@ fn update(
         Update::Write(change) => target.write(&mut vehicle, change, evidence, confirm),
         Update::Restore(saved) => target.restore(&mut vehicle, saved, evidence, confirm),
     };
-    if vehicle.coding_state() != &previous {
-        service(coding::save_simulator_state(state, vehicle.coding_state()))?;
+    if vehicle.coding_state() != &state.state {
+        service(state.save(vehicle.coding_state()))?;
     }
     match service(result)? {
         Outcome::Unchanged(value) => {
@@ -286,44 +296,6 @@ fn update(
         }
     }
     Ok(())
-}
-
-fn validate_paths(
-    state: Option<&Path>,
-    backup: Option<&Path>,
-    trace: Option<&Path>,
-) -> Result<Option<State>> {
-    let evidence: Vec<_> = [backup, trace].into_iter().flatten().collect();
-    let previous = state
-        .map(|path| service(coding::load_simulator_state(path, &evidence)))
-        .transpose()?;
-    let destinations = evidence
-        .iter()
-        .map(|path| new_evidence_path(path))
-        .collect::<Result<Vec<_>>>()?;
-    if let [backup, trace] = destinations.as_slice() {
-        if backup == trace {
-            return Err("--backup and --trace must be distinct paths".into());
-        }
-    }
-    Ok(previous)
-}
-
-fn new_evidence_path(path: &Path) -> Result<PathBuf> {
-    let parent = path
-        .parent()
-        .filter(|parent| !parent.as_os_str().is_empty())
-        .unwrap_or_else(|| Path::new("."));
-    let parent = parent.canonicalize()?;
-    if !parent.is_dir() {
-        return Err(format!("evidence parent is not a directory: {}", parent.display()).into());
-    }
-    let destination = parent.join(path.file_name().ok_or("expected a file path")?);
-    match fs::symlink_metadata(&destination) {
-        Ok(_) => Err(format!("evidence path already exists: {}", path.display()).into()),
-        Err(err) if err.kind() == io::ErrorKind::NotFound => Ok(destination),
-        Err(err) => Err(err.into()),
-    }
 }
 
 fn print_value(value: &Value) {
