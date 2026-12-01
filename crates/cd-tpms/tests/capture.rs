@@ -46,11 +46,21 @@ fn live_capture_reports_frames_then_stops_while_radio_is_silent() {
     let recording = capture
         .record_live(&fixture, &mut raw, &stop, |progress| {
             assert_eq!(progress.samples[0].id, SensorId(0xa1b2c3d4));
+            assert!(progress.observation_duration.is_some());
             stop.store(true, Ordering::Relaxed);
         })
         .unwrap();
     assert!(start.elapsed() < Duration::from_secs(5));
     assert_eq!(recording.samples.len(), 1);
+    assert!(recording
+        .observation_duration
+        .is_some_and(|duration| !duration.is_zero()));
+    assert_eq!(
+        cd_tpms::read_json_log(raw.as_slice())
+            .unwrap()
+            .observation_duration,
+        recording.observation_duration
+    );
     assert_eq!(
         cd_tpms::read_json_log(raw.as_slice())
             .unwrap()

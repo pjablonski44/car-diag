@@ -1,6 +1,6 @@
 use cd_diag::new_private_file;
 use cd_tpms::{
-    rank, read_json_log, read_speed_log, write_suggestions_csv, Analysis, Band, Capture,
+    rank_recording, read_json_log, read_speed_log, write_suggestions_csv, Analysis, Band, Capture,
     CaptureOptions, WheelCount,
 };
 use std::{
@@ -156,7 +156,7 @@ fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analy
                 capture.record_live(Path::new(RTL), &mut output, &stop, |recording| {
                     if last.is_none_or(|last| last.elapsed() >= Duration::from_secs(2)) {
                         last = Some(Instant::now());
-                        progress(rank(&recording.samples, &[], WheelCount::Four));
+                        progress(rank_recording(recording, &[], WheelCount::Four));
                     }
                 })?;
             let ended = if stop.load(Ordering::Relaxed) {
@@ -170,7 +170,7 @@ fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analy
                 _ => String::new(),
             };
             Ok((
-                Some(rank(&recording.samples, &[], WheelCount::Four)),
+                Some(rank_recording(&recording, &[], WheelCount::Four)),
                 format!("Capture on {band} {ended}.{saved}"),
             ))
         }
@@ -180,7 +180,7 @@ fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analy
             let recording = read_json_log(raw.as_slice())?;
             let speed = read_speed_log(speed.as_slice())?;
             Ok((
-                Some(rank(&recording.samples, &speed, WheelCount::Four)),
+                Some(rank_recording(&recording, &speed, WheelCount::Four)),
                 "Synthetic one-hour drive complete; no radio or vehicle was used.".into(),
             ))
         }
@@ -191,7 +191,7 @@ fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analy
                 .transpose()?
                 .unwrap_or_default();
             Ok((
-                Some(rank(&recording.samples, &speed, WheelCount::Four)),
+                Some(rank_recording(&recording, &speed, WheelCount::Four)),
                 format!("Replayed {}. No radio or vehicle was used.", raw.display()),
             ))
         }
