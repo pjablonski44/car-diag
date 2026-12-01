@@ -1,0 +1,316 @@
+use cd_transport::{MemoryTransport, Transport};
+use std::{collections::BTreeSet, io};
+
+pub const PCM: u16 = 0x7e0;
+pub const TCM: u16 = 0x7e1;
+pub const ABS: u16 = 0x7b0;
+
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub enum Personality {
+    #[default]
+    Stn1170,
+    ElmClone,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Fault {
+    NoData,
+    BufferFull,
+    LowVoltageReset,
+    TruncatedVin,
+    ResponsePending,
+}
+
+pub struct Vehicle {
+    personality: Personality,
+    fault: Option<Fault>,
+    echo: bool,
+    linefeeds: bool,
+    spaces: bool,
+    headers: bool,
+    header: u16,
+    filter: Option<u16>,
+    connected: bool,
+    cleared_ecus: BTreeSet<u16>,
+    stationary: bool,
+    tick: u16,
+}
+
+impl Default for Vehicle {
+    fn default() -> Self {
+        Self::new(Personality::Stn1170, None)
+    }
+}
+
+impl Vehicle {
+    pub fn new(personality: Personality, fault: Option<Fault>) -> Self {
+        Self {
+            personality,
+            fault,
+            echo: true,
+            linefeeds: false,
+            spaces: true,
+            headers: false,
+            header: 0x7df,
+            filter: None,
+            connected: false,
+            cleared_ecus: BTreeSet::new(),
+            stationary: false,
+            tick: 0,
+        }
+    }
+
+    pub fn transport(self) -> impl Transport {
+        let mut vehicle = self;
+        MemoryTransport::new(move |command: &[u8]| vehicle.respond(command))
+    }
+
+    pub fn stationary(mut self, stationary: bool) -> Self {
+        self.stationary = stationary;
+        self
+    }
+
+    pub fn respond(&mut self, input: &[u8]) -> io::Result<Vec<u8>> {
+        let input = std::str::from_utf8(input).map_err(|_| io::ErrorKind::InvalidData)?;
+        let command = input.replace(' ', "").to_ascii_uppercase();
+        let echo = self.echo;
+        let result = match command.as_str() {
+            "ATZ" => {
+                self.echo = true;
+                self.linefeeds = false;
+                self.spaces = true;
+                self.headers = false;
+                self.header = 0x7df;
+                self.filter = None;
+                self.connected = false;
+                self.ati().into()
+            }
+            "ATI" => self.ati().into(),
+            "STI" if self.personality == Personality::Stn1170 => {
+                "STN1170 v4.3.0 (simulated)".into()
+            }
+            "ATE0" => {
+                self.echo = false;
+                "OK".into()
+            }
+            "ATL0" => {
+                self.linefeeds = false;
+                "OK".into()
+            }
+            "ATS1" => {
+                self.spaces = true;
+                "OK".into()
+            }
+            "ATH0" => {
+                self.headers = false;
+                "OK".into()
+            }
+            "ATH1" => {
+                self.headers = true;
+                "OK".into()
+            }
+            "ATSP0" => {
+                self.connected = false;
+                "OK".into()
+            }
+            "ATDPN" => if self.connected { "A6" } else { "A0" }.into(),
+            "ATRV" => "12.6V".into(),
+            "ATCAF1" => "OK".into(),
+            "ATCFC1" if self.personality == Personality::Stn1170 => "OK".into(),
+            "ATCRA" if self.personality == Personality::Stn1170 => {
+                self.filter = None;
+                "OK".into()
+            }
+            s if s.starts_with("ATCRA") && self.personality == Personality::Stn1170 => {
+                if let Some(id) = parse_id(&s[5..]) {
+                    self.filter = Some(id);
+                    "OK".into()
+                } else {
+                    "?".into()
+                }
+            }
+            s if s.starts_with("ATSH") => {
+                if let Some(id) = parse_id(&s[4..]) {
+                    self.header = id;
+                    "OK".into()
+                } else {
+                    "?".into()
+                }
+            }
+            s if s.len() >= 2
+                && s.len().is_multiple_of(2)
+                && s.bytes().all(|b| b.is_ascii_hexdigit()) =>
+            {
+                self.diagnostic(s)
+            }
+            _ => "?".into(),
+        };
+        let separator = if self.linefeeds { "\r\n" } else { "\r" };
+        let echoed = if echo {
+            format!("{input}{separator}")
+        } else {
+            String::new()
+        };
+        Ok(format!("{echoed}{}{separator}>", result.replace('\n', separator)).into_bytes())
+    }
+
+    fn ati(&self) -> &'static str {
+        match self.personality {
+            Personality::Stn1170 => "ELM327 v1.4b (simulated)",
+            Personality::ElmClone => "ELM327 v2.1 (simulated clone)",
+        }
+    }
+
+    fn diagnostic(&mut self, command: &str) -> String {
+        match self.fault {
+            Some(Fault::NoData) => return "NO DATA".into(),
+            Some(Fault::BufferFull) => return "BUFFER FULL".into(),
+            Some(Fault::LowVoltageReset) => return "LV RESET".into(),
+            _ => {}
+        }
+        let search = !self.connected;
+        self.connected = true;
+        self.tick = self.tick.wrapping_add(1);
+        let targets = if self.header == 0x7df {
+            vec![PCM, TCM]
+        } else {
+            vec![self.header]
+        };
+        let mut lines = Vec::new();
+        if search {
+            lines.push("SEARCHING...".into());
+        }
+        let count = lines.len();
+        for id in targets {
+            if self.filter.is_some_and(|filter| filter != id + 8) {
+                continue;
+            }
+            if let Some(data) = self.ecu(id, command) {
+                lines.extend(self.frame(
+                    id + 8,
+                    &data,
+                    command == "0902" && self.fault == Some(Fault::TruncatedVin),
+                ));
+            }
+        }
+        if lines.len() == count {
+            lines.push("NO DATA".into());
+        }
+        lines.join("\n")
+    }
+
+    fn ecu(&mut self, id: u16, command: &str) -> Option<Vec<u8>> {
+        if !matches!(id, PCM | TCM | ABS) {
+            return None;
+        }
+        if id == ABS && command != "0100" && !command.starts_with("19") && command != "3E00" {
+            return None;
+        }
+        let t = self.tick % 32;
+        let codes_cleared = self.cleared_ecus.contains(&id);
+        let rpm = (if self.stationary {
+            0
+        } else {
+            (900 + t * 75) * 4
+        })
+        .to_be_bytes();
+        let payload = match (id, command) {
+            (PCM, "0100") => {
+                let mut bits = bitmap(&[1, 4, 5, 6, 7, 11, 12, 13, 15, 16, 17, 0x20], 0);
+                bits.splice(0..0, [0x41, 0x00]);
+                bits
+            }
+            (TCM | ABS, "0100") => vec![0x41, 0, 0, 8, 0, 0],
+            (PCM, "0120") => [vec![0x41, 0x20], bitmap(&[0x24, 0x33, 0x40], 0x20)].concat(),
+            (PCM, "0140") => [vec![0x41, 0x40], bitmap(&[0x42, 0x44, 0x5c, 0x5e], 0x40)].concat(),
+            (PCM, "0101") => vec![0x41, 1, if codes_cleared { 0 } else { 0x82 }, 7, 0xa1, 0],
+            (PCM, "0104") => vec![0x41, 4, 60 + t as u8 * 2],
+            (PCM, "0105") => vec![0x41, 5, 128 + (t / 8) as u8],
+            (PCM, "0106") => vec![0x41, 6, 144 + (t / 8) as u8],
+            (PCM, "0107") => vec![0x41, 7, 140],
+            (PCM, "010B") => vec![0x41, 0x0b, 35 + t as u8],
+            (PCM, "010C") => vec![0x41, 0x0c, rpm[0], rpm[1]],
+            (_, "010D") => vec![0x41, 0x0d, if self.stationary { 0 } else { (t * 3) as u8 }],
+            (PCM, "010F") => vec![0x41, 0x0f, 65],
+            (PCM, "0110") => vec![0x41, 0x10, 1, t as u8 * 4],
+            (PCM, "0111") => vec![0x41, 0x11, 40 + t as u8 * 3],
+            (PCM, "0124") => vec![0x41, 0x24, 0x81, t as u8, 0x1f, 0x40],
+            (PCM, "0133") => vec![0x41, 0x33, 101],
+            (PCM, "0142") => vec![0x41, 0x42, 0x36, 0xb0],
+            (PCM, "0144") => vec![0x41, 0x44, 0x80, 0],
+            (PCM, "015C") => vec![0x41, 0x5c, 133],
+            (PCM, "015E") => vec![0x41, 0x5e, 0, 50 + t as u8],
+            (PCM, "020C00") if !codes_cleared => vec![0x42, 0x0c, 0, 0x22, 0x60],
+            (PCM, "020200") if !codes_cleared => vec![0x42, 2, 0, 1, 0x71],
+            (PCM, "03") if !codes_cleared => vec![0x43, 2, 0x01, 0x71, 0x03, 0x00],
+            (TCM, "03") if !codes_cleared => vec![0x43, 1, 0x07, 0x11],
+            (_, "03") => vec![0x43, 0],
+            (_, "04") => {
+                self.cleared_ecus.insert(id);
+                vec![0x44]
+            }
+            (PCM, "07") if !codes_cleared => vec![0x47, 1, 0x01, 0x33],
+            (_, "07") => vec![0x47, 0],
+            (PCM, "0A") => vec![0x4a, 1, 0x04, 0x20],
+            (_, "0A") => vec![0x4a, 0],
+            (PCM, "0900") => vec![0x49, 0, 0x40, 0, 0, 0],
+            (PCM, "0902") => b"\x49\x02\x01JTJHY7AX0D4100001".to_vec(),
+            (PCM, "22F190") if self.fault == Some(Fault::ResponsePending) => vec![0x7f, 0x22, 0x78],
+            (PCM, "22F190") => b"\x62\xf1\x90JTJHY7AX0D4100001".to_vec(),
+            (_, "1902FF") => vec![0x59, 2, 0xff],
+            (_, "3E00") => vec![0x7e, 0],
+            _ => return None,
+        };
+        Some(payload)
+    }
+
+    fn frame(&self, source: u16, payload: &[u8], truncated: bool) -> Vec<String> {
+        if self.headers {
+            let frames =
+                cd_protocol::isotp::segment(payload).expect("simulated replies fit classic CAN");
+            let joiner = if self.spaces { " " } else { "" };
+            let frame_count = if truncated { 1 } else { frames.len() };
+            frames
+                .into_iter()
+                .take(frame_count)
+                .map(|frame| format!("{source:03X}{joiner}{}", hex(&frame, joiner)))
+                .collect()
+        } else if payload.len() > 7 {
+            let mut lines = vec![format!("{:03X}", payload.len())];
+            let chunks = [&payload[..6]].into_iter().chain(payload[6..].chunks(7));
+            for (index, frame) in chunks
+                .enumerate()
+                .take(if truncated { 1 } else { usize::MAX })
+            {
+                lines.push(format!("{index:X}: {}", hex(frame, " ")));
+            }
+            lines
+        } else {
+            vec![hex(payload, " ")]
+        }
+    }
+}
+
+fn bitmap(pids: &[u8], base: u8) -> Vec<u8> {
+    pids.iter()
+        .filter(|&&pid| pid > base && pid - base <= 32)
+        .fold(0u32, |bits, &pid| bits | (1 << (32 - (pid - base))))
+        .to_be_bytes()
+        .to_vec()
+}
+
+fn parse_id(value: &str) -> Option<u16> {
+    if value.len() != 3 {
+        return None;
+    }
+    u16::from_str_radix(value, 16)
+        .ok()
+        .filter(|&id| id <= 0x7ff)
+}
+
+fn hex(data: &[u8], joiner: &str) -> String {
+    data.iter()
+        .map(|b| format!("{b:02X}"))
+        .collect::<Vec<_>>()
+        .join(joiner)
+}

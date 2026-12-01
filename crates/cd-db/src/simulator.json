@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "simulator",
+  "name": "Synthetic simulator (not a real vehicle profile)",
+  "source": "cd-sim deterministic synthetic ECU fixture",
+  "verified": false,
+  "ecus": [
+    {
+      "name": "simulated PCM",
+      "request_id": 2016,
+      "response_id": 2024
+    },
+    {
+      "name": "simulated TCM",
+      "request_id": 2017,
+      "response_id": 2025
+    },
+    {
+      "name": "simulated ABS",
+      "request_id": 1968,
+      "response_id": 1976
+    }
+  ]
+}

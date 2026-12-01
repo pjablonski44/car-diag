@@ -1,0 +1,10 @@
+# Requirements
+
+- English source, documentation and UI. Graphical Ubuntu app shipped as native compiled code with optional bundled libraries/configuration, no installed language runtime required.
+- Select a vehicle and adapter. Support STN1170 USB and Bluetooth Classic, compatible ELM serial devices and Wi-Fi/TCP; document BLE, SocketCAN and proprietary limitations separately. Explain pairing, permissions, adapter availability and ignition requirements.
+- Read-only connectivity test: identify the adapter, measure reported voltage, negotiate the protocol, confirm a positive ECU response and report physical reachable targets. Never send Mode 04, coding or other vehicle writes in this flow.
+- Read and explain stored/pending/permanent emissions DTCs and live PIDs. Offer deliberate, separately gated DTC clearing with backup and readback; warn that erased diagnostic evidence is not restorable. Distinguish generic from vehicle-specific data and unknown values instead of presenting guesses.
+- Grow via versioned, validated user-loadable vehicle data. Preserve exact model/applicability, ECU addresses, typed service, provenance and verification per enhanced PID or procedure. A new matching profile should not require a rebuild. Future signed/verified procedure data may not circumvent the expert safety gate.
+- Capture TPMS radio on both common bands with documented compatible hardware, configurable protocol and exportable evidence. Rank likely installed sensors after a drive and explain confidence and interference. Explain alternatives for spares and stored sets; only verified Toyota/Lexus registration procedures may alter either stored set.
+- Keep writes limited to relatively safe supported operations. No firmware/calibration flashing or VAG transmission shift point changes; no immobilizer/security-access-heavy operations. Unverified writes stay disabled. Back up supported reversible settings, check preconditions, verify readback, and never confuse simulator with a write-free dry-run on real hardware.
+- Test locally with unit, synthetic, replay and pty integration coverage. No GitHub CI during initial implementation; hardware tests opt in.

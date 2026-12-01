@@ -1,0 +1,576 @@
+use cd_adapter::{Adapter, Error as AdapterError, Protocol, ReadRequest, Response};
+use cd_db::vehicle::VehicleProfile;
+use cd_protocol::{obd, Mode};
+use cd_transport::{
+    connect_tcp, replay, scan_ports, RecordingTransport, SerialTransport, Transport,
+};
+use clap::{Parser, Subcommand, ValueEnum};
+use std::{
+    error::Error,
+    fs::{File, OpenOptions},
+    io::{self, BufReader, Write},
+    path::{Path, PathBuf},
+    time::Duration,
+};
+
+type Result<T> = std::result::Result<T, Box<dyn Error>>;
+
+#[derive(Parser)]
+#[command(version, about = "Linux OBD-II diagnostics for ELM327/STN adapters")]
+struct Args {
+    #[arg(long, global = true, conflicts_with_all = ["serial", "tcp", "replay"])]
+    sim: bool,
+    #[arg(long, global = true, conflicts_with_all = ["tcp", "replay"])]
+    serial: Option<PathBuf>,
+    #[arg(long, global = true, conflicts_with = "replay")]
+    tcp: Option<String>,
+    #[arg(long, global = true, default_value_t = 38400)]
+    baud: u32,
+    #[arg(long, global = true, conflicts_with = "trace")]
+    replay: Option<PathBuf>,
+    #[arg(long, global = true)]
+    trace: Option<PathBuf>,
+    #[command(subcommand)]
+    command: Command,
+}
+
+#[derive(Subcommand)]
+enum Command {
+    ScanPorts,
+    ConnectTest {
+        /// Profile name from the user vehicle directory (11-bit CAN only).
+        #[arg(long)]
+        vehicle: Option<String>,
+    },
+    ValidateVehicle {
+        path: PathBuf,
+    },
+    Dtc {
+        #[command(subcommand)]
+        action: DtcAction,
+    },
+    Live {
+        #[arg(required = true, value_parser = parse_pid)]
+        pids: Vec<u8>,
+        #[arg(long, default_value = "1", value_parser = clap::value_parser!(u16).range(1..))]
+        samples: u16,
+        #[arg(long, default_value_t = 500)]
+        interval_ms: u64,
+    },
+}
+
+#[derive(Subcommand)]
+enum DtcAction {
+    Read {
+        #[arg(long, value_enum, default_value_t = Category::All)]
+        category: Category,
+    },
+    /// Clear emissions DTCs and reset readiness; cannot restore them from the backup.
+    Clear {
+        /// Confirm that you intend to erase emissions DTCs, freeze frames and readiness state.
+        #[arg(long)]
+        confirm: bool,
+        /// Save a new backup file before any clear request is sent.
+        #[arg(long)]
+        backup: PathBuf,
+    },
+}
+
+#[derive(Clone, Copy, ValueEnum)]
+enum Category {
+    All,
+    Stored,
+    Pending,
+    Permanent,
+}
+
+const TRANSPORT_TIMEOUT: Duration = Duration::from_millis(150);
+const COMMAND_TIMEOUT: Duration = Duration::from_secs(8);
+
+fn main() {
+    if let Err(err) = run(Args::parse()) {
+        eprintln!("Error: {err}");
+        std::process::exit(1);
+    }
+}
+
+fn run(args: Args) -> Result<()> {
+    if let Command::ValidateVehicle { path } = &args.command {
+        let profile = VehicleProfile::load(path)?;
+        println!(
+            "Valid vehicle profile: {} ({} ECUs)",
+            profile.id,
+            profile.ecus.len()
+        );
+        return Ok(());
+    }
+    if matches!(args.command, Command::ScanPorts) {
+        if args.sim {
+            println!("sim://stn1170");
+        } else {
+            let ports = scan_ports()?;
+            if ports.is_empty() {
+                println!("No serial adapters found.");
+            }
+            for port in ports {
+                println!("{port}");
+            }
+        }
+        return Ok(());
+    }
+
+    let clear = match &args.command {
+        Command::Dtc {
+            action: DtcAction::Clear { confirm: false, .. },
+        } => {
+            return Err("Mode 04 erases emissions DTCs, may erase freeze frames and resets readiness monitors. To proceed add --confirm and --backup PATH.".into());
+        }
+        Command::Dtc {
+            action: DtcAction::Clear { .. },
+        } => true,
+        _ => false,
+    };
+    if clear && args.replay.is_some() {
+        return Err("DTC clearing is unavailable in replay mode".into());
+    }
+    let connect_test = matches!(args.command, Command::ConnectTest { .. });
+    let profile = match &args.command {
+        Command::ConnectTest { vehicle: Some(id) } => {
+            if id == "simulator" && !args.sim && args.replay.is_none() {
+                return Err("simulator profile cannot be used on real hardware".into());
+            }
+            Some(VehicleProfile::load_named(id)?)
+        }
+        Command::ConnectTest { .. } if args.sim => Some(VehicleProfile::load_named("simulator")?),
+        _ => None,
+    };
+    let transport = match open_transport(&args, clear) {
+        Ok(transport) => transport,
+        Err(err) => {
+            if connect_test {
+                println!("FAIL transport: {err}");
+            }
+            return Err(err);
+        }
+    };
+    let mut adapter = Adapter::new(transport, COMMAND_TIMEOUT);
+    let identity = if args.serial.is_some() {
+        adapter
+            .initialize_serial(args.baud)
+            .map(|(identity, baud)| {
+                if connect_test {
+                    println!("OK serial link: {baud} baud");
+                }
+                identity
+            })
+    } else {
+        adapter.initialize()
+    };
+    let identity = match identity {
+        Ok(identity) => identity,
+        Err(err) => {
+            if connect_test {
+                println!("FAIL adapter: {err}");
+            }
+            return Err(err.into());
+        }
+    };
+    if args.sim {
+        println!("Mode: simulator (no vehicle connection)");
+    }
+    if args.replay.is_some() {
+        println!("Mode: transcript replay (no vehicle connection)");
+    }
+    if connect_test {
+        println!("OK adapter: {}", identity.ati);
+        if let Some(sti) = identity.sti {
+            println!("OK STN identity: {sti}");
+        }
+        match adapter.voltage() {
+            Ok(volts) => println!("OK adapter supply: {volts:.1} V"),
+            Err(err) => println!("FAIL adapter supply measurement: {err}"),
+        }
+    }
+    let protocol = match adapter.detect_protocol() {
+        Ok(negotiated) => {
+            if connect_test {
+                println!("OK protocol: {:?}", negotiated.protocol);
+            }
+            negotiated.protocol
+        }
+        Err(err) => {
+            if connect_test {
+                println!("FAIL vehicle/protocol: {err}");
+                println!("Check ignition, adapter power and vehicle OBD-II compatibility.");
+            }
+            return Err(err.into());
+        }
+    };
+    match args.command {
+        Command::ConnectTest { .. } => test_connection(&mut adapter, protocol, profile.as_ref()),
+        Command::Dtc {
+            action: DtcAction::Read { category },
+        } => read_dtcs(&mut adapter, protocol, category),
+        Command::Dtc {
+            action: DtcAction::Clear { backup, .. },
+        } => clear_dtcs(&mut adapter, &backup, protocol),
+        Command::Live {
+            pids,
+            samples,
+            interval_ms,
+        } => read_live(&mut adapter, &pids, samples, interval_ms),
+        Command::ScanPorts | Command::ValidateVehicle { .. } => unreachable!(),
+    }
+}
+
+fn new_private_file(path: &Path) -> io::Result<File> {
+    let mut options = OpenOptions::new();
+    options.write(true).create_new(true);
+    #[cfg(unix)]
+    {
+        use std::os::unix::fs::OpenOptionsExt;
+        options.mode(0o600);
+    }
+    options.open(path)
+}
+
+fn open_transport(args: &Args, stationary: bool) -> Result<Box<dyn Transport>> {
+    let transport: Box<dyn Transport> = if args.sim {
+        Box::new(
+            cd_sim::Vehicle::default()
+                .stationary(stationary)
+                .transport(),
+        )
+    } else if let Some(path) = &args.serial {
+        Box::new(SerialTransport::open(path, args.baud, TRANSPORT_TIMEOUT)?)
+    } else if let Some(endpoint) = &args.tcp {
+        Box::new(connect_tcp(endpoint.as_str(), TRANSPORT_TIMEOUT)?)
+    } else if let Some(path) = &args.replay {
+        Box::new(replay(BufReader::new(File::open(path)?))?)
+    } else {
+        return Err("select --sim, --serial PATH (USB or an existing Bluetooth SPP device), --tcp HOST:PORT or --replay PATH".into());
+    };
+    if let Some(path) = &args.trace {
+        Ok(Box::new(RecordingTransport::new(
+            transport,
+            new_private_file(path)?,
+        )))
+    } else {
+        Ok(transport)
+    }
+}
+
+fn test_connection(
+    adapter: &mut Adapter<Box<dyn Transport>>,
+    protocol: Protocol,
+    profile: Option<&VehicleProfile>,
+) -> Result<()> {
+    println!("Capabilities: {:?}", adapter.capabilities());
+    let responses = adapter.read_only().query(ReadRequest::Live(0))?;
+    if !responses.iter().any(supported_pid_reply) {
+        return Err("no ECU confirmed a functional Mode 01 PID 00 request".into());
+    }
+    for response in responses.iter().filter(|reply| supported_pid_reply(reply)) {
+        println!("OK functional OBD reply from {}", source(response.source));
+    }
+    if protocol.standard_can_id_width() != Some(3) {
+        println!("Physical ECU probes require a matching addressing profile for this protocol.");
+        return Ok(());
+    }
+    let candidates: Vec<_> = if let Some(profile) = profile {
+        println!(
+            "Vehicle profile: {} ({})",
+            profile.name,
+            if profile.verified {
+                "verified"
+            } else {
+                "unverified"
+            }
+        );
+        profile
+            .ecus
+            .iter()
+            .map(|ecu| (ecu.request_id, ecu.response_id, ecu.name.clone()))
+            .collect()
+    } else {
+        (0x7e0..=0x7e7)
+            .map(|id| (id, id + 8, format!("emissions address {id:03X}")))
+            .collect()
+    };
+    for (id, rx_id, label) in candidates {
+        adapter.set_header(id)?;
+        match adapter.read_only().query(ReadRequest::Live(0)) {
+            Ok(replies) if replies.iter().any(|r| r.source == Some(rx_id) && supported_pid_reply(r)) =>
+                println!("OK {label}: {rx_id:03X} replied to read-only probe"),
+            Ok(_) | Err(AdapterError::NoData) => println!("NOT CONFIRMED {label}: no matching reply (module may be absent or use different diagnostics)"),
+            Err(err) => println!("FAIL {label}: {err}"),
+        }
+    }
+    adapter.set_header(0x7df)?;
+    Ok(())
+}
+
+fn supported_pid_reply(response: &Response) -> bool {
+    matches!(response.data.as_slice(), [0x41, 0, _, _, _, _])
+}
+
+fn categories(category: Category) -> &'static [(Mode, ReadRequest, &'static str)] {
+    const ALL: [(Mode, ReadRequest, &str); 3] = [
+        (Mode::StoredDtcs, ReadRequest::StoredDtcs, "Stored"),
+        (Mode::PendingDtcs, ReadRequest::PendingDtcs, "Pending"),
+        (Mode::PermanentDtcs, ReadRequest::PermanentDtcs, "Permanent"),
+    ];
+    match category {
+        Category::All => &ALL,
+        Category::Stored => &ALL[..1],
+        Category::Pending => &ALL[1..2],
+        Category::Permanent => &ALL[2..],
+    }
+}
+
+fn read_dtcs(
+    adapter: &mut Adapter<Box<dyn Transport>>,
+    protocol: Protocol,
+    category: Category,
+) -> Result<()> {
+    let mut usable = false;
+    for &(mode, request, label) in categories(category) {
+        let replies = match adapter.read_only().query(request) {
+            Ok(replies) => replies,
+            Err(AdapterError::NoData) => {
+                println!("{label}: no reply (not equivalent to zero codes)");
+                continue;
+            }
+            Err(err) => return Err(err.into()),
+        };
+        for reply in replies {
+            let location = source(reply.source);
+            let codes = match obd::dtcs(
+                mode,
+                &reply.data,
+                protocol.standard_can_id_width().is_some(),
+            ) {
+                Ok(codes) => codes,
+                Err(err) => {
+                    println!("{label} {location}: {err}");
+                    continue;
+                }
+            };
+            usable = true;
+            if codes.is_empty() {
+                println!("{label} {location}: no codes");
+            }
+            for code in codes {
+                let description = cd_db::generic().dtc_description(&code).unwrap_or(
+                    "No description in the generic database; consult vehicle documentation",
+                );
+                println!("{label} {location}: {code} — {description}");
+            }
+        }
+    }
+    if !usable {
+        return Err("no usable DTC response received".into());
+    }
+    Ok(())
+}
+
+fn clear_dtcs(
+    adapter: &mut Adapter<Box<dyn Transport>>,
+    backup: &Path,
+    protocol: Protocol,
+) -> Result<()> {
+    if protocol.standard_can_id_width() != Some(3) {
+        return Err(
+            "DTC clear currently requires 11-bit OBD-II CAN so only backed-up ECUs are addressed"
+                .into(),
+        );
+    }
+    let volts = adapter.voltage()?;
+    if volts < 12.2 {
+        return Err(
+            format!("DTC clear refused: adapter voltage is {volts:.1} V (minimum 12.2 V)").into(),
+        );
+    }
+    for (pid, width, name) in [(0x0d, 1, "vehicle speed"), (0x0c, 2, "engine speed")] {
+        let replies = adapter.read_only().query(ReadRequest::Live(pid))?;
+        let mut valid = false;
+        for reply in replies {
+            let Ok(data) = obd::pid_response(&obd::live(pid), &reply.data) else {
+                continue;
+            };
+            if data.len() != width || data.iter().any(|&byte| byte != 0) {
+                return Err(format!(
+                    "DTC clear refused: {name} is not zero or could not be verified"
+                )
+                .into());
+            }
+            valid = true;
+        }
+        if !valid {
+            return Err(format!("DTC clear refused: {name} could not be verified").into());
+        }
+    }
+    let mut saved = new_private_file(backup)?;
+    writeln!(saved, "car-diag OBD-II pre-clear evidence (not restorable)\nProtocol: {protocol:?}\nAdapter voltage: {volts:.1} V")?;
+    let mut target_ecus = std::collections::BTreeSet::new();
+    for &(mode, request, label) in categories(Category::All) {
+        match adapter.read_only().query(request) {
+            Ok(replies) => {
+                for reply in replies {
+                    let codes = obd::dtcs(mode, &reply.data, true)?;
+                    if mode == Mode::StoredDtcs {
+                        let Some(id @ 0x7e8..=0x7ef) = reply.source else {
+                            return Err("DTC clear refused: an unknown ECU address replied".into());
+                        };
+                        if !codes.is_empty() {
+                            target_ecus.insert(id);
+                        }
+                    }
+                    writeln!(saved, "{label} {}: {codes:?}", source(reply.source))?;
+                }
+            }
+            Err(AdapterError::NoData) if mode != Mode::StoredDtcs => {
+                writeln!(saved, "{label}: no reply")?
+            }
+            Err(err) => return Err(err.into()),
+        }
+    }
+    for (request, label) in [
+        (ReadRequest::Live(1), "Readiness"),
+        (
+            ReadRequest::FreezeFrame { pid: 2, index: 0 },
+            "Freeze frame 0 trigger DTC",
+        ),
+    ] {
+        match adapter.read_only().query(request) {
+            Ok(replies) => {
+                for reply in replies {
+                    writeln!(
+                        saved,
+                        "{label} {}: {:02X?}",
+                        source(reply.source),
+                        reply.data
+                    )?;
+                }
+            }
+            Err(AdapterError::NoData) => writeln!(saved, "{label}: no reply")?,
+            Err(err) => return Err(err.into()),
+        }
+    }
+    saved.sync_all()?;
+    println!("Saved pre-clear evidence to {}", backup.display());
+    if target_ecus.is_empty() {
+        println!("No stored emissions DTCs to clear; no write sent.");
+        return Ok(());
+    }
+    println!("Warning: Mode 04 can erase freeze frames and reset emissions readiness. The backup is diagnostic evidence, not a restore file.");
+    for id in target_ecus {
+        adapter.set_header(id - 8)?;
+        writeln!(saved, "Attempting Mode 04 on {}", source(Some(id)))?;
+        saved.sync_all()?;
+        let cleared = adapter.expect_dtc_clear(true).unwrap().clear()?;
+        if !cleared.iter().any(|response| response.source == Some(id)) {
+            return Err(format!(
+                "{} did not acknowledge the clear; do not retry blindly",
+                source(Some(id))
+            )
+            .into());
+        }
+        println!("Clear acknowledged by {}", source(Some(id)));
+        let verified = adapter.read_only().query(ReadRequest::StoredDtcs)?;
+        let Some(reply) = verified.iter().find(|response| response.source == Some(id)) else {
+            return Err(format!(
+                "{} did not verify the clear; do not retry blindly",
+                source(Some(id))
+            )
+            .into());
+        };
+        if !obd::dtcs(Mode::StoredDtcs, &reply.data, true)?.is_empty() {
+            return Err(
+                format!("{} still reports stored DTCs after clear", source(Some(id))).into(),
+            );
+        }
+        writeln!(
+            saved,
+            "Verified no stored emissions DTCs on {}",
+            source(Some(id))
+        )?;
+        saved.sync_all()?;
+    }
+    println!(
+        "Verified: no stored emissions DTCs on the targeted ECUs. Permanent DTCs are not erased."
+    );
+    Ok(())
+}
+
+fn read_live(
+    adapter: &mut Adapter<Box<dyn Transport>>,
+    pids: &[u8],
+    samples: u16,
+    interval_ms: u64,
+) -> Result<()> {
+    let mut readings = 0;
+    for index in 0..samples {
+        for &pid in pids {
+            let metadata = cd_db::generic().pid(pid);
+            let responses = match adapter.read_only().query(ReadRequest::Live(pid)) {
+                Ok(responses) => responses,
+                Err(AdapterError::NoData) => {
+                    println!("PID {pid:02X}: no reply / unsupported");
+                    continue;
+                }
+                Err(err) => return Err(err.into()),
+            };
+            for response in responses {
+                let location = source(response.source);
+                let data = match obd::pid_response(&obd::live(pid), &response.data) {
+                    Ok(data) => data,
+                    Err(err) => {
+                        println!("{location} PID {pid:02X}: {err}");
+                        continue;
+                    }
+                };
+                if let Some(metadata) = metadata {
+                    let decoded = metadata
+                        .decode(data)
+                        .ok_or("PID reply is too short for its definition")?;
+                    let values = decoded
+                        .iter()
+                        .map(|value| format!("{} = {:.2} {}", value.label, value.value, value.unit))
+                        .collect::<Vec<_>>()
+                        .join(", ");
+                    println!("{location} PID {pid:02X}: {values}");
+                } else {
+                    println!("{location} PID {pid:02X}: {data:02X?} (no generic definition)");
+                }
+                readings += 1;
+            }
+        }
+        if index + 1 < samples {
+            std::thread::sleep(Duration::from_millis(interval_ms));
+        }
+    }
+    if readings == 0 {
+        return Err("no requested live PID returned usable data".into());
+    }
+    Ok(())
+}
+
+fn source(id: Option<u32>) -> String {
+    match id {
+        Some(id @ 0..=0x7ff) => format!("ECU {id:03X}"),
+        Some(id) => format!("ECU {id:08X}"),
+        None => "unaddressed ECU".into(),
+    }
+}
+
+fn parse_pid(pid: &str) -> std::result::Result<u8, String> {
+    let digits = pid
+        .strip_prefix("0x")
+        .or_else(|| pid.strip_prefix("0X"))
+        .unwrap_or(pid);
+    if digits.is_empty() || digits.len() > 2 || !digits.bytes().all(|b| b.is_ascii_hexdigit()) {
+        return Err(format!("invalid hexadecimal PID {pid:?} (example: 0C)"));
+    }
+    u8::from_str_radix(digits, 16).map_err(|err| err.to_string())
+}

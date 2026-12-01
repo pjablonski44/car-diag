@@ -1,0 +1,28 @@
+[workspace]
+members = [
+    "crates/cd-transport",
+    "crates/cd-adapter",
+    "crates/cd-protocol",
+    "crates/cd-db",
+    "crates/cd-sim",
+    "crates/car-diag-cli",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+
+[workspace.dependencies]
+cd-transport = { path = "crates/cd-transport" }
+cd-adapter = { path = "crates/cd-adapter" }
+cd-protocol = { path = "crates/cd-protocol" }
+cd-db = { path = "crates/cd-db" }
+cd-sim = { path = "crates/cd-sim" }
+serialport = { version = "4.8", default-features = false }
+clap = { version = "4.5", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["sync"] }
+socketcan = { version = "3.5", default-features = false }
+nix = { version = "0.30", features = ["term"] }

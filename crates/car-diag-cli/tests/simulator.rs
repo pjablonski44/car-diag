@@ -1,0 +1,292 @@
+use cd_adapter::{Adapter, Error, ReadRequest};
+use cd_sim::{Fault, Personality, Vehicle};
+use cd_transport::{RecordingTransport, TraceExchange};
+use std::{
+    process::{Command, Output},
+    sync::atomic::{AtomicUsize, Ordering},
+    time::Duration,
+};
+
+const SIM_TIMEOUT: Duration = Duration::from_millis(250);
+
+fn cli(args: &[&str]) -> Output {
+    Command::new(env!("CARGO_BIN_EXE_car-diag-cli"))
+        .args(args)
+        .output()
+        .unwrap()
+}
+
+fn output(result: Output) -> String {
+    assert!(
+        result.status.success(),
+        "stdout: {}\nstderr: {}",
+        String::from_utf8_lossy(&result.stdout),
+        String::from_utf8_lossy(&result.stderr)
+    );
+    String::from_utf8(result.stdout).unwrap()
+}
+
+fn artifact(name: &str) -> std::path::PathBuf {
+    static NEXT: AtomicUsize = AtomicUsize::new(0);
+    std::env::temp_dir().join(format!(
+        "car-diag-{}-{}-{name}",
+        std::process::id(),
+        NEXT.fetch_add(1, Ordering::Relaxed)
+    ))
+}
+
+#[test]
+fn simulator_cli_basics() {
+    assert_eq!(
+        output(cli(&["scan-ports", "--sim"])).trim(),
+        "sim://stn1170"
+    );
+    let conn = output(cli(&["--sim", "connect-test"]));
+    for value in [
+        "OK adapter:",
+        "12.6 V",
+        "Can11Bit500",
+        "PCM: 7E8",
+        "TCM: 7E9",
+        "ABS: 7B8",
+    ] {
+        assert!(conn.contains(value), "{conn}");
+    }
+    let dtcs = output(cli(&["--sim", "dtc", "read"]));
+    assert!(dtcs.contains("Stored ECU 7E8: P0171"));
+    assert!(dtcs.contains("Stored ECU 7E9: P0711"));
+    assert!(dtcs.contains("Pending ECU 7E8: P0133"));
+    assert!(dtcs.contains("Permanent ECU 7E8: P0420"));
+    let live = output(cli(&[
+        "--sim",
+        "live",
+        "0C",
+        "0D",
+        "24",
+        "--samples",
+        "2",
+        "--interval-ms",
+        "0",
+    ]));
+    assert_eq!(live.matches("Engine speed").count(), 2);
+    assert!(live.contains("Vehicle speed"));
+    assert!(live.contains("Equivalence ratio"));
+}
+
+#[test]
+fn connect_test_trace_is_read_only_and_replays() {
+    let trace = artifact("trace.jsonl");
+    let path = trace.to_str().unwrap();
+    output(cli(&["--sim", "--trace", path, "connect-test"]));
+    let file = std::fs::read_to_string(&trace).unwrap();
+    let commands: Vec<_> = file
+        .lines()
+        .map(|line| {
+            let exchange: TraceExchange = serde_json::from_str(line).unwrap();
+            String::from_utf8(exchange.command).unwrap()
+        })
+        .collect();
+    assert_eq!(
+        commands,
+        [
+            "ATZ\r",
+            "ATE0\r",
+            "ATL0\r",
+            "ATS1\r",
+            "ATH0\r",
+            "ATSP0\r",
+            "ATI\r",
+            "STI\r",
+            "ATRV\r",
+            "0100\r",
+            "ATDPN\r",
+            "ATCAF1\r",
+            "ATH1\r",
+            "ATCRA\r",
+            "ATCFC1\r",
+            "0100\r",
+            "ATSH7E0\r",
+            "0100\r",
+            "ATSH7E1\r",
+            "0100\r",
+            "ATSH7B0\r",
+            "0100\r",
+            "ATSH7DF\r",
+        ]
+    );
+    assert!(output(cli(&[
+        "--replay",
+        path,
+        "connect-test",
+        "--vehicle",
+        "simulator"
+    ]))
+    .contains("ABS: 7B8"));
+    std::fs::remove_file(trace).unwrap();
+}
+
+#[test]
+fn mode04_requires_confirmation_and_backup_then_verifies() {
+    let backup = artifact("backup.txt");
+    let path = backup.to_str().unwrap();
+    let missing = cli(&["--sim", "dtc", "clear", "--backup", path]);
+    assert!(!missing.status.success());
+    assert!(!backup.exists());
+    let result = output(cli(&[
+        "--sim",
+        "dtc",
+        "clear",
+        "--confirm",
+        "--backup",
+        path,
+    ]));
+    assert!(result.contains("Verified: no stored emissions DTCs"));
+    let evidence = std::fs::read_to_string(&backup).unwrap();
+    for entry in [
+        "P0171",
+        "P0711",
+        "P0420",
+        "Readiness",
+        "Freeze frame",
+        "not restorable",
+    ] {
+        assert!(evidence.contains(entry), "{evidence}");
+    }
+    let duplicate = cli(&["--sim", "dtc", "clear", "--confirm", "--backup", path]);
+    assert!(!duplicate.status.success());
+    assert!(!String::from_utf8_lossy(&duplicate.stdout).contains("Clear acknowledged"));
+    std::fs::remove_file(backup).unwrap();
+}
+
+#[test]
+fn typed_read_requests_cannot_emit_write_modes() {
+    let mut trace = Vec::new();
+    {
+        let transport = RecordingTransport::new(Vehicle::default().transport(), &mut trace);
+        let mut adapter = Adapter::new(transport, SIM_TIMEOUT);
+        adapter.initialize().unwrap();
+        adapter.detect_protocol().unwrap();
+        assert!(adapter.expect_dtc_clear(false).is_none());
+        let mut session = adapter.read_only();
+        for request in [
+            ReadRequest::Live(0x0c),
+            ReadRequest::FreezeFrame {
+                pid: 0x0c,
+                index: 0,
+            },
+            ReadRequest::StoredDtcs,
+            ReadRequest::PendingDtcs,
+            ReadRequest::PermanentDtcs,
+            ReadRequest::VehicleInfo(2),
+            ReadRequest::UdsData(0xf190),
+            ReadRequest::UdsDtcs(0xff),
+        ] {
+            session.query(request).unwrap();
+        }
+    }
+    let commands: Vec<_> = std::str::from_utf8(&trace)
+        .unwrap()
+        .lines()
+        .map(|line| {
+            let exchange: TraceExchange = serde_json::from_str(line).unwrap();
+            String::from_utf8(exchange.command).unwrap()
+        })
+        .filter(|command| command.as_bytes()[0].is_ascii_digit())
+        .collect();
+    assert_eq!(
+        commands,
+        [
+            "0100\r", "010C\r", "020C00\r", "03\r", "07\r", "0A\r", "0902\r", "22F190\r",
+            "1902FF\r"
+        ]
+    );
+}
+
+#[test]
+fn simulator_faults_and_clone_behavior() {
+    for fault in [Fault::NoData, Fault::BufferFull, Fault::LowVoltageReset] {
+        let mut adapter = Adapter::new(
+            Vehicle::new(Personality::Stn1170, Some(fault)).transport(),
+            SIM_TIMEOUT,
+        );
+        adapter.initialize().unwrap();
+        assert!(adapter.detect_protocol().is_err());
+    }
+    let mut adapter = Adapter::new(
+        Vehicle::new(Personality::ElmClone, Some(Fault::TruncatedVin)).transport(),
+        SIM_TIMEOUT,
+    );
+    assert!(adapter.initialize().unwrap().sti.is_none());
+    adapter.detect_protocol().unwrap();
+    assert!(!adapter.capabilities().can_rx_filter);
+    assert!(matches!(
+        adapter.read_only().query(ReadRequest::VehicleInfo(2)),
+        Err(Error::Malformed(_))
+    ));
+    let mut adapter = Adapter::new(
+        Vehicle::new(Personality::Stn1170, Some(Fault::ResponsePending)).transport(),
+        SIM_TIMEOUT,
+    );
+    adapter.initialize().unwrap();
+    adapter.detect_protocol().unwrap();
+    assert_eq!(
+        adapter
+            .read_only()
+            .query(ReadRequest::UdsData(0xf190))
+            .unwrap()[0]
+            .data,
+        [0x7f, 0x22, 0x78]
+    );
+}
+
+#[cfg(target_os = "linux")]
+#[test]
+fn simulator_through_serial_pty() {
+    use cd_transport::SerialTransport;
+    use std::{
+        io::{Read, Write},
+        os::fd::AsRawFd,
+    };
+    let pty = nix::pty::openpty(None, None).unwrap();
+    let path = std::fs::read_link(format!("/proc/self/fd/{}", pty.slave.as_raw_fd())).unwrap();
+    let transport = SerialTransport::open(&path, 38400, Duration::from_millis(50)).unwrap();
+    let server = std::thread::spawn(move || {
+        let mut master = std::fs::File::from(pty.master);
+        let mut vehicle = Vehicle::default();
+        let mut command = Vec::new();
+        let mut finished = false;
+        while !finished {
+            let mut byte = [0; 1];
+            master.read_exact(&mut byte).unwrap();
+            if byte == *b"\r" {
+                finished = command == b"0902";
+                master
+                    .write_all(&vehicle.respond(&command).unwrap())
+                    .unwrap();
+                command.clear();
+            } else {
+                command.push(byte[0]);
+            }
+        }
+        master
+    });
+    let mut adapter = Adapter::new(transport, SIM_TIMEOUT);
+    assert!(adapter.initialize_serial(38400).unwrap().0.sti.is_some());
+    adapter.detect_protocol().unwrap();
+    let replies = adapter
+        .read_only()
+        .query(ReadRequest::VehicleInfo(2))
+        .unwrap();
+    assert_eq!(
+        cd_protocol::obd::can_vin(&replies[0].data),
+        Ok("JTJHY7AX0D4100001")
+    );
+    server.join().unwrap();
+}
+
+#[test]
+#[ignore = "requires a connected vehicle and CARDIAG_PORT"]
+fn read_only_hardware() {
+    let path = std::env::var("CARDIAG_PORT").unwrap();
+    assert!(output(cli(&["--serial", &path, "connect-test"])).contains("OK functional OBD reply"));
+}

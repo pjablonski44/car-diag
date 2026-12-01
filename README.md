@@ -1,2 +1,26 @@
 # car-diag
-Linux desktop OBD2 diagnostics, coding and TPMS tool for ELM327/STN adapters
+Native Linux OBD-II, vehicle diagnostics and TPMS project for Ubuntu. The current foundation includes a CLI and simulator; the desktop interface, enhanced vehicle data and TPMS workflows are planned.
+
+## Quick start
+
+```sh
+cargo build --release
+target/release/car-diag-cli --sim connect-test
+target/release/car-diag-cli --sim dtc read
+target/release/car-diag-cli --sim live 0C 0D 24 --samples 4
+```
+
+The compiled CLI does not need a Rust, Python or Java runtime. For a real connection, run `scan-ports`, then `--serial /dev/ttyUSB0 connect-test` or `--tcp HOST:PORT connect-test`. USB adapters sometimes require Ubuntu `dialout` group membership; try a stable `/dev/serial/by-id/` path where available. Bluetooth Classic works through an existing Bluetooth serial device; automatic discovery and pairing are not implemented yet.
+
+`--trace FILE` records completed adapter exchanges to a new file; inspect for sensitive vehicle data before sharing it. Use `--replay FILE` with the same diagnostic command to replay it offline (for simulator connection traces, also pass `connect-test --vehicle simulator`).
+
+Emissions DTC clear requires explicit confirmation, verified stationary/engine-off conditions and a backup path: `--sim dtc clear --confirm --backup before-clear.txt`. Real clearing cannot restore emissions readiness, freeze frames or diagnostic history from this evidence file.
+
+## Development
+
+```sh
+cargo test --workspace
+cargo clippy --workspace --all-targets -- -D warnings
+```
+
+See [requirements](docs/REQUIREMENTS.md), [architecture](docs/DESIGN.md), [plan](docs/PLAN.md), and [adding vehicles](docs/ADDING_VEHICLES.md).

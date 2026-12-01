@@ -1,0 +1,9 @@
+[package]
+name = "cd-db"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+cd-protocol.workspace = true
+serde.workspace = true
+serde_json.workspace = true
