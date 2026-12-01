@@ -1,0 +1,55 @@
+name: Linux release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable (composite)
+      - name: Install build and packaging tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libudev-dev pkg-config libgl-dev libwayland-dev libxkbcommon-dev libx11-dev libxi-dev libxcursor-dev libxrandr-dev squashfs-tools
+          cargo install cargo-deb --version 3.8.0 --locked
+          mkdir -p target/package-tools
+          cd target/package-tools
+          curl --fail --location --retry 3 --remote-name https://github.com/linuxdeploy/linuxdeploy/releases/download/1-alpha-20251107-1/linuxdeploy-x86_64.AppImage
+          curl --fail --location --retry 3 --remote-name https://github.com/AppImage/type2-runtime/releases/download/20251108/runtime-x86_64
+          printf '%s\n' \
+            'c20cd71e3a4e3b80c3483cef793cda3f4e990aca14014d23c544ca3ce1270b4d  linuxdeploy-x86_64.AppImage' \
+            '2fca8b443c92510f1483a883f60061ad09b46b978b2631c807cd873a47ec260d  runtime-x86_64' \
+            | sha256sum --check --strict
+          chmod +x linuxdeploy-x86_64.AppImage
+      - name: Build release artifacts
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          python3 packaging/build.py deb appimage tar --version "${RELEASE_TAG#v}" \
+            --linuxdeploy target/package-tools/linuxdeploy-x86_64.AppImage \
+            --runtime target/package-tools/runtime-x86_64
+      - name: Smoke-test the packaged CLI when present
+        run: |
+          mkdir -p target/release-smoke
+          tar -xzf target/dist/*.tar.gz -C target/release-smoke
+          cli=(target/release-smoke/car-diag-*/bin/car-diag)
+          if [[ -x "${cli[0]}" ]]; then
+            "${cli[0]}" --sim connect-test
+            APPIMAGE_EXTRACT_AND_RUN=1 target/dist/*.AppImage --cli --sim connect-test
+            sudo dpkg -i target/dist/*.deb
+            /usr/bin/car-diag --sim connect-test
+          fi
+      - uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
+        with:
+          fail_on_unmatched_files: true
+          files: |
+            target/dist/*.deb
+            target/dist/*.AppImage
+            target/dist/*.tar.gz
