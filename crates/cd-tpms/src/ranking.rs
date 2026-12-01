@@ -94,6 +94,7 @@ impl MotionWindow {
 struct Candidate {
     stats: SensorStats,
     active: BTreeSet<u64>,
+    uncapped_confidence: f64,
 }
 
 pub fn rank(samples: &[Sample], speed: &[SpeedSample], wheels: WheelCount) -> Analysis {
@@ -236,6 +237,7 @@ pub fn rank(samples: &[Sample], speed: &[SpeedSample], wheels: WheelCount) -> An
                     stationary_nearby,
                 },
                 active,
+                uncapped_confidence: 0.0,
             }
         })
         .collect();
@@ -286,12 +288,14 @@ pub fn rank(samples: &[Sample], speed: &[SpeedSample], wheels: WheelCount) -> An
         } else {
             1.0
         };
-        stats.confidence = (score * evidence).min(motion_cap);
+        candidate.uncapped_confidence = score * evidence;
+        stats.confidence = candidate.uncapped_confidence.min(motion_cap);
     }
     candidates.sort_by(|a, b| {
         b.stats
             .confidence
             .total_cmp(&a.stats.confidence)
+            .then_with(|| b.uncapped_confidence.total_cmp(&a.uncapped_confidence))
             .then_with(|| a.stats.id.cmp(&b.stats.id))
     });
     let suggestions = candidates
@@ -396,6 +400,33 @@ pub fn write_suggestions_csv(analysis: &Analysis, mut output: impl Write) -> io:
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn capped_candidates_are_ranked_by_uncapped_evidence() {
+        let samples: Vec<_> = (0..12)
+            .flat_map(|window| {
+                (1..=5).map(move |id| Sample {
+                    time: f64::from(window * 120),
+                    id: SensorId(id),
+                    model: "Toyota".into(),
+                    protocol: None,
+                    pressure_kpa: Some(if id == 1 && window % 2 == 0 {
+                        320.0
+                    } else {
+                        220.0
+                    }),
+                    temperature_c: None,
+                    rssi_db: None,
+                })
+            })
+            .collect();
+        let analysis = rank(&samples, &[], WheelCount::Four);
+        assert!(analysis
+            .sensors
+            .iter()
+            .all(|sensor| sensor.confidence == 0.59));
+        assert_eq!(analysis.suggestions, [2, 3, 4, 5].map(SensorId));
+    }
 
     #[test]
     fn sparse_speed_coverage_still_suggests_persistent_wheels() {
