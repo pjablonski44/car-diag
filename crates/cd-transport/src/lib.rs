@@ -11,12 +11,20 @@ use std::{
 pub mod can;
 
 pub trait Transport: Read + Write + Send {
+    fn record_command_timeout(&mut self) -> io::Result<()> {
+        Ok(())
+    }
+
     fn set_baud_rate(&mut self, _baud: u32) -> io::Result<()> {
         Err(io::ErrorKind::Unsupported.into())
     }
 }
 
 impl Transport for Box<dyn Transport> {
+    fn record_command_timeout(&mut self) -> io::Result<()> {
+        (**self).record_command_timeout()
+    }
+
     fn set_baud_rate(&mut self, baud: u32) -> io::Result<()> {
         (**self).set_baud_rate(baud)
     }
@@ -151,6 +159,10 @@ pub struct TraceExchange {
     pub elapsed_ms: u64,
     pub command: Vec<u8>,
     pub reply: Vec<u8>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub baud_change: Option<u32>,
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub timed_out: bool,
 }
 
 pub struct RecordingTransport<T, W> {
@@ -207,6 +219,8 @@ impl<T: Transport, W: Write> Write for RecordingTransport<T, W> {
                     .unwrap_or(u64::MAX),
                 command: Vec::new(),
                 reply: Vec::new(),
+                baud_change: None,
+                timed_out: false,
             })
             .command
             .extend_from_slice(&buf[..n]);
@@ -219,7 +233,33 @@ impl<T: Transport, W: Write> Write for RecordingTransport<T, W> {
 }
 
 impl<T: Transport, W: Write + Send> Transport for RecordingTransport<T, W> {
+    fn record_command_timeout(&mut self) -> io::Result<()> {
+        if let Some(mut exchange) = self.pending.take() {
+            exchange.timed_out = true;
+            serde_json::to_writer(&mut self.output, &exchange)?;
+            self.output.write_all(b"\n")?;
+            self.output.flush()?;
+        }
+        self.inner.record_command_timeout()
+    }
+
     fn set_baud_rate(&mut self, baud: u32) -> io::Result<()> {
+        let mut exchange = self.pending.take().unwrap_or(TraceExchange {
+            elapsed_ms: self
+                .started
+                .elapsed()
+                .as_millis()
+                .try_into()
+                .unwrap_or(u64::MAX),
+            command: Vec::new(),
+            reply: Vec::new(),
+            baud_change: None,
+            timed_out: false,
+        });
+        exchange.baud_change = Some(baud);
+        serde_json::to_writer(&mut self.output, &exchange)?;
+        self.output.write_all(b"\n")?;
+        self.output.flush()?;
         self.inner.set_baud_rate(baud)
     }
 }
@@ -229,6 +269,21 @@ pub fn replay(reader: impl io::BufRead) -> io::Result<impl Transport> {
         .lines()
         .map(|line| Ok(serde_json::from_str::<TraceExchange>(&line?)?))
         .collect::<io::Result<VecDeque<_>>>()?;
+    if exchanges
+        .iter()
+        .any(|exchange| exchange.baud_change.is_some())
+    {
+        return Err(io::Error::new(
+            io::ErrorKind::Unsupported,
+            "trace contains a serial baud-rate retry; capture again at the working baud rate to replay",
+        ));
+    }
+    if exchanges.iter().any(|exchange| exchange.timed_out) {
+        return Err(io::Error::new(
+            io::ErrorKind::Unsupported,
+            "trace contains an adapter command timeout and cannot be replayed",
+        ));
+    }
     Ok(MemoryTransport::new(move |command: &[u8]| {
         let expected = exchanges.front().ok_or_else(|| {
             io::Error::new(
@@ -268,5 +323,26 @@ mod tests {
         transport.write_all(b"ATI\r").unwrap();
         transport.read_exact(&mut reply).unwrap();
         assert_eq!(&reply, b"ELM327\r>");
+    }
+
+    #[test]
+    fn trace_marks_serial_retry_and_replay_explains_the_limitation() {
+        let mut trace = Vec::new();
+        let inner = MemoryTransport::new(|_: &[u8]| Ok(b"partial".to_vec()));
+        let mut recorder = RecordingTransport::new(inner, &mut trace);
+        recorder.write_all(b"ATE0\r").unwrap();
+        recorder.read_exact(&mut [0; 7]).unwrap();
+        assert_eq!(
+            recorder.set_baud_rate(115200).unwrap_err().kind(),
+            io::ErrorKind::Unsupported
+        );
+        let record: TraceExchange = serde_json::from_slice(&trace).unwrap();
+        assert_eq!(record.command, b"ATE0\r");
+        assert_eq!(record.reply, b"partial");
+        assert_eq!(record.baud_change, Some(115200));
+        let error = replay(trace.as_slice()).err().unwrap();
+        assert!(error
+            .to_string()
+            .contains("capture again at the working baud rate"));
     }
 }

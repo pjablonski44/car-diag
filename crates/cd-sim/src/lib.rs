@@ -225,7 +225,8 @@ impl Vehicle {
             (TCM | ABS, "0100") => vec![0x41, 0, 0, 8, 0, 0],
             (PCM, "0120") => [vec![0x41, 0x20], bitmap(&[0x24, 0x33, 0x40], 0x20)].concat(),
             (PCM, "0140") => [vec![0x41, 0x40], bitmap(&[0x42, 0x44, 0x5c, 0x5e], 0x40)].concat(),
-            (PCM, "0101") => vec![0x41, 1, if codes_cleared { 0 } else { 0x82 }, 7, 0xa1, 0],
+            (PCM, "0101") if codes_cleared => vec![0x41, 1, 0, 0x77, 0xa1, 0xa1],
+            (PCM, "0101") => vec![0x41, 1, 0x82, 7, 0xa1, 0],
             (PCM, "0104") => vec![0x41, 4, 60 + t as u8 * 2],
             (PCM, "0105") => vec![0x41, 5, 128 + (t / 8) as u8],
             (PCM, "0106") => vec![0x41, 6, 144 + (t / 8) as u8],
@@ -315,4 +316,23 @@ fn hex(data: &[u8], joiner: &str) -> String {
         .map(|b| format!("{b:02X}"))
         .collect::<Vec<_>>()
         .join(joiner)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn clear_marks_supported_readiness_monitors_incomplete() {
+        let mut vehicle = Vehicle::default().stationary(true);
+        assert_eq!(
+            vehicle.ecu(PCM, "0101").unwrap(),
+            [0x41, 1, 0x82, 7, 0xa1, 0]
+        );
+        assert_eq!(vehicle.ecu(PCM, "04").unwrap(), [0x44]);
+        assert_eq!(
+            vehicle.ecu(PCM, "0101").unwrap(),
+            [0x41, 1, 0, 0x77, 0xa1, 0xa1]
+        );
+    }
 }

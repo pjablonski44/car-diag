@@ -280,12 +280,14 @@ fn new_private_file(path: &Path) -> io::Result<File> {
     options.open(path)
 }
 
-fn sync_parent(path: &Path) -> io::Result<()> {
+fn open_evidence_parent(path: &Path) -> io::Result<File> {
     let parent = path
         .parent()
         .filter(|parent| !parent.as_os_str().is_empty())
         .unwrap_or_else(|| Path::new("."));
-    File::open(parent)?.sync_all()
+    let directory = File::open(parent)?;
+    directory.sync_all()?;
+    Ok(directory)
 }
 
 fn open_transport(args: &Args, stationary: bool) -> Result<Box<dyn Transport>> {
@@ -475,6 +477,7 @@ fn clear_dtcs(
         );
     }
     let volts = check_dtc_clear_preconditions(adapter)?;
+    let directory = open_evidence_parent(backup)?;
     let mut saved = new_private_file(backup)?;
     writeln!(saved, "car-diag OBD-II pre-clear evidence (not restorable)\nProtocol: {protocol:?}\nAdapter voltage: {volts:.1} V")?;
     let mut target_ecus = std::collections::BTreeSet::new();
@@ -535,7 +538,7 @@ fn clear_dtcs(
         }
     }
     saved.sync_all()?;
-    sync_parent(backup)?;
+    directory.sync_all()?;
     println!("Saved pre-clear evidence to {}", backup.display());
     println!("Permanent DTCs are not erased by Mode 04; the vehicle clears them only after the corresponding monitor passes.");
     if let Some(&id) = target_ecus.difference(&stored_backups).next() {
@@ -558,57 +561,68 @@ fn clear_dtcs(
     }
     println!("Warning: Mode 04 can erase freeze frames and reset emissions readiness. The backup is diagnostic evidence, not a restore file.");
     let mut failures = Vec::new();
-    for id in target_ecus {
-        writeln!(saved, "Mode 04 planned for {}", source(Some(id)))?;
-        saved.sync_all()?;
-        adapter.set_header(0x7df)?;
-        check_dtc_clear_preconditions(adapter)?;
-        adapter.set_header(id - 8)?;
-        let location = source(Some(id));
-        match adapter.expect_dtc_clear(true).unwrap().clear() {
-            Ok(replies) if replies.iter().any(|reply| reply.source == Some(id)) => {
-                println!("Clear acknowledged by {location}")
-            }
-            Ok(_) => record_clear_failure(
-                &mut saved,
-                &mut failures,
-                format!("{location} did not acknowledge the clear"),
-            )?,
-            Err(err) => record_clear_failure(
-                &mut saved,
-                &mut failures,
-                format!("{location} clear acknowledgment failed: {err}"),
-            )?,
-        }
-        for &(mode, request, label) in &categories(Category::All)[..2] {
-            let verification = adapter
-                .read_only()
-                .query(request)
-                .map_err(|err| err.to_string())
-                .and_then(|replies| {
-                    let reply = replies
-                        .iter()
-                        .find(|response| response.source == Some(id))
-                        .ok_or("no matching ECU reply")?;
-                    obd::dtcs(mode, &reply.data, true).map_err(|err| err.to_string())
-                });
-            match verification {
-                Ok(codes) if codes.is_empty() => {
-                    writeln!(saved, "Verified no {label} emissions DTCs on {location}")?
+    let mut attempted_clear = false;
+    let result = (|| -> Result<()> {
+        for id in target_ecus {
+            writeln!(saved, "Mode 04 planned for {}", source(Some(id)))?;
+            saved.sync_all()?;
+            adapter.set_header(0x7df)?;
+            check_dtc_clear_preconditions(adapter)?;
+            adapter.set_header(id - 8)?;
+            let location = source(Some(id));
+            attempted_clear = true;
+            match adapter.expect_dtc_clear(true).unwrap().clear() {
+                Ok(replies) if replies.iter().any(|reply| reply.source == Some(id)) => {
+                    println!("Clear acknowledged by {location}")
                 }
-                Ok(codes) => record_clear_failure(
+                Ok(_) => record_clear_failure(
                     &mut saved,
                     &mut failures,
-                    format!("{location} still reports {label} DTCs after clear: {codes:?}"),
+                    format!("{location} did not acknowledge the clear"),
                 )?,
                 Err(err) => record_clear_failure(
                     &mut saved,
                     &mut failures,
-                    format!("{location} could not verify {label} DTCs: {err}"),
+                    format!("{location} clear acknowledgment failed: {err}"),
                 )?,
             }
+            for &(mode, request, label) in &categories(Category::All)[..2] {
+                let verification = adapter
+                    .read_only()
+                    .query(request)
+                    .map_err(|err| err.to_string())
+                    .and_then(|replies| {
+                        let reply = replies
+                            .iter()
+                            .find(|response| response.source == Some(id))
+                            .ok_or("no matching ECU reply")?;
+                        obd::dtcs(mode, &reply.data, true).map_err(|err| err.to_string())
+                    });
+                match verification {
+                    Ok(codes) if codes.is_empty() => {
+                        writeln!(saved, "Verified no {label} emissions DTCs on {location}")?
+                    }
+                    Ok(codes) => record_clear_failure(
+                        &mut saved,
+                        &mut failures,
+                        format!("{location} still reports {label} DTCs after clear: {codes:?}"),
+                    )?,
+                    Err(err) => record_clear_failure(
+                        &mut saved,
+                        &mut failures,
+                        format!("{location} could not verify {label} DTCs: {err}"),
+                    )?,
+                }
+            }
+            saved.sync_all()?;
         }
-        saved.sync_all()?;
+        Ok(())
+    })();
+    if let Err(err) = result {
+        if !attempted_clear {
+            return Err(err);
+        }
+        failures.push(err.to_string());
     }
     if !failures.is_empty() {
         return Err(format!(
@@ -758,18 +772,44 @@ mod tests {
 
     #[test]
     fn evidence_sync_handles_relative_and_missing_parent_directories() {
-        sync_parent(Path::new("before-clear.txt")).unwrap();
+        open_evidence_parent(Path::new("before-clear.txt")).unwrap();
         let directory = backup_path("sync-parent");
         let evidence = directory.join("before-clear.txt");
         assert_eq!(
-            sync_parent(&evidence).unwrap_err().kind(),
+            open_evidence_parent(&evidence).unwrap_err().kind(),
             io::ErrorKind::NotFound
         );
         std::fs::create_dir(&directory).unwrap();
         let backup = new_private_file(&evidence).unwrap();
         backup.sync_all().unwrap();
-        sync_parent(&evidence).unwrap();
+        open_evidence_parent(&evidence).unwrap();
         std::fs::remove_dir_all(directory).unwrap();
+    }
+
+    #[cfg(unix)]
+    #[test]
+    fn inaccessible_evidence_directory_does_not_leave_a_backup() {
+        use std::os::unix::fs::PermissionsExt;
+
+        let directory = backup_path("write-only");
+        let backup = directory.join("evidence.txt");
+        std::fs::create_dir(&directory).unwrap();
+        std::fs::set_permissions(&directory, std::fs::Permissions::from_mode(0o300)).unwrap();
+        if File::open(&directory).is_ok() {
+            std::fs::remove_dir(&directory).unwrap();
+            return;
+        }
+        let mut vehicle = cd_sim::Vehicle::default().stationary(true);
+        let mut adapter = test_adapter(move |command| {
+            assert_ne!(command, b"04");
+            vehicle.respond(command)
+        });
+        let result = clear_dtcs(&mut adapter, &backup, Protocol::Can11Bit500);
+        let leftover = backup.exists();
+        std::fs::set_permissions(&directory, std::fs::Permissions::from_mode(0o700)).unwrap();
+        std::fs::remove_dir_all(directory).unwrap();
+        assert!(result.is_err());
+        assert!(!leftover);
     }
 
     #[test]
@@ -893,6 +933,29 @@ mod tests {
         assert!(error
             .to_string()
             .contains("ECU 7E9 did not provide a pending-code (Mode 07) backup"));
+        std::fs::remove_file(backup).unwrap();
+    }
+
+    #[test]
+    fn later_safety_abort_preserves_earlier_clear_failure() {
+        let mut vehicle = cd_sim::Vehicle::default().stationary(true);
+        let mut cleared = false;
+        let mut adapter = test_adapter(move |command| match command {
+            b"04" => {
+                assert!(!cleared, "must not clear the second ECU");
+                cleared = true;
+                Ok(b"NO DATA\r>".to_vec())
+            }
+            b"ATRV" if cleared => Ok(b"11.0V\r>".to_vec()),
+            _ => vehicle.respond(command),
+        });
+        let backup = backup_path("abort-after-clear");
+        let error = clear_dtcs(&mut adapter, &backup, Protocol::Can11Bit500)
+            .unwrap_err()
+            .to_string();
+        assert!(error.contains("do not retry blindly"));
+        assert!(error.contains("ECU 7E8 clear acknowledgment failed"));
+        assert!(error.contains("voltage is 11.0 V"));
         std::fs::remove_file(backup).unwrap();
     }
 }
