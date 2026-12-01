@@ -5,6 +5,11 @@ use std::{
     io::{self, BufRead, BufReader, Read, Write},
     path::Path,
     process::{Command, Stdio},
+    sync::{
+        atomic::{AtomicBool, Ordering},
+        mpsc,
+    },
+    thread,
     time::Duration,
 };
 
@@ -45,10 +50,14 @@ pub struct Recording {
 }
 
 pub fn read_json_log(reader: impl BufRead) -> io::Result<Recording> {
-    ingest(reader, io::sink())
+    ingest(reader, io::sink(), |_| {})
 }
 
-fn ingest(mut reader: impl BufRead, mut log: impl Write) -> io::Result<Recording> {
+fn ingest(
+    mut reader: impl BufRead,
+    mut log: impl Write,
+    mut progress: impl FnMut(&Recording),
+) -> io::Result<Recording> {
     let mut result = Recording::default();
     let mut line = Vec::new();
     loop {
@@ -76,6 +85,7 @@ fn ingest(mut reader: impl BufRead, mut log: impl Write) -> io::Result<Recording
                     ));
                 }
                 result.samples.push(sample);
+                progress(&result);
             }
             Ok(None) => result.ignored_lines += 1,
             Err(()) => result.malformed_lines += 1,
@@ -218,6 +228,42 @@ impl Capture {
     }
 
     pub fn record(&self, executable: &Path, log: impl Write) -> io::Result<Recording> {
+        self.record_impl(executable, log, None, |_| {})
+    }
+
+    pub fn check_executable(executable: &Path) -> io::Result<()> {
+        let status = Command::new(executable)
+            .arg("-V")
+            .stdin(Stdio::null())
+            .stdout(Stdio::null())
+            .stderr(Stdio::null())
+            .status()?;
+        if status.success() {
+            Ok(())
+        } else {
+            Err(io::Error::other(format!("rtl_433 -V exited with {status}")))
+        }
+    }
+
+    /// Report decoded frames during capture. On stop, retain frames already read or
+    /// buffered in the pipe and flush the log before returning.
+    pub fn record_live(
+        &self,
+        executable: &Path,
+        log: impl Write,
+        stop: &AtomicBool,
+        progress: impl FnMut(&Recording),
+    ) -> io::Result<Recording> {
+        self.record_impl(executable, log, Some(stop), progress)
+    }
+
+    fn record_impl(
+        &self,
+        executable: &Path,
+        log: impl Write,
+        stop: Option<&AtomicBool>,
+        progress: impl FnMut(&Recording),
+    ) -> io::Result<Recording> {
         let mut command = Command::new(executable);
         command.args([
             "-c",
@@ -239,6 +285,7 @@ impl Capture {
             command.arg("-R").arg(number.to_string());
         }
         let mut child = command
+            .stdin(Stdio::null())
             .stdout(Stdio::piped())
             .stderr(Stdio::inherit())
             .spawn()
@@ -252,13 +299,39 @@ impl Capture {
                 )
             })?;
         let stdout = child.stdout.take().expect("stdout requested as a pipe");
-        let result = ingest(BufReader::new(stdout), log);
-        if result.is_err() {
-            let _ = child.kill();
-        }
-        let status = child.wait()?;
+        let (result, status, stopped) = if let Some(stop) = stop {
+            thread::scope(|scope| {
+                let (done, completion) = mpsc::channel();
+                let monitor = scope.spawn(move || {
+                    let stopped = loop {
+                        if stop.load(Ordering::Relaxed) {
+                            break child.try_wait()?.is_none() && child.kill().is_ok();
+                        }
+                        match completion.recv_timeout(Duration::from_millis(50)) {
+                            Ok(true) => break false,
+                            Ok(false) | Err(mpsc::RecvTimeoutError::Disconnected) => {
+                                let _ = child.kill();
+                                break false;
+                            }
+                            Err(mpsc::RecvTimeoutError::Timeout) => {}
+                        }
+                    };
+                    child.wait().map(|status| (status, stopped))
+                });
+                let result = ingest(BufReader::new(stdout), log, progress);
+                let _ = done.send(result.is_ok());
+                let (status, stopped) = monitor.join().expect("capture monitor panicked")?;
+                Ok::<_, io::Error>((result, status, stopped))
+            })?
+        } else {
+            let result = ingest(BufReader::new(stdout), log, progress);
+            if result.is_err() {
+                let _ = child.kill();
+            }
+            (result, child.wait()?, false)
+        };
         let result = result?;
-        if !status.success() {
+        if !status.success() && !stopped {
             return Err(io::Error::other(format!("rtl_433 exited with {status}; check SDR availability, permissions, and decoder options")));
         }
         Ok(result)
