@@ -223,7 +223,7 @@ fn print_analysis(recording: &Recording, speed: &[SpeedSample], options: Ranking
             analysis.moving_windows, analysis.idle_windows
         );
     } else {
-        println!("No qualifying moving-window overlap with OBD speed; using RF persistence only, with lower confidence.");
+        println!("No qualifying moving-window overlap with OBD speed; using RF windows with lower confidence.");
     }
     let Analysis {
         sensors,
@@ -244,8 +244,12 @@ fn print_analysis(recording: &Recording, speed: &[SpeedSample], options: Ranking
         let protocol = sensor
             .protocol
             .map_or_else(|| "unknown".into(), |value| value.to_string());
+        let rate = sensor
+            .frames_per_drive_minute
+            .map_or_else(|| "n/a".into(), |value| format!("{value:.2}"));
+        let minute = if speed.is_empty() { "capture" } else { "drive" };
         println!(
-            "{:08X} (decimal {}) {marker}: {} decoder #{protocol}, {} frames, {} windows ({} moving/{} stopped), score {:.0}% [persistence {:.0}%, co-occurrence {:.0}%, continuity {:.0}%, speed association {association}]",
+            "{:08X} (decimal {}) {marker}: {} decoder #{protocol}, {} frames, {rate} frames/{minute}-minute, {} windows ({} moving/{} stopped), score {:.0}% [persistence {:.0}%, co-occurrence {:.0}%, continuity {:.0}%, speed association {association}]",
             sensor.id, sensor.id.0, sensor.model, sensor.frames, sensor.observed_windows, sensor.moving_windows, sensor.idle_windows,
             sensor.confidence * 100.0, sensor.persistence * 100.0, sensor.co_occurrence * 100.0, sensor.continuity * 100.0,
         );

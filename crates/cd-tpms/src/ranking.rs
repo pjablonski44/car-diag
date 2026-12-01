@@ -29,6 +29,7 @@ pub struct SensorStats {
     pub model: String,
     pub protocol: Option<u64>,
     pub frames: usize,
+    pub frames_per_drive_minute: Option<f64>,
     pub first_seen: f64,
     pub last_seen: f64,
     pub pressure_kpa: Option<(f64, f64)>,
@@ -104,6 +105,23 @@ pub fn rank(samples: &[Sample], speed: &[SpeedSample], wheels: WheelCount) -> An
         .map(|sample| sample.time)
         .fold(f64::INFINITY, f64::min);
     let last = samples.iter().map(|sample| sample.time).fold(0.0, f64::max);
+    let mut ordered_speed = speed.to_vec();
+    ordered_speed.sort_by(|a, b| a.time.total_cmp(&b.time));
+    let driving: Vec<_> = ordered_speed
+        .windows(2)
+        .filter_map(|pair| {
+            let (start, end) = (pair[0].time, pair[1].time);
+            (pair[0].kmh > 0.0 && start.max(first) < end.min(last)).then_some((start, end))
+        })
+        .collect();
+    let drive_seconds = if speed.is_empty() {
+        last - first
+    } else {
+        driving
+            .iter()
+            .map(|&(start, end)| end.min(last) - start.max(first))
+            .sum()
+    };
     let mut speed_windows = BTreeMap::<u64, MotionWindow>::new();
     for sample in speed {
         if (first..=last).contains(&sample.time) {
@@ -170,12 +188,29 @@ pub fn rank(samples: &[Sample], speed: &[SpeedSample], wheels: WheelCount) -> An
                 .max_by_key(|&(_, count)| count)
                 .unwrap();
             let continuity = continuity(&frames);
+            let frames_per_drive_minute = (drive_seconds > 0.0).then(|| {
+                let drive_frames = if speed.is_empty() {
+                    frames.len()
+                } else {
+                    frames
+                        .iter()
+                        .filter(|frame| {
+                            let i = driving.partition_point(|&(_, end)| end <= frame.time);
+                            driving
+                                .get(i)
+                                .is_some_and(|&(start, _)| start <= frame.time)
+                        })
+                        .count()
+                };
+                drive_frames as f64 / (drive_seconds / 60.0)
+            });
             Candidate {
                 stats: SensorStats {
                     id,
                     model: model.into(),
                     protocol,
                     frames: frames.len(),
+                    frames_per_drive_minute,
                     first_seen: frames[0].time,
                     last_seen: frames[frames.len() - 1].time,
                     pressure_kpa,
@@ -231,6 +266,10 @@ pub fn rank(samples: &[Sample], speed: &[SpeedSample], wheels: WheelCount) -> An
             + 0.20 * stats.co_occurrence
             + 0.15 * stats.continuity
             + 0.10 * association;
+        let score = stats.frames_per_drive_minute.map_or(score, |rate| {
+            let cadence = 1.0 - 1.0 / (1.0 + rate);
+            0.95 * score + 0.05 * cadence
+        });
         let motion_cap = if !use_motion {
             0.59
         } else if idle.is_empty() {
@@ -348,6 +387,57 @@ pub fn write_suggestions_csv(analysis: &Analysis, mut output: impl Write) -> io:
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn drive_minute_cadence_counts_moving_frames_and_changes_rank() {
+        let samples: Vec<_> = [
+            (1, 0.0),
+            (2, 10.0),
+            (2, 20.0),
+            (1, 30.0),
+            (1, 60.0),
+            (1, 120.0),
+            (2, 120.0),
+        ]
+        .into_iter()
+        .map(|(id, time)| Sample {
+            time,
+            id: SensorId(id),
+            model: "Toyota".into(),
+            protocol: None,
+            pressure_kpa: Some(220.0),
+            temperature_c: None,
+            rssi_db: None,
+        })
+        .collect();
+        let speed = [
+            SpeedSample {
+                time: 120.0,
+                kmh: 0.0,
+            },
+            SpeedSample {
+                time: 30.0,
+                kmh: 0.0,
+            },
+            SpeedSample {
+                time: -10.0,
+                kmh: 1.0,
+            },
+        ];
+        let with_speed = rank(&samples, &speed, WheelCount::Four);
+        assert_eq!(with_speed.sensors[0].id, SensorId(2));
+        assert_eq!(with_speed.sensors[0].frames_per_drive_minute, Some(4.0));
+        assert_eq!(with_speed.sensors[1].frames_per_drive_minute, Some(2.0));
+        let without_speed = rank(&samples, &[], WheelCount::Four);
+        assert_eq!(without_speed.sensors[0].id, SensorId(1));
+        assert_eq!(without_speed.sensors[0].frames_per_drive_minute, Some(2.0));
+        assert_eq!(without_speed.sensors[1].frames_per_drive_minute, Some(1.5));
+        let stopped = speed.map(|sample| SpeedSample { kmh: 0.0, ..sample });
+        assert!(rank(&samples, &stopped, WheelCount::Four)
+            .sensors
+            .iter()
+            .all(|sensor| sensor.frames_per_drive_minute.is_none()));
+    }
 
     #[test]
     fn one_burst_cannot_become_a_suggestion_and_empty_is_valid() {

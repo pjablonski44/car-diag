@@ -74,6 +74,7 @@ fn simulator_and_replay_export_four_ids_in_both_bases() {
     assert!(output.contains("4 of 4 requested IDs suggested"));
     assert!(output.contains("stationary nearby"));
     assert!(output.contains("score"));
+    assert!(output.contains("frames/drive-minute"));
     let speed = fs::File::create_new(&speed_path).unwrap();
     write_tpms_drive(4, std::io::sink(), speed).unwrap();
     let result = cli()
