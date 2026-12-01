@@ -18,6 +18,7 @@ pub struct SimulatedCoding<'a>(Adapter<Link<'a>>);
 
 impl<'a> SimulatedCoding<'a> {
     pub fn open(vehicle: &'a mut Vehicle, trace: Option<File>) -> Result<Self, Error> {
+        vehicle.prepare_coding()?;
         let mut trace = trace;
         let started = Instant::now();
         let responder: Responder<'a> = Box::new(move |command| {

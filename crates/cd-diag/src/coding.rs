@@ -213,7 +213,15 @@ impl Backup {
 pub fn load_simulator_state(path: &Path) -> Result<State> {
     match File::open(path) {
         Ok(file) => Ok(serde_json::from_reader(file)?),
-        Err(err) if err.kind() == io::ErrorKind::NotFound => Ok(State::default()),
+        Err(err) if err.kind() == io::ErrorKind::NotFound => {
+            let state = State::new()?;
+            let parent = open_evidence_parent(path)?;
+            let mut file = new_private_file(path)?;
+            serde_json::to_writer(&mut file, &state)?;
+            file.sync_all()?;
+            parent.sync_all()?;
+            Ok(state)
+        }
         Err(err) => Err(err.into()),
     }
 }

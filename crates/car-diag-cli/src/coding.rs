@@ -199,8 +199,10 @@ fn read(target: Target, sim: bool, state: Option<&Path>, trace: Option<&Path>) -
             "coding read does not take --trace; traces are recorded for writes and restores".into(),
         );
     }
-    let state = state.map(coding::load_simulator_state).transpose();
-    let mut vehicle = Vehicle::default().with_coding_state(service(state)?.unwrap_or_default());
+    let mut vehicle = Vehicle::default();
+    if let Some(state) = state {
+        vehicle = vehicle.with_coding_state(service(coding::load_simulator_state(state))?);
+    }
     describe(&target);
     print_value(&service(target.read(&mut vehicle))?);
     Ok(())

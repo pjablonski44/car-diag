@@ -30,7 +30,9 @@ impl Drop for Artifacts {
 }
 
 fn stationary(fault: Option<CodingFault>) -> Vehicle {
-    Vehicle::new(Personality::Stn1170, fault.map(Fault::Coding)).stationary(true)
+    Vehicle::new(Personality::Stn1170, fault.map(Fault::Coding))
+        .with_coding_state(cd_sim::coding::State::new().unwrap())
+        .stationary(true)
 }
 
 #[test]
@@ -50,7 +52,8 @@ fn backup_precedes_confirmation_and_restore_checks_identity() {
             },
             |current, desired| {
                 assert_eq!(Backup::load(&backup).unwrap().raw, [0xa5, 0x81]);
-                assert_eq!(current.vin, "JTJHY7AX0D4100001");
+                assert_eq!(current.vin.len(), 17);
+                assert!(current.vin.starts_with("ZZZZ"));
                 assert_eq!(current.bus, "MS-CAN");
                 assert_eq!(current.request_id, 0x760);
                 assert_eq!(current.did, 0xe301);
@@ -70,11 +73,10 @@ fn backup_precedes_confirmation_and_restore_checks_identity() {
     assert!(wire.contains("6E E3 01"));
     assert!(wire.contains("62 E3 01 A5 82"));
 
-    let mut initial = Backup::load(&backup).unwrap();
+    let initial = Backup::load(&backup).unwrap();
     let restore_backup = files.0.join("before-restore.json");
-    initial.vin.replace_range(..1, "X");
     let error = target.restore(
-        &mut vehicle,
+        &mut stationary(None),
         &initial,
         Evidence {
             backup: &restore_backup,
@@ -86,7 +88,6 @@ fn backup_precedes_confirmation_and_restore_checks_identity() {
         .unwrap_err()
         .to_string()
         .contains("VIN does not match"));
-    initial.vin.replace_range(..1, "J");
     let restored = target
         .restore(
             &mut vehicle,

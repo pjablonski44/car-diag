@@ -1,9 +1,14 @@
 use crate::{Fault as VehicleFault, Vehicle, MS_MODULE, TPMS};
 use serde::{Deserialize, Serialize};
+use std::{
+    fs::File,
+    io::{self, Read},
+};
 
 const MAIN: u16 = 0xe121;
 const ALTERNATE: u16 = 0xe122;
 const AUTO_LOCK: u16 = 0xe301;
+const FIXTURE_VIN: &str = "JTJHY7AX0D4100001";
 
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 pub enum Fault {
@@ -21,13 +26,30 @@ pub enum Fault {
 #[derive(Clone, Debug, Eq, PartialEq, Deserialize, Serialize)]
 #[serde(deny_unknown_fields)]
 pub struct State {
+    vin: String,
     main: [u8; 20],
     alternate: [u8; 20],
     auto_lock: [u8; 2],
 }
 
-impl Default for State {
-    fn default() -> Self {
+impl State {
+    pub fn new() -> io::Result<Self> {
+        let mut random = [0u8; 8];
+        File::open("/dev/urandom")?.read_exact(&mut random)?;
+        let mut value = u64::from_be_bytes(random);
+        let alphabet = b"0123456789ABCDEFGHJKLMNPRSTUVWXYZ";
+        let mut vin = String::from("ZZZZ");
+        for _ in 0..13 {
+            vin.push(char::from(alphabet[(value & 31) as usize]));
+            value >>= 5;
+        }
+        Ok(Self {
+            vin,
+            ..Self::fixture()
+        })
+    }
+
+    pub(crate) fn fixture() -> Self {
         let bank = |start: u32| {
             let mut bytes = [0; 20];
             for (index, slot) in bytes.as_chunks_mut::<4>().0.iter_mut().take(4).enumerate() {
@@ -36,14 +58,12 @@ impl Default for State {
             bytes
         };
         Self {
+            vin: FIXTURE_VIN.into(),
             main: bank(0xa1000001),
             alternate: bank(0xb1000001),
             auto_lock: [0xa5, 0x81],
         }
     }
-}
-
-impl State {
     fn register(&mut self, preset: u8, ecu: u16, did: u16) -> Option<&mut [u8]> {
         match (preset, ecu, did) {
             (33, TPMS, MAIN) => Some(&mut self.main),
@@ -62,6 +82,17 @@ impl Vehicle {
 
     pub fn coding_state(&self) -> &State {
         &self.coding
+    }
+
+    pub fn prepare_coding(&mut self) -> io::Result<()> {
+        if self.coding.vin == FIXTURE_VIN {
+            self.coding.vin = State::new()?.vin;
+        }
+        Ok(())
+    }
+
+    pub(crate) fn vin(&self) -> &str {
+        &self.coding.vin
     }
 
     pub fn ignition(mut self, on: bool) -> Self {
