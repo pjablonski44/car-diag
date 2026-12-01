@@ -1,15 +1,26 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+install=0
+if [[ "${CI:-}" == true || "${1:-}" == --install ]]; then
+    install=1
+fi
+if [[ "${1:-}" == --install ]]; then
+    shift
+fi
 if (( $# < 2 || $# > 3 )); then
-    echo "Usage: bash packaging/smoke.sh PACKAGE.deb ARCHIVE.tar.gz [APP.AppImage]" >&2
+    echo "Usage: bash packaging/smoke.sh [--install] PACKAGE.deb ARCHIVE.tar.gz [APP.AppImage]" >&2
     exit 2
 fi
 
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 mkdir "$work/tar"
-if command -v sudo >/dev/null && sudo -n true 2>/dev/null; then
+if (( install )); then
+    if ! command -v sudo >/dev/null || ! sudo -n true 2>/dev/null; then
+        echo "Installing the Debian package requires noninteractive sudo" >&2
+        exit 1
+    fi
     echo "Installing the Debian package"
     sudo -n apt-get install -y --reinstall "$(realpath -- "$1")"
     dpkg -s car-diag | grep -Fx 'Status: install ok installed'
@@ -20,11 +31,8 @@ if command -v sudo >/dev/null && sudo -n true 2>/dev/null; then
     fi
     echo "Verified installed udev rule: $rule"
     deb_cli=/usr/bin/car-diag
-elif [[ "${CI:-}" == true ]]; then
-    echo "CI requires noninteractive sudo to install the Debian package" >&2
-    exit 1
 else
-    echo "Noninteractive sudo unavailable; testing an extracted Debian package locally"
+    echo "Testing an extracted Debian package (use --install to install it)"
     dpkg-deb --extract "$1" "$work/deb"
     deb_cli="$work/deb/usr/bin/car-diag"
 fi
