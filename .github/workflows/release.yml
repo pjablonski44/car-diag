@@ -19,6 +19,11 @@ jobs:
     timeout-minutes: 35
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Validate release tag
+        if: github.event_name == 'push'
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: python3 packaging/build.py --check-tag --release-tag "$RELEASE_TAG"
       - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable (composite)
       - name: Install build and packaging tools
         run: |
@@ -43,7 +48,7 @@ jobs:
         env:
           RELEASE_TAG: ${{ github.ref_name }}
         run: |
-          python3 packaging/build.py deb appimage tar --version "${RELEASE_TAG#v}" \
+          python3 packaging/build.py deb appimage tar --release-tag "$RELEASE_TAG" \
             --linuxdeploy target/package-tools/linuxdeploy-x86_64.AppImage \
             --runtime target/package-tools/runtime-x86_64
       - name: Build pull request artifacts

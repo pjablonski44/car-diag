@@ -140,15 +140,26 @@ def appimage(work, payload, output, linuxdeploy, runtime, binaries):
 
 def main():
     parser = argparse.ArgumentParser(description="Build Linux release packages from workspace binaries")
-    parser.add_argument("formats", nargs="+", choices=("deb", "tar", "appimage"))
+    parser.add_argument("formats", nargs="*", metavar="FORMAT", help="deb, tar, or appimage")
     parser.add_argument("--output", type=Path, default=ROOT / "target/dist")
-    parser.add_argument("--version", help="Release version, defaults to the workspace version")
+    parser.add_argument("--release-tag", help="Require a tag that matches the workspace version")
+    parser.add_argument("--check-tag", action="store_true", help="Validate the release tag without building")
     parser.add_argument("--linuxdeploy", type=Path, help="linuxdeploy executable or AppImage")
     parser.add_argument("--runtime", type=Path, help="AppImage type-2 runtime for the host architecture")
     args = parser.parse_args()
-    version = args.version or tomllib.loads((ROOT / "Cargo.toml").read_text())["workspace"]["package"]["version"]
+    version = tomllib.loads((ROOT / "Cargo.toml").read_text())["workspace"]["package"]["version"]
     if not re.fullmatch(r"(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)", version):
-        parser.error("version must be a stable version such as 0.1.0")
+        parser.error("workspace version must be a stable version such as 0.1.0")
+    expected_tag = f"v{version}"
+    if args.release_tag is not None and args.release_tag != expected_tag:
+        parser.error(f"release tag {args.release_tag!r} does not match workspace version {version!r} (expected {expected_tag!r})")
+    if args.check_tag:
+        if args.release_tag is None or args.formats:
+            parser.error("--check-tag requires --release-tag and no formats")
+        print(f"Release tag {expected_tag} matches the workspace version")
+        return
+    if not args.formats or set(args.formats) - {"deb", "tar", "appimage"}:
+        parser.error("specify one or more package formats: deb, tar, appimage")
     arch = platform.machine()
     if "appimage" in args.formats and not (args.linuxdeploy and args.runtime):
         parser.error("appimage requires --linuxdeploy and --runtime")
