@@ -6,6 +6,9 @@ on:
       - 'packaging/**'
       - 'Cargo.*'
       - '**/Cargo.*'
+      - 'crates/cd-db/profiles/**'
+      - 'crates/cd-db/src/simulator.json'
+      - 'crates/cd-db/overlays/**'
       - '.github/workflows/release.yml'
   push:
     tags: ['v*']
