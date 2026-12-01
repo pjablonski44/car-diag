@@ -461,6 +461,63 @@ mod tests {
     }
 
     #[test]
+    fn simulator_worker_keeps_refused_session_and_verifies_clear_with_evidence() {
+        let worker = Worker::start(|| {}).unwrap();
+        let run = |job| {
+            worker.jobs.send(job).unwrap();
+            worker
+                .results
+                .recv_timeout(Duration::from_secs(5))
+                .unwrap()
+                .unwrap()
+        };
+        assert!(matches!(
+            run(Job::Connect(Endpoint::Simulator, None)),
+            Data::Connected(_)
+        ));
+
+        let stamp = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .unwrap()
+            .as_nanos();
+        let backup =
+            std::env::temp_dir().join(format!("car-diag-gui-{}-{stamp}.txt", std::process::id()));
+        std::fs::write(&backup, "existing evidence").unwrap();
+        let Data::Clear(refused) = run(Job::Clear {
+            backup: backup.clone(),
+        }) else {
+            panic!("Expected a refused clear report");
+        };
+        let existing = std::fs::read_to_string(&backup).unwrap();
+        std::fs::remove_file(&backup).unwrap();
+        assert_eq!(existing, "existing evidence");
+        assert!(refused.result.is_err() && !refused.reconnect_required && !refused.verified);
+        assert!(
+            matches!(run(Job::Dtcs), Data::Dtcs(rows) if rows.iter().any(|row| row.text.contains("P0300")))
+        );
+
+        let Data::Clear(cleared) = run(Job::Clear {
+            backup: backup.clone(),
+        }) else {
+            panic!("Expected a successful clear report");
+        };
+        let evidence = std::fs::read_to_string(&backup).unwrap();
+        std::fs::remove_file(&backup).unwrap();
+        assert!(cleared.result.is_ok() && cleared.verified && !cleared.reconnect_required);
+        assert!(evidence.contains("P0300") && evidence.contains("P0133"));
+        for ecu in ["7E8", "7E9"] {
+            for mode in ["Stored", "Pending"] {
+                assert!(
+                    evidence.contains(&format!("Verified no {mode} emissions DTCs on ECU {ecu}"))
+                );
+            }
+        }
+        assert!(matches!(run(Job::Dtcs), Data::Dtcs(rows)
+            if rows.iter().any(|row| row.permanent && row.text.contains("P0420"))
+                && rows.iter().filter(|row| !row.permanent).all(|row| row.text.ends_with("no codes"))));
+    }
+
+    #[test]
     fn simulator_jobs_probe_named_ecus_and_read_vin_codes_and_live_pid() {
         let mut session = None;
         let ready = execute(
