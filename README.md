@@ -13,7 +13,7 @@ target/release/car-diag-cli --sim live 0C 0D 24 --samples 4
 target/release/car-diag-cli --sim tpms sniff
 ```
 
-The compiled CLI does not need a Rust, Python or Java runtime. For a real connection, run `scan-ports`, then `--serial /dev/ttyUSB0 connect-test` or `--tcp HOST:PORT connect-test`. USB adapters sometimes require Ubuntu `dialout` group membership; try a stable `/dev/serial/by-id/` path where available. Bluetooth Classic works through an existing Bluetooth serial device; automatic discovery and pairing are not implemented yet.
+The compiled CLI does not need a Rust, Python or Java runtime. The [adapter setup guide](docs/ADAPTER_SETUP.md) helps you choose a dongle, connect it over USB, Bluetooth Classic or Wi-Fi, and troubleshoot a failed read-only connection test. Find the guide from `car-diag-cli --help` too.
 
 `--trace FILE` records adapter exchanges to a new file; inspect for sensitive vehicle data before sharing it. Use `--replay FILE` with the same diagnostic command to replay a trace offline (for simulator connection traces, use `connect-test --vehicle simulator`). Traces containing a command timeout or a serial baud-rate retry cannot be replayed. If serial fallback succeeds, capture a new trace at the working rate: use the baud reported by `connect-test` as `--baud RATE`, and choose a new trace file.
 

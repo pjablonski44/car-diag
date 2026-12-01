@@ -19,7 +19,11 @@ mod tpms;
 type Result<T> = std::result::Result<T, Box<dyn Error>>;
 
 #[derive(Parser)]
-#[command(version, about = "Linux OBD-II diagnostics for ELM327/STN adapters")]
+#[command(
+    version,
+    about = "Linux OBD-II diagnostics for ELM327/STN adapters",
+    after_help = "Adapter setup and troubleshooting: https://github.com/pjablonski44/car-diag/blob/main/docs/ADAPTER_SETUP.md"
+)]
 struct Args {
     #[arg(long, global = true, conflicts_with_all = ["serial", "tcp", "replay"])]
     sim: bool,
@@ -39,11 +43,13 @@ struct Args {
 
 #[derive(Subcommand)]
 enum Command {
+    /// List local serial ports for USB or an existing Bluetooth Classic serial connection.
     ScanPorts,
     Tpms {
         #[command(subcommand)]
         action: tpms::Action,
     },
+    /// Check the adapter and vehicle connection without sending vehicle writes.
     ConnectTest {
         /// Profile name from the user vehicle directory (11-bit CAN only).
         #[arg(long)]

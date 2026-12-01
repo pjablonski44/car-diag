@@ -222,8 +222,11 @@ fn print_analysis(recording: &Recording, speed: &[SpeedSample], options: Ranking
             "OBD speed overlap: {} moving windows, {} stopped windows.",
             analysis.moving_windows, analysis.idle_windows
         );
-    } else {
-        println!("No qualifying moving-window overlap with OBD speed; using RF windows with lower confidence.");
+    }
+    if analysis.moving_windows < 3 {
+        println!(
+            "Fewer than three qualifying moving windows; using RF windows with lower confidence."
+        );
     }
     let Analysis {
         sensors,

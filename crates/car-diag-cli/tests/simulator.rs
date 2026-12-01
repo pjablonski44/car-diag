@@ -36,6 +36,13 @@ fn artifact(name: &str) -> std::path::PathBuf {
 }
 
 #[test]
+fn help_points_to_adapter_setup() {
+    let help = output(cli(&["--help"]));
+    assert!(help.contains("docs/ADAPTER_SETUP.md"));
+    assert!(help.contains("connect-test"));
+}
+
+#[test]
 fn simulator_cli_basics() {
     assert_eq!(
         output(cli(&["scan-ports", "--sim"])).trim(),
