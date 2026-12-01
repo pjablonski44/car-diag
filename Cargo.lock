@@ -76,6 +76,7 @@ version = "0.1.0"
 dependencies = [
  "cd-adapter",
  "cd-db",
+ "cd-diag",
  "cd-protocol",
  "cd-sim",
  "cd-tpms",
@@ -102,6 +103,16 @@ dependencies = [
  "cd-tpms",
  "serde",
  "serde_json",
+]
+
+[[package]]
+name = "cd-diag"
+version = "0.1.0"
+dependencies = [
+ "cd-adapter",
+ "cd-protocol",
+ "cd-sim",
+ "cd-transport",
 ]
 
 [[package]]

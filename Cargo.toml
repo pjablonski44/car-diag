@@ -2,6 +2,7 @@
 members = [
     "crates/cd-transport",
     "crates/cd-adapter",
+    "crates/cd-diag",
     "crates/cd-protocol",
     "crates/cd-db",
     "crates/cd-sim",
@@ -17,6 +18,7 @@ edition = "2021"
 [workspace.dependencies]
 cd-transport = { path = "crates/cd-transport" }
 cd-adapter = { path = "crates/cd-adapter" }
+cd-diag = { path = "crates/cd-diag" }
 cd-protocol = { path = "crates/cd-protocol" }
 cd-db = { path = "crates/cd-db" }
 cd-sim = { path = "crates/cd-sim" }
