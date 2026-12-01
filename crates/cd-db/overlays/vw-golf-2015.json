@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "id": "vw-golf-2015",
+  "vehicle": {
+    "make": "Volkswagen",
+    "model": "Golf TDI",
+    "year": 2015,
+    "engine": "CRUA"
+  },
+  "simulator_only": true,
+  "source": "Volkswagen erWin, https://erwin.vw.com/ (vehicle and service context only); DID, address and scaling are synthetic cd-sim data, not taken from Volkswagen service data.",
+  "verified": false,
+  "ecus": [
+    {
+      "id": "engine",
+      "name": "Diesel engine ECU",
+      "bus": "hs-can",
+      "request_id": 2016,
+      "response_id": 2024,
+      "dids": [
+        {
+          "did": 57856,
+          "description": "Example glow-plug circuit resistance",
+          "hints": [
+            "Check coolant temperature, wiring and cylinder-to-cylinder consistency before drawing conclusions."
+          ],
+          "source": "Volkswagen erWin, https://erwin.vw.com/ (vehicle and service context only); DID, address and scaling are synthetic cd-sim data, not taken from Volkswagen service data.",
+          "verified": false,
+          "fields": [
+            {
+              "label": "Glow-plug circuit resistance",
+              "unit": "Ω",
+              "width": 2,
+              "scale": 0.01,
+              "bias": 0,
+              "offset": 0
+            }
+          ]
+        },
+        {
+          "did": 57857,
+          "description": "Example fuel rail pressure during cold-start diagnosis",
+          "hints": [
+            "Fuel rail pressure is a separate starting condition, not glow-plug pressure. Never open a pressurized rail."
+          ],
+          "source": "Volkswagen erWin, https://erwin.vw.com/ (vehicle and service context only); DID, address and scaling are synthetic cd-sim data, not taken from Volkswagen service data.",
+          "verified": false,
+          "fields": [
+            {
+              "label": "Fuel rail pressure",
+              "unit": "bar",
+              "width": 2,
+              "scale": 1,
+              "bias": 0,
+              "offset": 0
+            }
+          ]
+        },
+        {
+          "did": 57858,
+          "description": "Example measured diesel lambda",
+          "hints": [
+            "Diesel lambda varies with load, air path and regeneration. Look for sustained, comparable deviations."
+          ],
+          "source": "Volkswagen erWin, https://erwin.vw.com/ (vehicle and service context only); DID, address and scaling are synthetic cd-sim data, not taken from Volkswagen service data.",
+          "verified": false,
+          "fields": [
+            {
+              "label": "Measured lambda",
+              "unit": "ratio",
+              "width": 2,
+              "scale": 0.001,
+              "bias": 0,
+              "offset": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transmission",
+      "name": "DSG transmission ECU",
+      "bus": "hs-can",
+      "request_id": 2017,
+      "response_id": 2025,
+      "dids": [
+        {
+          "did": 57872,
+          "description": "Example DSG fluid temperature",
+          "hints": [
+            "Compare like-for-like operating conditions and consult the gearbox-specific test procedure."
+          ],
+          "source": "Volkswagen erWin, https://erwin.vw.com/ (vehicle and service context only); DID, address and scaling are synthetic cd-sim data, not taken from Volkswagen service data.",
+          "verified": false,
+          "fields": [
+            {
+              "label": "DSG fluid temperature",
+              "unit": "°C",
+              "width": 2,
+              "scale": 0.1,
+              "bias": -40,
+              "offset": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "recipes": [
+    {
+      "id": "glow-plug",
+      "description": "Scope a cold-start complaint: glow-circuit resistance, fuel rail pressure and coolant temperature.",
+      "watches": [
+        {
+          "ecu": "engine",
+          "signal": {
+            "kind": "did",
+            "id": 57856
+          },
+          "field": 0,
+          "expected": [
+            0.4,
+            1.5
+          ],
+          "interpretation": "Demo range: a higher value than peer cylinders can suggest a high-resistance circuit or connection."
+        },
+        {
+          "ecu": "engine",
+          "signal": {
+            "kind": "did",
+            "id": 57857
+          },
+          "field": 0,
+          "expected": [
+            250,
+            350
+          ],
+          "interpretation": "Demo cranking range: fuel pressure can independently cause a difficult start."
+        },
+        {
+          "ecu": "engine",
+          "signal": {
+            "kind": "pid",
+            "id": 5
+          },
+          "field": 0,
+          "expected": [
+            -15,
+            30
+          ],
+          "interpretation": "Capture near ambient before warm-up; a hot reading changes glow-system behavior."
+        }
+      ]
+    },
+    {
+      "id": "lambda-fuel-use",
+      "description": "Compare measured lambda and fuel rate over repeated samples at comparable operating points.",
+      "watches": [
+        {
+          "ecu": "engine",
+          "signal": {
+            "kind": "did",
+            "id": 57858
+          },
+          "field": 0,
+          "expected": [
+            1.2,
+            4
+          ],
+          "interpretation": "Demo diesel range only; investigate sustained changes in the air path, sensor or load, not a single value."
+        },
+        {
+          "ecu": "engine",
+          "signal": {
+            "kind": "pid",
+            "id": 94
+          },
+          "field": 0,
+          "expected": [
+            1,
+            4
+          ],
+          "interpretation": "Demo fuel-rate envelope; compare the observed trend at the same RPM and load, allowing for regeneration."
+        },
+        {
+          "ecu": "engine",
+          "signal": {
+            "kind": "pid",
+            "id": 12
+          },
+          "field": 0,
+          "expected": [
+            900,
+            2400
+          ],
+          "interpretation": "Use comparable RPM and load for a valid fuel-rate comparison."
+        }
+      ]
+    }
+  ]
+}

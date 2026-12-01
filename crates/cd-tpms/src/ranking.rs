@@ -1,4 +1,4 @@
-use crate::{Sample, SensorId, SpeedSample};
+use crate::{Recording, Sample, SensorId, SpeedSample};
 use std::{
     collections::{BTreeMap, BTreeSet},
     io::{self, Write},
@@ -49,6 +49,7 @@ pub struct SensorStats {
 #[derive(Debug, Default)]
 pub struct Analysis {
     pub duration_seconds: f64,
+    pub has_speed: bool,
     pub observation_windows: usize,
     pub moving_windows: usize,
     pub idle_windows: usize,
@@ -98,14 +99,43 @@ struct Candidate {
 }
 
 pub fn rank(samples: &[Sample], speed: &[SpeedSample], wheels: WheelCount) -> Analysis {
+    rank_observations(samples, speed, wheels, None)
+}
+
+pub fn rank_recording(
+    recording: &Recording,
+    speed: &[SpeedSample],
+    wheels: WheelCount,
+) -> Analysis {
+    rank_observations(
+        &recording.samples,
+        speed,
+        wheels,
+        recording
+            .observation_duration
+            .map(|duration| duration.as_secs_f64()),
+    )
+}
+
+fn rank_observations(
+    samples: &[Sample],
+    speed: &[SpeedSample],
+    wheels: WheelCount,
+    duration: Option<f64>,
+) -> Analysis {
     if samples.is_empty() {
-        return Analysis::default();
+        return Analysis {
+            duration_seconds: duration.unwrap_or(0.0),
+            has_speed: !speed.is_empty(),
+            ..Analysis::default()
+        };
     }
     let first = samples
         .iter()
         .map(|sample| sample.time)
         .fold(f64::INFINITY, f64::min);
     let last = samples.iter().map(|sample| sample.time).fold(0.0, f64::max);
+    let duration_seconds = duration.unwrap_or(last - first);
     let mut ordered_speed = speed.to_vec();
     ordered_speed.sort_by(|a, b| a.time.total_cmp(&b.time));
     let driving: Vec<_> = ordered_speed
@@ -116,7 +146,7 @@ pub fn rank(samples: &[Sample], speed: &[SpeedSample], wheels: WheelCount) -> An
         })
         .collect();
     let drive_seconds = if speed.is_empty() {
-        last - first
+        duration_seconds
     } else {
         driving
             .iter()
@@ -309,7 +339,8 @@ pub fn rank(samples: &[Sample], speed: &[SpeedSample], wheels: WheelCount) -> An
         .map(|candidate| candidate.stats.id)
         .collect();
     Analysis {
-        duration_seconds: last - first,
+        duration_seconds,
+        has_speed: !speed.is_empty(),
         observation_windows: observations,
         moving_windows: moving.len(),
         idle_windows: idle.len(),
@@ -554,6 +585,35 @@ mod tests {
             .sensors
             .iter()
             .all(|sensor| sensor.frames_per_drive_minute.is_none()));
+    }
+
+    #[test]
+    fn capture_and_replays_use_the_full_observation_span_without_speed() {
+        use crate::read_json_log;
+        use std::time::Duration;
+
+        let frames = concat!(
+            "{\"model\":\"Toyota-TPMS\",\"id\":1,\"time\":540,\"pressure_kPa\":220}\n",
+            "{\"model\":\"Toyota-TPMS\",\"id\":1,\"time\":660,\"pressure_kPa\":220}\n",
+        );
+        let live = Recording {
+            observation_duration: Some(Duration::from_secs(1200)),
+            ..read_json_log(frames.as_bytes()).unwrap()
+        };
+        let saved = format!("{frames}{{\"car_diag_capture_seconds\":1200}}\n");
+        let external = format!("{{\"time\":0}}\n{frames}{{\"time\":1200}}\n");
+        for recording in [
+            live,
+            read_json_log(saved.as_bytes()).unwrap(),
+            read_json_log(external.as_bytes()).unwrap(),
+        ] {
+            let analysis = rank_recording(&recording, &[], WheelCount::Four);
+            assert_eq!(analysis.duration_seconds, 1200.0);
+            assert_eq!(analysis.sensors[0].frames_per_drive_minute, Some(0.1));
+        }
+        let legacy = read_json_log(frames.as_bytes()).unwrap();
+        let analysis = rank_recording(&legacy, &[], WheelCount::Four);
+        assert_eq!(analysis.sensors[0].frames_per_drive_minute, Some(1.0));
     }
 
     #[test]

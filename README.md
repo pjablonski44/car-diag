@@ -1,5 +1,5 @@
 # car-diag
-Native Linux OBD-II, vehicle diagnostics and TPMS project for Ubuntu. The current foundation includes a CLI, simulator and receive-only TPMS sniffer; the desktop interface and enhanced vehicle data are planned.
+Native Linux OBD-II, vehicle diagnostics and TPMS project for Ubuntu. The desktop app and CLI support OBD-II diagnostics, receive-only TPMS capture and simulation.
 
 This project is an experiment in coding with AI bots: Devin sessions collaborated on the design and implementation. Simulator tests do not establish compatibility with real vehicles or adapters.
 
@@ -9,13 +9,16 @@ For a prebuilt Debian package, AppImage, or tarball, see the [Linux installation
 
 ```sh
 cargo build --release
+target/release/car-diag-gui
 target/release/car-diag-cli --sim connect-test
 target/release/car-diag-cli --sim dtc read
 target/release/car-diag-cli --sim live 0C 0D 24 --samples 4
 target/release/car-diag-cli --sim tpms sniff
 ```
 
-The compiled CLI does not need a Rust, Python or Java runtime. The [adapter setup guide](docs/ADAPTER_SETUP.md) helps you choose a dongle, connect it over USB, Bluetooth Classic or Wi-Fi, and troubleshoot a failed read-only connection test. Find the guide from `car-diag-cli --help` too.
+The compiled app and CLI do not need a Rust, Python or Java runtime. In the desktop app, enable **Simulator mode** and run the connection test or the noisy-drive simulator in **TPMS** to try the workflows without hardware. For a real connection, use the wizard or follow the [Ubuntu adapter setup guide](docs/ADAPTER_SETUP.md), available under **Help** and linked from `car-diag-cli --help`. Bluetooth Classic requires an existing RFCOMM serial device; direct pairing and BLE are not implemented.
+
+In **TPMS**, check `rtl_433`, select the band and enter a new JSONL path if you want to save the capture. Stop capture before replaying or exporting suggested IDs. Desktop live ranking uses radio capture time; replay can use an optional synchronized OBD speed CSV. The synthetic drive includes its own speed samples.
 
 `--trace FILE` records adapter exchanges to a new file; inspect for sensitive vehicle data before sharing it. Use `--replay FILE` with the same diagnostic command to replay a trace offline (for simulator connection traces, use `connect-test --vehicle simulator`). Traces containing a command timeout or a serial baud-rate retry cannot be replayed. If serial fallback succeeds, capture a new trace at the working rate: use the baud reported by `connect-test` as `--baud RATE`, and choose a new trace file.
 

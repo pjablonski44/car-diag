@@ -25,7 +25,13 @@ impl fmt::Display for ProtocolError {
             Self::Malformed => f.write_str("malformed protocol payload"),
             Self::UnexpectedService => f.write_str("unexpected protocol service or identifier"),
             Self::NegativeResponse { service, code } => {
-                write!(f, "negative response for 0x{service:02X}: NRC 0x{code:02X}")
+                write!(f, "negative response for 0x{service:02X}: NRC 0x{code:02X}")?;
+                match code {
+                    0x22 => f.write_str(" (conditions not correct)"),
+                    0x31 => f.write_str(" (request out of range)"),
+                    0x78 => f.write_str(" (response pending; no final response)"),
+                    _ => Ok(()),
+                }
             }
             Self::WrongSequence { expected, got } => {
                 write!(f, "ISO-TP sequence {got}, expected {expected}")
@@ -209,6 +215,76 @@ pub mod isotp {
 pub mod uds {
     use super::{positive_response, ProtocolError};
 
+    #[derive(Clone, Copy, Debug, PartialEq, Eq)]
+    pub enum Session {
+        Default = 1,
+        Extended = 3,
+    }
+
+    #[derive(Clone, Copy, Debug, PartialEq, Eq)]
+    pub enum Request {
+        ReadDid(u16),
+        ReadDtcs(u8),
+        Session(Session),
+        TesterPresent,
+    }
+
+    impl Request {
+        pub fn bytes(self) -> Vec<u8> {
+            match self {
+                Self::ReadDid(did) => read_data_by_identifier(did).into(),
+                Self::ReadDtcs(mask) => read_dtcs_by_status(mask).into(),
+                Self::Session(session) => vec![0x10, session as u8],
+                Self::TesterPresent => tester_present().into(),
+            }
+        }
+
+        pub fn parse(self, reply: &[u8]) -> Result<Reply<'_>, ProtocolError> {
+            let strip = |service, sub| {
+                positive_response(service, reply)?
+                    .strip_prefix(&[sub][..])
+                    .ok_or(ProtocolError::UnexpectedService)
+            };
+            Ok(match self {
+                Self::ReadDid(did) => Reply::Data(data_by_identifier(did, reply)?),
+                Self::ReadDtcs(_) => {
+                    let (&available, records) = strip(0x19, 2)?
+                        .split_first()
+                        .ok_or(ProtocolError::Malformed)?;
+                    let (records, tail) = records.as_chunks::<4>();
+                    if !tail.is_empty() {
+                        return Err(ProtocolError::Malformed);
+                    }
+                    Reply::Dtcs { available, records }
+                }
+                Self::Session(session) => {
+                    let timing = strip(0x10, session as u8)?;
+                    if !matches!(timing.len(), 0 | 4) {
+                        return Err(ProtocolError::Malformed);
+                    }
+                    Reply::Session
+                }
+                Self::TesterPresent => {
+                    if !strip(0x3e, 0)?.is_empty() {
+                        return Err(ProtocolError::Malformed);
+                    }
+                    Reply::TesterPresent
+                }
+            })
+        }
+    }
+
+    #[derive(Debug, PartialEq, Eq)]
+    pub enum Reply<'a> {
+        Data(&'a [u8]),
+        Dtcs {
+            available: u8,
+            records: &'a [[u8; 4]],
+        },
+        Session,
+        TesterPresent,
+    }
+
     pub fn read_data_by_identifier(did: u16) -> [u8; 3] {
         let [high, low] = did.to_be_bytes();
         [0x22, high, low]
@@ -301,5 +377,30 @@ mod tests {
                 code: 0x78
             })
         );
+    }
+
+    #[test]
+    fn uds_session_and_dtc_replies_are_typed() {
+        use uds::{Reply, Request, Session};
+        assert_eq!(Request::Session(Session::Extended).bytes(), [0x10, 3]);
+        assert_eq!(
+            Request::Session(Session::Default).parse(&[0x50, 1, 0, 50, 1, 244]),
+            Ok(Reply::Session)
+        );
+        assert!(Request::Session(Session::Default)
+            .parse(&[0x50, 2])
+            .is_err());
+        assert_eq!(
+            Request::TesterPresent.parse(&[0x7e, 0]),
+            Ok(Reply::TesterPresent)
+        );
+        assert_eq!(
+            Request::ReadDtcs(0xff).parse(&[0x59, 2, 0x8f, 1, 2, 3, 4]),
+            Ok(Reply::Dtcs {
+                available: 0x8f,
+                records: &[[1, 2, 3, 4]]
+            })
+        );
+        assert!(Request::ReadDtcs(0xff).parse(&[0x59, 2, 0xff, 1]).is_err());
     }
 }

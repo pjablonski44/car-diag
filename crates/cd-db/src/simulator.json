@@ -4,6 +4,10 @@
   "name": "Synthetic simulator (not a real vehicle profile)",
   "source": "cd-sim deterministic synthetic ECU fixture",
   "verified": false,
+  "pid_descriptions": {
+    "12": "Simulated engine speed. This fixture is stationary while checking the clear workflow's engine-off precondition.",
+    "13": "Synthetic road speed from the simulator's powertrain controller, not a wheel-speed measurement."
+  },
   "ecus": [
     {
       "name": "simulated PCM",
