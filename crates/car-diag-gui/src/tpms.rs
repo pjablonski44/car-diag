@@ -149,7 +149,7 @@ fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analy
             } else {
                 "finished"
             };
-            let saved = match (raw, output.file.is_some()) {
+            let saved = match (output.path, output.file.is_some()) {
                 (Some(path), true) => format!(" Saved JSONL to {}.", path.display()),
                 (Some(_), false) => " No raw output to save.".into(),
                 _ => String::new(),
