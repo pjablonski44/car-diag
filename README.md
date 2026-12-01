@@ -1,6 +1,8 @@
 # car-diag
 Native Linux OBD-II, vehicle diagnostics and TPMS project for Ubuntu. The current foundation includes a CLI and simulator; the desktop interface, enhanced vehicle data and TPMS workflows are planned.
 
+This project is an experiment in coding with AI bots: Devin sessions collaborated on the design and implementation. Simulator tests do not establish compatibility with real vehicles or adapters.
+
 ## Quick start
 
 ```sh
