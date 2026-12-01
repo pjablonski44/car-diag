@@ -564,6 +564,7 @@ dependencies = [
  "cd-db",
  "cd-diag",
  "cd-sim",
+ "cd-tpms",
  "cd-transport",
  "eframe",
  "egui_kittest",

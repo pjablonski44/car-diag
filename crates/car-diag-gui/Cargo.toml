@@ -8,6 +8,7 @@ cd-adapter.workspace = true
 cd-db.workspace = true
 cd-diag.workspace = true
 cd-sim.workspace = true
+cd-tpms.workspace = true
 cd-transport.workspace = true
 eframe = { version = "0.38.0", default-features = false, features = ["accesskit", "default_fonts", "glow", "links", "wayland", "x11"] }
 pulldown-cmark = { version = "0.13", default-features = false }

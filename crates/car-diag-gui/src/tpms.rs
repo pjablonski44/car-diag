@@ -1,0 +1,382 @@
+use cd_diag::new_private_file;
+use cd_tpms::{
+    rank, read_json_log, read_speed_log, write_suggestions_csv, Analysis, Band, Capture,
+    CaptureOptions, WheelCount,
+};
+use std::{
+    fs::File,
+    io::{self, BufReader, Write},
+    path::{Path, PathBuf},
+    sync::{
+        atomic::{AtomicBool, Ordering},
+        mpsc, Arc,
+    },
+    time::{Duration, Instant},
+};
+
+const RTL: &str = "rtl_433";
+const INSTALL: &str = "On Ubuntu, run sudo apt install rtl-sdr rtl-433, then check again. See the setup guide if the package or driver is unavailable.";
+
+enum Job {
+    Check,
+    Capture {
+        band: Band,
+        raw: Option<PathBuf>,
+        stop: Arc<AtomicBool>,
+    },
+    Simulate,
+    Replay {
+        raw: PathBuf,
+        speed: Option<PathBuf>,
+    },
+    Export {
+        path: PathBuf,
+        analysis: Arc<Analysis>,
+    },
+}
+
+enum Event {
+    Progress(Analysis),
+    Complete(Result<(Option<Analysis>, String), String>),
+}
+
+pub(crate) struct Worker {
+    jobs: mpsc::SyncSender<Job>,
+    events: mpsc::Receiver<Event>,
+}
+
+impl Worker {
+    pub fn start(wake: impl Fn() + Send + 'static) -> io::Result<Self> {
+        let (jobs, input) = mpsc::sync_channel(1);
+        let (output, events) = mpsc::channel();
+        std::thread::Builder::new()
+            .name("car-diag-tpms".into())
+            .spawn(move || {
+                let report = |event| {
+                    if output.send(event).is_ok() {
+                        wake();
+                    }
+                };
+                while let Ok(job) = input.recv() {
+                    let result = run(job, |update| report(Event::Progress(update)));
+                    report(Event::Complete(result.map_err(|err| err.to_string())));
+                }
+            })?;
+        Ok(Self { jobs, events })
+    }
+}
+
+fn check_radio() -> io::Result<()> {
+    Capture::check_executable(Path::new(RTL)).map_err(|err| {
+        io::Error::new(
+            err.kind(),
+            format!("rtl_433 is unavailable: {err}. {INSTALL}"),
+        )
+    })
+}
+
+fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analysis>, String)> {
+    match job {
+        Job::Check => {
+            check_radio()?;
+            Ok((
+                None,
+                "rtl_433 is available. Connect the USB SDR before starting.".into(),
+            ))
+        }
+        Job::Capture { band, raw, stop } => {
+            check_radio()?;
+            let output: Box<dyn Write> = match &raw {
+                Some(path) => Box::new(new_private_file(path)?),
+                None => Box::new(io::sink()),
+            };
+            let capture = Capture::new(CaptureOptions {
+                band,
+                duration: Duration::from_secs(8 * 3600),
+                protocols: vec![],
+            })?;
+            let mut last = None::<Instant>;
+            let recording = capture.record_live(Path::new(RTL), output, &stop, |recording| {
+                if last.is_none_or(|last| last.elapsed() >= Duration::from_secs(2)) {
+                    last = Some(Instant::now());
+                    progress(rank(&recording.samples, &[], WheelCount::Four));
+                }
+            })?;
+            let ended = if stop.load(Ordering::Relaxed) {
+                "stopped"
+            } else {
+                "finished"
+            };
+            let saved = raw.map_or_else(String::new, |path| {
+                format!(" Saved JSONL to {}.", path.display())
+            });
+            Ok((
+                Some(rank(&recording.samples, &[], WheelCount::Four)),
+                format!("Capture on {band} {ended}.{saved}"),
+            ))
+        }
+        Job::Simulate => {
+            let (mut raw, mut speed) = (Vec::new(), Vec::new());
+            cd_sim::tpms::write_tpms_drive(4, &mut raw, &mut speed)?;
+            let recording = read_json_log(raw.as_slice())?;
+            let speed = read_speed_log(speed.as_slice())?;
+            Ok((
+                Some(rank(&recording.samples, &speed, WheelCount::Four)),
+                "Synthetic one-hour drive complete; no radio or vehicle was used.".into(),
+            ))
+        }
+        Job::Replay { raw, speed } => {
+            let recording = read_json_log(BufReader::new(File::open(&raw)?))?;
+            let speed = speed
+                .map(|path| read_speed_log(BufReader::new(File::open(path)?)))
+                .transpose()?
+                .unwrap_or_default();
+            Ok((
+                Some(rank(&recording.samples, &speed, WheelCount::Four)),
+                format!("Replayed {}. No radio or vehicle was used.", raw.display()),
+            ))
+        }
+        Job::Export { path, analysis } => {
+            write_suggestions_csv(&analysis, new_private_file(&path)?)?;
+            Ok((
+                None,
+                format!("Suggested IDs exported to {}.", path.display()),
+            ))
+        }
+    }
+}
+
+pub(crate) struct Model {
+    pub worker: Option<Worker>,
+    pub band: Band,
+    pub raw_path: String,
+    pub speed_path: String,
+    pub export_path: String,
+    pub analysis: Option<Arc<Analysis>>,
+    pub message: String,
+    pub error: bool,
+    pub busy: bool,
+    pub source: &'static str,
+    stop: Option<Arc<AtomicBool>>,
+}
+
+impl Default for Model {
+    fn default() -> Self {
+        Self {
+            worker: None,
+            band: Band::Mhz433,
+            raw_path: String::new(),
+            speed_path: String::new(),
+            export_path: String::new(),
+            analysis: None,
+            message: String::new(),
+            error: false,
+            busy: false,
+            source: "",
+            stop: None,
+        }
+    }
+}
+
+impl Model {
+    pub fn check(&mut self) {
+        self.send(Job::Check, "Checking rtl_433...");
+    }
+
+    pub fn start(&mut self, sim: bool) {
+        let started = if sim {
+            self.send(Job::Simulate, "Running the synthetic drive...")
+        } else {
+            let stop = Arc::new(AtomicBool::new(false));
+            let started = self.send(
+                Job::Capture {
+                    band: self.band,
+                    raw: path(&self.raw_path),
+                    stop: Arc::clone(&stop),
+                },
+                &format!("Listening on {}...", self.band),
+            );
+            if started {
+                self.stop = Some(stop);
+            }
+            started
+        };
+        if started {
+            self.analysis = None;
+            self.source = if sim {
+                "Simulator (synthetic OBD speed)"
+            } else {
+                "Radio capture (no OBD speed)"
+            };
+        }
+    }
+
+    pub fn replay(&mut self) {
+        if let Some(raw) = path(&self.raw_path) {
+            let speed = path(&self.speed_path);
+            let source = if speed.is_some() {
+                "Replay (OBD speed log supplied)"
+            } else {
+                "Replay (no OBD speed)"
+            };
+            if self.send(Job::Replay { raw, speed }, "Reading the saved capture...") {
+                self.analysis = None;
+                self.source = source;
+            }
+        }
+    }
+
+    pub fn export(&mut self) {
+        if let (Some(path), Some(analysis)) = (path(&self.export_path), &self.analysis) {
+            if !analysis.suggestions.is_empty() {
+                self.send(
+                    Job::Export {
+                        path,
+                        analysis: Arc::clone(analysis),
+                    },
+                    "Writing suggested IDs...",
+                );
+            }
+        }
+    }
+
+    pub fn can_stop(&self) -> bool {
+        self.stop
+            .as_ref()
+            .is_some_and(|stop| !stop.load(Ordering::Relaxed))
+    }
+
+    pub fn stop(&mut self) {
+        if let Some(stop) = &self.stop {
+            stop.store(true, Ordering::Relaxed);
+            self.message = "Stopping capture and finishing the log...".into();
+        }
+    }
+
+    fn send(&mut self, job: Job, message: &str) -> bool {
+        if self.busy {
+            return false;
+        }
+        if !self
+            .worker
+            .as_ref()
+            .is_some_and(|worker| worker.jobs.try_send(job).is_ok())
+        {
+            self.error = true;
+            self.message = "The TPMS worker is unavailable.".into();
+            return false;
+        }
+        self.busy = true;
+        self.error = false;
+        self.message = message.into();
+        true
+    }
+
+    pub fn update(&mut self) {
+        while let Some(worker) = &self.worker {
+            match worker.events.try_recv() {
+                Ok(Event::Progress(analysis)) => self.analysis = Some(Arc::new(analysis)),
+                Ok(Event::Complete(result)) => {
+                    self.stop = None;
+                    self.busy = false;
+                    self.error = result.is_err();
+                    match result {
+                        Ok((analysis, message)) => {
+                            if let Some(analysis) = analysis {
+                                self.analysis = Some(Arc::new(analysis));
+                            }
+                            self.message = message;
+                        }
+                        Err(err) => self.message = err,
+                    }
+                }
+                Err(mpsc::TryRecvError::Empty) => break,
+                Err(mpsc::TryRecvError::Disconnected) => {
+                    self.worker = None;
+                    self.stop = None;
+                    self.busy = false;
+                    self.error = true;
+                    self.message = "The TPMS worker stopped. Restart the application.".into();
+                }
+            }
+        }
+    }
+}
+
+impl Drop for Model {
+    fn drop(&mut self) {
+        self.stop();
+    }
+}
+
+fn path(value: &str) -> Option<PathBuf> {
+    let value = value.trim();
+    (!value.is_empty()).then(|| PathBuf::from(value))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn simulator_job_updates_the_model_with_ranked_wheels_and_rate() {
+        let (jobs, input) = mpsc::sync_channel(1);
+        let (output, events) = mpsc::channel();
+        let mut model = Model::default();
+        model.worker = Some(Worker { jobs, events });
+        model.start(true);
+        assert!(model.busy && !model.can_stop());
+        let job = input.try_recv().unwrap();
+        assert!(matches!(job, Job::Simulate));
+        output
+            .send(Event::Complete(
+                run(job, |_| {}).map_err(|err| err.to_string()),
+            ))
+            .unwrap();
+        model.update();
+        assert!(!model.busy && !model.error);
+        let analysis = model.analysis.as_ref().unwrap();
+        assert_eq!(analysis.suggestions.len(), 4);
+        for id in &analysis.suggestions {
+            assert!(cd_sim::tpms::OWN_IDS[..4].contains(&id.0));
+            let sensor = analysis
+                .sensors
+                .iter()
+                .find(|sensor| sensor.id == *id)
+                .unwrap();
+            assert!(sensor.frames_per_drive_minute.unwrap() > 0.0);
+        }
+        model.export_path = "wheels.csv".into();
+        model.export();
+        assert!(
+            matches!(input.try_recv(), Ok(Job::Export { path, .. }) if path == Path::new("wheels.csv"))
+        );
+    }
+
+    #[test]
+    fn capture_stop_retains_the_latest_ranking_until_completion() {
+        let (jobs, input) = mpsc::sync_channel(1);
+        let (output, events) = mpsc::channel();
+        let mut model = Model::default();
+        model.worker = Some(Worker { jobs, events });
+        model.band = Band::Mhz315;
+        model.raw_path = "capture.jsonl".into();
+        model.start(false);
+        let Job::Capture { band, raw, stop } = input.try_recv().unwrap() else {
+            panic!("expected capture");
+        };
+        assert_eq!(band, Band::Mhz315);
+        assert_eq!(raw.as_deref(), Some(Path::new("capture.jsonl")));
+        output.send(Event::Progress(Analysis::default())).unwrap();
+        model.update();
+        assert!(model.analysis.is_some());
+        model.stop();
+        assert!(stop.load(Ordering::Relaxed));
+        assert!(model.busy && !model.can_stop());
+        output
+            .send(Event::Complete(Ok((None, "Stopped".into()))))
+            .unwrap();
+        model.update();
+        assert!(!model.busy && model.analysis.is_some());
+    }
+}

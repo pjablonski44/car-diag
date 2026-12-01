@@ -48,6 +48,7 @@ impl Screen {
 
 pub(crate) struct Model {
     worker: Worker,
+    pub tpms: crate::tpms::Model,
     startup_scan: bool,
     pub screen: Screen,
     pub sim: bool,
@@ -85,6 +86,7 @@ impl Model {
     pub(crate) fn idle(worker: Worker) -> Self {
         Self {
             worker,
+            tpms: crate::tpms::Model::default(),
             startup_scan: false,
             screen: Screen::default(),
             sim: false,
@@ -126,6 +128,7 @@ impl Model {
     }
 
     pub fn update(&mut self, time: f64) {
+        self.tpms.update();
         loop {
             match self.worker.results.try_recv() {
                 Ok(result) => {
@@ -224,7 +227,7 @@ impl Model {
     }
 
     pub fn set_mode(&mut self, sim: bool) {
-        if self.sim != sim && self.busy.is_none() {
+        if self.sim != sim && self.busy.is_none() && !self.tpms.busy {
             self.disconnect();
             self.sim = sim;
         }

@@ -22,7 +22,7 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
                 );
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                     let mut sim = model.sim;
-                    let busy = model.busy.is_some();
+                    let busy = model.busy.is_some() || model.tpms.busy;
                     ui.scope(|ui| {
                         ui.visuals_mut().override_text_color = Some(Color32::WHITE);
                         if ui
@@ -110,7 +110,7 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
                     Screen::Dtcs => dtcs(ui, model),
                     Screen::Live => live(ui, model),
                     Screen::Help => help::show(ui),
-                    Screen::Tpms => tpms(ui, model),
+                    Screen::Tpms => crate::tpms_view::show(ui, model),
                 });
         });
 }
@@ -129,7 +129,7 @@ fn connection(ui: &mut Ui, model: &mut Model) {
         "01  Choose an adapter",
         "Plug in the dongle, park safely and follow the vehicle manual for ignition.",
     );
-    let editable = model.busy.is_none() && !model.connected;
+    let editable = model.busy.is_none() && !model.connected && !model.tpms.busy;
     ui.add_enabled_ui(editable, |ui| {
         ui.horizontal_wrapped(|ui| {
             for (kind, label) in [(Kind::Usb, "USB serial"), (Kind::Bluetooth, "Bluetooth RFCOMM"), (Kind::Tcp, "Wi-Fi TCP")] {
@@ -428,19 +428,6 @@ fn live(ui: &mut Ui, model: &mut Model) {
     for reading in &model.live {
         ui.monospace(reading);
     }
-}
-
-fn tpms(ui: &mut Ui, model: &mut Model) {
-    section(
-        ui,
-        "Receive-only wheel sensor capture",
-        "Radio capture is not connected to this desktop milestone yet.",
-    );
-    ui.label("The TPMS tab will display capture and replay once the separate sniffer milestone lands. It does not transmit or program sensors.");
-    if ui.button("See SDR and antenna guidance").clicked() {
-        model.navigate(Screen::Help);
-    }
-    // TODO: wire capture and replay to cd-tpms once the sniffer is on main.
 }
 
 #[cfg(test)]

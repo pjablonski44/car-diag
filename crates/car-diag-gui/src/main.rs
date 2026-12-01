@@ -1,5 +1,7 @@
 mod help;
 mod state;
+mod tpms;
+mod tpms_view;
 mod view;
 mod worker;
 
@@ -18,9 +20,11 @@ fn main() -> eframe::Result {
         Box::new(|cc| {
             cc.egui_ctx.set_visuals(egui::Visuals::light());
             let ctx = cc.egui_ctx.clone();
-            Ok(Box::new(App {
-                model: state::Model::new(worker::Worker::start(move || ctx.request_repaint())?),
-            }))
+            let mut model =
+                state::Model::new(worker::Worker::start(move || ctx.request_repaint())?);
+            let ctx = cc.egui_ctx.clone();
+            model.tpms.worker = Some(tpms::Worker::start(move || ctx.request_repaint())?);
+            Ok(Box::new(App { model }))
         }),
     )
 }
