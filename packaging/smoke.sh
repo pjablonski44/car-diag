@@ -9,10 +9,27 @@ fi
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 mkdir "$work/tar"
-dpkg-deb --extract "$1" "$work/deb"
+if command -v sudo >/dev/null && sudo -n true 2>/dev/null; then
+    echo "Installing the Debian package"
+    sudo -n apt-get install -y --reinstall "$(realpath -- "$1")"
+    dpkg -s car-diag | grep -Fx 'Status: install ok installed'
+    rule=70-car-diag-obd.rules
+    if [[ ! -f "/lib/udev/rules.d/$rule" && ! -f "/usr/lib/udev/rules.d/$rule" ]]; then
+        echo "Expected an installed udev rule: $rule" >&2
+        exit 1
+    fi
+    echo "Verified installed udev rule: $rule"
+    deb_cli=/usr/bin/car-diag
+elif [[ "${CI:-}" == true ]]; then
+    echo "CI requires noninteractive sudo to install the Debian package" >&2
+    exit 1
+else
+    echo "Noninteractive sudo unavailable; testing an extracted Debian package locally"
+    dpkg-deb --extract "$1" "$work/deb"
+    deb_cli="$work/deb/usr/bin/car-diag"
+fi
 tar -xzf "$2" -C "$work/tar"
 
-deb_cli="$work/deb/usr/bin/car-diag"
 shopt -s nullglob
 tar_cli=("$work"/tar/car-diag-*/bin/car-diag)
 if [[ "${REQUIRE_CLI:-0}" == 0 && ! -e "$deb_cli" ]] && (( ${#tar_cli[@]} == 0 )); then
