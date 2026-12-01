@@ -512,57 +512,68 @@ fn clear_dtcs(
     }
     println!("Warning: Mode 04 can erase freeze frames and reset emissions readiness. The backup is diagnostic evidence, not a restore file.");
     let mut failures = Vec::new();
-    for id in target_ecus {
-        writeln!(saved, "Mode 04 planned for {}", source(Some(id)))?;
-        saved.sync_all()?;
-        adapter.set_header(0x7df)?;
-        check_dtc_clear_preconditions(adapter)?;
-        adapter.set_header(id - 8)?;
-        let location = source(Some(id));
-        match adapter.expect_dtc_clear(true).unwrap().clear() {
-            Ok(replies) if replies.iter().any(|reply| reply.source == Some(id)) => {
-                println!("Clear acknowledged by {location}")
-            }
-            Ok(_) => record_clear_failure(
-                &mut saved,
-                &mut failures,
-                format!("{location} did not acknowledge the clear"),
-            )?,
-            Err(err) => record_clear_failure(
-                &mut saved,
-                &mut failures,
-                format!("{location} clear acknowledgment failed: {err}"),
-            )?,
-        }
-        for &(mode, request, label) in &categories(Category::All)[..2] {
-            let verification = adapter
-                .read_only()
-                .query(request)
-                .map_err(|err| err.to_string())
-                .and_then(|replies| {
-                    let reply = replies
-                        .iter()
-                        .find(|response| response.source == Some(id))
-                        .ok_or("no matching ECU reply")?;
-                    obd::dtcs(mode, &reply.data, true).map_err(|err| err.to_string())
-                });
-            match verification {
-                Ok(codes) if codes.is_empty() => {
-                    writeln!(saved, "Verified no {label} emissions DTCs on {location}")?
+    let mut attempted_clear = false;
+    let result = (|| -> Result<()> {
+        for id in target_ecus {
+            writeln!(saved, "Mode 04 planned for {}", source(Some(id)))?;
+            saved.sync_all()?;
+            adapter.set_header(0x7df)?;
+            check_dtc_clear_preconditions(adapter)?;
+            adapter.set_header(id - 8)?;
+            let location = source(Some(id));
+            attempted_clear = true;
+            match adapter.expect_dtc_clear(true).unwrap().clear() {
+                Ok(replies) if replies.iter().any(|reply| reply.source == Some(id)) => {
+                    println!("Clear acknowledged by {location}")
                 }
-                Ok(codes) => record_clear_failure(
+                Ok(_) => record_clear_failure(
                     &mut saved,
                     &mut failures,
-                    format!("{location} still reports {label} DTCs after clear: {codes:?}"),
+                    format!("{location} did not acknowledge the clear"),
                 )?,
                 Err(err) => record_clear_failure(
                     &mut saved,
                     &mut failures,
-                    format!("{location} could not verify {label} DTCs: {err}"),
+                    format!("{location} clear acknowledgment failed: {err}"),
                 )?,
             }
+            for &(mode, request, label) in &categories(Category::All)[..2] {
+                let verification = adapter
+                    .read_only()
+                    .query(request)
+                    .map_err(|err| err.to_string())
+                    .and_then(|replies| {
+                        let reply = replies
+                            .iter()
+                            .find(|response| response.source == Some(id))
+                            .ok_or("no matching ECU reply")?;
+                        obd::dtcs(mode, &reply.data, true).map_err(|err| err.to_string())
+                    });
+                match verification {
+                    Ok(codes) if codes.is_empty() => {
+                        writeln!(saved, "Verified no {label} emissions DTCs on {location}")?
+                    }
+                    Ok(codes) => record_clear_failure(
+                        &mut saved,
+                        &mut failures,
+                        format!("{location} still reports {label} DTCs after clear: {codes:?}"),
+                    )?,
+                    Err(err) => record_clear_failure(
+                        &mut saved,
+                        &mut failures,
+                        format!("{location} could not verify {label} DTCs: {err}"),
+                    )?,
+                }
+            }
+            saved.sync_all()?;
         }
-        saved.sync_all()?;
+        Ok(())
+    })();
+    if let Err(err) = result {
+        if !attempted_clear {
+            return Err(err);
+        }
+        failures.push(err.to_string());
     }
     if !failures.is_empty() {
         return Err(format!(
@@ -838,6 +849,29 @@ mod tests {
         assert!(error
             .to_string()
             .contains("ECU 7E9 did not provide a pending-code (Mode 07) backup"));
+        std::fs::remove_file(backup).unwrap();
+    }
+
+    #[test]
+    fn later_safety_abort_preserves_earlier_clear_failure() {
+        let mut vehicle = cd_sim::Vehicle::default().stationary(true);
+        let mut cleared = false;
+        let mut adapter = test_adapter(move |command| match command {
+            b"04" => {
+                assert!(!cleared, "must not clear the second ECU");
+                cleared = true;
+                Ok(b"NO DATA\r>".to_vec())
+            }
+            b"ATRV" if cleared => Ok(b"11.0V\r>".to_vec()),
+            _ => vehicle.respond(command),
+        });
+        let backup = backup_path("abort-after-clear");
+        let error = clear_dtcs(&mut adapter, &backup, Protocol::Can11Bit500)
+            .unwrap_err()
+            .to_string();
+        assert!(error.contains("do not retry blindly"));
+        assert!(error.contains("ECU 7E8 clear acknowledgment failed"));
+        assert!(error.contains("voltage is 11.0 V"));
         std::fs::remove_file(backup).unwrap();
     }
 }
