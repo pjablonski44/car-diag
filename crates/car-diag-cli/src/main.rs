@@ -306,6 +306,12 @@ fn test_connection(
             .collect()
     };
     for (id, rx_id, label) in candidates {
+        if id == 0x7df {
+            println!(
+                "NOT CONFIRMED {label}: 7DF is a functional broadcast, not a physical address"
+            );
+            continue;
+        }
         adapter.set_header(id)?;
         match adapter.read_only().query(ReadRequest::Live(0)) {
             Ok(replies) if replies.iter().any(|r| r.source == Some(rx_id) && supported_pid_reply(r)) =>
@@ -700,5 +706,25 @@ mod tests {
         assert!(evidence.contains("Verified no Pending emissions DTCs on ECU 7E9"));
         assert!(evidence.contains("Verified no Stored emissions DTCs on ECU 7EA"));
         std::fs::remove_file(backup).unwrap();
+    }
+
+    #[test]
+    fn connection_never_counts_a_functional_reply_as_a_physical_probe() {
+        let mut vehicle = cd_sim::Vehicle::default();
+        let mut requests = 0;
+        let mut adapter = test_adapter(move |command| {
+            if command == b"0100" {
+                requests += 1;
+                assert!(
+                    requests <= 2,
+                    "one protocol detection and one functional test only"
+                );
+            }
+            vehicle.respond(command)
+        });
+        let mut profile = VehicleProfile::load_named("simulator").unwrap();
+        profile.ecus.truncate(1);
+        profile.ecus[0].request_id = 0x7df;
+        test_connection(&mut adapter, Protocol::Can11Bit500, Some(&profile)).unwrap();
     }
 }

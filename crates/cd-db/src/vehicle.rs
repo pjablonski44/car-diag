@@ -64,10 +64,13 @@ impl VehicleProfile {
                 || !requests.insert(ecu.request_id)
                 || !responses.insert(ecu.response_id)
                 || ecu.request_id == ecu.response_id
+                || ecu.request_id == 0x7df
                 || ecu.request_id > 0x7ff
                 || ecu.response_id > 0x7ff
             {
-                return Err(invalid("invalid or duplicate 11-bit ECU address"));
+                return Err(invalid(
+                    "invalid, functional broadcast, or duplicate 11-bit ECU address",
+                ));
             }
             let mut dids = HashSet::new();
             for did in &ecu.dids {
@@ -133,5 +136,12 @@ mod tests {
         );
         assert!(VehicleProfile::parse(&filename.replace("2017", "2016")).is_err());
         assert!(VehicleProfile::load_named("../outside").is_err());
+    }
+
+    #[test]
+    fn rejects_functional_broadcast_as_physical_request_address() {
+        let filename = include_str!("simulator.json");
+        let error = VehicleProfile::parse(&filename.replace("2016", "2015")).unwrap_err();
+        assert!(error.to_string().contains("functional broadcast"));
     }
 }
