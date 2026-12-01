@@ -133,12 +133,17 @@ pub struct Adapter<T> {
 struct ElmLink<T> {
     transport: T,
     timeout: Duration,
+    awaiting_prompt: bool,
 }
 
 impl<T: Transport> Adapter<T> {
     pub fn new(transport: T, timeout: Duration) -> Self {
         Self {
-            link: ElmLink { transport, timeout },
+            link: ElmLink {
+                transport,
+                timeout,
+                awaiting_prompt: false,
+            },
             identity: None,
             capabilities: Capabilities::default(),
             protocol: None,
@@ -180,6 +185,7 @@ impl<T: Transport> Adapter<T> {
                         continue;
                     }
                     self.link.transport.set_baud_rate(baud)?;
+                    self.link.awaiting_prompt = false;
                     match self.initialize() {
                         Ok(identity) => return Ok((identity, baud)),
                         Err(err) => last = err,
@@ -308,10 +314,21 @@ impl<T: Transport> Adapter<T> {
 
 impl<T: Transport> ElmLink<T> {
     fn command(&mut self, command: &str) -> Result<String, Error> {
+        if self.awaiting_prompt {
+            self.read_until_prompt(None)?;
+        }
+        self.awaiting_prompt = true;
         self.transport
             .write_all(format!("{command}\r").as_bytes())?;
         self.transport.flush()?;
         let mut response = Vec::new();
+        self.read_until_prompt(Some(&mut response))?;
+        let text = std::str::from_utf8(&response)
+            .map_err(|_| Error::Malformed("non-ASCII adapter output".into()))?;
+        clean_reply(text, command)
+    }
+
+    fn read_until_prompt(&mut self, mut response: Option<&mut Vec<u8>>) -> Result<(), Error> {
         let deadline = Instant::now() + self.timeout;
         let mut chunk = [0; 128];
         loop {
@@ -322,14 +339,17 @@ impl<T: Transport> ElmLink<T> {
                 Ok(0) => return Err(io::Error::from(io::ErrorKind::UnexpectedEof).into()),
                 Ok(n) => {
                     let end = chunk[..n].iter().position(|&byte| byte == b'>');
-                    response.extend_from_slice(&chunk[..end.unwrap_or(n)]);
-                    if response.len() > 65536 {
-                        return Err(Error::Malformed("response too long".into()));
+                    if end.is_some() {
+                        self.awaiting_prompt = false;
+                    }
+                    if let Some(response) = response.as_deref_mut() {
+                        response.extend_from_slice(&chunk[..end.unwrap_or(n)]);
+                        if response.len() > 65536 {
+                            return Err(Error::Malformed("response too long".into()));
+                        }
                     }
                     if end.is_some() {
-                        let text = std::str::from_utf8(&response)
-                            .map_err(|_| Error::Malformed("non-ASCII adapter output".into()))?;
-                        return clean_reply(text, command);
+                        return Ok(());
                     }
                 }
                 Err(err)
@@ -563,6 +583,24 @@ impl<T: Transport + 'static> Worker<T> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn discards_late_clear_reply_before_writing_readback() {
+        let mut commands = Vec::new();
+        let transport = cd_transport::MemoryTransport::new(move |command: &[u8]| {
+            commands.push(command.to_vec());
+            match commands.as_slice() {
+                [clear] if clear == b"04" => Ok(b"44\r>".to_vec()),
+                [clear, read] if clear == b"04" && read == b"03" => Ok(b"43 00\r>".to_vec()),
+                _ => panic!("unexpected commands: {commands:?}"),
+            }
+        });
+        let mut adapter = Adapter::new(transport, Duration::ZERO);
+        assert!(matches!(adapter.command("04"), Err(Error::Timeout)));
+        assert!(matches!(adapter.command("03"), Err(Error::Timeout)));
+        adapter.link.timeout = Duration::from_millis(100);
+        assert_eq!(adapter.command("03").unwrap(), "43 00");
+    }
 
     #[test]
     fn reply_status_and_echo() {
