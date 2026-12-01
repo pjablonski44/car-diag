@@ -201,7 +201,7 @@ fn read(target: Target, sim: bool, state: Option<&Path>, trace: Option<&Path>) -
     }
     let mut vehicle = Vehicle::default();
     if let Some(state) = state {
-        vehicle = vehicle.with_coding_state(service(coding::load_simulator_state(state))?);
+        vehicle = vehicle.with_coding_state(service(coding::load_simulator_state(state, None))?);
     }
     describe(&target);
     print_value(&service(target.read(&mut vehicle))?);
@@ -239,19 +239,14 @@ fn update(
         .state
         .as_deref()
         .ok_or("coding requires --state PATH")?;
-    let names = [
-        absolute_file(backup)?,
-        absolute_file(trace)?,
-        absolute_file(state)?,
-    ];
-    if names[0] == names[1] || names[0] == names[2] || names[1] == names[2] {
-        return Err("--backup, --trace, and --state must be distinct paths".into());
+    if absolute_file(backup)? == absolute_file(trace)? {
+        return Err("--backup and --trace must be distinct paths".into());
     }
-    let previous = service(coding::load_simulator_state(state))?;
+    let evidence = Evidence { backup, trace };
+    let previous = service(coding::load_simulator_state(state, Some(evidence)))?;
     let mut vehicle = Vehicle::default()
         .stationary(true)
         .with_coding_state(previous.clone());
-    let evidence = Evidence { backup, trace };
     let confirm = |saved: &Backup, desired: &[u8]| {
         println!(
             "Backup saved to {}. Current: {:02X?}; requested: {:02X?}.",

@@ -1,4 +1,6 @@
-use cd_diag::coding::{ids_from_export, Backup, Change, Evidence, Outcome, Target, Value};
+use cd_diag::coding::{
+    ids_from_export, load_simulator_state, Backup, Change, Evidence, Outcome, Target, Value,
+};
 use cd_sim::{coding::Fault as CodingFault, Fault, Personality, Vehicle};
 use std::{
     fs,
@@ -7,6 +9,39 @@ use std::{
 };
 
 const OVERLAY: &str = "lexus-lx570-2013";
+
+#[test]
+fn state_cannot_alias_an_evidence_file() {
+    let files = Artifacts::new();
+    let state = files.0.join("state.json");
+    let backup = files.0.join("backup.json");
+    let trace = files.0.join("trace.jsonl");
+    let error = load_simulator_state(
+        &state,
+        Some(Evidence {
+            backup: &state,
+            trace: &trace,
+        }),
+    )
+    .unwrap_err();
+    assert!(error.to_string().contains("same file"));
+    assert!(!state.exists());
+
+    load_simulator_state(&state, None).unwrap();
+    fs::hard_link(&state, &backup).unwrap();
+    let previous = fs::read(&state).unwrap();
+    let error = load_simulator_state(
+        &state,
+        Some(Evidence {
+            backup: &backup,
+            trace: &trace,
+        }),
+    )
+    .unwrap_err();
+    assert!(error.to_string().contains("same file"));
+    assert_eq!(previous, fs::read(&backup).unwrap());
+    assert!(!trace.exists());
+}
 
 struct Artifacts(PathBuf);
 

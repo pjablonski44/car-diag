@@ -36,6 +36,7 @@ pub struct Backup {
     pub timestamp_unix_seconds: u64,
 }
 
+#[derive(Clone, Copy)]
 pub struct Evidence<'a> {
     pub backup: &'a Path,
     pub trace: &'a Path,
@@ -210,20 +211,61 @@ impl Backup {
     }
 }
 
-pub fn load_simulator_state(path: &Path) -> Result<State> {
+pub fn load_simulator_state(path: &Path, evidence: Option<Evidence<'_>>) -> Result<State> {
     match File::open(path) {
-        Ok(file) => Ok(serde_json::from_reader(file)?),
+        Ok(file) => {
+            reject_state_evidence_alias(path, evidence)?;
+            Ok(serde_json::from_reader(file)?)
+        }
         Err(err) if err.kind() == io::ErrorKind::NotFound => {
             let state = State::new()?;
             let parent = open_evidence_parent(path)?;
             let mut file = new_private_file(path)?;
-            serde_json::to_writer(&mut file, &state)?;
-            file.sync_all()?;
-            parent.sync_all()?;
-            Ok(state)
+            let result = (|| -> Result<State> {
+                reject_state_evidence_alias(path, evidence)?;
+                serde_json::to_writer(&mut file, &state)?;
+                file.sync_all()?;
+                parent.sync_all()?;
+                Ok(state)
+            })();
+            if result.is_err() {
+                drop(file);
+                let _ = fs::remove_file(path);
+            }
+            result
         }
         Err(err) => Err(err.into()),
     }
+}
+
+fn reject_state_evidence_alias(state: &Path, evidence: Option<Evidence<'_>>) -> Result<()> {
+    let Some(evidence) = evidence else {
+        return Ok(());
+    };
+    for output in [evidence.backup, evidence.trace] {
+        match fs::metadata(output) {
+            Ok(_) if same_file(state, output)? => {
+                return Err("--state must not name the same file as --backup or --trace".into());
+            }
+            Ok(_) => {}
+            Err(err) if err.kind() == io::ErrorKind::NotFound => {}
+            Err(err) => return Err(err.into()),
+        }
+    }
+    Ok(())
+}
+
+#[cfg(unix)]
+fn same_file(left: &Path, right: &Path) -> io::Result<bool> {
+    use std::os::unix::fs::MetadataExt;
+    let left = fs::metadata(left)?;
+    let right = fs::metadata(right)?;
+    Ok((left.dev(), left.ino()) == (right.dev(), right.ino()))
+}
+
+#[cfg(not(unix))]
+fn same_file(left: &Path, right: &Path) -> io::Result<bool> {
+    Ok(left.canonicalize()? == right.canonicalize()?)
 }
 
 pub fn save_simulator_state(path: &Path, state: &State) -> Result<()> {
