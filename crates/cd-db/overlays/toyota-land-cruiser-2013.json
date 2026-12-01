@@ -139,6 +139,36 @@
       ]
     }
   ],
+  "coding": [
+    {
+      "id": "tpms-main",
+      "ecu": "tpms",
+      "did": 57633,
+      "source": "Synthetic cd-sim fixture; not an OEM mapping",
+      "verified": false,
+      "length": 20,
+      "layout": {
+        "kind": "tpms-ids",
+        "offset": 0,
+        "min_ids": 4,
+        "slots": 5
+      }
+    },
+    {
+      "id": "tpms-alternate",
+      "ecu": "tpms",
+      "did": 57634,
+      "source": "Synthetic cd-sim fixture; not an OEM mapping",
+      "verified": false,
+      "length": 20,
+      "layout": {
+        "kind": "tpms-ids",
+        "offset": 0,
+        "min_ids": 4,
+        "slots": 5
+      }
+    }
+  ],
   "recipes": [
     {
       "id": "transmission",

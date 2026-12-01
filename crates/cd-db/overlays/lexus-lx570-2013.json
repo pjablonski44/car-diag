@@ -12,6 +12,14 @@
   "verified": false,
   "ecus": [
     {
+      "id": "body",
+      "name": "Synthetic body ECU",
+      "bus": "ms-can",
+      "request_id": 1888,
+      "response_id": 1896,
+      "dids": []
+    },
+    {
       "id": "engine",
       "name": "Engine ECU",
       "bus": "hs-can",
@@ -137,6 +145,63 @@
           ]
         }
       ]
+    }
+  ],
+  "coding": [
+    {
+      "id": "tpms-main",
+      "ecu": "tpms",
+      "did": 57633,
+      "source": "Synthetic cd-sim fixture; not an OEM mapping",
+      "verified": false,
+      "length": 20,
+      "layout": {
+        "kind": "tpms-ids",
+        "offset": 0,
+        "min_ids": 4,
+        "slots": 5
+      }
+    },
+    {
+      "id": "tpms-alternate",
+      "ecu": "tpms",
+      "did": 57634,
+      "source": "Synthetic cd-sim fixture; not an OEM mapping",
+      "verified": false,
+      "length": 20,
+      "layout": {
+        "kind": "tpms-ids",
+        "offset": 0,
+        "min_ids": 4,
+        "slots": 5
+      }
+    },
+    {
+      "id": "auto-lock",
+      "ecu": "body",
+      "did": 58113,
+      "source": "Synthetic cd-sim fixture; not an OEM mapping",
+      "verified": false,
+      "length": 2,
+      "layout": {
+        "kind": "choice",
+        "offset": 1,
+        "mask": 3,
+        "values": [
+          {
+            "label": "off",
+            "value": 0
+          },
+          {
+            "label": "15 km/h",
+            "value": 1
+          },
+          {
+            "label": "20 km/h",
+            "value": 2
+          }
+        ]
+      }
     }
   ],
   "recipes": []
