@@ -36,6 +36,8 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
                     tpms.start(false);
                 }
             });
+            path_input(ui, "Decoder IDs", &mut tpms.decoder_ids, "Optional; separate IDs with spaces or commas");
+            ui.label("Use the IDs from rtl_433 -R help, as with the CLI's --protocol option. Leave blank for rtl_433 defaults.");
         }
         ui.add_space(8.0);
         path_input(

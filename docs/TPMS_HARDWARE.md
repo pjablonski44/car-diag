@@ -22,7 +22,7 @@ The package is named `rtl-433`; the executable is `rtl_433`. Availability and av
 
 - If no device opens, check `lsusb`, reconnect the dongle, and close other SDR applications. Make sure your distro or the receiver vendor's USB udev rules grant your user access; do not run car-diag as root.
 - If the kernel DVB driver claims the interface, see `rtl_test` output and `lsmod | rg 'dvb_usb_rtl28xxu|rtl2832'` (or use `grep -E` if ripgrep is not installed). Follow the distro or vendor's guidance for releasing the interface; do not disable a driver needed by other TV tuners. V4 tuning problems may require the V4-aware library even when USB access works.
-- Decoder numbers are from `rtl_433 -R help`, not RF frequencies. Use the default decoder set first, or add one or more `--protocol NUMBER` flags to restrict rtl_433 to known decoder IDs. The app ignores system and user `rtl_433.conf` files so they cannot change the selected band or decoders.
+- Decoder numbers are from `rtl_433 -R help`, not RF frequencies. Use the default decoder set first, or enter one or more IDs in the desktop **Decoder IDs** field (separated by spaces or commas). In the CLI, use one or more `--protocol NUMBER` flags. Both ignore system and user `rtl_433.conf` files so they cannot change the selected band or decoders.
 
 ## Band and capture
 

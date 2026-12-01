@@ -21,6 +21,7 @@ enum Job {
     Check,
     Capture {
         band: Band,
+        protocols: Vec<u16>,
         raw: Option<PathBuf>,
         stop: Arc<AtomicBool>,
     },
@@ -108,7 +109,12 @@ fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analy
                 "rtl_433 is available. Connect the USB SDR before starting.".into(),
             ))
         }
-        Job::Capture { band, raw, stop } => {
+        Job::Capture {
+            band,
+            protocols,
+            raw,
+            stop,
+        } => {
             check_radio()?;
             if let Some(path) = &raw {
                 if path.try_exists()? {
@@ -128,7 +134,7 @@ fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analy
             let capture = Capture::new(CaptureOptions {
                 band,
                 duration: Duration::from_secs(8 * 3600),
-                protocols: vec![],
+                protocols,
             })?;
             let mut last = None::<Instant>;
             let recording =
@@ -187,6 +193,7 @@ fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analy
 pub(crate) struct Model {
     pub worker: Option<Worker>,
     pub band: Band,
+    pub decoder_ids: String,
     pub raw_path: String,
     pub speed_path: String,
     pub export_path: String,
@@ -203,6 +210,7 @@ impl Default for Model {
         Self {
             worker: None,
             band: Band::Mhz433,
+            decoder_ids: String::new(),
             raw_path: String::new(),
             speed_path: String::new(),
             export_path: String::new(),
@@ -222,13 +230,33 @@ impl Model {
     }
 
     pub fn start(&mut self, sim: bool) {
+        if self.busy {
+            return;
+        }
         let started = if sim {
             self.send(Job::Simulate, "Running the synthetic drive...")
         } else {
+            let Ok(protocols) = self
+                .decoder_ids
+                .split(|ch: char| ch == ',' || ch.is_whitespace())
+                .filter(|id| !id.is_empty())
+                .map(|id| {
+                    id.parse::<std::num::NonZeroU16>()
+                        .map(std::num::NonZeroU16::get)
+                })
+                .collect::<Result<Vec<_>, _>>()
+            else {
+                self.error = true;
+                self.message =
+                    "Enter positive decoder IDs from rtl_433 -R help, or leave blank for defaults."
+                        .into();
+                return;
+            };
             let stop = Arc::new(AtomicBool::new(false));
             let started = self.send(
                 Job::Capture {
                     band: self.band,
+                    protocols,
                     raw: path(&self.raw_path),
                     stop: Arc::clone(&stop),
                 },
@@ -435,11 +463,22 @@ mod tests {
         model.worker.replace(Worker { jobs, events });
         model.band = Band::Mhz315;
         model.raw_path = "capture.jsonl".into();
+        model.decoder_ids = "0".into();
         model.start(false);
-        let Job::Capture { band, raw, stop } = input.try_recv().unwrap() else {
+        assert!(model.error && !model.busy && input.try_recv().is_err());
+        model.decoder_ids = "110, 203 204".into();
+        model.start(false);
+        let Job::Capture {
+            band,
+            protocols,
+            raw,
+            stop,
+        } = input.try_recv().unwrap()
+        else {
             panic!("expected capture");
         };
         assert_eq!(band, Band::Mhz315);
+        assert_eq!(protocols, [110, 203, 204]);
         assert_eq!(raw.as_deref(), Some(Path::new("capture.jsonl")));
         output.send(Event::Progress(Analysis::default())).unwrap();
         model.update();
