@@ -7,12 +7,24 @@ use cd_transport::{
     connect_tcp, replay, scan_ports, RecordingTransport, SerialTransport, Transport,
 };
 use clap::{Parser, Subcommand, ValueEnum};
-use std::{error::Error, fs::File, io::BufReader, path::PathBuf, time::Duration};
+use std::{
+    error::Error,
+    fs::File,
+    io::{BufReader, Write},
+    path::PathBuf,
+    time::{Duration, SystemTime, UNIX_EPOCH},
+};
+
+mod tpms;
 
 type Result<T> = std::result::Result<T, Box<dyn Error>>;
 
 #[derive(Parser)]
-#[command(version, about = "Linux OBD-II diagnostics for ELM327/STN adapters")]
+#[command(
+    version,
+    about = "Linux OBD-II diagnostics for ELM327/STN adapters",
+    after_help = "Adapter setup and troubleshooting: https://github.com/pjablonski44/car-diag/blob/main/docs/ADAPTER_SETUP.md"
+)]
 struct Args {
     #[arg(long, global = true, conflicts_with_all = ["serial", "tcp", "replay"])]
     sim: bool,
@@ -32,7 +44,13 @@ struct Args {
 
 #[derive(Subcommand)]
 enum Command {
+    /// List local serial ports for USB or an existing Bluetooth Classic serial connection.
     ScanPorts,
+    Tpms {
+        #[command(subcommand)]
+        action: tpms::Action,
+    },
+    /// Check the adapter and vehicle connection without sending vehicle writes.
     ConnectTest {
         /// Profile name from the user vehicle directory (11-bit CAN only).
         #[arg(long)]
@@ -52,6 +70,9 @@ enum Command {
         samples: u16,
         #[arg(long, default_value_t = 500)]
         interval_ms: u64,
+        /// Write a timestamped PID 0D speed CSV for TPMS correlation.
+        #[arg(long)]
+        speed_log: Option<PathBuf>,
     },
 }
 
@@ -91,6 +112,16 @@ fn main() {
 }
 
 fn run(args: Args) -> Result<()> {
+    if let Command::Tpms { action } = args.command {
+        if args.serial.is_some()
+            || args.tcp.is_some()
+            || args.replay.is_some()
+            || args.trace.is_some()
+        {
+            return Err("TPMS is independent of the OBD link; run live 0D --speed-log PATH alongside it for speed correlation".into());
+        }
+        return tpms::run(action, args.sim);
+    }
     if let Command::ValidateVehicle { path } = &args.command {
         let profile = VehicleProfile::load(path)?;
         println!(
@@ -115,6 +146,18 @@ fn run(args: Args) -> Result<()> {
         return Ok(());
     }
 
+    if let Command::Live {
+        pids,
+        speed_log: Some(_),
+        ..
+    } = &args.command
+    {
+        if !pids.contains(&0x0d) || args.replay.is_some() {
+            return Err(
+                "--speed-log requires a current live stream including PID 0D (not replay)".into(),
+            );
+        }
+    }
     let clear = match &args.command {
         Command::Dtc {
             action: DtcAction::Clear { confirm: false, .. },
@@ -223,8 +266,23 @@ fn run(args: Args) -> Result<()> {
             pids,
             samples,
             interval_ms,
-        } => read_live(&mut adapter, &pids, samples, interval_ms),
-        Command::ScanPorts | Command::ValidateVehicle { .. } => unreachable!(),
+            speed_log,
+        } => {
+            let mut speed_log = speed_log.as_deref().map(new_private_file).transpose()?;
+            if let Some(file) = &mut speed_log {
+                writeln!(file, "timestamp_unix_s,speed_kmh")?;
+            }
+            read_live(
+                &mut adapter,
+                &pids,
+                samples,
+                interval_ms,
+                speed_log.as_mut(),
+            )
+        }
+        Command::ScanPorts | Command::ValidateVehicle { .. } | Command::Tpms { .. } => {
+            unreachable!()
+        }
     }
 }
 
@@ -355,9 +413,11 @@ fn read_live(
     pids: &[u8],
     samples: u16,
     interval_ms: u64,
+    mut speed_log: Option<&mut File>,
 ) -> Result<()> {
     let mut readings = 0;
     for index in 0..samples {
+        let mut speed_recorded = false;
         for &pid in pids {
             let metadata = cd_db::generic().pid(pid);
             let responses = read::pid(adapter, pid)?;
@@ -373,6 +433,13 @@ fn read_live(
                         continue;
                     }
                 };
+                if let (0x0d, false, [kmh], Some(file)) =
+                    (pid, speed_recorded, data.as_slice(), speed_log.as_deref_mut())
+                {
+                    let now = SystemTime::now().duration_since(UNIX_EPOCH)?;
+                    writeln!(file, "{:.3},{kmh}", now.as_secs_f64())?;
+                    speed_recorded = true;
+                }
                 if let Some(metadata) = metadata {
                     let decoded = metadata
                         .decode(&data)

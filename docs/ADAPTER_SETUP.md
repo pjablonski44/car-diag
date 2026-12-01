@@ -11,14 +11,14 @@
 
 To listen for wheel sensors, buy an **RTL-SDR Blog V3 or V4**, or an equivalent receiver covering 315 and 433.92 MHz. The V4 needs a V4-capable librtlsdr; V3 is often simpler on older Ubuntu. Visit the [V4 driver guide](https://www.rtl-sdr.com/v4/) for supported packages.
 
-Use a 315 or 433 MHz receive antenna or build a simple dipole: start with two approximately 24 cm elements for 315 MHz, or two 17 cm elements for 433.92 MHz. Match the fitted sensors' frequency. Secure the antenna and laptop away from airbags. Set up while parked and do not operate the equipment while driving. A compatible 125 kHz trigger can wake some spares; the SDR is receive-only. The desktop TPMS tab is a placeholder until capture is integrated.
+Use a 315 or 433 MHz receive antenna or build a simple dipole: start with two approximately 24 cm elements for 315 MHz, or two 17 cm elements for 433.92 MHz. Match the fitted sensors' frequency. Secure the antenna and laptop away from airbags. Set up while parked and do not operate the equipment while driving. A compatible 125 kHz trigger can wake some spares; the SDR is receive-only. Install the Ubuntu packages with `sudo apt install rtl-sdr rtl-433`, then run `rtl_433 -V` to check the executable and `rtl_test -t` to check the receiver. If the device will not open, reconnect it, close other SDR apps, and check the Ubuntu or vendor USB udev rules. Do not run the app as root. For decoder selection and driver troubleshooting, see the [TPMS hardware guide](https://github.com/pjablonski44/car-diag/blob/main/docs/TPMS_HARDWARE.md).
 
 ## Connect and test
 
 1. Park, plug in the adapter, and switch the ignition on with the engine off if the vehicle manual permits it. Close other diagnostic apps.
-2. For **USB**, use **Scan ports** in the connection wizard. Prefer the stable path under /dev/serial/by-id when available. CLI equivalent: car-diag-cli scan-ports, then car-diag-cli --serial /dev/ttyUSB0 connect-test (substitute your path).
+2. For **USB**, use **Scan ports** in the connection wizard. Prefer the stable path under /dev/serial/by-id when available. CLI equivalent (compare before and after plugging in): car-diag-cli scan-ports, then car-diag-cli --serial /dev/ttyUSB0 connect-test (substitute your path).
 3. For **Bluetooth Classic**, pair the adapter in Ubuntu Bluetooth Settings with the vendor's instructions. Follow its Linux instructions to expose an SPP serial TTY such as /dev/rfcomm0, then scan or enter that path. Pairing alone may not create a TTY. If none is available, try USB. The app does not pair devices directly.
-4. For **Wi-Fi**, join the dongle's network and enter the host and port from its manual. CLI equivalent: car-diag-cli --tcp HOST:PORT connect-test. Do not expose the port to the internet.
+4. For **Wi-Fi**, join the dongle's network and enter the host and port from its manual. CLI equivalent: car-diag-cli --tcp HOST:PORT connect-test. Use a trusted local connection and do not expose the port to the internet.
 5. Run the read-only connection test. Check the adapter identity, voltage, vehicle protocol, and the list of responding ECUs. Select a matching installed vehicle profile to test named modules. An unconfirmed response does not establish a module fault.
 
 ## Troubleshoot

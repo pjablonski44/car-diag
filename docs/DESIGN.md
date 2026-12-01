@@ -1,6 +1,6 @@
 # Architecture
 
-The product is a native Rust desktop app for Ubuntu (eframe/egui planned). It must not require a user-installed Python or Java runtime. This document distinguishes the implemented foundation (M1) from later features.
+The product is a native Rust desktop app for Ubuntu (eframe/egui planned). It must not require a user-installed Python or Java runtime. This document distinguishes the implemented diagnostic (M1) and TPMS radio (M2) foundations from later features.
 
 ## OBD stack
 
@@ -18,7 +18,7 @@ Generic OBD-II protocol detection does not establish access to every vehicle net
 
 ## TPMS radio and registrations
 
-An RTL-SDR dongle and appropriate antenna are separate from OBD. Launch optional `rtl_433` as a subprocess; validate version, setup and access (including DVB driver conflicts and USB permissions). Support 315 MHz and 433.92 MHz, select by vehicle market rather than country of operation, and support testing both bands before locking. Decode known protocols explicitly. Rank IDs by persistence across moving windows, co-occurrence of a plausible set, decoder identity, pressure/temperature continuity, and quality signals such as RSSI. Correlate with time-aligned OBD speed when available. Report confidence and evidence, not certainty; a stationary spare/second set can need a compatible 125 kHz LF trigger tool. Test on synthetic noise and seek consent for anonymized real traces. Export IDs in hex/decimal without changing the ECU.
+M2's `cd-tpms` runs optional `rtl_433` as a receive-only subprocess with explicit frequency and optional decoder selection, or reads saved JSON lines. The [hardware guide](TPMS_HARDWARE.md) covers versions, setup and access (including DVB driver conflicts and USB permissions). Use 315 MHz or 433.92 MHz selected by the original market, verified model-level VIN data or explicit frequency. Rank IDs by persistence across moving windows, co-occurrence and pressure/temperature continuity; report decoder and RSSI evidence. Correlate with timestamped OBD speed when available. Report heuristic confidence, not certainty; a stationary spare/second set can need a compatible 125 kHz LF trigger tool. Tests use a synthetic noisy drive and a mock receiver; real hardware verification is still needed. Export IDs in hex/decimal without changing the ECU.
 
 Use validated model-specific procedures for Toyota/Lexus main and second stored sets. Some use UDS WriteDataByIdentifier (0x2E) behind a gateway or require other documented sequences and initialization. Do not ship a guessed service or identifier. Validate procedures with hardware/authorized OEM tool captures and traces before enabling anything on real cars.
 
