@@ -16,7 +16,7 @@ The compiled CLI does not need a Rust, Python or Java runtime. For a real connec
 
 `--trace FILE` records completed adapter exchanges to a new file; inspect for sensitive vehicle data before sharing it. Use `--replay FILE` with the same diagnostic command to replay it offline (for simulator connection traces, also pass `connect-test --vehicle simulator`).
 
-Emissions DTC clear requires explicit confirmation, verified stationary/engine-off conditions and a backup path: `--sim dtc clear --confirm --backup before-clear.txt`. Real clearing cannot restore emissions readiness, freeze frames or diagnostic history from this evidence file.
+Emissions DTC clear requires explicit confirmation, verified stationary/engine-off conditions and a backup path: `--sim dtc clear --confirm --backup before-clear.txt`. Physical addressing and clear readback have been exercised in simulation only; real ECUs may reject this procedure. The opt-in hardware test checks connectivity and does not issue a clear. The evidence file cannot restore emissions readiness, freeze frames or diagnostic history.
 
 ## Development
 
