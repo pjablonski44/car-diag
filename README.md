@@ -29,3 +29,5 @@ cargo clippy --workspace --all-targets -- -D warnings
 ```
 
 See [requirements](docs/REQUIREMENTS.md), [architecture](docs/DESIGN.md), [plan](docs/PLAN.md), and [adding vehicles](docs/ADDING_VEHICLES.md).
+
+Renovate opens Cargo and GitHub Actions update PRs and merges them after CI passes. The repository must be enabled in the Renovate GitHub App for this policy to run.
