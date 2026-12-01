@@ -1,6 +1,9 @@
 use super::{UdsSession, UdsTarget};
 use crate::{Adapter, Capabilities, Error, Protocol, ReadRequest, Response};
-use cd_protocol::{uds::Session, ProtocolError};
+use cd_protocol::{
+    uds::{self, Session},
+    ProtocolError,
+};
 use cd_sim::Vehicle;
 use cd_transport::{MemoryTransport, RecordingTransport};
 use std::{fmt::Write as _, fs::File, io, io::Write, time::Duration};
@@ -95,15 +98,11 @@ pub struct WriteSession<'s, 'a>(UdsSession<'s, Link<'a>>);
 
 impl WriteSession<'_, '_> {
     pub fn write_did(&mut self, did: u16, bytes: &[u8]) -> Result<(), Error> {
-        if !(1..=64).contains(&bytes.len()) {
-            return Err(Error::Rejected("invalid coding payload size".into()));
-        }
-        let mut command = format!("STPX d:2E{did:04X}");
-        for byte in bytes {
+        let mut command = String::from("STPX d:");
+        for byte in uds::write_data_by_identifier(did, bytes)? {
             write!(&mut command, "{byte:02X}").expect("writing to a String");
         }
-        let mut pending = false;
-        let [high, low] = did.to_be_bytes();
+        let mut pending = None;
         let responses = super::super::parse_response(
             &self.0.adapter.command(&command)?,
             self.0.adapter.header_width,
@@ -112,28 +111,19 @@ impl WriteSession<'_, '_> {
             .into_iter()
             .filter(|reply| reply.source == Some(self.0.target.response_id))
         {
-            match reply.data.as_slice() {
-                [0x6e, h, l] if (*h, *l) == (high, low) => return Ok(()),
-                [0x7f, 0x2e, 0x78] => pending = true,
-                [0x7f, 0x2e, code] => return Err(negative(*code)),
+            match uds::write_data_acknowledgement(did, &reply.data) {
+                Ok(()) => return Ok(()),
+                Err(err @ ProtocolError::NegativeResponse { code: 0x78, .. }) => {
+                    pending = Some(err)
+                }
+                Err(err @ ProtocolError::NegativeResponse { .. }) => return Err(err.into()),
                 _ => {}
             }
         }
-        Err(if pending {
-            negative(0x78)
-        } else {
-            Error::NoData
-        })
+        Err(pending.map_or(Error::NoData, Error::Protocol))
     }
 
     pub fn read_did(&mut self, did: u16) -> Result<Vec<u8>, Error> {
         self.0.read_did(did)
     }
-}
-
-fn negative(code: u8) -> Error {
-    Error::Protocol(ProtocolError::NegativeResponse {
-        service: 0x2e,
-        code,
-    })
 }
