@@ -1,6 +1,6 @@
 use cd_diag::coding::{
-    ids_from_export, load_simulator_state, save_simulator_state, Backup, Change, Evidence, Outcome,
-    Target, Value,
+    ids_from_export, init_simulator_state, load_simulator_state, save_simulator_state, Backup,
+    Change, Evidence, Outcome, Target, Value,
 };
 use cd_sim::{coding::Fault as CodingFault, Fault, Personality, Vehicle};
 use cd_transport::TraceExchange;
@@ -41,7 +41,7 @@ fn simulator_state_updates_the_target_of_a_symlink() {
     let target = files.0.join("real-state.json");
     let link = files.0.join("state.json");
     std::os::unix::fs::symlink("real-state.json", &link).unwrap();
-    load_simulator_state(&link, None).unwrap();
+    init_simulator_state(&link).unwrap();
     assert!(target.is_file());
     let next = cd_sim::coding::State::new().unwrap();
     save_simulator_state(&link, &next).unwrap();
@@ -55,6 +55,8 @@ fn state_cannot_alias_an_evidence_file() {
     let state = files.0.join("state.json");
     let backup = files.0.join("backup.json");
     let trace = files.0.join("trace.jsonl");
+    init_simulator_state(&state).unwrap();
+    let previous = fs::read(&state).unwrap();
     let error = load_simulator_state(
         &state,
         Some(Evidence {
@@ -64,11 +66,9 @@ fn state_cannot_alias_an_evidence_file() {
     )
     .unwrap_err();
     assert!(error.to_string().contains("same file"));
-    assert!(!state.exists());
+    assert_eq!(previous, fs::read(&state).unwrap());
 
-    load_simulator_state(&state, None).unwrap();
     fs::hard_link(&state, &backup).unwrap();
-    let previous = fs::read(&state).unwrap();
     let error = load_simulator_state(
         &state,
         Some(Evidence {

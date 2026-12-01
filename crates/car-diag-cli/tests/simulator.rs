@@ -371,6 +371,23 @@ fn coding_persists_tpms_ranking_ids_and_restores_the_saved_bank() {
         "--state",
         state_path,
     ];
+    let missing = cli(&read_args);
+    assert!(!missing.status.success());
+    assert!(String::from_utf8_lossy(&missing.stderr).contains("simulator state does not exist"));
+    let missing = cli(&[
+        "--sim",
+        "coding",
+        "read",
+        "auto-lock",
+        "--overlay",
+        "lexus-lx570-2013",
+        "--state",
+        state_path,
+    ]);
+    assert!(!missing.status.success());
+    assert!(String::from_utf8_lossy(&missing.stderr).contains("simulator state does not exist"));
+    assert!(!state.exists());
+    output(cli(&["--sim", "coding", "init", "--state", state_path]));
     let initial = output(cli(&read_args));
     let written = output(cli(&[
         "--sim",
@@ -393,7 +410,7 @@ fn coding_persists_tpms_ranking_ids_and_restores_the_saved_bank() {
     let read = output(cli(&read_args));
     assert!(read.contains("00A1B205"));
     assert_ne!(initial, read);
-    output(cli(&[
+    let restore_args = [
         "--sim",
         "--trace",
         undo_trace_path,
@@ -405,7 +422,26 @@ fn coding_persists_tpms_ranking_ids_and_restores_the_saved_bank() {
         "--state",
         state_path,
         "--confirm",
-    ]));
+    ];
+    let missing_state = artifact("missing-restore-state.json");
+    let mut missing_restore_args = restore_args;
+    let state_index = missing_restore_args
+        .iter()
+        .position(|arg| *arg == "--state")
+        .unwrap()
+        + 1;
+    missing_restore_args[state_index] = missing_state.to_str().unwrap();
+    let missing = cli(&missing_restore_args);
+    assert!(!missing.status.success());
+    assert!(String::from_utf8_lossy(&missing.stderr).contains("simulator state does not exist"));
+    assert!(!missing_state.exists());
+    assert!(!undo.exists() && !undo_trace.exists());
+    let old_state = std::fs::read(&state).unwrap();
+    assert!(!cli(&["--sim", "coding", "init", "--state", state_path])
+        .status
+        .success());
+    assert_eq!(std::fs::read(&state).unwrap(), old_state);
+    output(cli(&restore_args));
     assert_eq!(initial, output(cli(&read_args)));
     for path in [&csv, &state, &backup, &undo, &trace, &undo_trace] {
         std::fs::remove_file(path).unwrap();

@@ -15,11 +15,12 @@ Restore is a separate confirmed operation with its own backup and trace. It requ
 
 ### Simulator walkthrough
 
-From a source checkout replace `car-diag` with `cargo run -p car-diag-cli --`. Use a different `--state` file for each simulated vehicle, and do not run concurrent updates against the same state.
+From a source checkout replace `car-diag` with `cargo run -p car-diag-cli --`. Run `coding init` once per simulated vehicle. A supplied `--state` must already exist for reads, writes, and restores. Do not run concurrent updates against the same state.
 
 ```sh
 car-diag coding list
 car-diag coding write auto-lock --overlay lexus-lx570-2013 --value '20 km/h' --dry-run
+car-diag --sim coding init --state vehicle.json
 car-diag --sim --trace lock.trace coding write auto-lock --overlay lexus-lx570-2013 \
   --value '20 km/h' --state vehicle.json --backup before-lock.json --confirm
 car-diag --sim coding read auto-lock --overlay lexus-lx570-2013 --state vehicle.json

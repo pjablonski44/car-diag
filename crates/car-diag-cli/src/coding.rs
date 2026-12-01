@@ -11,6 +11,11 @@ use std::{
 #[derive(Subcommand)]
 pub(crate) enum Action {
     List,
+    /// Create a new simulated vehicle state without overwriting an existing one.
+    Init {
+        #[arg(long)]
+        state: PathBuf,
+    },
     Read {
         #[command(flatten)]
         target: Selection,
@@ -52,7 +57,7 @@ pub(crate) struct WriteOptions {
     /// Write the old value to this new JSON file.
     #[arg(long)]
     backup: Option<PathBuf>,
-    /// Persist the synthetic EEPROM for future CLI invocations.
+    /// Use an existing simulated vehicle state created by coding init.
     #[arg(long)]
     state: Option<PathBuf>,
 }
@@ -107,6 +112,14 @@ enum Update<'a> {
 
 pub(crate) fn run(action: Action, sim: bool, trace: Option<&Path>) -> Result<()> {
     match action {
+        Action::Init { state } => {
+            require_sim(sim)?;
+            if trace.is_some() {
+                return Err("coding init does not take --trace".into());
+            }
+            service(coding::init_simulator_state(&state))?;
+            println!("Created simulator state: {}", state.display());
+        }
         Action::List => {
             for overlay in cd_db::overlay::bundled() {
                 for procedure in &overlay.coding {

@@ -281,25 +281,30 @@ pub fn load_simulator_state(path: &Path, evidence: Option<Evidence<'_>>) -> Resu
             reject_state_evidence_alias(path, evidence)?;
             Ok(serde_json::from_reader(file)?)
         }
-        Err(err) if err.kind() == io::ErrorKind::NotFound => {
-            let state = State::new()?;
-            let parent = open_evidence_parent(path)?;
-            let mut file = new_private_file(path)?;
-            let result = (|| -> Result<State> {
-                reject_state_evidence_alias(path, evidence)?;
-                serde_json::to_writer(&mut file, &state)?;
-                file.sync_all()?;
-                parent.sync_all()?;
-                Ok(state)
-            })();
-            if result.is_err() {
-                drop(file);
-                let _ = fs::remove_file(path);
-            }
-            result
-        }
+        Err(err) if err.kind() == io::ErrorKind::NotFound => Err(format!(
+            "simulator state does not exist: {}; create it explicitly with --sim coding init --state PATH",
+            path.display()
+        ).into()),
         Err(err) => Err(err.into()),
     }
+}
+
+pub fn init_simulator_state(path: &Path) -> Result<()> {
+    let path = &state_destination(path)?;
+    let state = State::new()?;
+    let parent = open_evidence_parent(path)?;
+    let mut file = new_private_file(path)?;
+    let result = (|| -> Result<()> {
+        serde_json::to_writer(&mut file, &state)?;
+        file.sync_all()?;
+        parent.sync_all()?;
+        Ok(())
+    })();
+    if result.is_err() {
+        drop(file);
+        let _ = fs::remove_file(path);
+    }
+    result
 }
 
 fn reject_state_evidence_alias(state: &Path, evidence: Option<Evidence<'_>>) -> Result<()> {
