@@ -1,0 +1,95 @@
+name: Linux release
+
+on:
+  pull_request:
+    paths:
+      - 'packaging/**'
+      - 'Cargo.*'
+      - '**/Cargo.*'
+      - 'crates/cd-db/profiles/**'
+      - 'crates/cd-db/src/simulator.json'
+      - 'crates/cd-db/overlays/**'
+      - '.github/workflows/release.yml'
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Validate release tag
+        if: github.event_name == 'push'
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: python3 packaging/build.py --check-tag --release-tag "$RELEASE_TAG"
+      - uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable (composite)
+      - name: Install build and packaging tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libudev-dev pkg-config libgl-dev libwayland-dev libxkbcommon-dev libx11-dev libxi-dev libxcursor-dev libxrandr-dev
+          cargo install cargo-deb --version 3.8.0 --locked
+      - name: Install AppImage tools
+        if: github.event_name == 'push'
+        run: |
+          sudo apt-get install -y squashfs-tools
+          mkdir -p target/package-tools
+          cd target/package-tools
+          curl --fail --location --retry 3 --remote-name https://github.com/linuxdeploy/linuxdeploy/releases/download/1-alpha-20251107-1/linuxdeploy-x86_64.AppImage
+          curl --fail --location --retry 3 --remote-name https://github.com/AppImage/type2-runtime/releases/download/20251108/runtime-x86_64
+          printf '%s\n' \
+            'c20cd71e3a4e3b80c3483cef793cda3f4e990aca14014d23c544ca3ce1270b4d  linuxdeploy-x86_64.AppImage' \
+            '2fca8b443c92510f1483a883f60061ad09b46b978b2631c807cd873a47ec260d  runtime-x86_64' \
+            | sha256sum --check --strict
+          chmod +x linuxdeploy-x86_64.AppImage
+      - name: Build release artifacts
+        if: github.event_name == 'push'
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          python3 packaging/build.py deb appimage tar --release-tag "$RELEASE_TAG" \
+            --linuxdeploy target/package-tools/linuxdeploy-x86_64.AppImage \
+            --runtime target/package-tools/runtime-x86_64
+      - name: Build pull request artifacts
+        if: github.event_name == 'pull_request'
+        run: python3 packaging/build.py deb tar
+      - name: Smoke-test the packaged CLI
+        env:
+          BUILD_EVENT: ${{ github.event_name }}
+        run: |
+          if [[ "$BUILD_EVENT" == push ]]; then
+            bash packaging/smoke.sh target/dist/*.deb target/dist/*.tar.gz target/dist/*.AppImage
+          else
+            REQUIRE_CLI=1 bash packaging/smoke.sh target/dist/*.deb target/dist/*.tar.gz
+          fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: github.event_name == 'push'
+        with:
+          name: linux-release
+          path: |
+            target/dist/*.deb
+            target/dist/*.AppImage
+            target/dist/*.tar.gz
+          if-no-files-found: error
+  publish:
+    if: github.event_name == 'push'
+    needs: package
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: linux-release
+          path: target/dist
+      - uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
+        with:
+          fail_on_unmatched_files: true
+          files: |
+            target/dist/*.deb
+            target/dist/*.AppImage
+            target/dist/*.tar.gz

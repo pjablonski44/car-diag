@@ -5,6 +5,8 @@ This project is an experiment in coding with AI bots: Devin sessions collaborate
 
 ## Quick start
 
+For a prebuilt Debian package, AppImage, or tarball, see the [Linux installation guide](docs/INSTALL.md).
+
 ```sh
 cargo build --release
 target/release/car-diag-gui

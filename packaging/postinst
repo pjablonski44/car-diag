@@ -1,0 +1,17 @@
+#!/bin/sh
+set -eu
+
+if [ "$1" = configure ]; then
+    user=${SUDO_USER:-}
+    if [ -n "$user" ] && uid=$(id -u -- "$user" 2>/dev/null) && [ "$uid" -ne 0 ]; then
+        adduser -- "$user" dialout
+        printf 'Car Diag: %s can use serial devices after logging out and back in.\n' "$user"
+    else
+        printf '%s\n' 'Car Diag: No non-root sudo user identified. If needed, run sudo adduser YOUR_USER dialout, then log out and back in.'
+    fi
+    if command -v udevadm >/dev/null 2>&1; then
+        udevadm control --reload-rules 2>/dev/null || :
+    fi
+fi
+
+#DEBHELPER#

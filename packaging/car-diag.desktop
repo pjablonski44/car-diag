@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Car Diag
+Comment=Vehicle diagnostics and TPMS
+Exec=car-diag-gui
+Icon=car-diag
+Terminal=false
+Categories=Utility;

@@ -1,5 +1,7 @@
 # Choose and connect an adapter on Ubuntu
 
+The examples use the packaged `car-diag` command. From a source checkout, replace `car-diag` with `cargo run -p car-diag-cli --`.
+
 ## Choose an OBD-II dongle
 
 - **USB (recommended for first use):** Pick an ELM327-compatible or STN adapter that exposes a Linux serial port. Viaken STN1170 USB is an intended example, not a hardware-certified model.
@@ -18,9 +20,9 @@ Use a 315 or 433 MHz receive antenna or build a simple dipole: start with two ap
 ## Connect and test
 
 1. Park, plug in the adapter, and switch the ignition on with the engine off if the vehicle manual permits it. Close other diagnostic apps.
-2. For **USB**, use **Scan ports** in the connection wizard. Prefer the stable path under /dev/serial/by-id when available. CLI equivalent (compare before and after plugging in): car-diag-cli scan-ports, then car-diag-cli --serial /dev/ttyUSB0 connect-test (substitute your path).
+2. For **USB**, use **Scan ports** in the connection wizard. Prefer the stable path under /dev/serial/by-id when available. CLI equivalent (compare before and after plugging in): car-diag scan-ports, then car-diag --serial /dev/ttyUSB0 connect-test (substitute your path).
 3. For **Bluetooth Classic**, pair the adapter in Ubuntu Bluetooth Settings with the vendor's instructions. Follow its Linux instructions to expose an SPP serial TTY such as /dev/rfcomm0, then scan or enter that path. Pairing alone may not create a TTY. If none is available, try USB. The app does not pair devices directly.
-4. For **Wi-Fi**, join the dongle's network and enter the host and port from its manual. CLI equivalent: car-diag-cli --tcp HOST:PORT connect-test. Use a trusted local connection and do not expose the port to the internet.
+4. For **Wi-Fi**, join the dongle's network and enter the host and port from its manual. CLI equivalent: car-diag --tcp HOST:PORT connect-test. Use a trusted local connection and do not expose the port to the internet.
 5. Run the read-only connection test. Check the adapter identity, voltage, vehicle protocol, and the list of responding ECUs. Select a matching installed vehicle profile to test named modules. An unconfirmed response does not establish a module fault.
 
 ## Troubleshoot
@@ -31,4 +33,4 @@ Use a 315 or 433 MHz receive antenna or build a simple dipole: start with two ap
 - **No prompt or identity:** Check power, path, and Bluetooth pairing or Wi-Fi endpoint. The connection test tries common fallback baud rates; if needed, enter the baud rate from the adapter manual and retry.
 - **Adapter replies but the vehicle does not:** Confirm ignition, plug seating, and protocol support. The app does not switch HS-CAN/MS-CAN; follow the exact Viaken model manual rather than assuming all buses were tested.
 
-Try **Simulator mode** without hardware to see the diagnostic flow. This does not prove real hardware compatibility.
+Try **Simulator mode** or `car-diag --sim connect-test` without hardware to see the diagnostic flow. This does not prove real hardware compatibility.

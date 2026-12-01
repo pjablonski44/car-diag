@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+
+bin="$(dirname -- "$(readlink -f -- "$0")")/usr/bin"
+if [ "${1:-}" = --cli ]; then
+    shift
+    if [ ! -x "$bin/car-diag" ]; then
+        printf '%s\n' 'This AppImage does not include the Car Diag CLI.' >&2
+        exit 1
+    fi
+elif [ -x "$bin/car-diag-gui" ]; then
+    exec "$bin/car-diag-gui" "$@"
+fi
+exec "$bin/car-diag" "$@"
