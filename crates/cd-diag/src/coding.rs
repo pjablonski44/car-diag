@@ -1,0 +1,240 @@
+mod layout;
+
+use crate::{new_private_file, open_evidence_parent, Result};
+use cd_adapter::{CanBus, SimulatedCoding, UdsTarget};
+use cd_db::{coding::Procedure, overlay, vehicle::Bus};
+use cd_sim::{coding::State, Vehicle};
+use serde::{Deserialize, Serialize};
+use std::{
+    fs::{self, File},
+    io,
+    path::Path,
+    time::{SystemTime, UNIX_EPOCH},
+};
+
+pub use layout::{ids_from_export, Change, Value};
+
+pub struct Target {
+    overlay: &'static str,
+    procedure: &'static Procedure,
+    address: UdsTarget,
+}
+
+#[derive(Debug, Deserialize, Serialize)]
+#[serde(deny_unknown_fields)]
+pub struct Backup {
+    version: u32,
+    pub vin: String,
+    pub overlay: String,
+    pub procedure: String,
+    pub ecu: String,
+    pub bus: String,
+    pub request_id: u32,
+    pub response_id: u32,
+    pub did: u16,
+    pub raw: Vec<u8>,
+    pub timestamp_unix_seconds: u64,
+}
+
+pub struct Evidence<'a> {
+    pub backup: &'a Path,
+    pub trace: &'a Path,
+}
+
+#[derive(Debug, Eq, PartialEq)]
+pub enum Outcome {
+    Unchanged(Value),
+    Verified(Value),
+}
+
+impl Target {
+    pub fn lookup(overlay_id: &str, procedure_id: &str) -> Result<Self> {
+        let overlay = overlay::bundled()
+            .iter()
+            .find(|overlay| overlay.id == overlay_id)
+            .ok_or("unknown bundled overlay")?;
+        let procedure = overlay
+            .coding
+            .iter()
+            .find(|procedure| procedure.id == procedure_id)
+            .ok_or("unknown coding procedure in the selected overlay")?;
+        let ecu = overlay.ecu(&procedure.ecu).ok_or("missing coding ECU")?;
+        let address = UdsTarget {
+            bus: match ecu.bus {
+                Bus::HsCan => CanBus::HsCan,
+                Bus::MsCan => CanBus::MsCan,
+            },
+            request_id: ecu.request_id,
+            response_id: ecu.response_id,
+        };
+        Ok(Self {
+            overlay: &overlay.id,
+            procedure,
+            address,
+        })
+    }
+
+    pub fn procedure(&self) -> &Procedure {
+        self.procedure
+    }
+
+    pub fn address(&self) -> UdsTarget {
+        self.address
+    }
+
+    pub fn overlay_id(&self) -> &str {
+        self.overlay
+    }
+
+    pub fn validate(&self, change: Change<'_>) -> Result<()> {
+        layout::validate(self.procedure, change)
+    }
+
+    pub fn read(&self, vehicle: &mut Vehicle) -> Result<Value> {
+        let mut link = SimulatedCoding::open(vehicle, None)?;
+        layout::decode(
+            self.procedure,
+            &link.read(self.address, self.procedure.did)?,
+        )
+    }
+
+    pub fn write(
+        &self,
+        vehicle: &mut Vehicle,
+        change: Change<'_>,
+        evidence: Evidence<'_>,
+        confirm: impl FnOnce(&Backup, &[u8]) -> bool,
+    ) -> Result<Outcome> {
+        self.validate(change)?;
+        self.execute(vehicle, evidence, confirm, |backup| {
+            layout::apply(self.procedure, &backup.raw, change)
+        })
+    }
+
+    pub fn validate_backup(&self, backup: &Backup) -> Result<()> {
+        if backup.version != 1
+            || backup.overlay != self.overlay
+            || backup.procedure != self.procedure.id
+            || backup.ecu != self.procedure.ecu
+            || backup.bus != self.address.bus.to_string()
+            || backup.request_id != self.address.request_id
+            || backup.response_id != self.address.response_id
+            || backup.did != self.procedure.did
+        {
+            return Err("backup does not match the selected coding procedure and ECU".into());
+        }
+        layout::decode(self.procedure, &backup.raw)?;
+        Ok(())
+    }
+
+    pub fn restore(
+        &self,
+        vehicle: &mut Vehicle,
+        saved: &Backup,
+        evidence: Evidence<'_>,
+        confirm: impl FnOnce(&Backup, &[u8]) -> bool,
+    ) -> Result<Outcome> {
+        self.validate_backup(saved)?;
+        self.execute(vehicle, evidence, confirm, |current| {
+            if saved.vin != current.vin {
+                return Err("backup VIN does not match the current vehicle".into());
+            }
+            Ok(saved.raw.clone())
+        })
+    }
+
+    fn execute(
+        &self,
+        vehicle: &mut Vehicle,
+        evidence: Evidence<'_>,
+        confirm: impl FnOnce(&Backup, &[u8]) -> bool,
+        desired: impl FnOnce(&Backup) -> Result<Vec<u8>>,
+    ) -> Result<Outcome> {
+        let trace_parent = open_evidence_parent(evidence.trace)?;
+        let trace = new_private_file(evidence.trace)?;
+        trace_parent.sync_all()?;
+        let mut link = SimulatedCoding::open(vehicle, Some(trace))?;
+        let vin = link.check_preconditions()?;
+        let raw = link.read(self.address, self.procedure.did)?;
+        let old = layout::decode(self.procedure, &raw)?;
+        let saved = Backup {
+            version: 1,
+            vin,
+            overlay: self.overlay.into(),
+            procedure: self.procedure.id.clone(),
+            ecu: self.procedure.ecu.clone(),
+            bus: self.address.bus.to_string(),
+            request_id: self.address.request_id,
+            response_id: self.address.response_id,
+            did: self.procedure.did,
+            raw,
+            timestamp_unix_seconds: SystemTime::now().duration_since(UNIX_EPOCH)?.as_secs(),
+        };
+        let desired = desired(&saved)?;
+        let backup_parent = open_evidence_parent(evidence.backup)?;
+        let mut file = new_private_file(evidence.backup)?;
+        serde_json::to_writer_pretty(&mut file, &saved)?;
+        file.sync_all()?;
+        backup_parent.sync_all()?;
+        if !confirm(&saved, &desired) {
+            return Err("coding cancelled after backup; no write sent".into());
+        }
+        if desired == saved.raw {
+            return Ok(Outcome::Unchanged(old));
+        }
+        if link.check_preconditions()? != saved.vin
+            || link.read(self.address, self.procedure.did)? != saved.raw
+        {
+            return Err("vehicle or coding value changed after backup; no write sent".into());
+        }
+        let mut write = link.write_session(self.address, true)?;
+        write.write_did(self.procedure.did, &desired).map_err(|error| {
+            format!("coding write did not complete: {error}; inspect backup and trace, then read the current value before attempting restore")
+        })?;
+        let actual = write.read_did(self.procedure.did).map_err(|error| {
+            format!("coding readback failed: {error}; inspect backup and trace before attempting restore")
+        })?;
+        if actual != desired {
+            return Err(
+                "coding readback mismatch; inspect backup and trace before attempting restore"
+                    .into(),
+            );
+        }
+        Ok(Outcome::Verified(layout::decode(self.procedure, &actual)?))
+    }
+}
+
+impl Backup {
+    pub fn load(path: &Path) -> Result<Self> {
+        Ok(serde_json::from_reader(File::open(path)?)?)
+    }
+}
+
+pub fn load_simulator_state(path: &Path) -> Result<State> {
+    match File::open(path) {
+        Ok(file) => Ok(serde_json::from_reader(file)?),
+        Err(err) if err.kind() == io::ErrorKind::NotFound => Ok(State::default()),
+        Err(err) => Err(err.into()),
+    }
+}
+
+pub fn save_simulator_state(path: &Path, state: &State) -> Result<()> {
+    let parent = open_evidence_parent(path)?;
+    let temp = path.with_extension(format!(
+        "car-diag-{}-{}.tmp",
+        std::process::id(),
+        SystemTime::now().duration_since(UNIX_EPOCH)?.as_nanos()
+    ));
+    let mut file = new_private_file(&temp)?;
+    let result = (|| -> Result<()> {
+        serde_json::to_writer(&mut file, state)?;
+        file.sync_all()?;
+        fs::rename(&temp, path)?;
+        parent.sync_all()?;
+        Ok(())
+    })();
+    if result.is_err() {
+        let _ = fs::remove_file(temp);
+    }
+    result
+}

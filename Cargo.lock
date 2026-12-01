@@ -91,6 +91,7 @@ name = "cd-adapter"
 version = "0.1.0"
 dependencies = [
  "cd-protocol",
+ "cd-sim",
  "cd-transport",
  "tokio",
 ]
@@ -114,6 +115,8 @@ dependencies = [
  "cd-protocol",
  "cd-sim",
  "cd-transport",
+ "serde",
+ "serde_json",
 ]
 
 [[package]]
@@ -126,6 +129,7 @@ version = "0.1.0"
 dependencies = [
  "cd-protocol",
  "cd-transport",
+ "serde",
  "serde_json",
 ]
 

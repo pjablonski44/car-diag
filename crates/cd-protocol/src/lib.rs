@@ -29,6 +29,7 @@ impl fmt::Display for ProtocolError {
                 match code {
                     0x22 => f.write_str(" (conditions not correct)"),
                     0x31 => f.write_str(" (request out of range)"),
+                    0x33 => f.write_str(" (security access denied; no unlock is attempted)"),
                     0x78 => f.write_str(" (response pending; no final response)"),
                     _ => Ok(()),
                 }

@@ -6,4 +6,5 @@ edition.workspace = true
 [dependencies]
 cd-transport.workspace = true
 cd-protocol.workspace = true
+cd-sim.workspace = true
 tokio.workspace = true
