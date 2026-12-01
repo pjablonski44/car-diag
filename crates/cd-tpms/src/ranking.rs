@@ -144,10 +144,16 @@ pub fn rank(samples: &[Sample], speed: &[SpeedSample], wheels: WheelCount) -> An
         }
     }
     let use_motion = !moving.is_empty();
-    let observations = if use_motion {
+    let enough_moving_windows = moving.len() >= 3;
+    let observations = if enough_moving_windows {
         moving.len()
     } else {
-        window(last, first) as usize + 1
+        let windows = window(last, first) as usize + 1;
+        if use_motion {
+            windows - idle.len()
+        } else {
+            windows
+        }
     };
     let mut by_id = BTreeMap::<SensorId, Vec<&Sample>>::new();
     for sample in samples {
@@ -163,14 +169,17 @@ pub fn rank(samples: &[Sample], speed: &[SpeedSample], wheels: WheelCount) -> An
                 .collect();
             let moving_windows = hits.intersection(&moving).count();
             let idle_windows = hits.intersection(&idle).count();
-            let active = if use_motion {
+            let active = if enough_moving_windows {
                 hits.intersection(&moving).copied().collect()
+            } else if use_motion {
+                hits.difference(&idle).copied().collect()
             } else {
                 hits.clone()
             };
             let persistence = fraction(active.len(), observations);
-            let speed_association = (use_motion && !idle.is_empty())
-                .then(|| persistence - fraction(idle_windows, idle.len()));
+            let speed_association = (use_motion && !idle.is_empty()).then(|| {
+                fraction(moving_windows, moving.len()) - fraction(idle_windows, idle.len())
+            });
             let stationary_nearby = use_motion && idle_windows >= 2 && moving_windows == 0;
             let pressure_kpa = range(&frames, |frame| frame.pressure_kpa);
             let temperature_c = range(&frames, |frame| frame.temperature_c);
@@ -270,7 +279,7 @@ pub fn rank(samples: &[Sample], speed: &[SpeedSample], wheels: WheelCount) -> An
             let cadence = 1.0 - 1.0 / (1.0 + rate);
             0.95 * score + 0.05 * cadence
         });
-        let motion_cap = if !use_motion {
+        let motion_cap = if !enough_moving_windows {
             0.59
         } else if idle.is_empty() {
             0.84
@@ -387,6 +396,40 @@ pub fn write_suggestions_csv(analysis: &Analysis, mut output: impl Write) -> io:
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn sparse_speed_coverage_still_suggests_persistent_wheels() {
+        let samples: Vec<_> = (0..12)
+            .flat_map(|window| {
+                (1..=4).map(move |id| Sample {
+                    time: f64::from(window * 120),
+                    id: SensorId(id),
+                    model: "Toyota".into(),
+                    protocol: None,
+                    pressure_kpa: Some(220.0),
+                    temperature_c: None,
+                    rssi_db: None,
+                })
+            })
+            .collect();
+        for moving_windows in [1, 2] {
+            let speed: Vec<_> = (0..moving_windows)
+                .flat_map(|window| {
+                    [0.0, 15.0, 30.0].map(|offset| SpeedSample {
+                        time: f64::from(window * 120) + offset,
+                        kmh: 50.0,
+                    })
+                })
+                .collect();
+            let analysis = rank(&samples, &speed, WheelCount::Four);
+            assert_eq!(analysis.moving_windows, moving_windows as usize);
+            assert_eq!(analysis.suggestions.len(), 4);
+            assert!(analysis
+                .sensors
+                .iter()
+                .all(|sensor| sensor.confidence <= 0.59));
+        }
+    }
 
     #[test]
     fn drive_minute_cadence_counts_moving_frames_and_changes_rank() {
