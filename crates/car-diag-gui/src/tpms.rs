@@ -75,6 +75,30 @@ fn check_radio() -> io::Result<()> {
     })
 }
 
+struct CaptureLog<'a> {
+    path: Option<&'a Path>,
+    file: Option<File>,
+}
+
+impl Write for CaptureLog<'_> {
+    fn write(&mut self, bytes: &[u8]) -> io::Result<usize> {
+        if !bytes.is_empty() {
+            if let Some(path) = self.path {
+                if self.file.is_none() {
+                    self.file = Some(new_private_file(path)?);
+                }
+            }
+        }
+        self.file
+            .as_mut()
+            .map_or(Ok(bytes.len()), |file| file.write(bytes))
+    }
+
+    fn flush(&mut self) -> io::Result<()> {
+        self.file.as_mut().map_or(Ok(()), Write::flush)
+    }
+}
+
 fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analysis>, String)> {
     match job {
         Job::Check => {
@@ -86,9 +110,20 @@ fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analy
         }
         Job::Capture { band, raw, stop } => {
             check_radio()?;
-            let output: Box<dyn Write> = match &raw {
-                Some(path) => Box::new(new_private_file(path)?),
-                None => Box::new(io::sink()),
+            if let Some(path) = &raw {
+                if path.try_exists()? {
+                    return Err(io::Error::new(
+                        io::ErrorKind::AlreadyExists,
+                        format!(
+                            "Choose a new capture path; {} already exists",
+                            path.display()
+                        ),
+                    ));
+                }
+            }
+            let mut output = CaptureLog {
+                path: raw.as_deref(),
+                file: None,
             };
             let capture = Capture::new(CaptureOptions {
                 band,
@@ -96,20 +131,23 @@ fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analy
                 protocols: vec![],
             })?;
             let mut last = None::<Instant>;
-            let recording = capture.record_live(Path::new(RTL), output, &stop, |recording| {
-                if last.is_none_or(|last| last.elapsed() >= Duration::from_secs(2)) {
-                    last = Some(Instant::now());
-                    progress(rank(&recording.samples, &[], WheelCount::Four));
-                }
-            })?;
+            let recording =
+                capture.record_live(Path::new(RTL), &mut output, &stop, |recording| {
+                    if last.is_none_or(|last| last.elapsed() >= Duration::from_secs(2)) {
+                        last = Some(Instant::now());
+                        progress(rank(&recording.samples, &[], WheelCount::Four));
+                    }
+                })?;
             let ended = if stop.load(Ordering::Relaxed) {
                 "stopped"
             } else {
                 "finished"
             };
-            let saved = raw.map_or_else(String::new, |path| {
-                format!(" Saved JSONL to {}.", path.display())
-            });
+            let saved = match (raw, output.file.is_some()) {
+                (Some(path), true) => format!(" Saved JSONL to {}.", path.display()),
+                (Some(_), false) => " No raw output to save.".into(),
+                _ => String::new(),
+            };
             Ok((
                 Some(rank(&recording.samples, &[], WheelCount::Four)),
                 format!("Capture on {band} {ended}.{saved}"),
@@ -321,6 +359,38 @@ fn path(value: &str) -> Option<PathBuf> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[cfg(unix)]
+    #[test]
+    fn receiver_start_failure_does_not_consume_the_capture_path() {
+        let path = std::env::temp_dir().join(format!(
+            "car-diag-empty-capture-{}.jsonl",
+            std::process::id()
+        ));
+        let capture = Capture::new(CaptureOptions {
+            band: Band::Mhz315,
+            duration: Duration::from_secs(2),
+            protocols: vec![110],
+        })
+        .unwrap();
+        let mut output = CaptureLog {
+            path: Some(&path),
+            file: None,
+        };
+        let stop = AtomicBool::new(false);
+        assert!(capture
+            .record_live(Path::new("/bin/false"), &mut output, &stop, |_| {})
+            .is_err());
+        assert!(!path.exists());
+        let fixture =
+            Path::new(env!("CARGO_MANIFEST_DIR")).join("../cd-tpms/tests/fixtures/rtl_433_mock.sh");
+        capture
+            .record_live(&fixture, output, &stop, |_| {})
+            .unwrap();
+        let parsed = read_json_log(BufReader::new(File::open(&path).unwrap())).unwrap();
+        std::fs::remove_file(path).unwrap();
+        assert_eq!(parsed.samples.len(), 1);
+    }
 
     #[test]
     fn simulator_job_updates_the_model_with_ranked_wheels_and_rate() {
