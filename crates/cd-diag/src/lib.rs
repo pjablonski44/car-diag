@@ -86,6 +86,7 @@ fn check_dtc_clear_preconditions(adapter: &mut Adapter<impl Transport>) -> Resul
 /// Clears confirmed stored and pending emissions DTCs on a negotiated 11-bit CAN session.
 /// The evidence is diagnostic only. Permanent codes clear after their monitor passes.
 /// An error after a write may indicate a partial clear; inspect the evidence before retrying.
+/// If restoring the functional header fails, reconnect before reusing the adapter.
 pub fn clear_dtcs(
     adapter: &mut Adapter<impl Transport>,
     backup: &Path,
@@ -191,12 +192,15 @@ pub fn clear_dtcs(
     notify(ClearEvent::BeforeWrite);
     let mut failures = Vec::new();
     let mut attempted_clear = false;
+    let mut needs_functional_header = false;
     let result = (|| -> Result<()> {
         for id in target_ecus {
             writeln!(saved, "Mode 04 planned for {}", source(Some(id)))?;
             saved.sync_all()?;
             adapter.set_header(0x7df)?;
+            needs_functional_header = false;
             check_dtc_clear_preconditions(adapter)?;
+            needs_functional_header = true;
             adapter.set_header(id - 8)?;
             let location = source(Some(id));
             attempted_clear = true;
@@ -247,11 +251,22 @@ pub fn clear_dtcs(
         }
         Ok(())
     })();
+    let restore_error = if needs_functional_header {
+        adapter.set_header(0x7df).err().map(|err| {
+            format!("Could not restore functional addressing: {err}; reconnect before reusing the adapter")
+        })
+    } else {
+        None
+    };
     if let Err(err) = result {
-        if !attempted_clear {
+        if !attempted_clear && restore_error.is_none() {
             return Err(err);
         }
         failures.push(err.to_string());
+    }
+    failures.extend(restore_error);
+    if !attempted_clear && !failures.is_empty() {
+        return Err(failures.join("\n").into());
     }
     if !failures.is_empty() {
         return Err(format!(
@@ -308,6 +323,31 @@ mod tests {
             .to_string()
             .contains("explicit confirmation"));
         assert!(!backup.exists());
+    }
+
+    #[test]
+    fn clear_restores_functional_addressing_after_success_or_failure() {
+        for (name, failed_command) in [
+            ("restore-after-success", None),
+            ("restore-after-clear-failure", Some(b"04".as_slice())),
+            ("restore-after-header-failure", Some(b"ATSH7E0".as_slice())),
+        ] {
+            let mut vehicle = cd_sim::Vehicle::default().stationary(true);
+            let mut adapter = test_adapter(move |command| {
+                let response = vehicle.respond(command)?;
+                if Some(command) == failed_command {
+                    return Ok(b"?\r>".to_vec());
+                }
+                Ok(response)
+            });
+            let backup = backup_path(name);
+            let result = clear_dtcs(&mut adapter, &backup, true, |_| {});
+            assert_eq!(result.is_err(), failed_command.is_some(), "{result:?}");
+            let replies = adapter.read_only().query(ReadRequest::Live(0)).unwrap();
+            assert!(replies.iter().any(|reply| reply.source == Some(0x7e8)));
+            assert!(replies.iter().any(|reply| reply.source == Some(0x7e9)));
+            std::fs::remove_file(backup).unwrap();
+        }
     }
 
     #[test]
