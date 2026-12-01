@@ -6,6 +6,9 @@ use std::{
     time::{Duration, Instant},
 };
 
+mod uds_client;
+pub use uds_client::{CanBus, UdsSession, UdsTarget};
+
 #[derive(Debug)]
 pub enum Error {
     Io(io::Error),
@@ -14,6 +17,7 @@ pub enum Error {
     Rejected(String),
     Malformed(String),
     Protocol(ProtocolError),
+    BusUnavailable(CanBus),
     WorkerClosed,
 }
 
@@ -26,6 +30,7 @@ impl fmt::Display for Error {
             Self::Rejected(reply) => write!(f, "adapter rejected the command: {reply}"),
             Self::Malformed(reply) => write!(f, "invalid adapter reply: {reply}"),
             Self::Protocol(err) => write!(f, "{err}"),
+            Self::BusUnavailable(bus) => write!(f, "{bus} bus unavailable on this adapter"),
             Self::WorkerClosed => f.write_str("adapter worker is closed"),
         }
     }
@@ -128,6 +133,7 @@ pub struct Adapter<T> {
     capabilities: Capabilities,
     protocol: Option<DetectedProtocol>,
     header_width: Option<usize>,
+    uds_bus: Option<CanBus>,
 }
 
 struct ElmLink<T> {
@@ -148,11 +154,13 @@ impl<T: Transport> Adapter<T> {
             capabilities: Capabilities::default(),
             protocol: None,
             header_width: None,
+            uds_bus: None,
         }
     }
 
     pub fn initialize(&mut self) -> Result<Identity, Error> {
         self.header_width = None;
+        self.uds_bus = None;
         self.protocol = None;
         self.capabilities = Capabilities::default();
         self.identity = None;
