@@ -234,6 +234,14 @@ fn new_private_file(path: &Path) -> io::Result<File> {
     options.open(path)
 }
 
+fn sync_parent(path: &Path) -> io::Result<()> {
+    let parent = path
+        .parent()
+        .filter(|parent| !parent.as_os_str().is_empty())
+        .unwrap_or_else(|| Path::new("."));
+    File::open(parent)?.sync_all()
+}
+
 fn open_transport(args: &Args, stationary: bool) -> Result<Box<dyn Transport>> {
     let transport: Box<dyn Transport> = if args.sim {
         Box::new(
@@ -463,6 +471,7 @@ fn clear_dtcs(
         }
     }
     saved.sync_all()?;
+    sync_parent(backup)?;
     println!("Saved pre-clear evidence to {}", backup.display());
     if target_ecus.is_empty() {
         println!("No stored emissions DTCs to clear; no write sent.");
@@ -624,5 +633,21 @@ mod tests {
             assert!(std::fs::read_to_string(&backup).unwrap().contains("P0171"));
             std::fs::remove_file(backup).unwrap();
         }
+    }
+
+    #[test]
+    fn evidence_sync_handles_relative_and_missing_parent_directories() {
+        sync_parent(Path::new("before-clear.txt")).unwrap();
+        let directory = backup_path("sync-parent");
+        let evidence = directory.join("before-clear.txt");
+        assert_eq!(
+            sync_parent(&evidence).unwrap_err().kind(),
+            io::ErrorKind::NotFound
+        );
+        std::fs::create_dir(&directory).unwrap();
+        let backup = new_private_file(&evidence).unwrap();
+        backup.sync_all().unwrap();
+        sync_parent(&evidence).unwrap();
+        std::fs::remove_dir_all(directory).unwrap();
     }
 }
