@@ -215,6 +215,8 @@ impl Capture {
     pub fn record(&self, executable: &Path, log: impl Write) -> io::Result<Recording> {
         let mut command = Command::new(executable);
         command.args([
+            "-c",
+            "null",
             "-f",
             self.0.band.rtl_frequency(),
             "-F",
