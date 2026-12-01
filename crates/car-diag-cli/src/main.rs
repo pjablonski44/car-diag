@@ -432,7 +432,8 @@ fn clear_dtcs(
     let mut saved = new_private_file(backup)?;
     writeln!(saved, "car-diag OBD-II pre-clear evidence (not restorable)\nProtocol: {protocol:?}\nAdapter voltage: {volts:.1} V")?;
     let mut target_ecus = std::collections::BTreeSet::new();
-    let mut replied = std::collections::BTreeMap::<u32, [bool; 2]>::new();
+    let mut stored_backups = std::collections::BTreeSet::new();
+    let mut any_dtc_reply = false;
     for &(mode, request, label) in categories(Category::All) {
         match adapter.read_only().query(request) {
             Ok(replies) => {
@@ -441,11 +442,9 @@ fn clear_dtcs(
                     let Some(id @ 0x7e8..=0x7ef) = reply.source else {
                         return Err("DTC clear refused: an unknown ECU address replied".into());
                     };
-                    let supported = replied.entry(id).or_default();
-                    match mode {
-                        Mode::StoredDtcs => supported[0] = true,
-                        Mode::PendingDtcs => supported[1] = true,
-                        _ => {}
+                    any_dtc_reply = true;
+                    if mode == Mode::StoredDtcs {
+                        stored_backups.insert(id);
                     }
                     if !codes.is_empty() {
                         target_ecus.insert(id);
@@ -457,7 +456,7 @@ fn clear_dtcs(
             Err(err) => return Err(err.into()),
         }
     }
-    if replied.is_empty() {
+    if !any_dtc_reply {
         return Err("DTC clear refused: no ECU provided a DTC backup".into());
     }
     for (request, label) in [
@@ -485,6 +484,13 @@ fn clear_dtcs(
     saved.sync_all()?;
     sync_parent(backup)?;
     println!("Saved pre-clear evidence to {}", backup.display());
+    if let Some(&id) = target_ecus.difference(&stored_backups).next() {
+        return Err(format!(
+            "DTC clear refused: {} did not provide a stored-code (Mode 03) backup",
+            source(Some(id))
+        )
+        .into());
+    }
     if target_ecus.is_empty() {
         println!("No emissions DTCs reported; no write sent.");
         return Ok(());
@@ -505,11 +511,7 @@ fn clear_dtcs(
             .into());
         }
         println!("Clear acknowledged by {}", source(Some(id)));
-        let [stored, pending] = replied[&id];
-        for (index, &(mode, request, label)) in categories(Category::All)[..2].iter().enumerate() {
-            if (index == 0 && !stored && pending) || (index == 1 && !pending) {
-                continue;
-            }
+        for &(mode, request, label) in &categories(Category::All)[..2] {
             let location = source(Some(id));
             let verified = adapter.read_only().query(request).map_err(|err| {
                 format!("{location} could not verify {label} DTCs: {err}; do not retry blindly")
@@ -528,7 +530,7 @@ fn clear_dtcs(
         saved.sync_all()?;
     }
     println!(
-        "Verified: no stored emissions DTCs or pending DTCs in the supported readbacks. Permanent DTCs are not erased."
+        "Verified: no stored emissions DTCs or pending DTCs on the targeted ECUs. Permanent DTCs are not erased."
     );
     Ok(())
 }
@@ -692,6 +694,7 @@ mod tests {
                 (0x7df, b"0A") => b"7EA 04 4A 01 04 20\r>",
                 (0x7e2, b"04") => b"7EA 01 44\r>",
                 (0x7e2, b"03") => b"7EA 02 43 00\r>",
+                (0x7e2, b"07") => b"7EA 02 47 00\r>",
                 _ => return vehicle.respond(command),
             };
             Ok(reply.to_vec())
@@ -705,6 +708,7 @@ mod tests {
         assert!(evidence.contains("Mode 04 planned for ECU 7EA"));
         assert!(evidence.contains("Verified no Pending emissions DTCs on ECU 7E9"));
         assert!(evidence.contains("Verified no Stored emissions DTCs on ECU 7EA"));
+        assert!(evidence.contains("Verified no Pending emissions DTCs on ECU 7EA"));
         std::fs::remove_file(backup).unwrap();
     }
 
@@ -726,5 +730,48 @@ mod tests {
         profile.ecus.truncate(1);
         profile.ecus[0].request_id = 0x7df;
         test_connection(&mut adapter, Protocol::Can11Bit500, Some(&profile)).unwrap();
+    }
+
+    #[test]
+    fn clear_refuses_all_writes_when_a_target_lacks_a_stored_backup() {
+        let mut vehicle = cd_sim::Vehicle::default().stationary(true);
+        let mut adapter = test_adapter(move |command| {
+            assert_ne!(
+                command, b"04",
+                "must not write with a missing stored-code backup"
+            );
+            match command {
+                b"03" => Ok(b"7E8 04 43 01 01 71\r>".to_vec()),
+                b"07" => Ok(b"7E9 04 47 01 07 11\r>".to_vec()),
+                _ => vehicle.respond(command),
+            }
+        });
+        let backup = backup_path("missing-stored");
+        let error = clear_dtcs(&mut adapter, &backup, Protocol::Can11Bit500).unwrap_err();
+        assert!(error
+            .to_string()
+            .contains("ECU 7E9 did not provide a stored-code (Mode 03) backup"));
+        std::fs::remove_file(backup).unwrap();
+    }
+
+    #[test]
+    fn clear_requires_pending_readback_even_when_no_pending_codes_were_reported() {
+        let mut vehicle = cd_sim::Vehicle::default().stationary(true);
+        let mut cleared = false;
+        let mut adapter = test_adapter(move |command| {
+            match command {
+                b"04" => cleared = true,
+                b"07" if !cleared => return Ok(b"NO DATA\r>".to_vec()),
+                b"07" => return Ok(b"7E8 04 47 01 01 71\r>".to_vec()),
+                _ => {}
+            }
+            vehicle.respond(command)
+        });
+        let backup = backup_path("pending-verification");
+        let error = clear_dtcs(&mut adapter, &backup, Protocol::Can11Bit500).unwrap_err();
+        assert!(error
+            .to_string()
+            .contains("ECU 7E8 still reports Pending DTCs"));
+        std::fs::remove_file(backup).unwrap();
     }
 }
