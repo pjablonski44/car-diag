@@ -2053,6 +2053,24 @@ mod tests {
     }
 
     #[test]
+    fn loads_audi_catalog() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/audi.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert_eq!(catalog.make, "Audi");
+        for (market, model, fuel, year) in [
+            (Market::Eu, "Q7", Fuel::DieselPlugInHybrid, 2016),
+            (Market::Us, "A6 e-tron", Fuel::Electric, 2025),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.markets.contains(&market)
+                    && entry.fuel == fuel
+                    && (entry.years.start..=entry.years.end).contains(&year)
+            }));
+        }
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
