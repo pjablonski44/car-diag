@@ -18,6 +18,10 @@
       "years": {"start": 2003, "end": 2008},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation-facelift/205815/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Accord 2.0 Comfort (02/06 - 01/08)."}]},
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation-facelift/205821/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Accord 2.4 Type S (02/06 - 01/08)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -29,6 +33,9 @@
       "years": {"start": 2004, "end": 2008},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 2.2, "fuel": "diesel", "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation-facelift/205825/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Accord 2.2 i-CTDi Sport (02/06 - 01/08)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -40,6 +47,9 @@
       "years": {"start": 2008, "end": 2015},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 2.2, "fuel": "diesel", "years": {"start": 2008, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/8generation-facelift/227974/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Accord 2.2 i-DTEC S (04/11 - 06/15)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/8generation/214057/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Accord 2.2 i-DTEC Elegance (06/08 - 10/09)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/8generation/220755/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Accord 2.2 i-DTEC Elegance (10/09 - 04/11)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/8generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/8generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -51,6 +61,10 @@
       "years": {"start": 2008, "end": 2015},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2008, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/8generation-facelift/227959/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Accord 2.0 Lifestyle (04/11 - 06/15)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/8generation/216554/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Accord 2.0 Comfort (10/08 - 04/11)."}]},
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2008, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/8generation-facelift/227968/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Accord 2.4 S (04/11 - 06/15)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/8generation/216559/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Accord 2.4 Executive (10/08 - 04/11)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/8generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/8generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -62,6 +76,10 @@
       "years": {"start": 1996, "end": 1997},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.2, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12721.shtml", "note": "EPA model year 1996 Accord lists 2.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/13468.shtml", "note": "EPA model year 1997 Accord lists 2.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.7, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12725.shtml", "note": "EPA model year 1996 Accord lists 2.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/13472.shtml", "note": "EPA model year 1997 Accord lists 2.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord, Accord Wagon)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
@@ -73,6 +91,10 @@
       "years": {"start": 1998, "end": 2002},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.3, "fuel": "petrol", "years": {"start": 1998, "end": 2002}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/14313.shtml", "note": "EPA model year 1998 Accord lists 2.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17691.shtml", "note": "EPA model year 2002 Accord lists 2.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 1998, "end": 2002}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/14317.shtml", "note": "EPA model year 1998 Accord lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17695.shtml", "note": "EPA model year 2002 Accord lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
@@ -84,6 +106,10 @@
       "years": {"start": 2003, "end": 2007},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2003, "end": 2007}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/18655.shtml", "note": "EPA model year 2003 Accord lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23567.shtml", "note": "EPA model year 2007 Accord lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 2003, "end": 2007}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/18657.shtml", "note": "EPA model year 2003 Accord lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23569.shtml", "note": "EPA model year 2007 Accord lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
@@ -95,6 +121,9 @@
       "years": {"start": 2005, "end": 2007},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 3.0, "fuel": "petrol-hybrid", "years": {"start": 2005, "end": 2007}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/21539.shtml", "note": "EPA model year 2005 Accord Hybrid lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23571.shtml", "note": "EPA model year 2007 Accord Hybrid lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord Hybrid)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
@@ -106,6 +135,10 @@
       "years": {"start": 2008, "end": 2012},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2008, "end": 2012}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/24825.shtml", "note": "EPA model year 2008 Accord Coupe lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/31681.shtml", "note": "EPA model year 2012 Accord Coupe lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 2008, "end": 2012}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/24827.shtml", "note": "EPA model year 2008 Accord Coupe lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/31683.shtml", "note": "EPA model year 2012 Accord Coupe lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord, Accord Coupe)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
@@ -117,6 +150,10 @@
       "years": {"start": 2013, "end": 2017},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2013, "end": 2017}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/33170.shtml", "note": "EPA model year 2013 Accord lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37624.shtml", "note": "EPA model year 2017 Accord lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 2013, "end": 2017}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/33172.shtml", "note": "EPA model year 2013 Accord lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37621.shtml", "note": "EPA model year 2017 Accord lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
@@ -128,6 +165,9 @@
       "years": {"start": 2014, "end": 2015},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol-hybrid", "years": {"start": 2014, "end": 2015}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/34395.shtml", "note": "EPA model year 2014 Accord Hybrid lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/35627.shtml", "note": "EPA model year 2015 Accord Hybrid lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord Hybrid)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
@@ -139,6 +179,9 @@
       "years": {"start": 2014, "end": 2014},
       "markets": ["us"],
       "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2014, "end": 2014}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/33557.shtml", "note": "EPA model year 2014 Accord Plug-in Hybrid lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord Plug-in Hybrid)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
@@ -150,6 +193,9 @@
       "years": {"start": 2017, "end": 2017},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol-hybrid", "years": {"start": 2017, "end": 2017}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/37825.shtml", "note": "EPA model year 2017 Accord Hybrid lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord Hybrid)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
@@ -161,6 +207,10 @@
       "years": {"start": 2018, "end": 2022},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2018, "end": 2022}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/39594.shtml", "note": "EPA model year 2018 Accord lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/44565.shtml", "note": "EPA model year 2022 Accord lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2018, "end": 2022}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/39751.shtml", "note": "EPA model year 2018 Accord 2.0T Sport/Touring lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/44567.shtml", "note": "EPA model year 2022 Accord Sport/Touring lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord, Accord 2.0T Sport/Touring, Accord Sport/Touring)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
@@ -172,6 +222,9 @@
       "years": {"start": 2018, "end": 2022},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol-hybrid", "years": {"start": 2018, "end": 2022}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/39918.shtml", "note": "EPA model year 2018 Accord Hybrid lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/44568.shtml", "note": "EPA model year 2022 Accord Hybrid lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord Hybrid, Accord Hybrid Sport/Touring)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
@@ -183,6 +236,9 @@
       "years": {"start": 2023, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/46363.shtml", "note": "EPA model year 2023 Accord lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48504.shtml", "note": "EPA model year 2025 Accord lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
@@ -194,6 +250,9 @@
       "years": {"start": 2023, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/46358.shtml", "note": "EPA model year 2023 Accord Hybrid Sport/Touring lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48497.shtml", "note": "EPA model year 2025 Accord Hybrid Sport/Touring lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord Hybrid, Accord Hybrid Sport/Touring)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
@@ -205,6 +264,9 @@
       "years": {"start": 2010, "end": 2011},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 2010, "end": 2011}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/29935.shtml", "note": "EPA model year 2010 Accord Crosstour 2WD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30885.shtml", "note": "EPA model year 2011 Accord Crosstour 2WD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord Crosstour 2WD, Accord Crosstour 4WD)."},
         {"url": "https://en.wikipedia.org/wiki/Honda_Crosstour", "note": "US nameplate and series history."}
@@ -216,6 +278,9 @@
       "years": {"start": 2001, "end": 2001},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "petrol", "years": {"start": 2001, "end": 2001}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/6generation/985820/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.6 VTi (3-Türer) (03/98 - 05/01)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/6generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -248,6 +313,9 @@
       "years": {"start": 2004, "end": 2005},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.7, "fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/7generation-facelift/201098/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.7 CTDi S (5-Türer) (07/03 - 09/05)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/7generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -258,6 +326,9 @@
       "years": {"start": 2005, "end": 2010},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 2.2, "fuel": "diesel", "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/8generation/203864/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 2.2 i-CTDi Comfort (5-Türer) (09/05 - 06/07)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/8generation-facelift/216221/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 2.2 i-CTDi Type S (3-Türer) (01/09 - 12/10)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/8generation/209422/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 2.2 i-CTDi DPF Type S (3-Türer) (06/07 - 12/08)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/8generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/8generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -269,6 +340,11 @@
       "years": {"start": 2005, "end": 2011},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "L13A7", "displacement_l": 1.3, "power_kw": 61, "fuel": "petrol", "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/8generation/203862/", "note": "ADAC technical data for Honda Civic 1.4 (5-Türer) (09/05 - 12/08); 1339 cc, L13A7, 61 kW system output."}]},
+        {"code": "L13Z1", "displacement_l": 1.3, "power_kw": 73, "fuel": "petrol", "years": {"start": 2009, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/8generation-facelift/216219/", "note": "ADAC technical data for Honda Civic 1.4 Type S (3-Türer) (01/09 - 12/11); 1339 cc, L13Z1, 73 kW system output."}]},
+        {"displacement_l": 1.8, "fuel": "petrol", "years": {"start": 2005, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/8generation/203863/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.8 Comfort (5-Türer) (09/05 - 12/08)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/8generation-facelift/216228/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.8 Type S (3-Türer) (01/09 - 12/11)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/8generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/8generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -291,6 +367,10 @@
       "years": {"start": 2012, "end": 2017},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "diesel", "years": {"start": 2013, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/9generation/235785/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.6 i-DTEC S (04/13 - 01/15)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/9generation-facelift/255601/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.6 i-DTEC S (05/16 - 06/17)."}]},
+        {"displacement_l": 2.2, "fuel": "diesel", "years": {"start": 2012, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/9generation/230903/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 2.2 i-DTEC S (02/12 - 01/14)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/9generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/9generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -302,6 +382,10 @@
       "years": {"start": 2012, "end": 2017},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "L13Z4", "displacement_l": 1.3, "power_kw": 73, "fuel": "petrol", "years": {"start": 2012, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/9generation/230891/", "note": "ADAC technical data for Honda Civic 1.4 S (02/12 - 01/15); 1339 cc, L13Z4, 73 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/9generation-facelift/245014/", "note": "ADAC technical data for Honda Civic 1.4 S (01/15 - 06/17); 1339 cc, L13Z4, 73 kW system output."}]},
+        {"displacement_l": 1.8, "fuel": "petrol", "years": {"start": 2012, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/9generation/230895/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.8 S (02/12 - 01/15)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/9generation-facelift/245017/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.8 S (01/15 - 06/17)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/9generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/9generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -313,6 +397,11 @@
       "years": {"start": 2017, "end": 2022},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "P10A2", "displacement_l": 1, "power_kw": 95, "fuel": "petrol", "years": {"start": 2017, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/10generation/267874/", "note": "ADAC technical data for Honda Civic 1.0 Turbo S (03/17 - 08/18); 988 cc, P10A2, 95 kW system output."}]},
+        {"code": "P10A2", "displacement_l": 1, "power_kw": 93, "fuel": "petrol", "years": {"start": 2018, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/10generation/302932/", "note": "ADAC technical data for Honda Civic 1.0 Turbo S (12/19 - 07/22); 988 cc, P10A2, 93 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/10generation/293258/", "note": "ADAC technical data for Honda Civic 1.0 Turbo S (08/18 - 08/19); 988 cc, P10A2, 93 kW system output."}]},
+        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2017, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/10generation/302929/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.5 Turbo Sport Plus (12/19 - 07/22)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/10generation/267879/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.5 Turbo Sport (03/17 - 08/18)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/10generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -323,6 +412,9 @@
       "years": {"start": 2018, "end": 2019},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "diesel", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/10generation/287750/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.6 i-DTEC S (03/18 - 08/19)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/10generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -333,6 +425,9 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol-hybrid", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/11generation/325325/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 2.0 i-MMD e:HEV Elegance (10/22 - 12/24)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/11generation-facelift/344875/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 2.0 i-MMD e:HEV Elegance (ab 10/25)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/11generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/11generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -344,6 +439,9 @@
       "years": {"start": 2023, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://hondanews.eu/eu/en/cars/media/pressreleases/429984/2023-honda-civic-type-r", "note": "Honda Europe identifies the 2023 Type R's 2.0-litre VTEC Turbo engine."}, {"url": "https://cdn.pressebox.de/a/ebb662888ac24109/attachments/1353783.attachment/filename/Honda+Civic+Type+R_Preis+und+Marktstart_30.11.2022.pdf", "note": "Honda Germany identifies the petrol Type R and dates European customer deliveries to early 2023."}, {"url": "https://hondanews.eu/eu/en/cars/media/pressreleases/535529/new-ultimate-edition-type-r-marks-end-of-sales-for-iconic-model-in-europe", "note": "Honda Europe announces the final Type R edition in 2025."}]}
+      ],
       "source": [
         {"url": "https://cdn.pressebox.de/a/ebb662888ac24109/attachments/1353783.attachment/filename/Honda+Civic+Type+R_Preis+und+Marktstart_30.11.2022.pdf", "note": "Honda Germany identifies the petrol Type R and dates European customer deliveries to early 2023."},
         {"url": "https://hondanews.eu/eu/en/cars/media/pressreleases/535529/new-ultimate-edition-type-r-marks-end-of-sales-for-iconic-model-in-europe", "note": "Honda Europe announces the final Type R edition in 2025."}
@@ -355,6 +453,9 @@
       "years": {"start": 1996, "end": 2000},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "petrol", "years": {"start": 1996, "end": 2000}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12606.shtml", "note": "EPA model year 1996 Civic lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/15672.shtml", "note": "EPA model year 2000 Civic lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic, Civic HX)."},
         {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
@@ -366,6 +467,9 @@
       "years": {"start": 1998, "end": 2000},
       "markets": ["us"],
       "fuel": "cng",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "cng", "years": {"start": 1998, "end": 2000}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/14089.shtml", "note": "EPA model year 1998 Civic CNG lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/16404.shtml", "note": "EPA model year 2000 Civic CNG lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic, Civic CNG)."},
         {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
@@ -377,6 +481,9 @@
       "years": {"start": 2001, "end": 2005},
       "markets": ["us"],
       "fuel": "cng",
+      "engines": [
+        {"displacement_l": 1.7, "fuel": "cng", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/17323.shtml", "note": "EPA model year 2001 Civic CNG lists 1.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/21527.shtml", "note": "EPA model year 2005 Civic CNG lists 1.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic CNG)."},
         {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
@@ -388,6 +495,10 @@
       "years": {"start": 2001, "end": 2005},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.7, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/16513.shtml", "note": "EPA model year 2001 Civic HX lists 1.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20705.shtml", "note": "EPA model year 2005 Civic lists 1.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2002, "end": 2005}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/17556.shtml", "note": "EPA model year 2002 Civic lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20711.shtml", "note": "EPA model year 2005 Civic lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic, Civic HX)."},
         {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
@@ -399,6 +510,9 @@
       "years": {"start": 2003, "end": 2005},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "petrol-hybrid", "years": {"start": 2003, "end": 2005}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/18525.shtml", "note": "EPA model year 2003 Civic Hybrid lists 1.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20712.shtml", "note": "EPA model year 2005 Civic Hybrid lists 1.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic Hybrid)."},
         {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
@@ -410,6 +524,9 @@
       "years": {"start": 2006, "end": 2011},
       "markets": ["us"],
       "fuel": "cng",
+      "engines": [
+        {"displacement_l": 1.8, "fuel": "cng", "years": {"start": 2006, "end": 2011}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23053.shtml", "note": "EPA model year 2006 Civic CNG lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30601.shtml", "note": "EPA model year 2011 Civic CNG lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic CNG)."},
         {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
@@ -421,6 +538,10 @@
       "years": {"start": 2006, "end": 2011},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.8, "fuel": "petrol", "years": {"start": 2006, "end": 2011}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/21736.shtml", "note": "EPA model year 2006 Civic lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30602.shtml", "note": "EPA model year 2011 Civic lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2006, "end": 2011}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22675.shtml", "note": "EPA model year 2006 Civic lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30604.shtml", "note": "EPA model year 2011 Civic lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic)."},
         {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
@@ -432,6 +553,9 @@
       "years": {"start": 2006, "end": 2011},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "petrol-hybrid", "years": {"start": 2006, "end": 2011}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22643.shtml", "note": "EPA model year 2006 Civic Hybrid lists 1.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30627.shtml", "note": "EPA model year 2011 Civic Hybrid lists 1.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic Hybrid)."},
         {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
@@ -443,6 +567,9 @@
       "years": {"start": 2012, "end": 2015},
       "markets": ["us"],
       "fuel": "cng",
+      "engines": [
+        {"displacement_l": 1.8, "fuel": "cng", "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/32336.shtml", "note": "EPA model year 2012 Civic Natural Gas lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/35886.shtml", "note": "EPA model year 2015 Civic Natural Gas lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic Natural Gas)."},
         {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
@@ -454,6 +581,10 @@
       "years": {"start": 2012, "end": 2015},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.8, "fuel": "petrol", "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/31186.shtml", "note": "EPA model year 2012 Civic lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/35668.shtml", "note": "EPA model year 2015 Civic lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/31188.shtml", "note": "EPA model year 2012 Civic lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/35672.shtml", "note": "EPA model year 2015 Civic lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic, Civic HF)."},
         {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
@@ -465,6 +596,9 @@
       "years": {"start": 2012, "end": 2015},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol-hybrid", "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/31190.shtml", "note": "EPA model year 2012 Civic Hybrid lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/35667.shtml", "note": "EPA model year 2015 Civic Hybrid lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic Hybrid)."},
         {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
@@ -476,6 +610,10 @@
       "years": {"start": 2016, "end": 2021},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2016, "end": 2021}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/37075.shtml", "note": "EPA model year 2016 Civic 4Dr lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/43055.shtml", "note": "EPA model year 2021 Civic 5Dr lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2016, "end": 2021}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/37076.shtml", "note": "EPA model year 2016 Civic 4Dr lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/43357.shtml", "note": "EPA model year 2021 Civic 4Dr lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic 2Dr, Civic 4Dr, Civic 5Dr)."},
         {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
@@ -487,6 +625,10 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/44131.shtml", "note": "EPA model year 2022 Civic 4Dr lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48178.shtml", "note": "EPA model year 2025 Civic 4Dr lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}, {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-410d07897fdd63d8043cb7275002c6b3-2025-honda-civic-si-specifications-features", "note": "Honda confirms that the 2025 US Civic Si retains a 1,498 cc turbo engine."}]},
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/44133.shtml", "note": "EPA model year 2022 Civic 4Dr lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48016.shtml", "note": "EPA model year 2025 Civic 4Dr lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic 4Dr, Civic 5Dr)."},
         {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
@@ -498,6 +640,9 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/48018.shtml", "note": "EPA model year 2025 Civic 4Dr lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic 4Dr, Civic 5Dr)."},
         {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."},
@@ -510,6 +655,9 @@
       "years": {"start": 2017, "end": 2019},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"power_kw": 120, "fuel": "electric", "years": {"start": 2017, "end": 2019}, "source": [{"url": "https://hondanews.com/en-US/releases/release-79a636b2660e457fbeecb5603a9b9ce2-2017-clarity-electric-specifications-features", "note": "Honda specifies the 2017 traction motor at 120 kW."}, {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-fe891a254a2147209db7ee683d331937-2019-clarity-electric-specifications-features", "note": "Honda specifies 120 kW for the 2019 traction motor."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA supplies the annual US Clarity Electric model-year records."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Clarity EV)."},
         {"url": "https://en.wikipedia.org/wiki/Honda_Clarity", "note": "US nameplate and series history."}
@@ -521,6 +669,9 @@
       "years": {"start": 2017, "end": 2021},
       "markets": ["us"],
       "fuel": "hydrogen-fuel-cell",
+      "engines": [
+        {"power_kw": 130, "fuel": "hydrogen-fuel-cell", "years": {"start": 2017, "end": 2021}, "source": [{"url": "https://hondanews.com/en-US/releases/release-fdf2b7a7fd6542489b0d45ede2248a55-2017-honda-clarity-fuel-cell-specifications", "note": "Honda rates the 2017 traction motor at 174 SAE hp (approximately 130 kW)."}, {"url": "https://hondanews.com/en-US/releases/release-0748feefcc68437a94892c160e085aa7-2019-clarity-fuel-cell-specifications-features", "note": "Honda specifies 174 SAE hp for the 2019 traction motor."}, {"url": "https://hondanews.com/en-US/releases/release-e5acc507e4de63e57f698856f5007aba-2020-clarity-fuel-cell-specifications-features", "note": "Honda specifies 174 hp for the 2020 traction motor."}, {"url": "https://hondanews.com/en-US/honda-automobiles/releases/2021-clarity-fuel-cell-specifications-features", "note": "Honda specifies 174 hp for the 2021 traction motor."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA supplies the annual US Clarity Fuel Cell model-year records."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Clarity FCV)."},
         {"url": "https://en.wikipedia.org/wiki/Honda_Clarity", "note": "US nameplate and series history."}
@@ -532,6 +683,9 @@
       "years": {"start": 2018, "end": 2021},
       "markets": ["us"],
       "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/39782.shtml", "note": "EPA model year 2018 Clarity Plug-in Hybrid lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/42983.shtml", "note": "EPA model year 2021 Clarity Plug-in Hybrid lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Clarity Plug-in Hybrid)."},
         {"url": "https://en.wikipedia.org/wiki/Honda_Clarity", "note": "US nameplate and series history."}
@@ -574,6 +728,10 @@
       "years": {"start": 2007, "end": 2012},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "N22A2", "displacement_l": 2.2, "power_kw": 103, "fuel": "diesel", "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/3generation/207730/", "note": "ADAC technical data for Honda CR-V 2.2 i-CTDi Comfort (01/07 - 02/10); 2204 cc, N22A2, 103 kW system output."}]},
+        {"code": "N22B4", "displacement_l": 2.2, "power_kw": 110, "fuel": "diesel", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/3generation-facelift/222327/", "note": "ADAC technical data for Honda CR-V 2.2 i-DTEC Comfort (04/10 - 10/12); 2199 cc, N22B4, 110 kW system output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -585,6 +743,9 @@
       "years": {"start": 2007, "end": 2012},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2007, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/3generation/207729/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda CR-V 2.0 i-VTEC Comfort (01/07 - 02/10)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/3generation-facelift/222319/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda CR-V 2.0 S (04/10 - 10/12)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -596,6 +757,10 @@
       "years": {"start": 2012, "end": 2018},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "diesel", "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/4generation-facelift/245381/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda CR-V 1.6 i-DTEC Comfort 2WD (03/15 - 08/18)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/4generation/238677/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda CR-V 1.6 i-DTEC Comfort 2WD (10/13 - 02/15)."}]},
+        {"displacement_l": 2.2, "fuel": "diesel", "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/4generation/234146/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda CR-V 2.2 i-DTEC Comfort AWD (11/12 - 02/15)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/4generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -607,6 +772,9 @@
       "years": {"start": 2012, "end": 2018},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2012, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/4generation-facelift/245368/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda CR-V 2.0 S 2WD (03/15 - 08/18)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/4generation/234132/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda CR-V 2.0 S 2WD (11/12 - 02/15)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/4generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -618,6 +786,9 @@
       "years": {"start": 2018, "end": 2021},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/5generation/294036/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda CR-V 1.5 Turbo Comfort 2WD (10/18 - 08/19)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/5generation/314148/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda CR-V 1.5 Turbo Comfort 2WD (07/20 - 07/21)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/5generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -628,6 +799,9 @@
       "years": {"start": 2019, "end": 2023},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol-hybrid", "years": {"start": 2019, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/5generation/314153/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda CR-V 2.0 i-MMD e:HEV Comfort 2WD (07/20 - 07/23)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/5generation/296642/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda CR-V 2.0 i-MMD e:HEV Comfort 2WD (02/19 - 08/19)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/5generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -638,6 +812,9 @@
       "years": {"start": 2023, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/6generation/329257/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda CR-V 2.0 i-MMD e:HEV Elegance AWD (10/23 - 07/24)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/6generation/336462/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda CR-V 2.0 i-MMD e:HEV Elegance Style 2WD (07/24 - 05/25)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/6generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -648,6 +825,9 @@
       "years": {"start": 2023, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/6generation/329258/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda CR-V 2.0 i-MMD e:PHEV Advance Tech 2WD (10/23 - 07/24)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/6generation/336468/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda CR-V 2.0 i-MMD e:PHEV Advance Tech 2WD (07/24 - 11/25)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/6generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -658,6 +838,9 @@
       "years": {"start": 1997, "end": 2001},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 1997, "end": 2001}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/29573.shtml", "note": "EPA model year 1997 CR-V 4WD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17135.shtml", "note": "EPA model year 2001 CR-V 2WD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CR-V 2WD, CR-V 4WD)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/honda-cr-v-timeline-and-milestones", "note": "US nameplate and series history."}
@@ -669,6 +852,9 @@
       "years": {"start": 2002, "end": 2006},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2002, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/18079.shtml", "note": "EPA model year 2002 CR-V 2WD lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22401.shtml", "note": "EPA model year 2006 CR-V 2WD lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CR-V 2WD, CR-V 4WD)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/honda-cr-v-timeline-and-milestones", "note": "US nameplate and series history."}
@@ -680,6 +866,9 @@
       "years": {"start": 2007, "end": 2011},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2007, "end": 2011}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23729.shtml", "note": "EPA model year 2007 CR-V 2WD lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30742.shtml", "note": "EPA model year 2011 CR-V 2WD lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CR-V 2WD, CR-V 4WD)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/honda-cr-v-timeline-and-milestones", "note": "US nameplate and series history."}
@@ -691,6 +880,9 @@
       "years": {"start": 2012, "end": 2016},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2012, "end": 2016}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/32128.shtml", "note": "EPA model year 2012 CR-V 2WD lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/36992.shtml", "note": "EPA model year 2016 CR-V 2WD lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CR-V 2WD, CR-V 4WD)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/honda-cr-v-timeline-and-milestones", "note": "US nameplate and series history."}
@@ -702,6 +894,10 @@
       "years": {"start": 2017, "end": 2022},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2017, "end": 2022}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/38449.shtml", "note": "EPA model year 2017 CR-V FWD lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/44432.shtml", "note": "EPA model year 2022 CR-V FWD lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2017, "end": 2019}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/38448.shtml", "note": "EPA model year 2017 CR-V FWD lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/40852.shtml", "note": "EPA model year 2019 CR-V FWD lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CR-V AWD, CR-V FWD)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/honda-cr-v-timeline-and-milestones", "note": "US nameplate and series history."}
@@ -713,6 +909,9 @@
       "years": {"start": 2020, "end": 2022},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol-hybrid", "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/42502.shtml", "note": "EPA model year 2020 CR-V Hybrid AWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/44435.shtml", "note": "EPA model year 2022 CR-V Hybrid AWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CR-V Hybrid AWD)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/honda-cr-v-timeline-and-milestones", "note": "US nameplate and series history."}
@@ -724,6 +923,9 @@
       "years": {"start": 2023, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/45950.shtml", "note": "EPA model year 2023 CR-V FWD lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/47949.shtml", "note": "EPA model year 2025 CR-V FWD lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CR-V AWD, CR-V FWD)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/honda-cr-v-timeline-and-milestones", "note": "US nameplate and series history."}
@@ -735,6 +937,9 @@
       "years": {"start": 2023, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/46064.shtml", "note": "EPA model year 2023 CR-V Hybrid FWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/47950.shtml", "note": "EPA model year 2025 CR-V FWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CR-V AWD, CR-V FWD, CR-V Hybrid AWD)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/honda-cr-v-timeline-and-milestones", "note": "US nameplate and series history."},
@@ -747,6 +952,9 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["us"],
       "fuel": "hydrogen-fuel-cell",
+      "engines": [
+        {"power_kw": 130, "fuel": "hydrogen-fuel-cell", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://hondanews.com/en-US/honda-automobiles/releases/2025-honda-cr-v-efcev-specifications-features", "note": "Honda rates the traction motor at 174 hp (approximately 130 kW)."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CR-V e-FCEV)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/honda-reveals-2025-honda-cr-v-efcev-americas-first-production-plug-in-hydrogen-fuel-cell-electric-vehicle", "note": "US nameplate and series history."}
@@ -758,6 +966,10 @@
       "years": {"start": 2010, "end": 2013},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "LEA1", "displacement_l": 1.5, "power_kw": 91, "fuel": "petrol-hybrid", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-z/1generation/223039/", "note": "ADAC technical data for Honda CR-Z 1.5 Hybrid S (06/10 - 12/12); 1497 cc, LEA1, 91 kW system output."}]},
+        {"code": "LEA3", "displacement_l": 1.5, "power_kw": 101, "fuel": "petrol-hybrid", "years": {"start": 2013, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-z/1generation-facelift/316992/", "note": "ADAC technical data for Honda CR-Z 1.5 Hybrid S (01/13 - 12/13); 1497 cc, LEA3, 101 kW system output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-z/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-z/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -769,6 +981,9 @@
       "years": {"start": 2011, "end": 2016},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol-hybrid", "years": {"start": 2011, "end": 2016}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/30587.shtml", "note": "EPA model year 2011 CR-Z lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37093.shtml", "note": "EPA model year 2016 CR-Z lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CR-Z)."},
         {"url": "https://www.cars.com/research/honda-cr_z/", "note": "US nameplate and series history."}
@@ -780,6 +995,10 @@
       "years": {"start": 2012, "end": 2015},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/33364.shtml", "note": "EPA model year 2012 Crosstour 2WD lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/35691.shtml", "note": "EPA model year 2015 Crosstour 2WD lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/31913.shtml", "note": "EPA model year 2012 Crosstour 2WD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/35692.shtml", "note": "EPA model year 2015 Crosstour 2WD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Crosstour 2WD, Crosstour 4WD)."},
         {"url": "https://en.wikipedia.org/wiki/Honda_Crosstour", "note": "US nameplate and series history."}
@@ -791,6 +1010,9 @@
       "years": {"start": 1996, "end": 1997},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12519.shtml", "note": "EPA model year 1996 Del Sol lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/13260.shtml", "note": "EPA model year 1997 Del Sol lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Del Sol)."},
         {"url": "https://en.wikipedia.org/wiki/Honda_CR-X_del_Sol", "note": "US nameplate and series history."}
@@ -822,6 +1044,9 @@
       "years": {"start": 2003, "end": 2011},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2003, "end": 2011}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/19057.shtml", "note": "EPA model year 2003 Element 2WD lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30886.shtml", "note": "EPA model year 2011 Element 2WD lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Element 2WD, Element 4WD)."},
         {"url": "https://www.cars.com/research/honda-element/", "note": "US nameplate and series history."}
@@ -833,6 +1058,9 @@
       "years": {"start": 1997, "end": 1999},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"code": "MCF11", "power_kw": 49, "fuel": "electric", "years": {"start": 1997, "end": 1998}, "source": [{"url": "https://global.honda/jp/technical-review/PDF/010/010_24.pdf", "note": "Honda's technical review identifies the MCF11 propulsion motor for the 1997 EV Plus and rates it at 49 kW."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30975.shtml", "note": "EPA documents the corresponding 49 kW motor in the 1998 US EV Plus."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. EV Plus)."},
         {"url": "https://global.honda/en/tech/Honda_electric_veichle_EV/", "note": "Honda's EV history identifies the 1997 US EV Plus lease launch."}
@@ -844,6 +1072,9 @@
       "years": {"start": 2002, "end": 2002},
       "markets": ["us"],
       "fuel": "hydrogen-fuel-cell",
+      "engines": [
+        {"power_kw": 60, "fuel": "hydrogen-fuel-cell", "years": {"start": 2002, "end": 2002}, "source": [{"url": "https://global.honda/en/newsroom/news/2002/4021203-fcx-eng.html", "note": "Honda specifies a 60 kW maximum traction-motor output for the FCX delivered in Los Angeles."}]}
+      ],
       "source": [
         {"url": "https://global.honda/en/newsroom/news/2002/4021203-fcx-eng.html", "note": "Honda documents first fuel-cell FCX fleet delivery to the City of Los Angeles in 2002."}
       ]
@@ -854,6 +1085,9 @@
       "years": {"start": 2014, "end": 2014},
       "markets": ["us"],
       "fuel": "hydrogen-fuel-cell",
+      "engines": [
+        {"power_kw": 100, "fuel": "hydrogen-fuel-cell", "years": {"start": 2014, "end": 2014}, "source": [{"url": "https://global.honda/en/technical-review/PDF/021-1/21-1_7e.pdf", "note": "Honda's development report identifies the FCX Clarity's 100 kW traction motor."}, {"url": "https://www.fueleconomy.gov/feg/noframes/47522.shtml", "note": "EPA corroborates the rating for the 2014 US lease model."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. FCX Clarity)."},
         {"url": "https://en.wikipedia.org/wiki/Honda_Clarity", "note": "US nameplate and series history."}
@@ -865,6 +1099,9 @@
       "years": {"start": 2007, "end": 2008},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22860.shtml", "note": "EPA model year 2007 Fit lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24920.shtml", "note": "EPA model year 2008 Fit lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Fit)."},
         {"url": "https://www.cars.com/research/honda-fit/", "note": "US nameplate and series history."}
@@ -876,6 +1113,9 @@
       "years": {"start": 2009, "end": 2013},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/26019.shtml", "note": "EPA model year 2009 Fit lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33273.shtml", "note": "EPA model year 2013 Fit lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Fit)."},
         {"url": "https://www.cars.com/research/honda-fit/", "note": "US nameplate and series history."}
@@ -887,6 +1127,9 @@
       "years": {"start": 2015, "end": 2020},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2015, "end": 2020}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/34836.shtml", "note": "EPA model year 2015 Fit lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/42394.shtml", "note": "EPA model year 2020 Fit lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Fit)."},
         {"url": "https://www.cars.com/research/honda-fit/", "note": "US nameplate and series history."}
@@ -898,6 +1141,9 @@
       "years": {"start": 2013, "end": 2014},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"power_kw": 92, "fuel": "electric", "years": {"start": 2013, "end": 2014}, "source": [{"url": "https://hondanews.com/en-US/releases/release-e400f29f82ff4078ab783af32769c640-2013-honda-fit-ev-powertrain", "note": "Honda's 2013 press kit identifies the traction motor's 92 kW maximum output."}, {"url": "https://xr793.com/wp-content/uploads/2020/09/2014-Honda-Fit-EV.pdf", "note": "Honda's 2014 US brochure specifies 123 hp in Sport mode (approximately 92 kW)."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Fit EV)."},
         {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-e400f29f82ff4078ab783af32769c640-2013-honda-fit-ev-powertrain", "note": "US nameplate and series history."}
@@ -909,6 +1155,9 @@
       "years": {"start": 2005, "end": 2010},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 2.2, "fuel": "diesel", "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/fr-v/1generation-facelift/207724/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda FR-V 2.2 i-CTDi Comfort (01/07 - 03/10)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/fr-v/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/fr-v/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -920,6 +1169,9 @@
       "years": {"start": 2005, "end": 2010},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.8, "fuel": "petrol", "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/fr-v/1generation-facelift/207721/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda FR-V 1.8 Comfort (01/07 - 03/10)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/fr-v/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/fr-v/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -941,6 +1193,9 @@
       "years": {"start": 2015, "end": 2018},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "diesel", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/hr-v/2generation/250146/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda HR-V 1.6 i-DTEC Comfort (09/15 - 08/18)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/hr-v/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -951,6 +1206,9 @@
       "years": {"start": 2015, "end": 2021},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2015, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/hr-v/2generation/250143/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda HR-V 1.5 i-VTEC Comfort (09/15 - 08/18)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/hr-v/2generation-facelift/302906/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda HR-V 1.5 Comfort (08/19 - 07/21)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/hr-v/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/hr-v/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -962,6 +1220,9 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol-hybrid", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/hr-v/3generation/321541/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda HR-V 1.5 i-MMD e:HEV Elegance (02/22 - 03/25)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/hr-v/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/hr-v/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -973,6 +1234,9 @@
       "years": {"start": 2016, "end": 2022},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.8, "fuel": "petrol", "years": {"start": 2016, "end": 2022}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/35998.shtml", "note": "EPA model year 2016 HR-V 2WD lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/44250.shtml", "note": "EPA model year 2022 HR-V AWD lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. HR-V 2WD, HR-V 4WD, HR-V AWD)."},
         {"url": "https://www.cars.com/research/honda-hr_v/", "note": "US nameplate and series history."}
@@ -984,6 +1248,9 @@
       "years": {"start": 2023, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/45362.shtml", "note": "EPA model year 2023 HR-V AWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/47782.shtml", "note": "EPA model year 2025 HR-V AWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. HR-V AWD, HR-V FWD)."},
         {"url": "https://www.cars.com/research/honda-hr_v/", "note": "US nameplate and series history."}
@@ -995,6 +1262,9 @@
       "years": {"start": 2001, "end": 2002},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.0, "fuel": "petrol-hybrid", "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/insight/1generation/991234/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Insight 1.0 Hybrid (04/00 - 04/02)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/insight/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1005,6 +1275,9 @@
       "years": {"start": 2009, "end": 2013},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "petrol-hybrid", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/insight/2generation/217517/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Insight 1.3 Hybrid CVT-Automatik (06/09 - 02/12)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/insight/2generation-facelift/229736/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Insight 1.3 Hybrid S CVT-Automatik (02/12 - 10/13)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/insight/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/insight/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -1016,6 +1289,9 @@
       "years": {"start": 2000, "end": 2006},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.0, "fuel": "petrol-hybrid", "years": {"start": 2000, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/15606.shtml", "note": "EPA model year 2000 Insight lists 1 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/21631.shtml", "note": "EPA model year 2006 Insight lists 1 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Insight)."},
         {"url": "https://en.wikipedia.org/wiki/Honda_Insight", "note": "US nameplate and series history."}
@@ -1027,6 +1303,9 @@
       "years": {"start": 2010, "end": 2014},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "petrol-hybrid", "years": {"start": 2010, "end": 2014}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/26365.shtml", "note": "EPA model year 2010 Insight lists 1.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/34337.shtml", "note": "EPA model year 2014 Insight lists 1.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Insight)."},
         {"url": "https://en.wikipedia.org/wiki/Honda_Insight", "note": "US nameplate and series history."}
@@ -1038,6 +1317,9 @@
       "years": {"start": 2019, "end": 2022},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol-hybrid", "years": {"start": 2019, "end": 2022}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/40351.shtml", "note": "EPA model year 2019 Insight lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/43947.shtml", "note": "EPA model year 2022 Insight Touring lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Insight, Insight Touring)."},
         {"url": "https://en.wikipedia.org/wiki/Honda_Insight", "note": "US nameplate and series history."}
@@ -1059,6 +1341,10 @@
       "years": {"start": 2002, "end": 2008},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "petrol", "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/2generation-facelift/200558/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Jazz 1.2 (11/04 - 11/08)."}]},
+        {"code": "L13A6", "displacement_l": 1.3, "power_kw": 61, "fuel": "petrol", "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/2generation-facelift/200560/", "note": "ADAC technical data for Honda Jazz 1.4 LS (11/04 - 01/08); 1339 cc, L13A6, 61 kW system output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -1070,6 +1356,10 @@
       "years": {"start": 2008, "end": 2015},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "petrol", "years": {"start": 2008, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/3generation-facelift/227648/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Jazz 1.2 S (04/11 - 08/15)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/3generation/214787/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Jazz 1.2 (11/08 - 10/10)."}]},
+        {"code": "L13Z2", "displacement_l": 1.3, "power_kw": 73, "fuel": "petrol", "years": {"start": 2008, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/3generation-facelift/227649/", "note": "ADAC technical data for Honda Jazz 1.4 Trend (04/11 - 08/15); 1339 cc, L13Z2, 73 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/3generation/214788/", "note": "ADAC technical data for Honda Jazz 1.4 Comfort (11/08 - 10/10); 1339 cc, L13Z2, 73 kW system output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -1081,6 +1371,9 @@
       "years": {"start": 2011, "end": 2015},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "petrol-hybrid", "years": {"start": 2011, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/3generation-facelift/227651/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Jazz 1.3 Hybrid Comfort CVT (04/11 - 08/15)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1091,6 +1384,10 @@
       "years": {"start": 2015, "end": 2020},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "petrol", "years": {"start": 2015, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/4generation/250151/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Jazz 1.3 i-VTEC Trend (09/15 - 12/17)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/4generation-facelift/294084/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Jazz 1.3 i-VTEC Trend (09/18 - 08/19)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/4generation-facelift/302944/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Jazz 1.3 i-VTEC Trend (08/19 - 06/20)."}]},
+        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/4generation-facelift/294090/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Jazz 1.5 i-VTEC Dynamic (09/18 - 08/19)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/4generation-facelift/310477/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Jazz 1.5 i-VTEC Dynamic (02/20 - 06/20)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/4generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -1102,6 +1399,10 @@
       "years": {"start": 2020, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "LEB8", "displacement_l": 1.5, "power_kw": 80, "fuel": "petrol-hybrid", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/5generation/311863/", "note": "ADAC technical data for Honda Jazz 1.5 i-MMD e:HEV Comfort (07/20 - 03/23); 1498 cc, LEB8, 80 kW system output."}]},
+        {"code": "LEB8", "displacement_l": 1.5, "power_kw": 90, "fuel": "petrol-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/5generation-facelift/327484/", "note": "ADAC technical data for Honda Jazz 1.5 i-MMD e:HEV Elegance (03/23 - 11/25); 1498 cc, LEB8, 90 kW system output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/5generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/5generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -1113,6 +1414,9 @@
       "years": {"start": 2001, "end": 2004},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 2001, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/legend/3generation-facelift/989000/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Legend 3.5 V6 Automatik (01/99 - 04/04)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/legend/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1123,6 +1427,10 @@
       "years": {"start": 2006, "end": 2010},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/legend/4generation/206935/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Legend 3.5 V6 Automatik (10/06 - 01/08)."}]},
+        {"displacement_l": 3.7, "fuel": "petrol", "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/legend/4generation-facelift/215725/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Legend 3.7 V6 Automatik (01/09 - 12/10)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/legend/4generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/legend/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -1144,6 +1452,10 @@
       "years": {"start": 2001, "end": 2005},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/nsx/1generation-facelift/985406/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda NSX 3.0 24V F-matic (04/02 - 08/05)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/nsx/1generation/324013/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda NSX 3.0 24V F-matic (03/97 - 04/02)."}]},
+        {"displacement_l": 3.2, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/nsx/1generation-facelift/981346/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda NSX 3.2 24V (04/02 - 08/05)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/nsx/1generation/324014/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda NSX 3.2 24V (03/97 - 04/02)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/nsx/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/nsx/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -1165,6 +1477,10 @@
       "years": {"start": 1996, "end": 1998},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.2, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12930.shtml", "note": "EPA model year 1996 Odyssey lists 2.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/13674.shtml", "note": "EPA model year 1997 Odyssey lists 2.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.3, "fuel": "petrol", "years": {"start": 1998, "end": 1998}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/14432.shtml", "note": "EPA model year 1998 Odyssey lists 2.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Odyssey)."},
         {"url": "https://www.cars.com/research/honda-odyssey/", "note": "US nameplate and series history."}
@@ -1176,6 +1492,9 @@
       "years": {"start": 1999, "end": 2004},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 1999, "end": 2004}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/15427.shtml", "note": "EPA model year 1999 Odyssey lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20131.shtml", "note": "EPA model year 2004 Odyssey lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Odyssey)."},
         {"url": "https://www.cars.com/research/honda-odyssey/", "note": "US nameplate and series history."}
@@ -1187,6 +1506,9 @@
       "years": {"start": 2005, "end": 2010},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/21235.shtml", "note": "EPA model year 2005 Odyssey lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/28731.shtml", "note": "EPA model year 2010 Odyssey lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Odyssey)."},
         {"url": "https://www.cars.com/research/honda-odyssey/", "note": "US nameplate and series history."}
@@ -1198,6 +1520,9 @@
       "years": {"start": 2011, "end": 2017},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 2011, "end": 2017}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/30883.shtml", "note": "EPA model year 2011 Odyssey lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/38509.shtml", "note": "EPA model year 2017 Odyssey lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Odyssey)."},
         {"url": "https://www.cars.com/research/honda-odyssey/", "note": "US nameplate and series history."}
@@ -1209,6 +1534,9 @@
       "years": {"start": 2018, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 2018, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/38764.shtml", "note": "EPA model year 2018 Odyssey lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48254.shtml", "note": "EPA model year 2025 Odyssey lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Odyssey)."},
         {"url": "https://www.cars.com/research/honda-odyssey/", "note": "US nameplate and series history."}
@@ -1220,6 +1548,10 @@
       "years": {"start": 1996, "end": 1997},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.6, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13171.shtml", "note": "EPA model year 1996 Passport 2WD lists 2.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/13898.shtml", "note": "EPA model year 1997 Passport 2WD lists 2.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.2, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13172.shtml", "note": "EPA model year 1996 Passport 2WD lists 3.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/13899.shtml", "note": "EPA model year 1997 Passport 2WD lists 3.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Passport 2WD, Passport 4WD)."},
         {"url": "https://www.cars.com/research/honda-passport/", "note": "US nameplate and series history."}
@@ -1231,6 +1563,9 @@
       "years": {"start": 1998, "end": 2002},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.2, "fuel": "petrol", "years": {"start": 1998, "end": 2002}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/14657.shtml", "note": "EPA model year 1998 Passport 2WD lists 3.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/18080.shtml", "note": "EPA model year 2002 Passport 2WD lists 3.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Passport 2WD, Passport 4WD)."},
         {"url": "https://www.cars.com/research/honda-passport/", "note": "US nameplate and series history."}
@@ -1242,6 +1577,9 @@
       "years": {"start": 2019, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/41208.shtml", "note": "EPA model year 2019 Passport FWD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48092.shtml", "note": "EPA model year 2025 Passport AWD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Passport AWD, Passport FWD)."},
         {"url": "https://www.cars.com/research/honda-passport/", "note": "US nameplate and series history."}
@@ -1253,6 +1591,9 @@
       "years": {"start": 2003, "end": 2008},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 2003, "end": 2008}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/19174.shtml", "note": "EPA model year 2003 Pilot 4WD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24609.shtml", "note": "EPA model year 2008 Pilot 2WD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Pilot 2WD, Pilot 4WD)."},
         {"url": "https://www.cars.com/research/honda-pilot/", "note": "US nameplate and series history."}
@@ -1264,6 +1605,9 @@
       "years": {"start": 2009, "end": 2015},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 2009, "end": 2015}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/25630.shtml", "note": "EPA model year 2009 Pilot 2WD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/35048.shtml", "note": "EPA model year 2015 Pilot 2WD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Pilot 2WD, Pilot 4WD)."},
         {"url": "https://www.cars.com/research/honda-pilot/", "note": "US nameplate and series history."}
@@ -1275,6 +1619,9 @@
       "years": {"start": 2016, "end": 2022},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 2016, "end": 2022}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/36414.shtml", "note": "EPA model year 2016 Pilot 2WD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/44308.shtml", "note": "EPA model year 2022 Pilot FWD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Pilot 2WD, Pilot 4WD, Pilot AWD)."},
         {"url": "https://www.cars.com/research/honda-pilot/", "note": "US nameplate and series history."}
@@ -1286,6 +1633,9 @@
       "years": {"start": 2023, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/46374.shtml", "note": "EPA model year 2023 Pilot FWD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/47728.shtml", "note": "EPA model year 2025 Pilot FWD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Pilot AWD, Pilot AWD Touring/Elite/Black, Pilot AWD TrailSport)."},
         {"url": "https://www.cars.com/research/honda-pilot/", "note": "US nameplate and series history."}
@@ -1297,6 +1647,10 @@
       "years": {"start": 1996, "end": 1996},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.2, "fuel": "petrol", "years": {"start": 1996, "end": 1996}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12612.shtml", "note": "EPA model year 1996 Prelude lists 2.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.3, "fuel": "petrol", "years": {"start": 1996, "end": 1996}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12615.shtml", "note": "EPA model year 1996 Prelude lists 2.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Prelude)."},
         {"url": "https://en.wikipedia.org/wiki/Honda_Prelude", "note": "US nameplate and series history."}
@@ -1308,6 +1662,9 @@
       "years": {"start": 1997, "end": 2001},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.2, "fuel": "petrol", "years": {"start": 1998, "end": 2001}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/14095.shtml", "note": "EPA model year 1998 Prelude lists 2.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/16515.shtml", "note": "EPA model year 2001 Prelude lists 2.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Prelude)."},
         {"url": "https://hondanews.com/en-US/releases/release-a8da26bb45b75ab1893bfe50c1001831-fifth-generation-honda-prelude-1997-2001", "note": "Honda US identifies 1997 as the first model year of the fifth-generation Prelude."}
@@ -1319,6 +1676,12 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"power_kw": 158, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://hondanews.com/en-US/honda-automobiles/releases/2024-honda-prologue-specifications-features", "note": "Honda rates the 2024 FWD system at 212 hp (approximately 158 kW)."}]},
+        {"power_kw": 215, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://hondanews.com/en-US/honda-automobiles/releases/2024-honda-prologue-specifications-features", "note": "Honda rates the 2024 AWD system at 288 hp (approximately 215 kW)."}]},
+        {"power_kw": 164, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-28556cec8c60d45354dbdd1404019b30-2025-honda-prologue-specifications-features", "note": "Honda rates the 2025 FWD system at 220 hp (approximately 164 kW)."}]},
+        {"power_kw": 224, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-28556cec8c60d45354dbdd1404019b30-2025-honda-prologue-specifications-features", "note": "Honda rates the 2025 AWD system at 300 hp (approximately 224 kW)."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Prologue AWD Elite, Prologue AWD Touring, Prologue FWD)."},
         {"url": "https://www.cars.com/research/honda-prologue/", "note": "US nameplate and series history."}
@@ -1330,6 +1693,9 @@
       "years": {"start": 2006, "end": 2014},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 2006, "end": 2014}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22281.shtml", "note": "EPA model year 2006 Ridgeline Truck 4WD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/34361.shtml", "note": "EPA model year 2014 Ridgeline Truck 4WD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Ridgeline Truck 4WD)."},
         {"url": "https://www.cars.com/research/honda-ridgeline/", "note": "US nameplate and series history."}
@@ -1341,6 +1707,9 @@
       "years": {"start": 2017, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 2017, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/37403.shtml", "note": "EPA model year 2017 Ridgeline FWD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48246.shtml", "note": "EPA model year 2025 Ridgeline AWD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Ridgeline AWD, Ridgeline AWD TrailSport, Ridgeline FWD)."},
         {"url": "https://www.cars.com/research/honda-ridgeline/", "note": "US nameplate and series history."}
@@ -1363,6 +1732,9 @@
       "years": {"start": 2000, "end": 2003},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2000, "end": 2003}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/15607.shtml", "note": "EPA model year 2000 S2000 lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/18314.shtml", "note": "EPA model year 2003 S2000 lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S2000)."},
         {"url": "https://www.cars.com/research/honda-s2000/", "note": "US nameplate and model-year history."}
@@ -1374,6 +1746,9 @@
       "years": {"start": 2004, "end": 2009},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.2, "fuel": "petrol", "years": {"start": 2004, "end": 2009}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/19358.shtml", "note": "EPA model year 2004 S2000 lists 2.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/25788.shtml", "note": "EPA model year 2009 S2000 lists 2.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S2000)."},
         {"url": "https://hondanews.com/en-US/releases/release-94b06ebeefdab837e7efec004c34bbae-2009-will-be-final-model-year-of-production-for-honda-s2000", "note": "Honda confirms the final US model year was 2009."}
@@ -1396,6 +1771,9 @@
       "years": {"start": 2023, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/zr-v/1generation/328983/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda ZR-V 2.0 i-MMD e:HEV Sport (10/23 - 12/24)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/zr-v/1generation/340170/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda ZR-V 2.0 i-MMD e:HEV Elegance (01/25 - 08/25)."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/zr-v/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]

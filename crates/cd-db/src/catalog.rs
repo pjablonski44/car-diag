@@ -681,10 +681,141 @@ mod tests {
     }
 
     #[test]
+    fn honda_eu_engine_variants_use_adac_displacement_and_output() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/honda.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (model, generation, fuel, displacement, expected) in [
+            (
+                "Civic",
+                "8. Generation",
+                Fuel::Petrol,
+                1.3,
+                &[("L13A7", 61.0, 2005, 2008), ("L13Z1", 73.0, 2009, 2011)][..],
+            ),
+            (
+                "Civic",
+                "9. Generation",
+                Fuel::Petrol,
+                1.3,
+                &[("L13Z4", 73.0, 2012, 2017)][..],
+            ),
+            (
+                "Civic",
+                "10. Generation",
+                Fuel::Petrol,
+                1.0,
+                &[("P10A2", 95.0, 2017, 2018), ("P10A2", 93.0, 2018, 2022)][..],
+            ),
+            (
+                "CR-V",
+                "3. Generation",
+                Fuel::Diesel,
+                2.2,
+                &[("N22A2", 103.0, 2007, 2010), ("N22B4", 110.0, 2010, 2012)][..],
+            ),
+            (
+                "CR-Z",
+                "1. Generation",
+                Fuel::PetrolHybrid,
+                1.5,
+                &[("LEA1", 91.0, 2010, 2012), ("LEA3", 101.0, 2013, 2013)][..],
+            ),
+            (
+                "Jazz",
+                "2. Generation",
+                Fuel::Petrol,
+                1.3,
+                &[("L13A6", 61.0, 2004, 2008)][..],
+            ),
+            (
+                "Jazz",
+                "3. Generation",
+                Fuel::Petrol,
+                1.3,
+                &[("L13Z2", 73.0, 2008, 2015)][..],
+            ),
+            (
+                "Jazz",
+                "5. Generation",
+                Fuel::PetrolHybrid,
+                1.5,
+                &[("LEB8", 80.0, 2020, 2023), ("LEB8", 90.0, 2023, 2025)][..],
+            ),
+        ] {
+            let engines = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model
+                        && entry.generation == generation
+                        && entry.markets == [Market::Eu]
+                        && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .collect::<Vec<_>>();
+            assert!(
+                displacement != 1.3
+                    || engines
+                        .iter()
+                        .all(|engine| engine.displacement_l != Some(1.4))
+            );
+            let mut variants = engines
+                .into_iter()
+                .filter(|engine| engine.displacement_l == Some(displacement))
+                .map(|engine| {
+                    (
+                        engine.code.as_deref().unwrap(),
+                        engine.power_kw.unwrap(),
+                        engine.years.start,
+                        engine.years.end,
+                    )
+                })
+                .collect::<Vec<_>>();
+            variants.sort_by_key(|variant| variant.2);
+            assert_eq!(variants, expected, "{model} {generation}");
+        }
+    }
+
+    #[test]
     fn loads_honda_catalog() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/honda.json");
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "Honda");
+        for (model, fuel, year, ratings) in [
+            ("EV Plus", Fuel::Electric, 1997, &[49.0][..]),
+            ("FCX", Fuel::HydrogenFuelCell, 2002, &[60.0][..]),
+            ("FCX Clarity", Fuel::HydrogenFuelCell, 2014, &[100.0][..]),
+            ("Fit EV", Fuel::Electric, 2014, &[92.0][..]),
+            ("Clarity", Fuel::Electric, 2019, &[120.0][..]),
+            ("Clarity", Fuel::HydrogenFuelCell, 2021, &[130.0][..]),
+            ("CR-V e:FCEV", Fuel::HydrogenFuelCell, 2025, &[130.0][..]),
+            ("Prologue", Fuel::Electric, 2024, &[158.0, 215.0][..]),
+            ("Prologue", Fuel::Electric, 2025, &[164.0, 224.0][..]),
+        ] {
+            let mut power: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model && entry.markets == [Market::Us] && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .filter_map(|engine| engine.power_kw)
+                .collect();
+            power.sort_by(f64::total_cmp);
+            assert_eq!(power, ratings, "{model} {year}");
+        }
+        assert!(catalog.entries.iter().any(|entry| {
+            entry.model == "Civic"
+                && entry.generation == "11. Generation"
+                && entry.markets.contains(&Market::Eu)
+                && entry.fuel == Fuel::Petrol
+                && entry
+                    .engines
+                    .iter()
+                    .flatten()
+                    .any(|engine| engine.displacement_l == Some(2.0) && engine.years.start == 2023)
+        }));
         for (market, model, fuel) in [
             (Market::Eu, "CR-V", Fuel::PetrolPlugInHybrid),
             (Market::Us, "CR-V e:FCEV", Fuel::HydrogenFuelCell),
