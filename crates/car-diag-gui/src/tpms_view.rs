@@ -1,5 +1,6 @@
 use crate::state::{Model, Screen};
-use cd_tpms::Band;
+use crate::tpms::BandSource;
+use cd_tpms::{Band, Market, WheelCount};
 use eframe::egui::{self, Ui};
 
 pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
@@ -19,7 +20,29 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
                 tpms.start(true);
             }
         } else {
+            egui::ComboBox::from_label("Band source")
+                .selected_text(format!("{:?}", tpms.band_source))
+                .show_ui(ui, |ui| {
+                    for (source, label) in [
+                        (BandSource::Manual, "Manual band"),
+                        (BandSource::Market(Market::Europe), "Europe"),
+                        (BandSource::Market(Market::NorthAmerica), "North America"),
+                        (BandSource::Market(Market::Japan), "Japan"),
+                        (BandSource::Vin, "Verified VIN profile"),
+                    ] {
+                        ui.selectable_value(&mut tpms.band_source, source, label);
+                    }
+                });
+            if tpms.band_source == BandSource::Vin {
+                path_input(ui, "VIN", &mut tpms.vin, "Required for verified VIN lookup");
+                path_input(ui, "Vehicle profile ID", &mut tpms.vehicle, "Optional");
+            }
+            ui.horizontal(|ui| {
+                let label = ui.label("Capture duration (seconds)");
+                ui.add(egui::DragValue::new(&mut tpms.duration_seconds).range(1..=28800)).labelled_by(label.id);
+            });
             ui.horizontal_wrapped(|ui| {
+                if tpms.band_source == BandSource::Manual {
                 egui::ComboBox::from_id_salt("tpms-band")
                     .selected_text(tpms.band.to_string())
                     .show_ui(ui, |ui| {
@@ -29,6 +52,7 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
                     })
                     .response
                     .accessible_name("TPMS capture band");
+                }
                 if ui.button("Check rtl_433").clicked() {
                     tpms.check();
                 }
@@ -40,6 +64,11 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
             ui.label("Use the IDs from rtl_433 -R help, as with the CLI's --protocol option. Leave blank for rtl_433 defaults.");
         }
         ui.add_space(8.0);
+        ui.horizontal(|ui| {
+            ui.label("Wheel count");
+            ui.selectable_value(&mut tpms.wheels, WheelCount::Four, "4");
+            ui.selectable_value(&mut tpms.wheels, WheelCount::Five, "5");
+        });
         path_input(
             ui,
             "Capture / replay JSONL path",
@@ -48,7 +77,7 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
         );
         path_input(
             ui,
-            "Replay speed CSV path",
+            "Capture / replay speed CSV path",
             &mut tpms.speed_path,
             "Optional OBD speed log",
         );

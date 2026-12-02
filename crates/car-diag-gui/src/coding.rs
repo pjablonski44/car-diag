@@ -11,7 +11,7 @@ pub(crate) enum Input {
     Ids(Vec<u32>),
     Csv(PathBuf),
     Restore(PathBuf),
-    Saved(Backup),
+    Saved(Box<Backup>),
 }
 
 #[derive(Debug, Clone)]
@@ -107,7 +107,7 @@ fn update(mut draft: Draft, apply: bool) -> Result<Output> {
         draft.input = Input::Ids(coding::ids_from_export(File::open(path)?)?);
     }
     if let Input::Restore(path) = &draft.input {
-        draft.input = Input::Saved(Backup::load(path)?);
+        draft.input = Input::Saved(Box::new(Backup::load(path)?));
     }
     let saved = match &draft.input {
         Input::Saved(saved) => Some(saved),

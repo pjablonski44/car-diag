@@ -112,6 +112,7 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
                     Screen::Help => help::show(ui),
                     Screen::Tpms => crate::tpms_view::show(ui, model),
                     Screen::Coding => crate::coding::show(ui, model),
+                    Screen::Oem => crate::oem::show(ui, model),
                 });
         });
 }
@@ -144,6 +145,8 @@ fn connection(ui: &mut Ui, model: &mut Model) {
         ui.add_space(8.0);
         if model.sim {
             ui.label("Uses built-in synthetic PCM, TCM and ABS. No adapter is required.");
+        } else if model.replaying() {
+            ui.label("Offline adapter transcript replay. Vehicle writes are disabled.");
         } else if model.kind == Kind::Tcp {
             ui.horizontal(|ui| {
                 let label = ui.label("Host and port");
@@ -172,6 +175,18 @@ fn connection(ui: &mut Ui, model: &mut Model) {
                     "No USB serial port detected. Check the cable and port; you can also enter the path manually."
                 });
             }
+        }
+        if !model.sim {
+            ui.horizontal(|ui| {
+                let label = ui.label("Replay adapter JSONL path (optional)");
+                ui.text_edit_singleline(&mut model.replay).labelled_by(label.id);
+            });
+        }
+        if !model.replaying() {
+            ui.horizontal(|ui| {
+                let label = ui.label("New adapter trace JSONL path (optional)");
+                ui.text_edit_singleline(&mut model.trace).labelled_by(label.id);
+            });
         }
     });
     for hint in &model.hints {
@@ -214,6 +229,38 @@ fn connection(ui: &mut Ui, model: &mut Model) {
             }),
         );
     }
+    let targets: Vec<_> = model
+        .selected_profile()
+        .into_iter()
+        .flat_map(|profile| &profile.ecus)
+        .map(|ecu| {
+            let target = cd_diag::read::EcuTarget {
+                name: &ecu.name,
+                bus: ecu.bus,
+                request_id: ecu.request_id,
+                response_id: ecu.response_id,
+            };
+            (
+                format!("Probe {} ({})", target.name, target.address().bus),
+                target.address(),
+            )
+        })
+        .collect();
+    ui.add_enabled_ui(model.connected && model.busy.is_none(), |ui| {
+        ui.horizontal_wrapped(|ui| {
+            for (label, target) in targets {
+                if ui.button(label).clicked() {
+                    model.request_oem(crate::oem::Action::Probe(target));
+                }
+            }
+            if ui.button("Choose an explicit bus and address").clicked() {
+                model.navigate(Screen::Oem);
+            }
+        });
+    });
+    for row in &model.oem.rows {
+        ui.label(row);
+    }
 }
 
 fn vehicle(ui: &mut Ui, model: &mut Model) {
@@ -222,6 +269,31 @@ fn vehicle(ui: &mut Ui, model: &mut Model) {
         "Installed profiles",
         "Use a matching profile for named ECU probes and vehicle-specific notes.",
     );
+    ui.horizontal(|ui| {
+        let label = ui.label("Vehicle profile JSON path");
+        if ui
+            .text_edit_singleline(&mut model.validate_path)
+            .labelled_by(label.id)
+            .changed()
+        {
+            model.validation.clear();
+        }
+        if ui
+            .add_enabled(
+                model.busy.is_none() && !model.validate_path.trim().is_empty(),
+                egui::Button::new("Validate profile"),
+            )
+            .clicked()
+        {
+            model.send(
+                Job::Validate(model.validate_path.trim().into()),
+                "Validating vehicle profile",
+            );
+        }
+    });
+    if !model.validation.is_empty() {
+        ui.label(&model.validation);
+    }
     if model.sim {
         ui.label("Synthetic simulator (automatically selected)");
     } else {
@@ -313,11 +385,26 @@ fn dtcs(ui: &mut Ui, model: &mut Model) {
         "Stored, pending and permanent OBD-II codes from responding ECUs.",
     );
     let ready = model.connected && model.busy.is_none();
+    egui::ComboBox::from_label("DTC category")
+        .selected_text(
+            model
+                .dtc_category
+                .map_or("All", |index| cd_diag::DTC_CATEGORIES[index].2),
+        )
+        .show_ui(ui, |ui| {
+            ui.selectable_value(&mut model.dtc_category, None, "All");
+            for (index, (_, _, label)) in cd_diag::DTC_CATEGORIES.into_iter().enumerate() {
+                ui.selectable_value(&mut model.dtc_category, Some(index), label);
+            }
+        });
     if ui
         .add_enabled(ready, egui::Button::new("Read DTCs"))
         .clicked()
     {
-        model.send(Job::Dtcs, "Reading diagnostic trouble codes");
+        model.send(
+            model.dtc_category.map_or(Job::Dtcs, Job::DtcsFiltered),
+            "Reading diagnostic trouble codes",
+        );
     }
     for dtc in &model.dtcs {
         ui.label(&dtc.text);
@@ -329,7 +416,7 @@ fn dtcs(ui: &mut Ui, model: &mut Model) {
         "This erases diagnostic history and resets readiness. The evidence file cannot restore it.",
     );
     ui.label("Requires a new evidence file, adequate voltage, speed zero and engine off. Permanent codes are not cleared.");
-    ui.add_enabled_ui(ready, |ui| {
+    ui.add_enabled_ui(ready && !model.replaying(), |ui| {
         ui.horizontal(|ui| {
             let label = ui.label("Evidence file path");
             if ui
@@ -429,6 +516,7 @@ fn live(ui: &mut Ui, model: &mut Model) {
     for reading in &model.live {
         ui.monospace(reading);
     }
+    crate::live::show(ui, model);
 }
 
 #[cfg(test)]
@@ -446,6 +534,7 @@ mod tests {
             (Screen::Help, "Choose and connect an adapter on Ubuntu"),
             (Screen::Tpms, "See SDR and antenna guidance"),
             (Screen::Coding, "Procedure"),
+            (Screen::Oem, "Run recipe"),
         ] {
             let (mut model, _jobs, _results) = crate::state::tests::fixture();
             model.screen = screen;

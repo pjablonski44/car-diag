@@ -160,6 +160,33 @@ impl VehicleProfile {
         profiles.sort_by(|a, b| a.id.cmp(&b.id));
         Ok(profiles)
     }
+
+    pub fn tpms_band_for_vin(vin: &str, vehicle: Option<&str>) -> io::Result<cd_tpms::Band> {
+        let band = |profile: &Self| {
+            if !profile.verified {
+                return None;
+            }
+            cd_tpms::band_for_profile_vin(vin, &profile.vin_prefixes, profile.tpms_market?)
+        };
+        let no_match = || {
+            invalid("no verified profile matches this VIN and specifies its market; select a market or band")
+        };
+        if let Some(id) = vehicle {
+            return band(&Self::load_named(id)?).ok_or_else(no_match);
+        }
+        let mut matched = None;
+        for profile in Self::installed()? {
+            if let Some(candidate) = band(&profile) {
+                if matched.is_some_and(|previous| previous != candidate) {
+                    return Err(invalid(
+                        "matching VIN profiles disagree on band; select a vehicle, market or band",
+                    ));
+                }
+                matched = Some(candidate);
+            }
+        }
+        matched.ok_or_else(no_match)
+    }
 }
 
 fn valid_id(id: &str) -> bool {

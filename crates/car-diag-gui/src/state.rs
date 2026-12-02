@@ -12,10 +12,11 @@ pub(crate) enum Screen {
     Help,
     Tpms,
     Coding,
+    Oem,
 }
 
 impl Screen {
-    pub const ALL: [Self; 7] = [
+    pub const ALL: [Self; 8] = [
         Self::Connection,
         Self::Vehicle,
         Self::Dtcs,
@@ -23,6 +24,7 @@ impl Screen {
         Self::Help,
         Self::Tpms,
         Self::Coding,
+        Self::Oem,
     ];
 
     pub fn title(self) -> &'static str {
@@ -34,6 +36,7 @@ impl Screen {
             Self::Help => "Help & user guide",
             Self::Tpms => "TPMS radio",
             Self::Coding => "Simulator coding",
+            Self::Oem => "OEM diagnostics",
         }
     }
 
@@ -46,6 +49,7 @@ impl Screen {
             Self::Help => "Help",
             Self::Tpms => "TPMS",
             Self::Coding => "Coding",
+            Self::Oem => "OEM",
         }
     }
 }
@@ -54,6 +58,7 @@ pub(crate) struct Model {
     worker: Worker,
     pub tpms: crate::tpms::Model,
     pub coding: crate::coding::Form,
+    pub oem: crate::oem::Form,
     startup_scan: bool,
     pub screen: Screen,
     pub sim: bool,
@@ -61,22 +66,28 @@ pub(crate) struct Model {
     pub serial: String,
     pub baud: u32,
     pub tcp: String,
+    pub replay: String,
+    pub trace: String,
     pub ports: Vec<String>,
     pub hints: Vec<String>,
     pub profiles: Vec<VehicleProfile>,
     pub profile: Option<String>,
+    pub validate_path: String,
+    pub validation: String,
     pub connected: bool,
     pub busy: Option<&'static str>,
     pub error: Option<String>,
     pub details: Vec<String>,
     pub vin: Option<String>,
     pub dtcs: Vec<crate::worker::DtcRow>,
+    pub dtc_category: Option<usize>,
     pub clear_details: Vec<String>,
     pub backup: String,
     pub confirm_clear: bool,
     pub clearing: bool,
     pub pid: u8,
     pub live: Vec<String>,
+    pub live_batch: crate::live::Form,
     pub auto_live: bool,
     next_live: f64,
 }
@@ -94,6 +105,7 @@ impl Model {
             worker,
             tpms: crate::tpms::Model::default(),
             coding: crate::coding::Form::default(),
+            oem: crate::oem::Form::default(),
             startup_scan: false,
             screen: Screen::default(),
             sim: false,
@@ -101,22 +113,28 @@ impl Model {
             serial: String::new(),
             baud: 38400,
             tcp: String::new(),
+            replay: String::new(),
+            trace: String::new(),
             ports: Vec::new(),
             hints: Vec::new(),
             profiles: Vec::new(),
             profile: None,
+            validate_path: String::new(),
+            validation: String::new(),
             connected: false,
             busy: None,
             error: None,
             details: Vec::new(),
             vin: None,
             dtcs: Vec::new(),
+            dtc_category: None,
             clear_details: Vec::new(),
             backup: String::new(),
             confirm_clear: false,
             clearing: false,
             pid: 0x0c,
             live: Vec::new(),
+            live_batch: crate::live::Form::default(),
             auto_live: false,
             next_live: 0.0,
         }
@@ -207,9 +225,19 @@ impl Model {
             }
             Data::Disconnected => (),
             Data::Vin(vin) => self.vin = Some(vin),
+            Data::Validated(message) => self.validation = message,
             Data::Dtcs(codes) => self.dtcs = codes,
             Data::Live(rows) => self.live = rows,
             Data::Coding(output) => self.coding.apply(output),
+            Data::Oem {
+                rows,
+                result,
+                reconnected,
+            } => {
+                self.oem.rows = rows;
+                self.error = result.err();
+                self.connected = reconnected;
+            }
             Data::Clear(report) => {
                 self.clear_details = report.details;
                 if report.verified || report.reconnect_required {
@@ -254,6 +282,7 @@ impl Model {
             self.dtcs.clear();
             self.live.clear();
             self.clear_details.clear();
+            self.oem.rows.clear();
             self.backup.clear();
             if had_connection {
                 self.send(Job::Disconnect, "Disconnecting");
@@ -302,6 +331,8 @@ impl Model {
         }
         let endpoint = if self.sim {
             Endpoint::Simulator
+        } else if self.replaying() {
+            Endpoint::Replay(PathBuf::from(self.replay.trim()))
         } else {
             match self.kind {
                 Kind::Tcp if !self.tcp.trim().is_empty() => {
@@ -321,6 +352,11 @@ impl Model {
                 }
             }
         };
+        let endpoint = if !self.replaying() && !self.trace.trim().is_empty() {
+            Endpoint::Record(Box::new(endpoint), PathBuf::from(self.trace.trim()))
+        } else {
+            endpoint
+        };
         let profile = if self.sim {
             Some("simulator".into())
         } else {
@@ -334,7 +370,11 @@ impl Model {
     }
 
     pub fn confirm_and_clear(&mut self) {
-        if self.connected && self.confirm_clear && !self.backup.trim().is_empty() {
+        if self.connected
+            && !self.replaying()
+            && self.confirm_clear
+            && !self.backup.trim().is_empty()
+        {
             let backup = PathBuf::from(self.backup.trim());
             if self.send(
                 Job::Clear { backup },
@@ -355,11 +395,22 @@ impl Model {
         self.connected && self.send(Job::Live(self.pid), "Reading live PID")
     }
 
+    pub fn replaying(&self) -> bool {
+        !self.sim && !self.replay.trim().is_empty()
+    }
+
     pub fn navigate(&mut self, screen: Screen) {
         if self.screen != screen {
             self.confirm_clear = false;
             self.auto_live = false;
             self.screen = screen;
+        }
+    }
+
+    pub fn request_oem(&mut self, action: crate::oem::Action) {
+        if self.connected && self.send(Job::Oem(action, self.sim), "Running read-only diagnostics")
+        {
+            self.oem.rows.clear();
         }
     }
 }

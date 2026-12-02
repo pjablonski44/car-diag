@@ -4,9 +4,12 @@ use cd_diag::{
     read::{self, EcuTarget, ProbeResult},
     source, ClearEvent, DTC_CATEGORIES,
 };
-use cd_transport::{connect_tcp, scan_ports, SerialTransport, Transport};
+use cd_transport::{
+    connect_tcp, replay, scan_ports, RecordingTransport, SerialTransport, Transport,
+};
 use std::{
-    io,
+    fs::File,
+    io::{self, BufReader},
     path::{Path, PathBuf},
     process::Command,
     sync::mpsc,
@@ -30,6 +33,17 @@ pub(crate) enum Endpoint {
     Serial(PathBuf, u32, Kind),
     Tcp(String),
     Simulator,
+    Replay(PathBuf),
+    Record(Box<Endpoint>, PathBuf),
+}
+
+impl Endpoint {
+    fn underlying(&self) -> &Self {
+        match self {
+            Self::Record(inner, _) => inner.underlying(),
+            _ => self,
+        }
+    }
 }
 
 #[derive(Debug)]
@@ -43,6 +57,10 @@ pub(crate) enum Job {
     Clear { backup: PathBuf },
     Live(u8),
     Coding(crate::coding::Action),
+    Oem(crate::oem::Action, bool),
+    Validate(PathBuf),
+    DtcsFiltered(usize),
+    LiveBatch(crate::live::Request),
 }
 
 #[derive(Debug)]
@@ -57,6 +75,12 @@ pub(crate) enum Data {
     Clear(ClearReport),
     Live(Vec<String>),
     Coding(crate::coding::Output),
+    Validated(String),
+    Oem {
+        rows: Vec<String>,
+        result: Answer<()>,
+        reconnected: bool,
+    },
 }
 
 pub(crate) struct Worker {
@@ -100,13 +124,50 @@ impl Worker {
 struct Session {
     adapter: Link,
     protocol: Protocol,
+    replay: bool,
 }
 
 fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
     match job {
+        Job::Validate(path) => {
+            let profile = VehicleProfile::load(&path).map_err(|err| err.to_string())?;
+            Ok(Data::Validated(format!(
+                "Valid vehicle profile: {} ({} ECUs)",
+                profile.id,
+                profile.ecus.len()
+            )))
+        }
         Job::Coding(action) => crate::coding::execute(action)
             .map(Data::Coding)
             .map_err(|err| err.to_string()),
+        Job::Oem(action, sim) => {
+            let link = session
+                .as_mut()
+                .ok_or("Run a successful connection test first.")?;
+            let (mut rows, result) = crate::oem::execute(&mut link.adapter, action, sim);
+            let reset = link
+                .adapter
+                .initialize()
+                .and_then(|_| link.adapter.detect_protocol());
+            let reconnected = match reset {
+                Ok(negotiated) => {
+                    link.protocol = negotiated.protocol;
+                    true
+                }
+                Err(err) => {
+                    rows.push(format!(
+                        "Could not return to standard OBD: {err}. Reconnect before continuing."
+                    ));
+                    *session = None;
+                    false
+                }
+            };
+            Ok(Data::Oem {
+                rows,
+                result,
+                reconnected,
+            })
+        }
         Job::Scan(kind) => {
             let ports = scan_ports().map_err(|err| err.to_string())?;
             let hints =
@@ -152,8 +213,17 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
             match job {
                 Job::Vin => vin(link).map(Data::Vin),
                 Job::Dtcs => dtcs(link).map(Data::Dtcs),
+                Job::DtcsFiltered(category) => read_dtcs(link, Some(category)).map(Data::Dtcs),
                 Job::Live(pid) => live(link, pid).map(Data::Live),
+                Job::LiveBatch(request) => {
+                    crate::live::run(&mut link.adapter, request, link.replay)
+                        .map(Data::Live)
+                        .map_err(|err| err.to_string())
+                }
                 Job::Clear { backup } => {
+                    if link.replay {
+                        return Err("DTC clearing is unavailable in replay mode.".into());
+                    }
                     let mut details = Vec::new();
                     let mut session_uncertain = false;
                     let mut verified = false;
@@ -198,14 +268,21 @@ fn connect(
     profile: Option<&VehicleProfile>,
     details: &mut Vec<String>,
 ) -> Answer<Session> {
-    let transport: Box<dyn Transport> = match &endpoint {
+    let transport = open_transport(&endpoint)?;
+    test_connection(transport, endpoint.underlying(), profile, details)
+}
+
+fn open_transport(endpoint: &Endpoint) -> Answer<Box<dyn Transport>> {
+    let transport: Box<dyn Transport> = match endpoint {
         Endpoint::Serial(path, baud, kind) => Box::new(SerialTransport::open(path, *baud, TRANSPORT_TIMEOUT)
             .map_err(|err| serial_hint(path, *kind, &err))?),
         Endpoint::Tcp(address) => Box::new(connect_tcp(address.as_str(), TRANSPORT_TIMEOUT)
             .map_err(|err| format!("Could not connect to {address}: {err}. Join the adapter's Wi-Fi and check its host and port in the manual."))?),
         Endpoint::Simulator => Box::new(cd_sim::Vehicle::default().stationary(true).transport()),
+        Endpoint::Replay(path) => Box::new(replay(BufReader::new(File::open(path).map_err(|err| err.to_string())?)).map_err(|err| err.to_string())?),
+        Endpoint::Record(inner, path) => Box::new(RecordingTransport::new(open_transport(inner)?, cd_diag::new_private_file(path).map_err(|err| err.to_string())?)),
     };
-    test_connection(transport, &endpoint, profile, details)
+    Ok(transport)
 }
 
 fn test_connection(
@@ -261,7 +338,7 @@ fn test_connection(
                 "Named physical probes are only available for 11-bit CAN profiles.".into()
             }
             ProbeResult::MsCanSkipped(target) => format!(
-                "Not probed: {} (MS-CAN; use the CLI's uds read for an explicit target)",
+                "Not probed: {} (MS-CAN; use an explicit bus probe below)",
                 target.name,
             ),
             ProbeResult::Physical { target, result } => match result {
@@ -281,7 +358,11 @@ fn test_connection(
                 .into(),
         );
     }
-    Ok(Session { adapter, protocol })
+    Ok(Session {
+        adapter,
+        protocol,
+        replay: matches!(endpoint, Endpoint::Replay(_)),
+    })
 }
 
 fn vin(link: &mut Session) -> Answer<String> {
@@ -306,8 +387,15 @@ fn vin(link: &mut Session) -> Answer<String> {
 }
 
 fn dtcs(link: &mut Session) -> Answer<Vec<DtcRow>> {
+    read_dtcs(link, None)
+}
+
+fn read_dtcs(link: &mut Session, selected: Option<usize>) -> Answer<Vec<DtcRow>> {
     let mut rows = Vec::new();
-    for (mode, request, category) in DTC_CATEGORIES {
+    for (index, (mode, request, category)) in DTC_CATEGORIES.into_iter().enumerate() {
+        if selected.is_some_and(|category| category != index) {
+            continue;
+        }
         let row = |text| DtcRow {
             text,
             permanent: matches!(request, ReadRequest::PermanentDtcs),
@@ -347,27 +435,29 @@ fn live(link: &mut Session, pid: u8) -> Answer<Vec<String>> {
         .into_iter()
         .map(|reply| {
             let location = source(reply.source);
-            let value = match reply.value {
-                Ok(bytes) => match generic().pid(pid) {
-                    Some(definition) => definition.decode(&bytes).map_or_else(
-                        || "Reply too short for definition".into(),
-                        |values| {
-                            values
-                                .iter()
-                                .map(|value| {
-                                    format!("{} = {:.2} {}", value.label, value.value, value.unit)
-                                })
-                                .collect::<Vec<_>>()
-                                .join(", ")
-                        },
-                    ),
-                    None => format!("{bytes:02X?} (no generic definition)"),
-                },
-                Err(err) => err.to_string(),
-            };
+            let value = format_pid(pid, reply.value.map_err(|err| err.to_string()));
             format!("{location} · {value}")
         })
         .collect())
+}
+
+pub(crate) fn format_pid(pid: u8, value: Result<Vec<u8>, String>) -> String {
+    match value {
+        Ok(bytes) => match generic().pid(pid) {
+            Some(definition) => definition.decode(&bytes).map_or_else(
+                || "Reply too short for definition".into(),
+                |values| {
+                    values
+                        .iter()
+                        .map(|value| format!("{} = {:.2} {}", value.label, value.value, value.unit))
+                        .collect::<Vec<_>>()
+                        .join(", ")
+                },
+            ),
+            None => format!("{bytes:02X?} (no generic definition)"),
+        },
+        Err(err) => err,
+    }
 }
 
 fn serial_hint(path: &Path, kind: Kind, err: &io::Error) -> String {
@@ -440,6 +530,28 @@ fn bluetooth_hint() -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn simulator_oem_recipe_keeps_standard_obd_usable() {
+        let mut session = None;
+        execute(&mut session, Job::Connect(Endpoint::Simulator, None)).unwrap();
+        let action = crate::oem::Action::Recipe {
+            selector: "vw-golf-2015".into(),
+            name: "lambda-fuel-use".into(),
+            samples: 1,
+            interval_ms: 0,
+        };
+        let report = execute(&mut session, Job::Oem(action, true)).unwrap();
+        assert!(
+            matches!(report, Data::Oem { rows, result: Ok(()), reconnected: true }
+            if rows.iter().any(|row| row.contains("outside range"))
+            && rows.iter().any(|row| row.contains("unverified")))
+        );
+        assert!(matches!(
+            execute(&mut session, Job::Dtcs),
+            Ok(Data::Dtcs(_))
+        ));
+    }
 
     #[test]
     fn failed_protocol_detection_preserves_initialized_adapter_details() {

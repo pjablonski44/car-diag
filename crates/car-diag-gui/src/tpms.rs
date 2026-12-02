@@ -1,7 +1,7 @@
 use cd_diag::new_private_file;
 use cd_tpms::{
     rank_recording, read_json_log, read_speed_log, write_suggestions_csv, Analysis, Band, Capture,
-    CaptureOptions, WheelCount,
+    CaptureOptions, Market, WheelCount,
 };
 use std::{
     fs::File,
@@ -24,16 +24,29 @@ enum Job {
         protocols: Vec<u16>,
         raw: Option<PathBuf>,
         stop: Arc<AtomicBool>,
+        options: CaptureRanking,
     },
-    Simulate,
+    Simulate {
+        raw: Option<PathBuf>,
+        wheels: WheelCount,
+    },
     Replay {
         raw: PathBuf,
         speed: Option<PathBuf>,
+        wheels: WheelCount,
     },
     Export {
         path: PathBuf,
         analysis: Arc<Analysis>,
     },
+}
+
+#[derive(Default)]
+struct CaptureRanking {
+    duration_seconds: Option<u64>,
+    speed: Option<PathBuf>,
+    wheels: Option<WheelCount>,
+    vin: Option<(String, Option<String>)>,
 }
 
 enum Event {
@@ -143,12 +156,20 @@ fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analy
             protocols,
             raw,
             stop,
+            options,
         } => {
             let mut output = CaptureLog::new(raw.as_deref())?;
+            let band = match options.vin {
+                Some((vin, vehicle)) => {
+                    cd_db::vehicle::VehicleProfile::tpms_band_for_vin(&vin, vehicle.as_deref())?
+                }
+                None => band,
+            };
+            let wheels = options.wheels.unwrap_or(WheelCount::Four);
             check_radio()?;
             let capture = Capture::new(CaptureOptions {
                 band,
-                duration: Duration::from_secs(8 * 3600),
+                duration: Duration::from_secs(options.duration_seconds.unwrap_or(3600)),
                 protocols,
             })?;
             let mut last = None::<Instant>;
@@ -156,7 +177,7 @@ fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analy
                 capture.record_live(Path::new(RTL), &mut output, &stop, |recording| {
                     if last.is_none_or(|last| last.elapsed() >= Duration::from_secs(2)) {
                         last = Some(Instant::now());
-                        progress(rank_recording(recording, &[], WheelCount::Four));
+                        progress(rank_recording(recording, &[], wheels));
                     }
                 })?;
             let ended = if stop.load(Ordering::Relaxed) {
@@ -170,28 +191,36 @@ fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analy
                 _ => String::new(),
             };
             Ok((
-                Some(rank_recording(&recording, &[], WheelCount::Four)),
+                Some(rank_recording(
+                    &recording,
+                    &load_speed(options.speed)?,
+                    wheels,
+                )),
                 format!("Capture on {band} {ended}.{saved}"),
             ))
         }
-        Job::Simulate => {
-            let (mut raw, mut speed) = (Vec::new(), Vec::new());
-            cd_sim::tpms::write_tpms_drive(4, &mut raw, &mut speed)?;
-            let recording = read_json_log(raw.as_slice())?;
+        Job::Simulate { raw, wheels } => {
+            let (mut data, mut speed) = (Vec::new(), Vec::new());
+            cd_sim::tpms::write_tpms_drive(
+                if wheels == WheelCount::Four { 4 } else { 5 },
+                &mut data,
+                &mut speed,
+            )?;
+            if let Some(raw) = raw {
+                new_private_file(&raw)?.write_all(&data)?;
+            }
+            let recording = read_json_log(data.as_slice())?;
             let speed = read_speed_log(speed.as_slice())?;
             Ok((
-                Some(rank_recording(&recording, &speed, WheelCount::Four)),
+                Some(rank_recording(&recording, &speed, wheels)),
                 "Synthetic one-hour drive complete; no radio or vehicle was used.".into(),
             ))
         }
-        Job::Replay { raw, speed } => {
+        Job::Replay { raw, speed, wheels } => {
             let recording = read_json_log(BufReader::new(File::open(&raw)?))?;
-            let speed = speed
-                .map(|path| read_speed_log(BufReader::new(File::open(path)?)))
-                .transpose()?
-                .unwrap_or_default();
+            let speed = load_speed(speed)?;
             Ok((
-                Some(rank_recording(&recording, &speed, WheelCount::Four)),
+                Some(rank_recording(&recording, &speed, wheels)),
                 format!("Replayed {}. No radio or vehicle was used.", raw.display()),
             ))
         }
@@ -205,9 +234,29 @@ fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analy
     }
 }
 
+fn load_speed(path: Option<PathBuf>) -> io::Result<Vec<cd_tpms::SpeedSample>> {
+    Ok(path
+        .map(|path| read_speed_log(BufReader::new(File::open(path)?)))
+        .transpose()?
+        .unwrap_or_default())
+}
+
+#[derive(Clone, Copy, Debug, Default, Eq, PartialEq)]
+pub(crate) enum BandSource {
+    #[default]
+    Manual,
+    Market(Market),
+    Vin,
+}
+
 pub(crate) struct Model {
     pub worker: Option<Worker>,
     pub band: Band,
+    pub band_source: BandSource,
+    pub vin: String,
+    pub vehicle: String,
+    pub wheels: WheelCount,
+    pub duration_seconds: u64,
     pub decoder_ids: String,
     pub raw_path: String,
     pub speed_path: String,
@@ -225,6 +274,11 @@ impl Default for Model {
         Self {
             worker: None,
             band: Band::Mhz433,
+            band_source: BandSource::Manual,
+            vin: String::new(),
+            vehicle: String::new(),
+            wheels: WheelCount::Four,
+            duration_seconds: 3600,
             decoder_ids: String::new(),
             raw_path: String::new(),
             speed_path: String::new(),
@@ -249,7 +303,13 @@ impl Model {
             return;
         }
         let started = if sim {
-            self.send(Job::Simulate, "Running the synthetic drive...")
+            self.send(
+                Job::Simulate {
+                    raw: path(&self.raw_path),
+                    wheels: self.wheels,
+                },
+                "Running the synthetic drive...",
+            )
         } else {
             let Ok(protocols) = self
                 .decoder_ids
@@ -268,14 +328,30 @@ impl Model {
                 return;
             };
             let stop = Arc::new(AtomicBool::new(false));
+            let band = match self.band_source {
+                BandSource::Market(market) => market.default_band(),
+                _ => self.band,
+            };
+            let options = CaptureRanking {
+                duration_seconds: Some(self.duration_seconds),
+                speed: path(&self.speed_path),
+                wheels: Some(self.wheels),
+                vin: (self.band_source == BandSource::Vin).then(|| {
+                    (
+                        self.vin.trim().into(),
+                        (!self.vehicle.trim().is_empty()).then(|| self.vehicle.trim().into()),
+                    )
+                }),
+            };
             let started = self.send(
                 Job::Capture {
-                    band: self.band,
+                    band,
                     protocols,
                     raw: path(&self.raw_path),
                     stop: Arc::clone(&stop),
+                    options,
                 },
-                &format!("Listening on {}...", self.band),
+                "Preparing radio capture...",
             );
             if started {
                 self.stop = Some(stop);
@@ -287,7 +363,7 @@ impl Model {
             self.source = if sim {
                 "Simulator (synthetic OBD speed)"
             } else {
-                "Radio capture (no OBD speed)"
+                "Radio capture"
             };
         }
     }
@@ -300,7 +376,14 @@ impl Model {
             } else {
                 "Replay (no OBD speed)"
             };
-            if self.send(Job::Replay { raw, speed }, "Reading the saved capture...") {
+            if self.send(
+                Job::Replay {
+                    raw,
+                    speed,
+                    wheels: self.wheels,
+                },
+                "Reading the saved capture...",
+            ) {
                 self.analysis = None;
                 self.source = source;
             }
@@ -423,6 +506,7 @@ mod tests {
                     protocols: vec![],
                     raw: Some(raw),
                     stop: Arc::new(AtomicBool::new(false)),
+                    options: CaptureRanking::default(),
                 },
                 |_| panic!("capture should not start"),
             )
@@ -473,7 +557,7 @@ mod tests {
         model.start(true);
         assert!(model.busy && !model.can_stop());
         let job = input.try_recv().unwrap();
-        assert!(matches!(job, Job::Simulate));
+        assert!(matches!(job, Job::Simulate { .. }));
         output
             .send(Event::Complete(
                 run(job, |_| {}).map_err(|err| err.to_string()),
@@ -518,6 +602,7 @@ mod tests {
             protocols,
             raw,
             stop,
+            ..
         } = input.try_recv().unwrap()
         else {
             panic!("expected capture");

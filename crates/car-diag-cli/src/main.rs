@@ -523,6 +523,9 @@ fn parse_pid(pid: &str) -> std::result::Result<u8, String> {
 }
 
 #[cfg(test)]
+mod parity;
+
+#[cfg(test)]
 mod tests {
     use super::*;
     use cd_transport::MemoryTransport;

@@ -1,4 +1,4 @@
-use cd_adapter::{Adapter, Error, Protocol, ReadRequest};
+use cd_adapter::{Adapter, CanBus, Error, Protocol, ReadRequest, UdsTarget};
 use cd_db::vehicle::Bus;
 use cd_protocol::{obd, Mode, ProtocolError};
 use cd_transport::Transport;
@@ -18,6 +18,35 @@ pub enum ProbeResult<'a> {
         target: &'a EcuTarget<'a>,
         result: Result<bool, Error>,
     },
+}
+
+pub fn probe_named(
+    adapter: &mut Adapter<impl Transport>,
+    target: UdsTarget,
+) -> Result<bool, Error> {
+    let mut session = adapter.uds(target)?;
+    let response = match target.bus {
+        CanBus::HsCan => session.read_pid(0).map(|bytes| bytes.len() == 4),
+        CanBus::MsCan => session.read_dtcs(0xff).map(|_| true),
+    };
+    match response {
+        Ok(confirmed) => Ok(confirmed),
+        Err(Error::NoData) => Ok(false),
+        Err(error) => Err(error),
+    }
+}
+
+impl EcuTarget<'_> {
+    pub fn address(&self) -> UdsTarget {
+        UdsTarget {
+            bus: match self.bus {
+                Bus::HsCan => CanBus::HsCan,
+                Bus::MsCan => CanBus::MsCan,
+            },
+            request_id: self.request_id,
+            response_id: self.response_id,
+        }
+    }
 }
 
 pub fn probe(
