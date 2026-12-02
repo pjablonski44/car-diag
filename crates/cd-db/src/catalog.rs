@@ -891,6 +891,32 @@ mod tests {
     }
 
     #[test]
+    fn loads_opel_catalog() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/opel.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert_eq!(catalog.make, "Opel");
+        assert!(catalog
+            .entries
+            .iter()
+            .all(|entry| entry.markets == [Market::Eu]));
+        for (model, generation, fuel, year) in [
+            ("Astra", "H", Fuel::Petrol, 2004),
+            ("Astra", "H", Fuel::Diesel, 2004),
+            ("Movano", "B", Fuel::Diesel, 2010),
+            ("Ampera", "1. Generation", Fuel::PetrolPlugInHybrid, 2012),
+            ("Ampera-e", "1. Generation", Fuel::Electric, 2017),
+            ("Grandland", "2. Generation", Fuel::Electric, 2025),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.generation == generation
+                    && entry.fuel == fuel
+                    && (entry.years.start..=entry.years.end).contains(&year)
+            }));
+        }
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
