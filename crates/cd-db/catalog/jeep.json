@@ -1,0 +1,842 @@
+{
+  "version": 1,
+  "make": "Jeep",
+  "entries": [
+    {
+      "model": "Avenger",
+      "generation": "1. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/avenger/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Avenger",
+      "generation": "1. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://ecomento.de/2023/07/20/jeep-bietet-avenger-in-deutschland-doch-nicht-nur-als-elektroauto-an/", "note": "Period reporting documents 2023 German availability of the Avenger petrol model."},
+        {"url": "https://www.media.stellantis.com/de-de/jeep/press/jeep-avenger-im-modelljahr-2025-ab-sofort-bestellbar", "note": "Stellantis Germany confirms that the Avenger petrol remains listed for 2025."}
+      ]
+    },
+    {
+      "model": "Avenger",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.media.stellantis.com/de-de/jeep/press/elektrifizierter-avenger-kleinster-jeep-als-hybrid-ab-27-000-euro-bestellbar", "note": "Stellantis Germany opened orders for Avenger e-Hybrid in 2024."},
+        {"url": "https://www.media.stellantis.com/de-de/jeep/press/der-jeep-avenger-4xe-debuetiert-auf-der-strasse", "note": "Stellantis Germany documents the non-plug-in Avenger 4xe with two electric motors in 2025."}
+      ]
+    },
+    {
+      "model": "Cherokee",
+      "generation": "J/XJ",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/j-xj-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Cherokee",
+      "generation": "KJ",
+      "years": {"start": 2001, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kj-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kj/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Cherokee",
+      "generation": "KJ",
+      "years": {"start": 2004, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kj-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kj/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Cherokee",
+      "generation": "KK",
+      "years": {"start": 2008, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kk/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Cherokee",
+      "generation": "KL",
+      "years": {"start": 2014, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kl-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kl/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Cherokee",
+      "generation": "KL",
+      "years": {"start": 2014, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kl-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kl/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Cherokee",
+      "generation": "XJ",
+      "years": {"start": 1996, "end": 2001},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Cherokee 2WD, Cherokee 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-cherokee/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Cherokee",
+      "generation": "KL",
+      "years": {"start": 2014, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Cherokee 4WD, Cherokee 4WD Active Drive II, Cherokee FWD)."},
+        {"url": "https://www.cars.com/research/jeep-cherokee/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Cherokee",
+      "generation": "KL",
+      "years": {"start": 2015, "end": 2018},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Cherokee 4WD, Cherokee FWD)."},
+        {"url": "https://www.cars.com/research/jeep-cherokee/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Commander",
+      "generation": "WH",
+      "years": {"start": 2006, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/commander/wh/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Commander",
+      "generation": "WH",
+      "years": {"start": 2006, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/commander/wh/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Commander",
+      "generation": "XK",
+      "years": {"start": 2006, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Commander 2WD, Commander 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-commander/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Commander",
+      "generation": "XK",
+      "years": {"start": 2007, "end": 2009},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Commander 2WD, Commander 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-commander/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Compass",
+      "generation": "PK",
+      "years": {"start": 2006, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/pk-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/pk/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Compass",
+      "generation": "PK",
+      "years": {"start": 2007, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/pk-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/pk/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Compass",
+      "generation": "MX",
+      "years": {"start": 2017, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Compass",
+      "generation": "MX",
+      "years": {"start": 2017, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Compass",
+      "generation": "MX",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Compass",
+      "generation": "MX",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Compass",
+      "generation": "3. Generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Compass",
+      "generation": "3. Generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Compass",
+      "generation": "MK",
+      "years": {"start": 2007, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Compass 2WD, Compass 4WD, Compass FWD)."},
+        {"url": "https://www.cars.com/research/jeep-compass/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Compass",
+      "generation": "MP",
+      "years": {"start": 2017, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Compass 4WD, Compass FWD)."},
+        {"url": "https://en.wikipedia.org/wiki/Jeep_Compass", "note": "US nameplate and series history."},
+        {"url": "https://www.cars.com/research/jeep-compass/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Gladiator",
+      "generation": "JT",
+      "years": {"start": 2021, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/gladiator/jt/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Gladiator",
+      "generation": "JT",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Gladiator 4WD, Gladiator Pickup 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-gladiator/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Gladiator",
+      "generation": "JT",
+      "years": {"start": 2021, "end": 2023},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Gladiator EcoDiesel 4WD, Gladiator Rubic EcoDiesel 4WD, Gladiator Rubicon EcoDiesel 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-gladiator/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": "WJ",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wj/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": "WJ",
+      "years": {"start": 2004, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wj/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": "WH",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": "WH",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": "WK2",
+      "years": {"start": 2010, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": "WK2",
+      "years": {"start": 2010, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": "WK2",
+      "years": {"start": 2011, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": "WL",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wl/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": "ZJ",
+      "years": {"start": 1996, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-grand_cherokee/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": "WJ",
+      "years": {"start": 1999, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-grand_cherokee/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": "WK",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD, Grand Cherokee SRT8 AWD)."},
+        {"url": "https://www.cars.com/research/jeep-grand_cherokee/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": "WK",
+      "years": {"start": 2007, "end": 2008},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-grand_cherokee/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": "WK",
+      "years": {"start": 2007, "end": 2009},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-grand_cherokee/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": "WK2",
+      "years": {"start": 2011, "end": 2015},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-grand_cherokee/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": "WK2",
+      "years": {"start": 2011, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD, Grand Cherokee SRT 4WD)."},
+        {"url": "https://motorillustrated.com/both-the-wk-and-wl-2022-jeep-grand-cherokee-will-be-on-sale-at-the-time/91369/", "note": "US nameplate and series history."},
+        {"url": "https://www.cars.com/research/jeep-grand_cherokee/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": "WK2",
+      "years": {"start": 2014, "end": 2016},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-grand_cherokee/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": "WK2",
+      "years": {"start": 2018, "end": 2019},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-grand_cherokee/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": "WL",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-grand_cherokee/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": "WL",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 4xe)."},
+        {"url": "https://www.cars.com/research/jeep-grand_cherokee/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Grand Cherokee L",
+      "generation": "WL75",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee L 2WD, Grand Cherokee L 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-grand_cherokee_l/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Grand Wagoneer",
+      "generation": "WS",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Wagoneer 2WD, Grand Wagoneer 4WD, Grand Wagoneer L 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-grand_wagoneer/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Liberty",
+      "generation": "KJ",
+      "years": {"start": 2002, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Liberty 2WD, Liberty 4WD, Liberty/Cherokee 2WD)."},
+        {"url": "https://www.cars.com/research/jeep-liberty/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Liberty",
+      "generation": "KJ",
+      "years": {"start": 2005, "end": 2006},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Liberty/Cherokee 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-liberty/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Liberty",
+      "generation": "KK",
+      "years": {"start": 2008, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Liberty 2WD, Liberty 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-liberty/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Patriot",
+      "generation": "PK",
+      "years": {"start": 2008, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/patriot/pk/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Patriot",
+      "generation": "PK",
+      "years": {"start": 2008, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/patriot/pk/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Patriot",
+      "generation": "MK",
+      "years": {"start": 2007, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Patriot 2WD, Patriot 4WD, Patriot FWD)."},
+        {"url": "https://www.cars.com/research/jeep-patriot/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Renegade",
+      "generation": "BU",
+      "years": {"start": 2014, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Renegade",
+      "generation": "BU",
+      "years": {"start": 2014, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Renegade",
+      "generation": "BU",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Renegade",
+      "generation": "BU",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Renegade",
+      "generation": "BU",
+      "years": {"start": 2015, "end": 2018},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Renegade 2WD)."},
+        {"url": "https://www.cars.com/research/jeep-renegade/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Renegade",
+      "generation": "BU",
+      "years": {"start": 2015, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Renegade 2WD, Renegade 4WD, Renegade Trailhawk 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-renegade/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Wagoneer",
+      "generation": "WS",
+      "years": {"start": 2022, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wagoneer 2WD, Wagoneer 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-wagoneer/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Wagoneer",
+      "generation": "WS",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wagoneer 2WD, Wagoneer 4WD, Wagoneer L 2WD)."},
+        {"url": "https://www.cars.com/research/jeep-wagoneer/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Wagoneer S",
+      "generation": "KM",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wagoneer S AWD (Falken tire), Wagoneer S AWD (Pirelli tire))."},
+        {"url": "https://blog.stellantisnorthamerica.com/2024/05/30/introducing-the-all-new-all-electric-2024-jeep-wagoneer-s-jeep-brands-first-global-battery-electric-suv/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Wrangler",
+      "generation": "TJ",
+      "years": {"start": 2001, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/tj/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Wrangler",
+      "generation": "JK",
+      "years": {"start": 2007, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Wrangler",
+      "generation": "JK",
+      "years": {"start": 2007, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Wrangler",
+      "generation": "JL",
+      "years": {"start": 2018, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jl/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Wrangler",
+      "generation": "JL",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jl-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jl/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Wrangler",
+      "generation": "JL",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jl-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.media.stellantis.com/de-de/jeep/press/neuer-jeep-wrangler-4xe-von-sofort-an-bestellbar", "note": "Stellantis Germany opened orders for the Wrangler 4xe in 2021."},
+        {"url": "https://www.media.stellantis.com/de-de/jeep/press/jeep-wrangler-4xe-mit-attraktiven-neuen-funktionen-fuer-das-modelljahr-2022", "note": "Stellantis Germany confirms the 2022 Wrangler 4xe range."}
+      ]
+    },
+    {
+      "model": "Wrangler",
+      "generation": "TJ",
+      "years": {"start": 1997, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wrangler 4WD, Wrangler/TJ 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-wrangler/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Wrangler",
+      "generation": "JK",
+      "years": {"start": 2007, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wrangler 2WD, Wrangler 4WD, Wrangler Unlimited 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-wrangler/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Wrangler",
+      "generation": "JL",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wrangler 2dr 4WD, Wrangler 4WD, Wrangler 4dr 4WD)."},
+        {"url": "https://media.stellantisnorthamerica.com/print.do?id=18667", "note": "US nameplate and series history."},
+        {"url": "https://www.cars.com/research/jeep-wrangler/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Wrangler",
+      "generation": "JL",
+      "years": {"start": 2018, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wrangler 2dr 4WD, Wrangler 4WD, Wrangler 4dr 4WD)."},
+        {"url": "https://media.stellantisnorthamerica.com/print.do?id=18667", "note": "US nameplate and series history."},
+        {"url": "https://www.cars.com/research/jeep-wrangler/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Wrangler",
+      "generation": "JL",
+      "years": {"start": 2020, "end": 2023},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wrangler 4dr EcoDiesel 4WD, Wrangler Rubic 4dr EcoDiesel 4WD, Wrangler Unlimited 4WD)."},
+        {"url": "https://www.cars.com/research/jeep-wrangler/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Wrangler",
+      "generation": "JL",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wrangler 4dr 4xe)."},
+        {"url": "https://www.cars.com/research/jeep-wrangler/", "note": "US nameplate and series history."}
+      ]
+    }
+  ]
+}
