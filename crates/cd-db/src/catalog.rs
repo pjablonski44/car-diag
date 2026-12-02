@@ -1987,6 +1987,28 @@ mod tests {
     }
 
     #[test]
+    fn loads_tesla_catalog() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/tesla.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert_eq!(catalog.make, "Tesla");
+        assert!(catalog
+            .entries
+            .iter()
+            .all(|entry| entry.fuel == Fuel::Electric));
+        for (market, model, year) in [
+            (Market::Eu, "Model Y", 2025),
+            (Market::Us, "Cybertruck", 2024),
+            (Market::Us, "Roadster", 2008),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.markets.contains(&market)
+                    && (entry.years.start..=entry.years.end).contains(&year)
+            }));
+        }
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
