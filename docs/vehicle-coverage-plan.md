@@ -59,6 +59,7 @@ Keep distinct sourced power or displacement variants separate. Overlapping year 
 | 23 | Lexus | [JSON](../crates/cd-db/catalog/lexus.json) | [Gaps](vehicles/lexus-gaps.md) |
 | 24 | Opel | [JSON](../crates/cd-db/catalog/opel.json) | [Gaps](vehicles/opel-gaps.md) |
 | 25 | Citroën | [JSON](../crates/cd-db/catalog/citroen.json) | [Gaps](vehicles/citroen-gaps.md) |
+| 26 | Fiat | [JSON](../crates/cd-db/catalog/fiat.json) | [Gaps](vehicles/fiat-gaps.md) |
 
 ## 3. Add and verify functions model by model
 

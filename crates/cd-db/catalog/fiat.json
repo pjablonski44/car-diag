@@ -1,0 +1,1115 @@
+{
+  "version": 1,
+  "make": "Fiat",
+  "entries": [
+    {
+      "model": "124 Spider",
+      "generation": "NF",
+      "years": {"start": 2016, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/124-spider/nf/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "124 Spider",
+      "generation": "NF",
+      "years": {"start": 2017, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 124 Spider)."},
+        {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=20890", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "500",
+      "generation": "312",
+      "years": {"start": 2007, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "500",
+      "generation": "312",
+      "years": {"start": 2007, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "500",
+      "generation": "312",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "500",
+      "generation": "F1A",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/f1a/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "500",
+      "generation": "312",
+      "years": {"start": 2012, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 500, 500 Cabrio)."},
+        {"url": "https://www.cars.com/research/fiat-500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "500 Abarth",
+      "generation": "312",
+      "years": {"start": 2012, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 500 Abarth)."},
+        {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=12951", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "500e",
+      "generation": "F1A",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.media.stellantis.com/it-it/fiat/press/esaurita-la-serie-speciale-la-prima-in-edizione-numerata-cabrio-oggi-debutta-la-nuova-500-la-prima-in-versione-berlina", "note": "Fiat documents the Italian launch of the new battery-electric 500."},
+        {"url": "https://www.media.stellantis.com/it-it/fiat/press/nuova-fiat-500-hybrid", "note": "Fiat identifies the battery-electric 500 alongside the new 2025 hybrid."}
+      ]
+    },
+    {
+      "model": "500e",
+      "generation": "312",
+      "years": {"start": 2013, "end": 2019},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 500e)."},
+        {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=13571", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "500e",
+      "generation": "F1A",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 500e, 500e All Season)."},
+        {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25535", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "500L",
+      "generation": "199",
+      "years": {"start": 2012, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "500L",
+      "generation": "199",
+      "years": {"start": 2012, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "500L",
+      "generation": "199",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "500L",
+      "generation": "199",
+      "years": {"start": 2014, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 500 L)."},
+        {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=20891", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "500X",
+      "generation": "334",
+      "years": {"start": 2015, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "500X",
+      "generation": "334",
+      "years": {"start": 2015, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "500X",
+      "generation": "334",
+      "years": {"start": 2022, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "500X",
+      "generation": "334",
+      "years": {"start": 2016, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 500 X, 500 X AWD, 500X AWD)."},
+        {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=24039", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "600",
+      "generation": "365",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.media.stellantis.com/it-it/fiat/press/nuova-fiat-600e-il-ritorno-elettrico-di-fiat-nel-segmento-b", "note": "Fiat documents the 2023 launch of the battery-electric 600e."}
+      ]
+    },
+    {
+      "model": "600",
+      "generation": "365",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/600/365/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Barchetta",
+      "generation": "183",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/barchetta/183-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/barchetta/183/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Brava",
+      "generation": "182",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/brava/182-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Bravo",
+      "generation": "182",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/182-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Bravo",
+      "generation": "198",
+      "years": {"start": 2007, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Bravo",
+      "generation": "198",
+      "years": {"start": 2007, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Croma",
+      "generation": "194",
+      "years": {"start": 2005, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/croma/194-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/croma/194/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Croma",
+      "generation": "194",
+      "years": {"start": 2005, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/croma/194-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/croma/194/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Doblò",
+      "generation": "223",
+      "years": {"start": 2001, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/223-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/223/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Doblò",
+      "generation": "223",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/223-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/223/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Doblò",
+      "generation": "223",
+      "years": {"start": 2007, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/223-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Doblò",
+      "generation": "263",
+      "years": {"start": 2010, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Doblò",
+      "generation": "263",
+      "years": {"start": 2010, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Doblò",
+      "generation": "263",
+      "years": {"start": 2010, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Doblò",
+      "generation": "K9",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/k9-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.media.stellantis.com/fr-fr/fiat-professional/press/fiat-professional-commercialise-nouveau-doblo-et-e-doblo", "note": "Fiat's French launch lists petrol and diesel options for the commercial Doblò."}
+      ]
+    },
+    {
+      "model": "Doblò",
+      "generation": "K9",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/k9/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.media.stellantis.com/em-en/fiat/press/fiat-launches-the-new-doblo-and-e-doblo-driven-by-ingenuity-for-everyday-tasks-fiat", "note": "Fiat documents the 2022 electric Doblò."},
+        {"url": "https://www.media.stellantis.com/em-en/fiat-professional/press/fiat-professional-new-lineup-e-ducato-e-doblo-and-e-scudo-together-with-their-ice-versions-are-now-ready-for-ordering", "note": "Fiat documents the updated electric commercial range."}
+      ]
+    },
+    {
+      "model": "Doblò",
+      "generation": "K9",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/k9-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.media.stellantis.com/fr-fr/fiat-professional/press/fiat-professional-commercialise-nouveau-doblo-et-e-doblo", "note": "Fiat's French launch lists petrol and diesel options for the commercial Doblò."}
+      ]
+    },
+    {
+      "model": "Ducato",
+      "generation": "244",
+      "years": {"start": 2002, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/244-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ducato",
+      "generation": "244",
+      "years": {"start": 2003, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/244-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ducato",
+      "generation": "250",
+      "years": {"start": 2007, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-3/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-4/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ducato",
+      "generation": "250",
+      "years": {"start": 2019, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ducato",
+      "generation": "250",
+      "years": {"start": 2019, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ducato",
+      "generation": "250",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.media.stellantis.com/em-en/fiat-professional/press/orders-kick-off-for-fiat-professional-s-innovative-e-ducato-the-electric-version-of-the-benchmark-vehicle-on-the-market", "note": "Fiat opens E-Ducato orders in 2021."},
+        {"url": "https://www.media.stellantis.com/em-en/fiat-professional/press/fiat-professional-new-lineup-e-ducato-e-doblo-and-e-scudo-together-with-their-ice-versions-are-now-ready-for-ordering", "note": "Fiat documents the updated electric commercial range."}
+      ]
+    },
+    {
+      "model": "Fiorino",
+      "generation": "146",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/146/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Fiorino",
+      "generation": "225",
+      "years": {"start": 2008, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Fiorino",
+      "generation": "225",
+      "years": {"start": 2008, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Fiorino",
+      "generation": "225",
+      "years": {"start": 2010, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Freemont",
+      "generation": "JC",
+      "years": {"start": 2011, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/freemont/jc/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Freemont",
+      "generation": "JC",
+      "years": {"start": 2013, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/freemont/jc/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Fullback",
+      "generation": "KT0T",
+      "years": {"start": 2016, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fullback/kt0t/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grande Panda",
+      "generation": "328",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.media.stellantis.com/it-it/fiat/press/la-prima-di-grande-panda-il-viaggio-in-italia-e-iniziato", "note": "Fiat documents the 2025 Italian launch of the electric Grande Panda."}
+      ]
+    },
+    {
+      "model": "Grande Panda",
+      "generation": "328",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/grande-panda/328/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grande Panda",
+      "generation": "328",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/grande-panda/328/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Idea",
+      "generation": "350",
+      "years": {"start": 2004, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/idea/350-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/idea/350/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Idea",
+      "generation": "350",
+      "years": {"start": 2004, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/idea/350-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/idea/350/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Linea",
+      "generation": "323",
+      "years": {"start": 2007, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/linea/323/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Linea",
+      "generation": "323",
+      "years": {"start": 2007, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/linea/323/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Marea",
+      "generation": "185",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/marea/185-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Multipla",
+      "generation": "186",
+      "years": {"start": 2001, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/multipla/186-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/multipla/186/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Multipla",
+      "generation": "186",
+      "years": {"start": 2001, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/multipla/186-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/multipla/186/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Multipla",
+      "generation": "186",
+      "years": {"start": 2004, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/multipla/186-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/multipla/186/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Palio",
+      "generation": "178",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/palio/178/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Panda",
+      "generation": "141",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.autobild.de/marken-modelle/fiat/panda/typ-141/", "note": "Auto Bild documents the original petrol Panda through 2003."}
+      ]
+    },
+    {
+      "model": "Panda",
+      "generation": "169",
+      "years": {"start": 2003, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/169/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Panda",
+      "generation": "169",
+      "years": {"start": 2004, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/169/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Panda",
+      "generation": "169",
+      "years": {"start": 2007, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/169/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Panda",
+      "generation": "312",
+      "years": {"start": 2012, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Panda",
+      "generation": "312",
+      "years": {"start": 2012, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Panda",
+      "generation": "312",
+      "years": {"start": 2012, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Panda",
+      "generation": "312",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Pandina",
+      "generation": "312",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/pandina/312/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.media.stellantis.com/em-en/fiat/press/orders-open-for-the-most-technological-fiat-panda-ever", "note": "Fiat opens Italian orders for the hybrid Pandina in July 2024."}
+      ]
+    },
+    {
+      "model": "Punto",
+      "generation": "188",
+      "years": {"start": 2001, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Punto",
+      "generation": "188",
+      "years": {"start": 2003, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Punto",
+      "generation": "188",
+      "years": {"start": 2004, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Punto",
+      "generation": "199",
+      "years": {"start": 2005, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.media.stellantis.com/de-de/fiat/press/neuer-grande-punto-ab-15-oktober-beim-autohaus-beispiel", "note": "Fiat's German Grande Punto launch lists petrol and Multijet diesel engines."}
+      ]
+    },
+    {
+      "model": "Punto",
+      "generation": "199",
+      "years": {"start": 2005, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.media.stellantis.com/de-de/fiat/press/neuer-grande-punto-ab-15-oktober-beim-autohaus-beispiel", "note": "Fiat's German Grande Punto launch lists petrol and Multijet diesel engines."}
+      ]
+    },
+    {
+      "model": "Punto",
+      "generation": "199",
+      "years": {"start": 2011, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Punto",
+      "generation": "199",
+      "years": {"start": 2017, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Qubo",
+      "generation": "225",
+      "years": {"start": 2008, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Qubo",
+      "generation": "225",
+      "years": {"start": 2008, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Qubo",
+      "generation": "225",
+      "years": {"start": 2009, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Scudo",
+      "generation": "222",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/222-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/222-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Scudo",
+      "generation": "270",
+      "years": {"start": 2007, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/270/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Scudo",
+      "generation": "507",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.media.stellantis.com/em-en/fiat-professional/press/new-scudo-a-van-for-true-professionals-with-the-comfort-of-a-car", "note": "Fiat's launch documents diesel Scudo variants."},
+        {"url": "https://www.media.stellantis.com/em-en/fiat-professional/press/fiat-professional-new-lineup-e-ducato-e-doblo-and-e-scudo-together-with-their-ice-versions-are-now-ready-for-ordering", "note": "Fiat documents the updated diesel commercial range."}
+      ]
+    },
+    {
+      "model": "Scudo",
+      "generation": "507",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/507/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.media.stellantis.com/em-en/fiat-professional/press/new-scudo-a-van-for-true-professionals-with-the-comfort-of-a-car", "note": "Fiat documents the 2022 electric Scudo."},
+        {"url": "https://www.media.stellantis.com/em-en/fiat-professional/press/fiat-professional-new-lineup-e-ducato-e-doblo-and-e-scudo-together-with-their-ice-versions-are-now-ready-for-ordering", "note": "Fiat documents the updated electric commercial range."}
+      ]
+    },
+    {
+      "model": "Sedici",
+      "generation": "FY",
+      "years": {"start": 2006, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/sedici/fy-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/sedici/fy/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sedici",
+      "generation": "FY",
+      "years": {"start": 2006, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/sedici/fy-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/sedici/fy/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Seicento",
+      "generation": "187",
+      "years": {"start": 2001, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/seicento/187-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Seicento",
+      "generation": "187",
+      "years": {"start": 2002, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.media.stellantis.com/it-it/fiat/press/35-fiat-seicento-elettra-per-l-amia-di-palermo", "note": "Fiat documents the delivery of 35 Seicento Elettra cars to a Palermo fleet in 2002."}
+      ]
+    },
+    {
+      "model": "Stilo",
+      "generation": "192",
+      "years": {"start": 2001, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Stilo",
+      "generation": "192",
+      "years": {"start": 2004, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Strada",
+      "generation": "178/278",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/strada/178-278/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Strada",
+      "generation": "178/278",
+      "years": {"start": 2007, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/strada/178-278/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Talento",
+      "generation": "296",
+      "years": {"start": 2016, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/talento/296/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tipo",
+      "generation": "356",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tipo",
+      "generation": "356",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tipo",
+      "generation": "356",
+      "years": {"start": 2022, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tipo",
+      "generation": "356",
+      "years": {"start": 2024, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Topolino",
+      "generation": "1. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/topolino/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ulysse",
+      "generation": "220",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/220-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ulysse",
+      "generation": "179",
+      "years": {"start": 2002, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/179/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ulysse",
+      "generation": "179",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/179-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/179/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ulysse",
+      "generation": "507",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/507/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.media.stellantis.com/em-en/fiat/press/new-e-ulysse-continuing-the-fiat-journey-towards-electrification", "note": "Fiat documents the arrival of the electric Ulysse in 2022."},
+        {"url": "https://www.media.stellantis.com/em-en/fiat/press/new-fiat-e-doblo-and-fiat-e-ulysse-increased-ev-range-updated-safety-technology-and-a-new-design-for-the-latest-generation-of-fiat-s-people-movers", "note": "Fiat documents the updated electric Ulysse."}
+      ]
+    },
+    {
+      "model": "Ulysse",
+      "generation": "507",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/507-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    }
+  ]
+}

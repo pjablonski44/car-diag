@@ -4222,6 +4222,28 @@ mod tests {
     }
 
     #[test]
+    fn loads_fiat_catalog() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/fiat.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert_eq!(catalog.make, "Fiat");
+        for (market, model, generation, fuel, year) in [
+            (Market::Eu, "Punto", "199", Fuel::Diesel, 2005),
+            (Market::Eu, "Grande Panda", "328", Fuel::Electric, 2025),
+            (Market::Eu, "Scudo", "507", Fuel::Diesel, 2022),
+            (Market::Us, "500e", "312", Fuel::Electric, 2013),
+            (Market::Us, "500e", "F1A", Fuel::Electric, 2024),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.generation == generation
+                    && entry.markets.contains(&market)
+                    && entry.fuel == fuel
+                    && (entry.years.start..=entry.years.end).contains(&year)
+            }));
+        }
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
