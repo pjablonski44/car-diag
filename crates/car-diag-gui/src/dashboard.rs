@@ -389,6 +389,7 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
             if index != dashboard.cursor {
                 dashboard.scrub(index);
             }
+            dashboard.clock = position;
         }
         let mut cursor = dashboard.cursor;
         let label = ui.label(format!("Log timeline · {:.2} s", dashboard.clock));
@@ -750,6 +751,41 @@ mod tests {
         assert_eq!(harness.state().dashboard.selected[&0x0c].values, ["4"]);
         harness.drop_at(end);
         harness.run();
+    }
+
+    #[test]
+    fn pausing_between_samples_preserves_the_playback_time() {
+        use egui_kittest::{kittest::Queryable, Harness};
+        let (mut model, _, _) = crate::state::tests::fixture();
+        model.dashboard.load(
+            [0.0, 4.0]
+                .into_iter()
+                .map(|time| Entry {
+                    time,
+                    sample: Sample {
+                        pid: 0x0c,
+                        rows: vec![time.to_string()],
+                        readings: Vec::new(),
+                    },
+                })
+                .collect(),
+        );
+        let mut harness = Harness::builder()
+            .with_step_dt(0.25)
+            .build_ui_state(show, model);
+        harness.get_by_label("Play recording").click();
+        harness.run_steps(4);
+        harness.get_by_label("Pause playback").click();
+        harness.run_steps(2);
+        let paused = harness.state().dashboard.clock;
+        assert!(paused > 0.0 && paused < 4.0);
+        assert_eq!(harness.state().dashboard.cursor, 0);
+        harness.run_steps(4);
+        assert_eq!(harness.state().dashboard.clock, paused);
+        harness.get_by_label("Play recording").click();
+        harness.run_steps(4);
+        assert!(harness.state().dashboard.clock > paused);
+        assert_eq!(harness.state().dashboard.cursor, 0);
     }
 
     #[test]
