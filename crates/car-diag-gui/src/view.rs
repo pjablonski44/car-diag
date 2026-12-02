@@ -109,7 +109,11 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
 
 fn connection_status(ui: &mut Ui, model: &mut Model) {
     egui::Panel::top("connection_status")
-        .frame(egui::Frame::new().inner_margin(12))
+        .frame(
+            egui::Frame::new()
+                .fill(Color32::from_rgb(231, 239, 247))
+                .inner_margin(12),
+        )
         .show(ui, |ui| {
             ui.horizontal_wrapped(|ui| {
                 let mode = if model.sim {
