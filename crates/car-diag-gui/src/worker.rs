@@ -136,7 +136,10 @@ pub(crate) struct ClearReport {
 
 #[derive(Debug)]
 pub(crate) struct DtcRow {
-    pub text: String,
+    pub category: &'static str,
+    pub source: Option<u32>,
+    pub code: Option<String>,
+    pub description: String,
     pub permanent: bool,
 }
 
@@ -662,8 +665,11 @@ fn read_dtcs(link: &mut Session, selected: Option<usize>) -> Answer<Vec<DtcRow>>
         if selected.is_some_and(|category| category != index) {
             continue;
         }
-        let row = |text| DtcRow {
-            text,
+        let row = |source, code, description| DtcRow {
+            category,
+            source,
+            code,
+            description,
             permanent: matches!(request, ReadRequest::PermanentDtcs),
         };
         let replies = read::dtcs(
@@ -674,23 +680,28 @@ fn read_dtcs(link: &mut Session, selected: Option<usize>) -> Answer<Vec<DtcRow>>
         )
         .map_err(|err| err.to_string())?;
         if replies.is_empty() {
-            rows.push(row(format!(
-                "{category}: no reply (not equivalent to zero codes)"
-            )));
+            rows.push(row(
+                None,
+                None,
+                "No reply (not equivalent to zero codes)".into(),
+            ));
         }
         for reply in replies {
-            let location = source(reply.source);
             match reply.value {
                 Ok(codes) if codes.is_empty() => {
-                    rows.push(row(format!("{category} · {location}: no codes")))
+                    rows.push(row(reply.source, None, "No codes reported".into()))
                 }
                 Ok(codes) => rows.extend(codes.into_iter().map(|code| {
                     let description = generic()
                         .dtc_description(&code)
                         .unwrap_or("No generic description; consult vehicle documentation.");
-                    row(format!("{category} · {location}: {code} — {description}"))
+                    row(reply.source, Some(code), description.into())
                 })),
-                Err(err) => rows.push(row(format!("{category} · {location}: {err}"))),
+                Err(err) => rows.push(row(
+                    reply.source,
+                    None,
+                    format!("Could not decode reply: {err}"),
+                )),
             }
         }
     }
@@ -1015,7 +1026,7 @@ mod tests {
         assert_eq!(existing, "existing evidence");
         assert!(refused.result.is_err() && !refused.reconnect_required && !refused.verified);
         assert!(
-            matches!(run(Job::Dtcs), Data::Dtcs(rows) if rows.iter().any(|row| row.text.contains("P0300")))
+            matches!(run(Job::Dtcs), Data::Dtcs(rows) if rows.iter().any(|row| row.code.as_deref() == Some("P0300")))
         );
 
         let Data::Clear(cleared) = run(Job::Clear {
@@ -1035,8 +1046,8 @@ mod tests {
             }
         }
         assert!(matches!(run(Job::Dtcs), Data::Dtcs(rows)
-            if rows.iter().any(|row| row.permanent && row.text.contains("P0420"))
-                && rows.iter().filter(|row| !row.permanent).all(|row| row.text.ends_with("no codes"))));
+            if rows.iter().any(|row| row.permanent && row.code.as_deref() == Some("P0420"))
+                && rows.iter().filter(|row| !row.permanent).all(|row| row.description == "No codes reported")));
     }
 
     #[test]
@@ -1061,7 +1072,7 @@ mod tests {
             matches!(execute(&mut session, Job::Vin), Ok(Data::Vin(vin)) if vin == "JTJHY7AX0D4100001")
         );
         assert!(
-            matches!(execute(&mut session, Job::Dtcs), Ok(Data::Dtcs(rows)) if rows.iter().any(|row| row.text.contains("P0300")))
+            matches!(execute(&mut session, Job::Dtcs), Ok(Data::Dtcs(rows)) if rows.iter().any(|row| row.code.as_deref() == Some("P0300")))
         );
         assert!(
             matches!(execute(&mut session, Job::Dashboard(vec![0x0c])), Ok(Data::Dashboard(samples)) if samples.iter().any(|sample| sample.rows.iter().any(|row| row.contains("rpm"))))

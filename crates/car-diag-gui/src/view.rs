@@ -486,9 +486,7 @@ fn dtcs(ui: &mut Ui, model: &mut Model) {
             "Reading diagnostic trouble codes",
         );
     }
-    for dtc in &model.dtcs {
-        ui.label(&dtc.text);
-    }
+    fault_table(ui, model);
     ui.add_space(16.0);
     section(
         ui,
@@ -529,6 +527,74 @@ fn dtcs(ui: &mut Ui, model: &mut Model) {
     });
     for detail in &model.clear_details {
         ui.label(detail);
+    }
+}
+
+fn fault_table(ui: &mut Ui, model: &mut Model) {
+    if model.dtcs.is_empty() {
+        return;
+    }
+    let sources: std::collections::BTreeSet<_> =
+        model.dtcs.iter().filter_map(|dtc| dtc.source).collect();
+    let previous_source = model.dtc_source;
+    egui::ComboBox::from_label("Filter results by ECU")
+        .selected_text(
+            model
+                .dtc_source
+                .map_or_else(|| "All results".into(), |ecu| format!("{ecu:X}")),
+        )
+        .show_ui(ui, |ui| {
+            ui.selectable_value(&mut model.dtc_source, None, "All results");
+            for ecu in sources {
+                ui.selectable_value(&mut model.dtc_source, Some(ecu), format!("{ecu:X}"));
+            }
+        });
+    if previous_source != model.dtc_source {
+        model.selected_dtc = None;
+    }
+    egui::Grid::new("dtc_table").striped(true).show(ui, |ui| {
+        for column in ["ECU", "Category", "Code", "Description / reply"] {
+            ui.strong(column);
+        }
+        ui.end_row();
+        for (index, dtc) in model.dtcs.iter().enumerate() {
+            if model.dtc_source.is_some() && dtc.source != model.dtc_source {
+                continue;
+            }
+            ui.label(
+                dtc.source
+                    .map_or_else(|| "—".into(), |ecu| format!("{ecu:X}")),
+            );
+            ui.label(dtc.category);
+            if let Some(code) = &dtc.code {
+                if ui
+                    .selectable_label(model.selected_dtc == Some(index), code)
+                    .clicked()
+                {
+                    model.selected_dtc = Some(index);
+                }
+            } else {
+                ui.label("—");
+            }
+            ui.label(&dtc.description);
+            ui.end_row();
+        }
+    });
+    if let Some(dtc) = model.selected_dtc.and_then(|index| model.dtcs.get(index)) {
+        ui.group(|ui| {
+            ui.strong(format!(
+                "{} details",
+                dtc.code.as_deref().unwrap_or("Fault")
+            ));
+            ui.label(&dtc.description);
+            ui.label(match dtc.category {
+                "Stored" => "The ECU has stored this emissions fault.",
+                "Pending" => "The ECU has reported a pending emissions fault.",
+                _ => {
+                    "The ECU has retained this emissions fault. It cannot be cleared by this tool."
+                }
+            });
+        });
     }
 }
 
@@ -581,5 +647,34 @@ mod tests {
             .build_ui_state(show, model);
         harness.get_by_label("Adapter ready — OEM only");
         harness.get_by_label("Test adapter");
+    }
+
+    #[test]
+    fn fault_table_selects_details_and_distinguishes_missing_replies() {
+        let (mut model, _jobs, _results) = crate::state::tests::fixture();
+        model.screen = Screen::Dtcs;
+        model.dtcs = vec![
+            crate::worker::DtcRow {
+                category: "Stored",
+                source: Some(0x7e8),
+                code: Some("P0300".into()),
+                description: "Random/multiple cylinder misfire detected".into(),
+                permanent: false,
+            },
+            crate::worker::DtcRow {
+                category: "Pending",
+                source: None,
+                code: None,
+                description: "No reply (not equivalent to zero codes)".into(),
+                permanent: false,
+            },
+        ];
+        let mut harness = Harness::builder()
+            .with_size(egui::vec2(1000.0, 720.0))
+            .build_ui_state(show, model);
+        harness.get_by_label("No reply (not equivalent to zero codes)");
+        harness.get_by_label("P0300").click();
+        harness.run();
+        harness.get_by_label("P0300 details");
     }
 }

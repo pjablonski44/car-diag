@@ -96,6 +96,8 @@ pub(crate) struct Model {
     pub details: Vec<String>,
     pub vin: Option<String>,
     pub dtcs: Vec<crate::worker::DtcRow>,
+    pub dtc_source: Option<u32>,
+    pub selected_dtc: Option<usize>,
     pub dtc_category: Option<usize>,
     pub clear_details: Vec<String>,
     pub backup: String,
@@ -155,6 +157,8 @@ impl Model {
             details: Vec::new(),
             vin: None,
             dtcs: Vec::new(),
+            dtc_source: None,
+            selected_dtc: None,
             dtc_category: None,
             clear_details: Vec::new(),
             backup: String::new(),
@@ -275,7 +279,11 @@ impl Model {
             Data::Disconnected => (),
             Data::Vin(vin) => self.vin = Some(vin),
             Data::Validated(message) => self.validation = message,
-            Data::Dtcs(codes) => self.dtcs = codes,
+            Data::Dtcs(codes) => {
+                self.dtcs = codes;
+                self.dtc_source = None;
+                self.selected_dtc = None;
+            }
             Data::Live(rows) => self.live = rows,
             Data::Dashboard(samples) => self.dashboard.apply(samples, 0.0),
             Data::PidRecording(recording) => {
@@ -307,6 +315,8 @@ impl Model {
                 self.clear_details = report.details;
                 if report.verified || report.reconnect_required {
                     self.dtcs.retain(|row| row.permanent);
+                    self.selected_dtc = None;
+                    self.dtc_source = None;
                 }
                 if let Err(err) = report.result {
                     self.error = Some(if report.reconnect_required {
@@ -347,6 +357,8 @@ impl Model {
             self.details.clear();
             self.vin = None;
             self.dtcs.clear();
+            self.dtc_source = None;
+            self.selected_dtc = None;
             self.live.clear();
             self.dashboard.reset();
             self.dashboard.recording = false;
@@ -745,11 +757,17 @@ pub(crate) mod tests {
         let (mut model, _jobs, _results) = fixture();
         model.dtcs = vec![
             crate::worker::DtcRow {
-                text: "Stored P0300".into(),
+                category: "Stored",
+                source: Some(0x7e8),
+                code: Some("P0300".into()),
+                description: String::new(),
                 permanent: false,
             },
             crate::worker::DtcRow {
-                text: "Permanent P0420".into(),
+                category: "Permanent",
+                source: Some(0x7e8),
+                code: Some("P0420".into()),
+                description: String::new(),
                 permanent: true,
             },
         ];
@@ -761,7 +779,10 @@ pub(crate) mod tests {
                 verified,
             }));
             assert_eq!(model.dtcs.len(), if verified { 1 } else { 2 });
-            assert!(model.dtcs.iter().any(|row| row.text == "Permanent P0420"));
+            assert!(model
+                .dtcs
+                .iter()
+                .any(|row| row.permanent && row.code.as_deref() == Some("P0420")));
         }
     }
 
