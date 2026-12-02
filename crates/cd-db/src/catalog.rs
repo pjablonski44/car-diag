@@ -1634,6 +1634,15 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/mercedes-benz.json");
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "Mercedes-Benz");
+        for (generation, year) in [("906", 2014), ("906", 2015), ("907/910", 2018)] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == "Sprinter"
+                    && entry.generation == generation
+                    && entry.markets.contains(&Market::Eu)
+                    && entry.fuel == Fuel::Diesel
+                    && (entry.years.start..=entry.years.end).contains(&year)
+            }));
+        }
         for (market, model, fuel) in [
             (Market::Eu, "GLC", Fuel::DieselPlugInHybrid),
             (Market::Us, "G 580 with EQ Technology", Fuel::Electric),
