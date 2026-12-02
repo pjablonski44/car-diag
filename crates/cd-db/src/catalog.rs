@@ -623,6 +623,83 @@ mod tests {
     }
 
     #[test]
+    fn loads_nissan_catalog() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/nissan.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert_eq!(catalog.make, "Nissan");
+        for (market, model, generation, fuel, start, end) in [
+            (Market::Us, "370Z", "Z34", Fuel::Petrol, 2009, 2020),
+            (
+                Market::Us,
+                "Pathfinder",
+                "R52",
+                Fuel::PetrolHybrid,
+                2014,
+                2015,
+            ),
+            (Market::Eu, "Micra", "K15", Fuel::Electric, 2025, 2025),
+            (
+                Market::Eu,
+                "Interstar",
+                "NDA/NDB/NDC",
+                Fuel::Electric,
+                2024,
+                2025,
+            ),
+            (Market::Eu, "NV400", "M*", Fuel::Diesel, 2011, 2022),
+            (Market::Eu, "NV200", "M20M/M20N", Fuel::Diesel, 2009, 2020),
+            (Market::Eu, "NV200", "M20M/M20N", Fuel::Petrol, 2009, 2019),
+            (Market::Eu, "Leaf", "ZE0", Fuel::Electric, 2012, 2018),
+            (Market::Eu, "Note", "E12", Fuel::Petrol, 2013, 2017),
+        ] {
+            assert!(
+                catalog.entries.iter().any(|entry| {
+                    entry.model == model
+                        && entry.generation == generation
+                        && entry.markets.contains(&market)
+                        && entry.fuel == fuel
+                        && entry.years.start == start
+                        && entry.years.end == end
+                }),
+                "missing {market:?} {model} {generation} {fuel:?} ({start}–{end})"
+            );
+        }
+        assert!(
+            !catalog.entries.iter().any(|entry| {
+                entry.model == "370Z"
+                    && entry.markets.contains(&Market::Us)
+                    && entry.fuel == Fuel::Petrol
+                    && (entry.years.start..=entry.years.end).contains(&2021)
+            }),
+            "unexpected US 370Z for 2021"
+        );
+        for (model, generation, fuel, year) in [
+            ("NV200", "M20M/M20N", Fuel::Diesel, 2009),
+            ("NV200", "M20M/M20N", Fuel::Petrol, 2009),
+            ("NV400", "M*", Fuel::Diesel, 2011),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.generation == generation
+                    && entry.markets.contains(&Market::Eu)
+                    && entry.fuel == fuel
+                    && entry.years.start == year
+            }));
+        }
+        for (market, model, fuel) in [
+            (Market::Eu, "Qashqai", Fuel::PetrolHybrid),
+            (Market::Us, "Ariya", Fuel::Electric),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.markets.contains(&market)
+                    && entry.fuel == fuel
+                    && entry.years.end == 2025
+            }));
+        }
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();

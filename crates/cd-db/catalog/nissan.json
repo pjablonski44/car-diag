@@ -1,0 +1,1664 @@
+{
+  "version": 1,
+  "make": "Nissan",
+  "entries": [
+    {
+      "model": "200SX",
+      "generation": "B14 coupe",
+      "years": {"start": 1996, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://usa.nissannews.com/en-US/releases/1998-nissan-200sx-press-kit", "note": "Nissan USA documents the 1998 compact coupe."},
+        {"url": "https://importarchive.com/nissan/200sx/1995-1998", "note": "Period US brochures document the 1996–1998 offerings."}
+      ]
+    },
+    {
+      "model": "240SX",
+      "generation": "S14",
+      "years": {"start": 1996, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 240SX)."},
+        {"url": "https://en.wikipedia.org/wiki/Nissan_240SX", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "300ZX",
+      "generation": "Z32",
+      "years": {"start": 1996, "end": 1996},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 300ZX, 300ZX 2x2)."},
+        {"url": "https://en.wikipedia.org/wiki/Nissan_300ZX", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "350Z",
+      "generation": "Z33",
+      "years": {"start": 2003, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/350z/z33-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/350z/z33/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "350Z",
+      "generation": "Z33",
+      "years": {"start": 2003, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 350z, 350z Roadster)."},
+        {"url": "https://en.wikipedia.org/wiki/Nissan_Z-car", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "370Z",
+      "generation": "Z34",
+      "years": {"start": 2009, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/370z/z34-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/370z/z34/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "370Z",
+      "generation": "Z34",
+      "years": {"start": 2009, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 370Z, 370Z Roadster, 370z)."},
+        {"url": "https://en.wikipedia.org/wiki/Nissan_Z-car", "note": "US nameplate and series history."},
+        {"url": "https://www.motorauthority.com/news/1131059_there-is-no-2021-nissan-370z", "note": "A Nissan US spokesperson confirmed that 2021 sales were of 2020 model-year stock."}
+      ]
+    },
+    {
+      "model": "Almera",
+      "generation": "N16",
+      "years": {"start": 2001, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/almera/n16-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/almera/n16/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Almera",
+      "generation": "N16",
+      "years": {"start": 2004, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/almera/n16-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Almera Tino",
+      "generation": "V10",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/almera-tino/v10/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Almera Tino",
+      "generation": "V10",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/almera-tino/v10/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Altima",
+      "generation": "U13",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Altima / Stanza)."},
+        {"url": "https://www.cars.com/research/nissan-altima/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Altima",
+      "generation": "L30",
+      "years": {"start": 1998, "end": 2001},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Altima)."},
+        {"url": "https://www.cars.com/research/nissan-altima/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Altima",
+      "generation": "L31",
+      "years": {"start": 2002, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Altima)."},
+        {"url": "https://www.cars.com/research/nissan-altima/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Altima",
+      "generation": "L32",
+      "years": {"start": 2007, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Altima)."},
+        {"url": "https://www.cars.com/research/nissan-altima/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Altima",
+      "generation": "L32",
+      "years": {"start": 2007, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Altima Hybrid)."},
+        {"url": "https://www.cars.com/research/nissan-altima/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Altima",
+      "generation": "L33",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Altima, Altima SR)."},
+        {"url": "https://www.cars.com/research/nissan-altima/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Altima",
+      "generation": "L34",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Altima, Altima AWD, Altima AWD SR/Platinum)."},
+        {"url": "https://www.cars.com/research/nissan-altima/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Altima Coupe",
+      "generation": "D32",
+      "years": {"start": 2008, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Altima Coupe)."},
+        {"url": "https://en.wikipedia.org/wiki/Nissan_Altima", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Altra EV",
+      "generation": "R'nessa derivative",
+      "years": {"start": 2000, "end": 2000},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Altra EV)."},
+        {"url": "https://en.wikipedia.org/wiki/Nissan_Altra", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Ariya",
+      "generation": "FE0E",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/ariya/fe0e/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ariya",
+      "generation": "FE0",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ARIYA ENG Plus/EVO Plus e-4ORCE 87kWh, ARIYA ENGAGE FWD 63kWh, ARIYA ENGAGE e-4ORCE 63kWh)."},
+        {"url": "https://www.cars.com/research/nissan-ariya/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Armada",
+      "generation": "TA60",
+      "years": {"start": 2004, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Armada 2WD, Armada 4WD, Pathfinder Armada 2WD)."},
+        {"url": "https://www.cars.com/research/nissan-armada/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Armada",
+      "generation": "TA60",
+      "years": {"start": 2007, "end": 2015},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Armada 2WD, Armada 2WD FFV, Armada 4WD)."},
+        {"url": "https://www.cars.com/research/nissan-armada/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Armada",
+      "generation": "Y62",
+      "years": {"start": 2017, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Armada 2WD, Armada 4WD)."},
+        {"url": "https://www.cars.com/research/nissan-armada/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Armada",
+      "generation": "Y63",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Armada 2WD, Armada 4WD, Armada 4WD PRO-4X)."},
+        {"url": "https://www.cars.com/research/nissan-armada/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Cube",
+      "generation": "Z12",
+      "years": {"start": 2010, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/cube/z12/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Cube",
+      "generation": "Z12",
+      "years": {"start": 2010, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/cube/z12/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Cube",
+      "generation": "Z12",
+      "years": {"start": 2009, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Cube)."},
+        {"url": "https://www.cars.com/research/nissan-cube/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "e-NV200",
+      "generation": "M20 electric derivative",
+      "years": {"start": 2014, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://germany.nissannews.com/de-DE/channels/e-nv200-bis-2021", "note": "German Nissan archive records the e-NV200 through 2021."},
+        {"url": "https://europe.nissannews.com/en-GB/releases/nissan-celebrates-a-new-electrifying-milestone-with-250000-ev-sales-across-europe", "note": "Nissan Europe dates e-NV200 sales from 2014."}
+      ]
+    },
+    {
+      "model": "Frontier",
+      "generation": "D22",
+      "years": {"start": 1998, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Frontier 2WD, Frontier 4WD, Frontier V6 2WD)."},
+        {"url": "https://www.cars.com/research/nissan-frontier/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Frontier",
+      "generation": "D40",
+      "years": {"start": 2005, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Frontier 2WD, Frontier 4WD, Frontier V6 2WD)."},
+        {"url": "https://www.cars.com/research/nissan-frontier/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Frontier",
+      "generation": "D40",
+      "years": {"start": 2017, "end": 2019},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Frontier 2WD FFV, Frontier 4WD FFV)."},
+        {"url": "https://www.cars.com/research/nissan-frontier/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Frontier",
+      "generation": "D41",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Frontier 2WD, Frontier 4WD, Frontier 4WD PRO4X)."},
+        {"url": "https://www.cars.com/research/nissan-frontier/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GT-R",
+      "generation": "R35",
+      "years": {"start": 2009, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/gt-r/r35-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/gt-r/r35-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/gt-r/r35/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "GT-R",
+      "generation": "R35",
+      "years": {"start": 2009, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GT-R)."},
+        {"url": "https://usa.nissannews.com/en-US/channels/2024-nissan-gtr", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GT-R",
+      "generation": "R35",
+      "years": {"start": 2023, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GT-R)."},
+        {"url": "https://usa.nissannews.com/en-US/channels/2024-nissan-gtr", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Interstar",
+      "generation": "F3/J3/NDN",
+      "years": {"start": 2007, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/interstar/f3-j3-ndn/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Interstar",
+      "generation": "M1/M2",
+      "years": {"start": 2021, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/interstar/m1-m2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Interstar",
+      "generation": "NDA/NDB/NDC",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/interstar/nda-ndb-ndc/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Interstar",
+      "generation": "NDA/NDB/NDC",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://europe.nissannews.com/en-GB/releases/the-big-van-for-bold-business-all-new-interstar-available-now-in-dealerships", "note": "Nissan Europe announces dealer availability of the Interstar-e in November 2024."},
+        {"url": "https://france.nissannews.com/fr-FR/releases/le-nissan-interstar-e-100-electrique-accessible-des-47-600-euros", "note": "Nissan France publishes local Interstar-e pricing in November 2024."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/interstar/nda-ndb-ndc/339396/", "note": "ADAC dates the German electric NDA/NDB/NDC variant from February 2025."},
+        {"url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=count%28*%29&%24where=merk%3D%27NISSAN%27+and+datum_eerste_toelating%3Ddatum_eerste_tenaamstelling_in_nederland+and+handelsbenaming%3D%27NISSAN+INTERSTAR-E%27+and+type%3D%27NDA%27+and+datum_eerste_toelating+between+20250101+and+20251231", "note": "Dutch RDW confirms first registrations of the Interstar-e type NDA in 2025."}
+      ]
+    },
+    {
+      "model": "Juke",
+      "generation": "F15",
+      "years": {"start": 2010, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/juke/f15-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/juke/f15/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Juke",
+      "generation": "F15",
+      "years": {"start": 2010, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/juke/f15-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/juke/f15/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Juke",
+      "generation": "F16",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/juke/f16-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/juke/f16/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Juke",
+      "generation": "F16",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/juke/f16-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/juke/f16/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Juke",
+      "generation": "F15",
+      "years": {"start": 2011, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Juke, Juke AWD, Juke Nismo RS)."},
+        {"url": "https://www.cars.com/research/nissan-juke/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Kicks",
+      "generation": "P15",
+      "years": {"start": 2018, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Kicks)."},
+        {"url": "https://www.cars.com/research/nissan-kicks/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Kicks",
+      "generation": "P16",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Kicks, Kicks AWD)."},
+        {"url": "https://www.cars.com/research/nissan-kicks/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Kicks Play",
+      "generation": "P15 carryover",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Kicks Play)."},
+        {"url": "https://usa.nissannews.com/en-US/releases/nissan-to-continue-offering-first-generation-kicks-s-grade-as-kicks-play", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Kubistar",
+      "generation": "F1",
+      "years": {"start": 2003, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/kubistar/f1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kubistar",
+      "generation": "F1",
+      "years": {"start": 2007, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/kubistar/f1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Leaf",
+      "generation": "ZE0",
+      "years": {"start": 2012, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=count%28*%29&%24where=merk%3D%27NISSAN%27+and+datum_eerste_toelating%3Ddatum_eerste_tenaamstelling_in_nederland+and+handelsbenaming%3D%27NISSAN+LEAF+30KWH%27+and+type%3D%27ZE0%27+and+datum_eerste_toelating+between+20180101+and+20181231", "note": "Dutch RDW records 2018 first registrations of the outgoing ZE0 30 kWh, distinct from the ZE1."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/leaf/ze0-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/leaf/ze0/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Leaf",
+      "generation": "ZE1",
+      "years": {"start": 2018, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/leaf/ze1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Leaf",
+      "generation": "ZE0/AZE0",
+      "years": {"start": 2011, "end": 2017},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Leaf, Leaf (24 kW-hr battery pack), Leaf (30 kW-hr battery pack))."},
+        {"url": "https://www.cars.com/research/nissan-leaf/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Leaf",
+      "generation": "ZE1",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LEAF, LEAF SV, Leaf)."},
+        {"url": "https://www.cars.com/research/nissan-leaf/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Maxima",
+      "generation": "A33",
+      "years": {"start": 2001, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/maxima/a33/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Maxima",
+      "generation": "A32",
+      "years": {"start": 1996, "end": 1999},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Maxima)."},
+        {"url": "https://www.cars.com/research/nissan-maxima/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Maxima",
+      "generation": "A33",
+      "years": {"start": 2000, "end": 2003},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Maxima)."},
+        {"url": "https://www.cars.com/research/nissan-maxima/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Maxima",
+      "generation": "A34",
+      "years": {"start": 2004, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Maxima)."},
+        {"url": "https://www.cars.com/research/nissan-maxima/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Maxima",
+      "generation": "A35",
+      "years": {"start": 2009, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Maxima)."},
+        {"url": "https://www.cars.com/research/nissan-maxima/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Maxima",
+      "generation": "A36",
+      "years": {"start": 2016, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Maxima)."},
+        {"url": "https://www.cars.com/research/nissan-maxima/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Micra",
+      "generation": "K11",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/micra/k11-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Micra",
+      "generation": "K12",
+      "years": {"start": 2003, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/micra/k12-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/micra/k12-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/micra/k12/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Micra",
+      "generation": "K12",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/micra/k12-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/micra/k12-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/micra/k12/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Micra",
+      "generation": "K13",
+      "years": {"start": 2011, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/micra/k13-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/micra/k13/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Micra",
+      "generation": "K14",
+      "years": {"start": 2017, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/micra/k14/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Micra",
+      "generation": "K14",
+      "years": {"start": 2017, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/micra/k14/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Micra",
+      "generation": "K15",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://france.nissannews.com/fr-FR/releases/joueuse-compacte-et-agile-la-nouvelle-nissan-micra-100-electrique-debarque-en-ville-a-partir-de-28-000", "note": "Nissan France opened orders on July 10, 2025, with deliveries planned from October."},
+        {"url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=count%28*%29&%24where=merk%3D%27NISSAN%27+and+datum_eerste_toelating%3Ddatum_eerste_tenaamstelling_in_nederland+and+handelsbenaming%3D%27NISSAN+MICRA%27+and+type%3D%27K15%27+and+datum_eerste_toelating+between+20250101+and+20251231", "note": "Dutch RDW identifies Micra type K15 and confirms Dutch first registrations in 2025."}
+      ]
+    },
+    {
+      "model": "Murano",
+      "generation": "Z50",
+      "years": {"start": 2005, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/murano/z50/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Murano",
+      "generation": "Z51",
+      "years": {"start": 2008, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/murano/z51-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/murano/z51/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Murano",
+      "generation": "Z51",
+      "years": {"start": 2010, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/murano/z51-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/murano/z51/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Murano",
+      "generation": "Z50",
+      "years": {"start": 2003, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Murano 2WD, Murano AWD, Murano FWD)."},
+        {"url": "https://www.cars.com/research/nissan-murano/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Murano",
+      "generation": "Z51",
+      "years": {"start": 2009, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Murano AWD, Murano FWD)."},
+        {"url": "https://www.cars.com/research/nissan-murano/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Murano",
+      "generation": "Z52",
+      "years": {"start": 2015, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Murano AWD, Murano FWD)."},
+        {"url": "https://www.cars.com/research/nissan-murano/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Murano",
+      "generation": "Z52",
+      "years": {"start": 2016, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Murano Hybrid AWD, Murano Hybrid FWD)."},
+        {"url": "https://www.cars.com/research/nissan-murano/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Murano",
+      "generation": "Z53",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Murano AWD, Murano FWD)."},
+        {"url": "https://www.cars.com/research/nissan-murano/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Murano CrossCabriolet",
+      "generation": "Z51 convertible",
+      "years": {"start": 2011, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Murano CrossCabriolet)."},
+        {"url": "https://www.cars.com/research/nissan-murano_crosscabriolet/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Navara",
+      "generation": "D40",
+      "years": {"start": 2005, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/navara/d40-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/navara/d40/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Navara",
+      "generation": "D231",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/navara/d231/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Note",
+      "generation": "E11",
+      "years": {"start": 2006, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/note/e11-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/note/e11/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Note",
+      "generation": "E11",
+      "years": {"start": 2006, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/note/e11-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/note/e11/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Note",
+      "generation": "E12",
+      "years": {"start": 2013, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/note/e12/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Note",
+      "generation": "E12",
+      "years": {"start": 2013, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=count%28*%29&%24where=merk%3D%27NISSAN%27+and+datum_eerste_toelating%3Ddatum_eerste_tenaamstelling_in_nederland+and+handelsbenaming+in+%28%27NOTE%27%2C%27NISSAN+NOTE%27%29+and+type%3D%27E12%27+and+cilinderinhoud%3D1198+and+datum_eerste_toelating+between+20170101+and+20171231", "note": "Dutch RDW dates first registrations of the E12 1.2-litre petrol Note to 2017."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/note/e12/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "NP300",
+      "generation": "D22N",
+      "years": {"start": 2008, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/np300/d22n/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "NV200",
+      "generation": "M20M/M20N",
+      "years": {"start": 2009, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=count%28*%29&%24where=merk%3D%27NISSAN%27+and+datum_eerste_toelating%3Ddatum_eerste_tenaamstelling_in_nederland+and+handelsbenaming%3D%27NISSAN+NV200%27+and+type%3D%27M20N%27+and+cilinderinhoud%3D1461+and+datum_eerste_toelating+between+20190101+and+20201231", "note": "Dutch RDW dates first registrations of the M20N 1461 cc NV200 to 2019–2020; Nissan Netherlands identifies the 1461 cc engine as diesel."},
+        {"url": "https://www.nissan.nl/content/dam/Nissan/nissan_europe/NL/brochures/tds/TDS_Nissan_NV200-VAN_NL.pdf", "note": "Nissan Netherlands technical sheet identifies the 1461 cc diesel and 1598 cc petrol variants."},
+        {"url": "https://www.autoservicepraxis.de/automobile/artikel/kleintransporter-nissan-nv-kostet-ab-13-100-euro-2505714", "note": "Period German reporting confirms the 1.5-litre diesel van and five-seat combi at the 2009 launch."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/nv200/m20m-m20n/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "NV200",
+      "generation": "M20M/M20N",
+      "years": {"start": 2009, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=count%28*%29&%24where=merk%3D%27NISSAN%27+and+datum_eerste_toelating%3Ddatum_eerste_tenaamstelling_in_nederland+and+handelsbenaming%3D%27NISSAN+NV200%27+and+type%3D%27M20N%27+and+cilinderinhoud%3D1598+and+datum_eerste_toelating+between+20190101+and+20191231", "note": "Dutch RDW dates first registrations of the M20N 1598 cc NV200 to 2019; Nissan Netherlands identifies the 1598 cc engine as petrol."},
+        {"url": "https://www.nissan.nl/content/dam/Nissan/nissan_europe/NL/brochures/tds/TDS_Nissan_NV200-VAN_NL.pdf", "note": "Nissan Netherlands technical sheet identifies the 1598 cc petrol variant."},
+        {"url": "https://www.autoservicepraxis.de/automobile/artikel/kleintransporter-nissan-nv-kostet-ab-13-100-euro-2505714", "note": "Period German reporting confirms the 1.6-litre petrol van and five-seat combi at the 2009 launch."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/nv200/m20m-m20n/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "NV200",
+      "generation": "M20",
+      "years": {"start": 2013, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. NV200 Cargo Van, NV200 NYC Taxi)."},
+        {"url": "https://www.cars.com/research/nissan-nv200/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "NV250",
+      "generation": "W",
+      "years": {"start": 2019, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/nv250/w/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "NV300",
+      "generation": "4/J4",
+      "years": {"start": 2016, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/nv300/4-j4-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/nv300/4-j4/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "NV400",
+      "generation": "M*",
+      "years": {"start": 2011, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=count%28*%29&%24where=merk%3D%27NISSAN%27+and+datum_eerste_toelating%3Ddatum_eerste_tenaamstelling_in_nederland+and+handelsbenaming%3D%27NISSAN+NV400%27+and+type%3D%27M1%27+and+cilinderinhoud%3D2299+and+datum_eerste_toelating+between+20190101+and+20221231", "note": "Dutch RDW records the 2299 cc M1 NV400 first registered in each year from 2019 through 2022, including late registrations during the Interstar transition."},
+        {"url": "https://netherlands.nissannews.com/nl-NL/releases/nieuw-offensief", "note": "Nissan Netherlands records the NV400 van launch in November 2011."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/nv400/m/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Pathfinder",
+      "generation": "R50",
+      "years": {"start": 2001, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/pathfinder/r50-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Pathfinder",
+      "generation": "R51",
+      "years": {"start": 2005, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/pathfinder/r51-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/pathfinder/r51/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Pathfinder",
+      "generation": "R51",
+      "years": {"start": 2005, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/pathfinder/r51/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Pathfinder",
+      "generation": "R50",
+      "years": {"start": 1996, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Pathfinder 2WD, Pathfinder 4WD)."},
+        {"url": "https://www.cars.com/research/nissan-pathfinder/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Pathfinder",
+      "generation": "R51",
+      "years": {"start": 2005, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Pathfinder 2WD, Pathfinder 4WD, Pathfinder FE 2WD)."},
+        {"url": "https://www.cars.com/research/nissan-pathfinder/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Pathfinder",
+      "generation": "R52",
+      "years": {"start": 2013, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Pathfinder 2WD, Pathfinder 4WD, Pathfinder 4WD Platinum)."},
+        {"url": "https://www.cars.com/research/nissan-pathfinder/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Pathfinder",
+      "generation": "R52",
+      "years": {"start": 2014, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://usa.nissannews.com/en-US/releases/us-2014-nissan-pathfinder-hybrid", "note": "Nissan US documents the 2014 Pathfinder Hybrid."},
+        {"url": "https://www.fueleconomy.gov/feg/bymodel/2015_Nissan_Pathfinder.shtml", "note": "US EPA lists 2015 Pathfinder Hybrid 2WD and 4WD models with the 2.5-litre engine."},
+        {"url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V244-7371.PDF", "note": "NHTSA recall 16V244000 lists 2014–2015 Pathfinder Hybrid separately as affected vehicle 15."},
+        {"url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V774-1411.PDF", "note": "NHTSA recall 21V774000 lists 2014–2015 Pathfinder Hybrid as affected vehicle 1 and documents its production dates."}
+      ]
+    },
+    {
+      "model": "Pathfinder",
+      "generation": "R53",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Pathfinder 2WD, Pathfinder 4WD, Pathfinder 4WD Platinum)."},
+        {"url": "https://www.cars.com/research/nissan-pathfinder/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Patrol",
+      "generation": "Y61",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/patrol/y61-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/patrol/y61-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Pickup",
+      "generation": "D22",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/pickup/d22/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Pickup",
+      "generation": "D22",
+      "years": {"start": 2004, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/pickup/d22-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Pixo",
+      "generation": "D31S",
+      "years": {"start": 2009, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/pixo/d31s/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Primastar",
+      "generation": "4/F4/J4",
+      "years": {"start": 2007, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/primastar/4-f4-j4-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Primastar",
+      "generation": "4/J4",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/primastar/4-j4/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Primera",
+      "generation": "P11",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/primera/p11-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Primera",
+      "generation": "P12",
+      "years": {"start": 2002, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/primera/p12/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Primera",
+      "generation": "P12",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/primera/p12/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Pulsar",
+      "generation": "C13",
+      "years": {"start": 2014, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/pulsar/c13/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Pulsar",
+      "generation": "C13",
+      "years": {"start": 2014, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/pulsar/c13/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Qashqai",
+      "generation": "J10",
+      "years": {"start": 2007, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j10-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j10/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Qashqai",
+      "generation": "J10",
+      "years": {"start": 2007, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j10-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j10/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Qashqai",
+      "generation": "J11",
+      "years": {"start": 2014, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j11-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j11/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Qashqai",
+      "generation": "J11",
+      "years": {"start": 2014, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j11-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j11/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Qashqai",
+      "generation": "J12",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j12-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/qashqai/j12/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Quest",
+      "generation": "V40",
+      "years": {"start": 1996, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Quest)."},
+        {"url": "https://www.cars.com/research/nissan-quest/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Quest",
+      "generation": "V41",
+      "years": {"start": 1999, "end": 2002},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Quest)."},
+        {"url": "https://www.cars.com/research/nissan-quest/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Quest",
+      "generation": "V42",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Quest)."},
+        {"url": "https://www.cars.com/research/nissan-quest/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Quest",
+      "generation": "RE52",
+      "years": {"start": 2011, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Quest)."},
+        {"url": "https://www.cars.com/research/nissan-quest/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Rogue",
+      "generation": "S35",
+      "years": {"start": 2008, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Rogue AWD, Rogue FWD)."},
+        {"url": "https://www.cars.com/research/nissan-rogue/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Rogue",
+      "generation": "T32",
+      "years": {"start": 2014, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Rogue AWD, Rogue FWD)."},
+        {"url": "https://www.cars.com/research/nissan-rogue/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Rogue",
+      "generation": "T32",
+      "years": {"start": 2017, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Rogue Hybrid  AWD, Rogue Hybrid  FWD)."},
+        {"url": "https://www.cars.com/research/nissan-rogue/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Rogue",
+      "generation": "T33",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Rogue AWD, Rogue AWD  SV/SL/Platinum, Rogue AWD Rock Creek)."},
+        {"url": "https://www.cars.com/research/nissan-rogue/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Rogue Select",
+      "generation": "S35 carryover",
+      "years": {"start": 2014, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Rogue Select AWD, Rogue Select FWD)."},
+        {"url": "https://www.cars.com/research/nissan-rogue_select/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Rogue Sport",
+      "generation": "J11",
+      "years": {"start": 2017, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Rogue Sport, Rogue Sport AWD, Rogue Sport FWD)."},
+        {"url": "https://www.cars.com/research/nissan-rogue_sport/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sentra",
+      "generation": "B14",
+      "years": {"start": 1996, "end": 1999},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sentra/200SX)."},
+        {"url": "https://www.cars.com/research/nissan-sentra/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sentra",
+      "generation": "B15",
+      "years": {"start": 2000, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sentra)."},
+        {"url": "https://www.cars.com/research/nissan-sentra/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sentra",
+      "generation": "B16",
+      "years": {"start": 2007, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sentra, Sentra FE)."},
+        {"url": "https://www.cars.com/research/nissan-sentra/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sentra",
+      "generation": "B17",
+      "years": {"start": 2013, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sentra, Sentra FE, Sentra Nismo)."},
+        {"url": "https://www.cars.com/research/nissan-sentra/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sentra",
+      "generation": "B18",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sentra, Sentra SR)."},
+        {"url": "https://www.cars.com/research/nissan-sentra/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Terrano",
+      "generation": "R20",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/terrano/r20-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Terrano",
+      "generation": "R20",
+      "years": {"start": 2004, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/terrano/r20-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/terrano/r20-facelift-3/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tiida",
+      "generation": "C11",
+      "years": {"start": 2008, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/tiida/c11/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tiida",
+      "generation": "C11",
+      "years": {"start": 2008, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/tiida/c11/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Titan",
+      "generation": "A60",
+      "years": {"start": 2004, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Titan 2WD, Titan 4WD, Titan FE 2WD)."},
+        {"url": "https://www.cars.com/research/nissan-titan/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Titan",
+      "generation": "A60",
+      "years": {"start": 2005, "end": 2015},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Titan 2WD, Titan 2WD FFV, Titan 4WD)."},
+        {"url": "https://www.cars.com/research/nissan-titan/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Titan",
+      "generation": "A61",
+      "years": {"start": 2017, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Titan 2WD, Titan 4WD, Titan 4WD  PRO4X)."},
+        {"url": "https://www.cars.com/research/nissan-titan/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Townstar",
+      "generation": "NFK",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/townstar/nfk/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Townstar",
+      "generation": "NFK",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://germany.nissannews.com/de-DE/releases/vollelektrischer-nissan-townstar-ab-sofort-verfugbar-pk", "note": "Nissan Germany announces availability of the Townstar EV."},
+        {"url": "https://germany.nissannews.com/de-DE/releases/zahlreiche-neuerungen-fur-den-vollelektrischen-nissan-townstar", "note": "Nissan Germany documents the later Townstar EV range."}
+      ]
+    },
+    {
+      "model": "Truck",
+      "generation": "D21",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Truck 2WD, Truck 4WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Nissan_Hardbody_Truck", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Versa",
+      "generation": "C11",
+      "years": {"start": 2007, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Versa, Versa FE)."},
+        {"url": "https://www.cars.com/research/nissan-versa/", "note": "US nameplate and series history."},
+        {"url": "https://usa.nissannews.com/en-US/releases/us-2012-nissan-versa-hatchback-press-kit", "note": "Nissan USA documents the carryover 2012 hatchback alongside the redesigned sedan."}
+      ]
+    },
+    {
+      "model": "Versa",
+      "generation": "N17",
+      "years": {"start": 2012, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Versa)."},
+        {"url": "https://www.cars.com/research/nissan-versa/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Versa",
+      "generation": "N18",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Versa)."},
+        {"url": "https://www.cars.com/research/nissan-versa/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Versa Note",
+      "generation": "E12",
+      "years": {"start": 2014, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://usa.nissannews.com/en-US/releases/us-2014-nissan-versa-note-press-kit", "note": "Nissan USA documents the introduction for MY2014."},
+        {"url": "https://usa.nissannews.com/en-US/releases/release-2954aa9c1ca84390adf4e2d3f6488ffa-us-2019-nissan-versa-note-press-kit", "note": "Nissan USA documents the MY2019 model."}
+      ]
+    },
+    {
+      "model": "X-Trail",
+      "generation": "T30",
+      "years": {"start": 2001, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/x-trail/t30-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/x-trail/t30/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X-Trail",
+      "generation": "T30",
+      "years": {"start": 2004, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/x-trail/t30-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X-Trail",
+      "generation": "T31",
+      "years": {"start": 2007, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/x-trail/t31-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/x-trail/t31/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X-Trail",
+      "generation": "T31",
+      "years": {"start": 2007, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/x-trail/t31/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X-Trail",
+      "generation": "T32",
+      "years": {"start": 2014, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/x-trail/t32-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/x-trail/t32/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X-Trail",
+      "generation": "T32",
+      "years": {"start": 2015, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/x-trail/t32-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/x-trail/t32/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X-Trail",
+      "generation": "T33",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/x-trail/t33/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Xterra",
+      "generation": "WD22",
+      "years": {"start": 2000, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Xterra 2WD, Xterra V6 2WD, Xterra V6 4WD)."},
+        {"url": "https://www.cars.com/research/nissan-xterra/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Xterra",
+      "generation": "N50",
+      "years": {"start": 2005, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Xterra 2WD, Xterra 4WD)."},
+        {"url": "https://www.cars.com/research/nissan-xterra/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Z",
+      "generation": "RZ34",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Z, Z NISMO)."},
+        {"url": "https://en.wikipedia.org/wiki/Nissan_Z-car", "note": "US nameplate and series history."}
+      ]
+    }
+  ]
+}
