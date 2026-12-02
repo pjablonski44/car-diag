@@ -265,6 +265,75 @@ mod tests {
     }
 
     #[test]
+    fn loads_volkswagen_catalog() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/volkswagen.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (market, model, fuel) in [
+            (Market::Eu, "Tayron", Fuel::PetrolPlugInHybrid),
+            (Market::Us, "ID. Buzz", Fuel::Electric),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.markets.contains(&market)
+                    && entry.fuel == fuel
+                    && entry.years.end == 2025
+            }));
+        }
+        assert_eq!(catalog.make, "Volkswagen");
+    }
+
+    #[test]
+    fn volkswagen_catalog_covers_2020_us_jetta_gli() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/volkswagen.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert!(catalog.entries.iter().any(|entry| {
+            entry.model == "Jetta GLI"
+                && entry.generation == "Mk7"
+                && entry.markets.contains(&Market::Us)
+                && entry.fuel == Fuel::Petrol
+                && (entry.years.start..=entry.years.end).contains(&2020)
+        }));
+    }
+
+    #[test]
+    fn volkswagen_catalog_covers_eu_golf_plus_and_sportsvan() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/volkswagen.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (model, first, last) in [("Golf Plus", 2005, 2014), ("Golf Sportsvan", 2014, 2020)] {
+            for fuel in [Fuel::Petrol, Fuel::Diesel] {
+                assert!(catalog.entries.iter().any(|entry| {
+                    entry.model == model
+                        && entry.markets.contains(&Market::Eu)
+                        && entry.fuel == fuel
+                        && entry.years.start <= first
+                        && entry.years.end >= last
+                }));
+            }
+        }
+    }
+
+    #[test]
+    fn volkswagen_catalog_uses_period_eu_cc_names() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/volkswagen.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (model, first, last) in [("Passat CC", 2008, 2011), ("CC", 2012, 2016)] {
+            for fuel in [Fuel::Petrol, Fuel::Diesel] {
+                let ranges: Vec<_> = catalog
+                    .entries
+                    .iter()
+                    .filter(|entry| {
+                        entry.model == model
+                            && entry.markets.contains(&Market::Eu)
+                            && entry.fuel == fuel
+                    })
+                    .map(|entry| (entry.years.start, entry.years.end))
+                    .collect();
+                assert_eq!(ranges, [(first, last)]);
+            }
+        }
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
