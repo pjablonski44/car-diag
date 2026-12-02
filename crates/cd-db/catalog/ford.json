@@ -1,0 +1,2872 @@
+{
+  "version": 1,
+  "make": "Ford",
+  "entries": [
+    {
+      "model": "Aerostar",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Aerostar Van, Aerostar Wagon)."},
+        {"url": "https://www.cars.com/research/ford-aerostar/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Aspire",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Aspire)."},
+        {"url": "https://www.cars.com/research/ford-aspire/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "B-MAX",
+      "generation": "1. Generation",
+      "years": {"start": 2012, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/b-max/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "B-MAX",
+      "generation": "1. Generation",
+      "years": {"start": 2012, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/b-max/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Bronco",
+      "generation": "Sixth generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/bronco/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://en.wikipedia.org/wiki/Ford_Bronco", "note": "Sixth overall Bronco generation; first officially listed in Germany."}
+      ]
+    },
+    {
+      "model": "Bronco",
+      "generation": "Fifth generation",
+      "years": {"start": 1996, "end": 1996},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Bronco 4WD)."},
+        {"url": "https://www.cars.com/research/ford-bronco/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Bronco",
+      "generation": "Sixth generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Bronco 4WD, Bronco Badlands 4WD)."},
+        {"url": "https://www.cars.com/research/ford-bronco/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Bronco Sport",
+      "generation": "First generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Bronco Sport 4WD, Bronco Sport Sasquatch 4WD)."},
+        {"url": "https://www.cars.com/research/ford-bronco_sport/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "C-MAX",
+      "generation": "I",
+      "years": {"start": 2003, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/c-max/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/c-max/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "C-MAX",
+      "generation": "I",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/c-max/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/c-max/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "C-MAX",
+      "generation": "I",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/c-max/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/c-max/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "C-MAX",
+      "generation": "I",
+      "years": {"start": 2006, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/c-max/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/c-max/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "C-MAX",
+      "generation": "II",
+      "years": {"start": 2010, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/c-max/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/c-max/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "C-MAX",
+      "generation": "II",
+      "years": {"start": 2010, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/c-max/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/c-max/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "C-MAX",
+      "generation": "II",
+      "years": {"start": 2011, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/c-max/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "C-Max",
+      "generation": "Second generation",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. C-MAX Hybrid FWD)."},
+        {"url": "https://www.cars.com/research/ford-c_max_hybrid/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "C-Max Energi",
+      "generation": "C-Max II derivative",
+      "years": {"start": 2015, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://fordmediacenter.nl/ford-introduceert-nieuwe-c-max-plug-hybride-100-luxe-met-slechts-7-bijtelling/", "note": "Ford confirms the original plug-in C-Max launch in the Netherlands in 2015."},
+        {"url": "https://www.autoweek.nl/auto/79816/ford-c-max-2-0-plug-in-hybrid-titanium-plus/", "note": "Dutch catalog dates the plug-in variant January 2015 to December 2017."}
+      ]
+    },
+    {
+      "model": "C-Max Energi",
+      "generation": "Second generation",
+      "years": {"start": 2013, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. C-MAX Energi Plug-In Hybrid, C-MAX Energi Plug-in Hybrid)."},
+        {"url": "https://www.cars.com/research/ford-c_max_energi/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Capri",
+      "generation": "4. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/capri/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Contour",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 2000},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Contour)."},
+        {"url": "https://www.cars.com/research/ford-contour/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Cougar",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/cougar/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Crown Victoria",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Crown Victoria CNG)."},
+        {"url": "https://www.cars.com/research/ford-crown_victoria/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Crown Victoria",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Crown Victoria, Crown Victoria Police)."},
+        {"url": "https://www.cars.com/research/ford-crown_victoria/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Crown Victoria",
+      "generation": "Second generation",
+      "years": {"start": 1998, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Crown Victoria, Crown Victoria Police)."},
+        {"url": "https://www.cars.com/research/ford-crown_victoria/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Crown Victoria",
+      "generation": "Second generation",
+      "years": {"start": 1999, "end": 2004},
+      "markets": ["us"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Crown Victoria CNG)."},
+        {"url": "https://www.cars.com/research/ford-crown_victoria/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Crown Victoria",
+      "generation": "Second generation",
+      "years": {"start": 2006, "end": 2011},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Crown Victoria, Crown Victoria FFV)."},
+        {"url": "https://www.cars.com/research/ford-crown_victoria/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "E-Series",
+      "generation": "Fourth generation",
+      "years": {"start": 1996, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. E350 Van, E350 Wagon)."},
+        {"url": "https://www.cars.com/research/ford-e150/", "note": "US fourth-generation E-150 model-year history."},
+        {"url": "https://www.auto-brochures.com/makes/Ford/E-Series/Ford_US%20E-Series_2010.pdf", "note": "Ford's 2010 US van brochure shows gasoline engines."}
+      ]
+    },
+    {
+      "model": "E-Series",
+      "generation": "Fourth generation",
+      "years": {"start": 1998, "end": 2001},
+      "markets": ["us"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. E250 CNG, E250 Econoline 2WD CNG)."},
+        {"url": "https://www.cars.com/research/ford-e150/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "E-Series",
+      "generation": "Fourth generation",
+      "years": {"start": 2011, "end": 2014},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. E150 Van FFV, E150 Wagon FFV)."},
+        {"url": "https://www.cars.com/research/ford-e150/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "E-Tourneo Courier",
+      "generation": "Second Courier generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://media.ford.com/content/fordmedia/feu/de/en/news/2025/03/14/ford-expands-european-electric-vehicle-lineup.html", "note": "Ford starts European production of the new electric Courier variants in 2025."},
+        {"url": "https://fordmedia.pl/2025/03/11/ford-e-tourneo-courier-polska-oferta/", "note": "EU-market 2025 availability and electric powertrain."}
+      ]
+    },
+    {
+      "model": "E-Tourneo Custom",
+      "generation": "Second Custom generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.presseportal.de/pm/6955/5785259", "note": "Ford documents opening of European sales in 2024."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-custom/2generation/331227/", "note": "German-market second-generation electric Tourneo Custom."}
+      ]
+    },
+    {
+      "model": "E-Transit",
+      "generation": "Seventh Transit generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.presseportal.de/pm/6955/5207103", "note": "Ford's European E-Transit introduction."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit/7generation-facelift/324154/", "note": "ADAC dates the German-market electric van variant."}
+      ]
+    },
+    {
+      "model": "E-Transit",
+      "generation": "First US generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://media.ford.com/content/fordmedia/fna/us/en/products/evs/e-transit/2022-ford-e-transit.html", "note": "Ford US launch for model year 2022."},
+        {"url": "https://www.cars.com/research/ford-e_transit/", "note": "US model-year overview for the original battery-electric van."}
+      ]
+    },
+    {
+      "model": "E-Transit Courier",
+      "generation": "Second Courier generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://media.ford.com/content/fordmedia/feu/de/en/news/2025/03/14/ford-expands-european-electric-vehicle-lineup.html", "note": "Ford starts European production of the new electric Courier variants in 2025."},
+        {"url": "https://www.largus.fr/actualite-automobile/essai-ford-e-transit-courier-2025-la-petite-fourgonnette-branchee-30040246.html", "note": "EU-market 2025 availability and electric powertrain."}
+      ]
+    },
+    {
+      "model": "E-Transit Custom",
+      "generation": "Second Custom generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.presseportal.de/pm/6955/5785439", "note": "Ford describes the European market launch of the original electric Custom."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-custom/2generation/331237/", "note": "Dated German electric van variant."}
+      ]
+    },
+    {
+      "model": "EcoSport",
+      "generation": "1. Generation",
+      "years": {"start": 2014, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ecosport/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ecosport/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "EcoSport",
+      "generation": "1. Generation",
+      "years": {"start": 2014, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ecosport/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ecosport/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "EcoSport",
+      "generation": "Second generation",
+      "years": {"start": 2018, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. EcoSport AWD, EcoSport FWD)."},
+        {"url": "https://www.cars.com/research/ford-ecosport/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Edge",
+      "generation": "1. Generation",
+      "years": {"start": 2016, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/edge/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/edge/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Edge",
+      "generation": "First generation",
+      "years": {"start": 2007, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Edge AWD, Edge FWD)."},
+        {"url": "https://www.cars.com/research/ford-edge/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Edge",
+      "generation": "Second generation",
+      "years": {"start": 2015, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Edge AWD, Edge FWD)."},
+        {"url": "https://www.cars.com/research/ford-edge/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Escape",
+      "generation": "First generation",
+      "years": {"start": 2001, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Escape 2WD, Escape 4WD)."},
+        {"url": "https://carbuzz.com/cars/ford/escape/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Escape",
+      "generation": "First generation",
+      "years": {"start": 2005, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Escape Hybrid 2WD, Escape Hybrid 4WD)."},
+        {"url": "https://carbuzz.com/cars/ford/escape/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Escape",
+      "generation": "Second generation",
+      "years": {"start": 2008, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Escape 4WD, Escape AWD)."},
+        {"url": "https://carbuzz.com/cars/ford/escape/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Escape",
+      "generation": "Second generation",
+      "years": {"start": 2008, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Escape Hybrid 4WD, Escape Hybrid AWD)."},
+        {"url": "https://carbuzz.com/cars/ford/escape/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Escape",
+      "generation": "Second generation",
+      "years": {"start": 2010, "end": 2012},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Escape 4WD FFV, Escape AWD FFV)."},
+        {"url": "https://carbuzz.com/cars/ford/escape/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Escape",
+      "generation": "C520",
+      "years": {"start": 2013, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Escape AWD, Escape FWD)."},
+        {"url": "https://carbuzz.com/cars/ford/escape/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Escape",
+      "generation": "C520",
+      "years": {"start": 2017, "end": 2019},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Escape FWD FFV)."},
+        {"url": "https://carbuzz.com/cars/ford/escape/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Escape",
+      "generation": "CX482",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Escape AWD, Escape FWD)."},
+        {"url": "https://carbuzz.com/cars/ford/escape/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Escape",
+      "generation": "CX482",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Escape AWD HEV, Escape FWD HEV)."},
+        {"url": "https://carbuzz.com/cars/ford/escape/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Escape",
+      "generation": "CX482",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Escape FWD PHEV)."},
+        {"url": "https://carbuzz.com/cars/ford/escape/generations/", "note": "Fourth-generation Escape (CX482)."},
+        {"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/order-guides/2024_Ford_Escape_Order_Guide.pdf", "note": "US 2024 Escape order guide lists the plug-in hybrid."}
+      ]
+    },
+    {
+      "model": "Escort",
+      "generation": "Second US generation",
+      "years": {"start": 1996, "end": 1996},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Escort, Escort Wagon)."},
+        {"url": "https://en.wikipedia.org/wiki/Ford_Escort_(North_America)", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Escort",
+      "generation": "Third US generation",
+      "years": {"start": 1997, "end": 2003},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Escort, Escort Wagon)."},
+        {"url": "https://en.wikipedia.org/wiki/Ford_Escort_(North_America)", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Expedition",
+      "generation": "UN93",
+      "years": {"start": 1997, "end": 2002},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Expedition 2WD, Expedition 4WD)."},
+        {"url": "https://carbuzz.com/cars/ford/expedition/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Expedition",
+      "generation": "U222",
+      "years": {"start": 2003, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Expedition 2WD, Expedition 4WD)."},
+        {"url": "https://carbuzz.com/cars/ford/expedition/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Expedition",
+      "generation": "U324",
+      "years": {"start": 2007, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Expedition 2WD)."},
+        {"url": "https://carbuzz.com/cars/ford/expedition/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Expedition",
+      "generation": "U324",
+      "years": {"start": 2009, "end": 2014},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Expedition 2WD FFV, Expedition 4WD FFV)."},
+        {"url": "https://carbuzz.com/cars/ford/expedition/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Expedition",
+      "generation": "U324",
+      "years": {"start": 2015, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Expedition 2WD, Expedition 4WD)."},
+        {"url": "https://carbuzz.com/cars/ford/expedition/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Expedition",
+      "generation": "U553",
+      "years": {"start": 2018, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Expedition 2WD, Expedition 4WD)."},
+        {"url": "https://carbuzz.com/cars/ford/expedition/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Expedition",
+      "generation": "Fifth generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Expedition 2WD, Expedition 4WD)."},
+        {"url": "https://carbuzz.com/cars/ford/expedition/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Explorer",
+      "generation": "II",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/explorer/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Explorer",
+      "generation": "VI",
+      "years": {"start": 2020, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/explorer/vi/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Explorer",
+      "generation": "Second generation",
+      "years": {"start": 1996, "end": 2001},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Explorer 2WD, Explorer 4WD)."},
+        {"url": "https://www.caranddriver.com/features/g25848337/ford-explorer-history/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Explorer",
+      "generation": "Second generation",
+      "years": {"start": 2000, "end": 2001},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Explorer 2WD, Explorer USPS 2WD FFV)."},
+        {"url": "https://www.caranddriver.com/features/g25848337/ford-explorer-history/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Explorer",
+      "generation": "Third generation",
+      "years": {"start": 2002, "end": 2005},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Explorer 2WD FFV, Explorer 4WD FFV)."},
+        {"url": "https://www.caranddriver.com/features/g25848337/ford-explorer-history/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Explorer",
+      "generation": "Third generation",
+      "years": {"start": 2002, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Explorer 2WD, Explorer 4WD)."},
+        {"url": "https://www.caranddriver.com/features/g25848337/ford-explorer-history/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Explorer",
+      "generation": "Fourth generation",
+      "years": {"start": 2006, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Explorer 2WD, Explorer 4WD)."},
+        {"url": "https://www.caranddriver.com/features/g25848337/ford-explorer-history/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Explorer",
+      "generation": "Fifth generation",
+      "years": {"start": 2011, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Explorer 4WD, Explorer AWD)."},
+        {"url": "https://www.caranddriver.com/features/g25848337/ford-explorer-history/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Explorer",
+      "generation": "Fifth generation",
+      "years": {"start": 2013, "end": 2019},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Explorer 2WD FFV, Explorer AWD FFV)."},
+        {"url": "https://www.caranddriver.com/features/g25848337/ford-explorer-history/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Explorer",
+      "generation": "Sixth generation",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Explorer FFV AWD)."},
+        {"url": "https://www.caranddriver.com/features/g25848337/ford-explorer-history/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Explorer",
+      "generation": "Sixth generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Explorer AWD, Explorer RWD)."},
+        {"url": "https://www.caranddriver.com/features/g25848337/ford-explorer-history/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Explorer",
+      "generation": "Sixth generation",
+      "years": {"start": 2020, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Explorer HEV AWD, Explorer HEV RWD)."},
+        {"url": "https://www.caranddriver.com/features/g25848337/ford-explorer-history/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Explorer EV",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/explorer-ev/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Explorer Sport",
+      "generation": "Second-generation derivative",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Explorer Sport 2WD FFV, Explorer Sport 4WD FFV)."},
+        {"url": "https://www.edmunds.com/ford/explorer-sport/2003/review/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Explorer Sport",
+      "generation": "Second-generation derivative",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Explorer Sport 2WD, Explorer Sport 4WD)."},
+        {"url": "https://www.edmunds.com/ford/explorer-sport/2003/review/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Explorer Sport Trac",
+      "generation": "First generation",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Explorer Sport Trac 2WD, Explorer Sport Trac 4WD)."},
+        {"url": "https://www.caranddriver.com/features/g25848337/ford-explorer-history/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Explorer Sport Trac",
+      "generation": "First generation",
+      "years": {"start": 2004, "end": 2005},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Explorer Sport Trac 2WD FFV, Explorer Sport Trac 4WD FFV)."},
+        {"url": "https://www.caranddriver.com/features/g25848337/ford-explorer-history/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Explorer Sport Trac",
+      "generation": "Second generation",
+      "years": {"start": 2007, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Explorer Sport Trac 2WD, Explorer Sport Trac 4WD)."},
+        {"url": "https://www.caranddriver.com/features/g25848337/ford-explorer-history/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "F-150",
+      "generation": "Ninth generation",
+      "years": {"start": 1996, "end": 1996},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. F150 Pickup 2WD, F150 Pickup 4WD)."},
+        {"url": "https://carbuzz.com/cars/ford/f-150/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "F-150",
+      "generation": "Tenth generation",
+      "years": {"start": 1997, "end": 2003},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. F150 Pickup 2WD, F150 Pickup 4WD)."},
+        {"url": "https://carbuzz.com/cars/ford/f-150/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "F-150",
+      "generation": "Tenth generation",
+      "years": {"start": 2000, "end": 2003},
+      "markets": ["us"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. F150 CNG, F150 Dual-fuel 2WD (CNG))."},
+        {"url": "https://carbuzz.com/cars/ford/f-150/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "F-150",
+      "generation": "P221",
+      "years": {"start": 2004, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. F150 Pickup 2WD, F150 Pickup 4WD)."},
+        {"url": "https://carbuzz.com/cars/ford/f-150/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "F-150",
+      "generation": "P221",
+      "years": {"start": 2006, "end": 2008},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. F150 Pickup 2WD FFV, F150 Pickup 4WD FFV)."},
+        {"url": "https://carbuzz.com/cars/ford/f-150/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "F-150",
+      "generation": "P415",
+      "years": {"start": 2009, "end": 2014},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. F150 Pickup 2WD FFV, F150 Pickup 4WD FFV)."},
+        {"url": "https://carbuzz.com/cars/ford/f-150/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "F-150",
+      "generation": "P415",
+      "years": {"start": 2009, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. F150 Pickup 2WD, F150 Pickup 4WD)."},
+        {"url": "https://carbuzz.com/cars/ford/f-150/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "F-150",
+      "generation": "P552",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. F150 2WD FFV BASE PAYLOAD LT, F150 2WD FFV BASE PAYLOAD LT TIRE)."},
+        {"url": "https://carbuzz.com/cars/ford/f-150/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "F-150",
+      "generation": "P552",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. F150 2.7L 2WD GVWR>6649 LBS, F150 2.7L 2WD GVWR>6649 LBS PAYLOAD PACKAGE)."},
+        {"url": "https://carbuzz.com/cars/ford/f-150/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "F-150",
+      "generation": "P552",
+      "years": {"start": 2018, "end": 2020},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. F150 2WD BASE PAYLOAD LT TIRE, F150 4WD BASE PAYLOAD LT TIRE)."},
+        {"url": "https://carbuzz.com/cars/ford/f-150/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "F-150",
+      "generation": "P702",
+      "years": {"start": 2021, "end": 2021},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. F150 Pickup 4WD)."},
+        {"url": "https://carbuzz.com/cars/ford/f-150/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "F-150",
+      "generation": "P702",
+      "years": {"start": 2021, "end": 2023},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. F150 Pickup 2WD FFV, F150 Pickup 4WD FFV)."},
+        {"url": "https://carbuzz.com/cars/ford/f-150/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "F-150",
+      "generation": "P702",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. F150 Pickup 2WD, F150 Pickup 4WD)."},
+        {"url": "https://carbuzz.com/cars/ford/f-150/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "F-150",
+      "generation": "P702",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. F150 Pickup 2WD HEV, F150 Pickup 4WD HEV)."},
+        {"url": "https://carbuzz.com/cars/ford/f-150/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "F-150 Heritage",
+      "generation": "Tenth generation",
+      "years": {"start": 2004, "end": 2004},
+      "markets": ["us"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. F150 CNG, F150 Dual-fuel 2WD (CNG))."},
+        {"url": "https://xr793.com/wp-content/uploads/2024/02/2004-Ford-F-150-Heritage.pdf", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "F-150 Heritage",
+      "generation": "Tenth generation",
+      "years": {"start": 2004, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://xr793.com/wp-content/uploads/2024/02/2004-Ford-F-150-Heritage.pdf", "note": "Ford's US 2004 Heritage brochure describes the carryover truck and its gasoline engines."},
+        {"url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/ford/modelyear/2004?format=json", "note": "NHTSA lists the 2004 Heritage separately from the redesigned F-150."}
+      ]
+    },
+    {
+      "model": "F-150 Lightning",
+      "generation": "First battery-electric generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. F-150 Lightning 4WD, F-150 Lightning 4WD ER1)."},
+        {"url": "https://www.cars.com/research/ford-f_150_lightning/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "F-250",
+      "generation": "Ninth-generation F-Series",
+      "years": {"start": 1996, "end": 1996},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. F250)."},
+        {"url": "https://us.haynes.com/blogs/tips-tutorials/complicated-history-ford-f-250-and-f-350-trucks-1996-1999", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "F-250",
+      "generation": "Tenth-generation F-Series (light duty)",
+      "years": {"start": 1997, "end": 1999},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. F250 Pickup 2WD, F250 Pickup 4WD)."},
+        {"url": "https://us.haynes.com/blogs/tips-tutorials/complicated-history-ford-f-250-and-f-350-trucks-1996-1999", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "F-250",
+      "generation": "Tenth-generation F-Series (light duty)",
+      "years": {"start": 1998, "end": 1999},
+      "markets": ["us"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. F250 Pickup 2WD CNG)."},
+        {"url": "https://us.haynes.com/blogs/tips-tutorials/complicated-history-ford-f-250-and-f-350-trucks-1996-1999", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Fiesta",
+      "generation": "V",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fiesta/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Fiesta",
+      "generation": "VI",
+      "years": {"start": 2001, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fiesta/vi-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fiesta/vi/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Fiesta",
+      "generation": "VI",
+      "years": {"start": 2004, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fiesta/vi-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fiesta/vi/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Fiesta",
+      "generation": "VII",
+      "years": {"start": 2008, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fiesta/vii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fiesta/vii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Fiesta",
+      "generation": "VII",
+      "years": {"start": 2008, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fiesta/vii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fiesta/vii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Fiesta",
+      "generation": "VIII",
+      "years": {"start": 2017, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fiesta/viii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Fiesta",
+      "generation": "VIII",
+      "years": {"start": 2017, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fiesta/viii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fiesta/viii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Fiesta",
+      "generation": "VIII",
+      "years": {"start": 2020, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fiesta/viii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fiesta/viii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Fiesta",
+      "generation": "B299",
+      "years": {"start": 2011, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Fiesta, Fiesta FWD)."},
+        {"url": "https://www.cars.com/research/ford-fiesta/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Five Hundred",
+      "generation": "First generation",
+      "years": {"start": 2005, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Five Hundred AWD, Five Hundred FWD)."},
+        {"url": "https://www.cars.com/research/ford-five_hundred/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Flex",
+      "generation": "First generation",
+      "years": {"start": 2009, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Flex AWD, Flex FWD)."},
+        {"url": "https://www.cars.com/research/ford-flex/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Focus",
+      "generation": "I",
+      "years": {"start": 2001, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Focus",
+      "generation": "I",
+      "years": {"start": 2004, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Focus",
+      "generation": "II",
+      "years": {"start": 2004, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Focus",
+      "generation": "II",
+      "years": {"start": 2004, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Focus",
+      "generation": "II",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Focus",
+      "generation": "II",
+      "years": {"start": 2007, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Focus",
+      "generation": "III",
+      "years": {"start": 2011, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Focus",
+      "generation": "III",
+      "years": {"start": 2011, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Focus",
+      "generation": "III",
+      "years": {"start": 2011, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Focus",
+      "generation": "IV",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Focus",
+      "generation": "IV",
+      "years": {"start": 2018, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Focus",
+      "generation": "IV",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Focus",
+      "generation": "First US generation",
+      "years": {"start": 2000, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Focus, Focus Station Wagon)."},
+        {"url": "https://www.cargurus.com/research/articles/ford-focus-buying-guide", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Focus",
+      "generation": "Second US generation",
+      "years": {"start": 2008, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Focus, Focus FWD)."},
+        {"url": "https://www.cargurus.com/research/articles/ford-focus-buying-guide", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Focus",
+      "generation": "Third US generation",
+      "years": {"start": 2012, "end": 2017},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Focus FWD FFV, Focus SFE FWD FFV)."},
+        {"url": "https://www.cargurus.com/research/articles/ford-focus-buying-guide", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Focus",
+      "generation": "Third US generation",
+      "years": {"start": 2012, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Focus FWD, Focus RS AWD)."},
+        {"url": "https://www.cargurus.com/research/articles/ford-focus-buying-guide", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Focus Electric",
+      "generation": "III",
+      "years": {"start": 2013, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iii-facelift/238074/", "note": "German-market third-generation Focus Electric dated July 2013 to February 2017."},
+        {"url": "https://media.ford.com/content/fordmedia/feu/en/news/2013/06/12/ford-focus-electric-production-begins-in-europe--first-european-.html", "note": "Ford documents 2013 launch in Germany and other European markets."}
+      ]
+    },
+    {
+      "model": "Focus Electric",
+      "generation": "Third US generation",
+      "years": {"start": 2012, "end": 2018},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Focus Electric)."},
+        {"url": "https://www.cars.com/research/ford-focus_electric/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Freestar",
+      "generation": "First generation",
+      "years": {"start": 2004, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Freestar Cargo Van FWD, Freestar Wagon FWD)."},
+        {"url": "https://www.edmunds.com/ford/freestar/2007/review/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Freestyle",
+      "generation": "First generation",
+      "years": {"start": 2005, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Freestyle AWD, Freestyle FWD)."},
+        {"url": "https://www.cars.com/research/ford-freestyle/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Fusion",
+      "generation": "I",
+      "years": {"start": 2002, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fusion/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fusion/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Fusion",
+      "generation": "I",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fusion/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/fusion/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Fusion",
+      "generation": "First generation",
+      "years": {"start": 2006, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Fusion, Fusion AWD)."},
+        {"url": "https://www.cars.com/research/ford-fusion/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Fusion",
+      "generation": "First generation",
+      "years": {"start": 2010, "end": 2012},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Fusion AWD FFV, Fusion FWD FFV)."},
+        {"url": "https://www.cars.com/research/ford-fusion/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Fusion",
+      "generation": "First generation",
+      "years": {"start": 2010, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Fusion Hybrid FWD)."},
+        {"url": "https://www.cars.com/research/ford-fusion/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Fusion",
+      "generation": "Second generation",
+      "years": {"start": 2013, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Fusion AWD, Fusion FWD)."},
+        {"url": "https://www.cars.com/research/ford-fusion/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Fusion",
+      "generation": "Second generation",
+      "years": {"start": 2013, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Fusion Hybrid FWD, Fusion Hybrid Taxi)."},
+        {"url": "https://www.cars.com/research/ford-fusion/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Fusion",
+      "generation": "Second generation",
+      "years": {"start": 2019, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Fusion Special Service PHEV, Fusion Special Service Vehicle PHEV)."},
+        {"url": "https://www.cars.com/research/ford-fusion/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Fusion Energi",
+      "generation": "Second generation",
+      "years": {"start": 2013, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Fusion Energi Plug-in Hybrid)."},
+        {"url": "https://www.cars.com/research/ford-fusion_energi/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Galaxy",
+      "generation": "I",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/galaxy/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Galaxy",
+      "generation": "I",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/galaxy/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Galaxy",
+      "generation": "II",
+      "years": {"start": 2006, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/galaxy/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/galaxy/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Galaxy",
+      "generation": "II",
+      "years": {"start": 2006, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/galaxy/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/galaxy/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Galaxy",
+      "generation": "II",
+      "years": {"start": 2008, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/galaxy/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/galaxy/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Galaxy",
+      "generation": "III",
+      "years": {"start": 2015, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/galaxy/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/galaxy/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Galaxy",
+      "generation": "III",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/galaxy/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/galaxy/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Galaxy",
+      "generation": "III",
+      "years": {"start": 2021, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/galaxy/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grand C-Max",
+      "generation": "C-Max II derivative",
+      "years": {"start": 2010, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fordpresse.be/content/old/news-2011_pdf_2010-10-13_c-max_press_pack_nl.pdf", "note": "Ford Belgium's 2010 press pack documents the Grand C-Max launch and engines."},
+        {"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0273-ford-c-max-2010-2019-diesel-bericht.pdf", "note": "ADAC used-car report documents the model range and trims."}
+      ]
+    },
+    {
+      "model": "Grand C-Max",
+      "generation": "C-Max II derivative",
+      "years": {"start": 2010, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fordpresse.be/content/old/news-2011_pdf_2010-10-13_c-max_press_pack_nl.pdf", "note": "Ford Belgium's 2010 press pack documents the Grand C-Max launch and engines."},
+        {"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0183-ford-c-max-2010-2019-benziner-bericht.pdf", "note": "ADAC used-car report documents the model range and trims."}
+      ]
+    },
+    {
+      "model": "GT",
+      "generation": "I",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/gt/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "GT",
+      "generation": "II",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/gt/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "GT",
+      "generation": "First generation",
+      "years": {"start": 2005, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GT, GT 2WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Ford_GT", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "GT",
+      "generation": "Second generation",
+      "years": {"start": 2017, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GT)."},
+        {"url": "https://en.wikipedia.org/wiki/Ford_GT", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Ka",
+      "generation": "I",
+      "years": {"start": 2001, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ka/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ka",
+      "generation": "II",
+      "years": {"start": 2009, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ka/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ka",
+      "generation": "II",
+      "years": {"start": 2009, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ka/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ka+",
+      "generation": "III",
+      "years": {"start": 2016, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ka/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ka/iii/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://media.ford.com/content/fordmedia/feu/de/de/news/2016/09/19/kleines-auto-mit-grossem-gegenwert--neuer-ford-ka--glaenzt-mit-r.html", "note": "Ford Germany identifies Ka+ as the market name."}
+      ]
+    },
+    {
+      "model": "Ka+",
+      "generation": "III",
+      "years": {"start": 2018, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ka/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://media.ford.com/content/fordmedia/feu/de/de/news/2016/09/19/kleines-auto-mit-grossem-gegenwert--neuer-ford-ka--glaenzt-mit-r.html", "note": "Ford Germany identifies Ka+ as the market name."}
+      ]
+    },
+    {
+      "model": "Kuga",
+      "generation": "I",
+      "years": {"start": 2008, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/kuga/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kuga",
+      "generation": "I",
+      "years": {"start": 2008, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/kuga/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kuga",
+      "generation": "II",
+      "years": {"start": 2013, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/kuga/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/kuga/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kuga",
+      "generation": "II",
+      "years": {"start": 2013, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/kuga/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/kuga/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kuga",
+      "generation": "III",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/kuga/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kuga",
+      "generation": "III",
+      "years": {"start": 2020, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/kuga/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kuga",
+      "generation": "III",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/kuga/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/kuga/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kuga",
+      "generation": "III",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/kuga/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/kuga/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kuga",
+      "generation": "III",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/kuga/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/kuga/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Maverick",
+      "generation": "II",
+      "years": {"start": 2001, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/maverick/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/maverick/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Maverick",
+      "generation": "First pickup generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Maverick AWD, Maverick FWD)."},
+        {"url": "https://www.cars.com/research/ford-maverick/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Maverick",
+      "generation": "First pickup generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Maverick HEV AWD, Maverick HEV FWD)."},
+        {"url": "https://www.cars.com/research/ford-maverick/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Mondeo",
+      "generation": "III",
+      "years": {"start": 2001, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/iii-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mondeo",
+      "generation": "III",
+      "years": {"start": 2004, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/iii-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mondeo",
+      "generation": "IV",
+      "years": {"start": 2007, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mondeo",
+      "generation": "IV",
+      "years": {"start": 2007, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mondeo",
+      "generation": "IV",
+      "years": {"start": 2008, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mondeo",
+      "generation": "V",
+      "years": {"start": 2014, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/v-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mondeo",
+      "generation": "V",
+      "years": {"start": 2014, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/v-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mondeo",
+      "generation": "V",
+      "years": {"start": 2014, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/v/242564/", "note": "German-market Mondeo V sedan hybrid begins in 2014."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/v-facelift/304637/", "note": "ADAC lists facelift Mondeo V hybrids."},
+        {"url": "https://media.ford.com/content/fordmedia/feu/en/news/2020/10/22/electric-era-for-mondeo-as-ford-drops-petrol-in-favour-of-hybrid.html", "note": "Ford confirms EU hybrid range from late 2020."},
+        {"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0410-ford-mondeo-2014-2022-benziner-bericht.pdf", "note": "ADAC covers the final generation and lists the hybrid powertrain."}
+      ]
+    },
+    {
+      "model": "Mustang",
+      "generation": "1. Generation",
+      "years": {"start": 2015, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mustang",
+      "generation": "2. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mustang",
+      "generation": "SN95",
+      "years": {"start": 1996, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Mustang)."},
+        {"url": "https://carbuzz.com/cars/ford/mustang/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Mustang",
+      "generation": "S197",
+      "years": {"start": 2005, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Mustang, Mustang Convertible)."},
+        {"url": "https://carbuzz.com/cars/ford/mustang/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Mustang",
+      "generation": "S550",
+      "years": {"start": 2015, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Mustang, Mustang Bullitt)."},
+        {"url": "https://carbuzz.com/cars/ford/mustang/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Mustang",
+      "generation": "S650",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Mustang, Mustang Dark Horse)."},
+        {"url": "https://carbuzz.com/cars/ford/mustang/generations/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Mustang Mach-E",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang-mach-e/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mustang Mach-E",
+      "generation": "First generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. MUSTANG MACH-E CAL RT 1 ER AWD, Mustang Mach-E AWD)."},
+        {"url": "https://www.cars.com/research/ford-mustang_mach_e/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Nugget",
+      "generation": "2. Generation",
+      "years": {"start": 2007, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/nugget/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Nugget",
+      "generation": "3. Generation",
+      "years": {"start": 2014, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/nugget/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/nugget/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Nugget",
+      "generation": "4. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/nugget/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Nugget",
+      "generation": "4. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/nugget/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Probe",
+      "generation": "Second generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Probe)."},
+        {"url": "https://www.cars.com/research/ford-probe/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Puma",
+      "generation": "I",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/puma/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Puma",
+      "generation": "II",
+      "years": {"start": 2020, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/puma/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Puma",
+      "generation": "II",
+      "years": {"start": 2020, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/puma/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Puma",
+      "generation": "II",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/puma/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/puma/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Puma Gen-E",
+      "generation": "First generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://media.ford.com/content/fordmedia/feu/de/en/news/2025/03/14/ford-expands-european-electric-vehicle-lineup.html", "note": "Ford announces volume production of Puma Gen-E in Europe in 2025."},
+        {"url": "https://www.ford.de/content/dam/guxeu/de/documents/brochures/cars/puma-gen-e/Preisliste_des_Puma_Gen_E.pdf", "note": "German Puma Gen-E sales specifications."}
+      ]
+    },
+    {
+      "model": "Ranger",
+      "generation": "2. Generation",
+      "years": {"start": 2007, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ranger/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ranger/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ranger",
+      "generation": "3. Generation",
+      "years": {"start": 2011, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ranger/3generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ranger/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ranger/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ranger",
+      "generation": "4. Generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ranger/4generation/325166/", "note": "ADAC dates the fourth-generation petrol Raptor from November 2022."},
+        {"url": "https://media.ford.com/content/fordmedia/feu/en/products/cvs/ranger-raptor.html", "note": "Ford Europe's petrol Ranger Raptor specifications."}
+      ]
+    },
+    {
+      "model": "Ranger",
+      "generation": "4. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ranger/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ranger",
+      "generation": "4. Generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ranger/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ranger",
+      "generation": "Second US generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Ranger Pickup 2WD, Ranger Pickup 4WD)."},
+        {"url": "https://www.cars.com/research/ford-ranger/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Ranger",
+      "generation": "Third US generation",
+      "years": {"start": 1998, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Ranger 2WD, Ranger 2WD FFV)."},
+        {"url": "https://www.cars.com/research/ford-ranger/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Ranger",
+      "generation": "Third US generation",
+      "years": {"start": 2000, "end": 2003},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Ranger 2WD FFV, Ranger 4WD FFV)."},
+        {"url": "https://www.cars.com/research/ford-ranger/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Ranger",
+      "generation": "T6 (first generation)",
+      "years": {"start": 2019, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Ranger 2WD, Ranger 2WD Incomplete)."},
+        {"url": "https://www.cars.com/research/ford-ranger/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Ranger",
+      "generation": "T6 (second generation)",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Ranger 2WD, Ranger 4WD)."},
+        {"url": "https://www.cars.com/research/ford-ranger/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Ranger EV",
+      "generation": "First generation",
+      "years": {"start": 1998, "end": 2001},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Ranger Pickup 2WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Ford_Ranger_EV", "note": "Ford Ranger-based first-generation fleet EV history."},
+        {"url": "https://avt.inl.gov/sites/default/files/pdf/fsev/ranger_nimh_report.pdf", "note": "US government fleet report documents 1998 electric Ranger deliveries."}
+      ]
+    },
+    {
+      "model": "S-MAX",
+      "generation": "I",
+      "years": {"start": 2006, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/s-max/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/s-max/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S-MAX",
+      "generation": "I",
+      "years": {"start": 2006, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/s-max/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/s-max/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S-MAX",
+      "generation": "I",
+      "years": {"start": 2008, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/s-max/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/s-max/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S-MAX",
+      "generation": "II",
+      "years": {"start": 2015, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/s-max/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/s-max/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S-MAX",
+      "generation": "II",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/s-max/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/s-max/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S-MAX",
+      "generation": "II",
+      "years": {"start": 2021, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/s-max/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Streetka",
+      "generation": "1. Generation",
+      "years": {"start": 2002, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/streetka/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Taurus",
+      "generation": "Third generation",
+      "years": {"start": 1996, "end": 1999},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Taurus, Taurus SHO)."},
+        {"url": "https://www.cars.com/research/ford-taurus/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Taurus",
+      "generation": "Fourth generation",
+      "years": {"start": 2000, "end": 2006},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Taurus, Taurus FFV)."},
+        {"url": "https://www.cars.com/research/ford-taurus/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Taurus",
+      "generation": "Fourth generation",
+      "years": {"start": 2000, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Taurus, Taurus Wagon)."},
+        {"url": "https://www.cars.com/research/ford-taurus/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Taurus",
+      "generation": "Fifth generation",
+      "years": {"start": 2008, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Taurus AWD, Taurus FWD)."},
+        {"url": "https://www.cars.com/research/ford-taurus/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Taurus",
+      "generation": "Sixth generation",
+      "years": {"start": 2010, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Taurus AWD, Taurus FWD)."},
+        {"url": "https://www.cars.com/research/ford-taurus/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Taurus",
+      "generation": "Sixth generation",
+      "years": {"start": 2013, "end": 2019},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Taurus AWD FFV, Taurus FWD FFV)."},
+        {"url": "https://www.cars.com/research/ford-taurus/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Taurus X",
+      "generation": "First generation",
+      "years": {"start": 2008, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Taurus X AWD, Taurus X FWD)."},
+        {"url": "https://www.cars.com/research/ford-taurus_x/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Th!nk",
+      "generation": "First generation",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/bymodel/2001_Ford_Th!nk.shtml", "note": "EPA lists the electric vehicle as a 2001 Ford."},
+        {"url": "https://www.fueleconomy.gov/feg/pdfs/guides/FEG2001.pdf", "note": "Contemporary EPA guide records the original US vehicle."}
+      ]
+    },
+    {
+      "model": "Thunderbird",
+      "generation": "Tenth generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Thunderbird)."},
+        {"url": "https://www.cars.com/research/ford-thunderbird/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Thunderbird",
+      "generation": "Eleventh generation",
+      "years": {"start": 2002, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Thunderbird)."},
+        {"url": "https://www.cars.com/research/ford-thunderbird/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Tourneo Connect",
+      "generation": "1. Generation",
+      "years": {"start": 2002, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-connect/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tourneo Connect",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-connect/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-connect/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tourneo Connect",
+      "generation": "2. Generation",
+      "years": {"start": 2013, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-connect/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-connect/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tourneo Connect",
+      "generation": "2. Generation",
+      "years": {"start": 2013, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-connect/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-connect/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tourneo Connect",
+      "generation": "3. Generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-connect/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tourneo Connect",
+      "generation": "3. Generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-connect/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tourneo Connect",
+      "generation": "3. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-connect/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tourneo Courier",
+      "generation": "1. Generation",
+      "years": {"start": 2014, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-courier/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-courier/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tourneo Courier",
+      "generation": "1. Generation",
+      "years": {"start": 2014, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-courier/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-courier/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tourneo Courier",
+      "generation": "2. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-courier/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tourneo Custom",
+      "generation": "1. Generation",
+      "years": {"start": 2012, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-custom/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-custom/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tourneo Custom",
+      "generation": "1. Generation",
+      "years": {"start": 2020, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-custom/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tourneo Custom",
+      "generation": "1. Generation",
+      "years": {"start": 2020, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-custom/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tourneo Custom",
+      "generation": "2. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-custom/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tourneo Custom",
+      "generation": "2. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-custom/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Transit",
+      "generation": "5. Generation",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit/5generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Transit",
+      "generation": "6. Generation",
+      "years": {"start": 2007, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit/6generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Transit",
+      "generation": "7. Generation",
+      "years": {"start": 2014, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit/7generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit/7generation/", "note": "ADAC documents the seventh-generation model range."},
+        {"url": "https://media.ford.com/content/fordmedia/feu/de/de/news/2014/02/07/der-neue-ford-transit--so-geraeumig-und-guenstig-wie-nie-zuvor--.html", "note": "Ford Germany describes the new 2014 diesel Transit."}
+      ]
+    },
+    {
+      "model": "Transit",
+      "generation": "7. Generation",
+      "years": {"start": 2019, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit/7generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Transit",
+      "generation": "First US generation",
+      "years": {"start": 2015, "end": 2022},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Transit T150 Wagon 2WD FFV, Transit T150 Wagon 4WD FFV)."},
+        {"url": "https://www.cars.com/research/ford-transit_150/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Transit",
+      "generation": "First US generation",
+      "years": {"start": 2015, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Transit T150 Wagon)."},
+        {"url": "https://www.cars.com/research/ford-transit_150/", "note": "US Transit-150 model years and first-generation details."},
+        {"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/order-guides/2025_Ford_Transit_Order_Guide.pdf", "note": "Ford US order guide documents the 2025 gasoline engines."}
+      ]
+    },
+    {
+      "model": "Transit Connect",
+      "generation": "1. Generation",
+      "years": {"start": 2002, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-connect/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Transit Connect",
+      "generation": "1. Generation",
+      "years": {"start": 2007, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-connect/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Transit Connect",
+      "generation": "2. Generation",
+      "years": {"start": 2013, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-connect/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-connect/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Transit Connect",
+      "generation": "2. Generation",
+      "years": {"start": 2018, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-connect/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Transit Connect",
+      "generation": "3. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-connect/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Transit Connect",
+      "generation": "3. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-connect/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Transit Connect",
+      "generation": "First generation",
+      "years": {"start": 2010, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Transit Connect, Transit Connect Van)."},
+        {"url": "https://www.cars.com/research/ford-transit_connect/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Transit Connect",
+      "generation": "Second generation",
+      "years": {"start": 2014, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Transit Connect USPS, Transit Connect Van 2WD)."},
+        {"url": "https://www.cars.com/research/ford-transit_connect/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Transit Connect",
+      "generation": "Second generation",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Transit Connect Van FFV, Transit Connect Wagon FFV)."},
+        {"url": "https://www.cars.com/research/ford-transit_connect/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Transit Courier",
+      "generation": "1. Generation",
+      "years": {"start": 2014, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-courier/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-courier/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Transit Courier",
+      "generation": "1. Generation",
+      "years": {"start": 2014, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-courier/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-courier/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Transit Courier",
+      "generation": "2. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-courier/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Transit Courier",
+      "generation": "2. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-courier/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Transit Custom",
+      "generation": "1. Generation",
+      "years": {"start": 2012, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-custom/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-custom/1generation/", "note": "German-market first-generation diesel Custom trims."},
+        {"url": "https://www.presseportal.de/pm/6955/2294312", "note": "Ford Germany announces production of the original Transit Custom and its diesel range in 2012."}
+      ]
+    },
+    {
+      "model": "Transit Custom",
+      "generation": "1. Generation",
+      "years": {"start": 2019, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-custom/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Transit Custom",
+      "generation": "1. Generation",
+      "years": {"start": 2020, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-custom/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Transit Custom",
+      "generation": "2. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-custom/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Transit Custom",
+      "generation": "2. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-custom/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Windstar",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/windstar/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Windstar",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Windstar FWD Van, Windstar FWD Wagon)."},
+        {"url": "https://www.cars.com/research/ford-windstar/", "note": "Generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Windstar",
+      "generation": "Second generation",
+      "years": {"start": 1999, "end": 2003},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Windstar FWD Cargo Van, Windstar FWD Van)."},
+        {"url": "https://www.cars.com/research/ford-windstar/", "note": "Generation or nameplate history."}
+      ]
+    }
+  ]
+}
