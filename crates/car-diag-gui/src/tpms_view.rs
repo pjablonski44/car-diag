@@ -231,7 +231,7 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
             .sensor
             .and_then(|sensor| tpms.timeline.get(&sensor).map(|points| (sensor, points)))
         {
-            Plot::new("tpms-pressure")
+            Plot::new(("tpms-pressure", tpms.imported.as_deref()))
                 .height(180.0)
                 .x_axis_label("Elapsed seconds")
                 .y_axis_label("Pressure (kPa)")

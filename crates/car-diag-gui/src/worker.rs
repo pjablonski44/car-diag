@@ -122,7 +122,7 @@ pub(crate) enum Data {
         rows: Vec<String>,
         result: Answer<()>,
         reconnected: bool,
-        standard_obd: bool,
+        protocol: Option<Protocol>,
     },
 }
 
@@ -225,7 +225,7 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                     rows.push(format!("Standard OBD unavailable: {err}."));
                 }
             }
-            let standard_obd = link.protocol.is_some();
+            let protocol = link.protocol;
             if !reconnected {
                 *session = None;
             }
@@ -233,7 +233,7 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                 rows,
                 result,
                 reconnected,
-                standard_obd,
+                protocol,
             })
         }
         Job::Scan(kind) => {
@@ -985,7 +985,7 @@ mod tests {
             Ok(Data::Oem {
                 result: Ok(()),
                 reconnected: true,
-                standard_obd: false,
+                protocol: None,
                 ..
             })
         ));

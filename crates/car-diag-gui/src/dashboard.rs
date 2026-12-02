@@ -419,31 +419,36 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
         let label = ui.label("Search by signal, PID hex or unit");
         ui.text_edit_singleline(&mut dashboard.search)
             .labelled_by(label.id);
-        ui.columns(2, |columns| {
-            columns[0].strong("Available signals");
-            columns[1].strong("Selected signals");
-            for pid in &cd_db::generic().pids {
-                let selected = dashboard.selected.contains_key(&pid.id);
-                let column = if selected { 1 } else { 0 };
-                if (selected || matches_signal(pid, &dashboard.search))
-                    && columns[column]
-                        .button(format!(
-                            "{} {:02X} · {}",
-                            if selected { "−" } else { "+" },
-                            pid.id,
-                            pid.name
-                        ))
-                        .clicked()
-                {
-                    if selected {
-                        dashboard.selected.remove(&pid.id);
-                    } else {
-                        dashboard.selected.entry(pid.id).or_default();
+        egui::ScrollArea::vertical()
+            .id_salt("pid_picker")
+            .max_height(200.0)
+            .show(ui, |ui| {
+                ui.columns(2, |columns| {
+                    columns[0].strong("Available signals");
+                    columns[1].strong("Selected signals");
+                    for pid in &cd_db::generic().pids {
+                        let selected = dashboard.selected.contains_key(&pid.id);
+                        let column = if selected { 1 } else { 0 };
+                        if (selected || matches_signal(pid, &dashboard.search))
+                            && columns[column]
+                                .button(format!(
+                                    "{} {:02X} · {}",
+                                    if selected { "−" } else { "+" },
+                                    pid.id,
+                                    pid.name
+                                ))
+                                .clicked()
+                        {
+                            if selected {
+                                dashboard.selected.remove(&pid.id);
+                            } else {
+                                dashboard.selected.entry(pid.id).or_default();
+                            }
+                            dashboard.next = 0;
+                        }
                     }
-                    dashboard.next = 0;
-                }
-            }
-        });
+                })
+            });
     });
     let titles = model
         .selected_profile()

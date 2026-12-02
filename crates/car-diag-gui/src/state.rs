@@ -319,12 +319,15 @@ impl Model {
                 rows,
                 result,
                 reconnected,
-                standard_obd,
+                protocol,
             } => {
                 self.oem.rows = rows;
                 self.error = result.err();
                 self.adapter_ready = reconnected;
-                self.connected = standard_obd;
+                self.connected = protocol.is_some();
+                if let Some(info) = &mut self.connection_info {
+                    info.protocol = protocol;
+                }
             }
             Data::Clear(report) => {
                 self.clear_details = report.details;
