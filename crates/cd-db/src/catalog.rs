@@ -965,6 +965,31 @@ mod tests {
     }
 
     #[test]
+    fn loads_seat_catalog() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/seat.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert_eq!(catalog.make, "SEAT");
+        assert!(catalog
+            .entries
+            .iter()
+            .all(|entry| entry.markets == [Market::Eu]));
+        for (model, generation, fuel, year) in [
+            ("Mii", "AA", Fuel::Electric, 2021),
+            ("León", "5F", Fuel::Petrol, 2012),
+            ("León", "5F", Fuel::Diesel, 2020),
+            ("León", "KL", Fuel::PetrolPlugInHybrid, 2025),
+            ("Tarraco", "KN", Fuel::PetrolPlugInHybrid, 2021),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.generation == generation
+                    && entry.fuel == fuel
+                    && (entry.years.start..=entry.years.end).contains(&year)
+            }));
+        }
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
