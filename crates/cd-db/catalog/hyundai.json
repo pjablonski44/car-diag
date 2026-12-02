@@ -1,0 +1,1817 @@
+{
+  "version": 1,
+  "make": "Hyundai",
+  "entries": [
+    {
+      "model": "Accent",
+      "generation": "2. Generation",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/accent/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/accent/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Accent",
+      "generation": "2. Generation",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/accent/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Accent",
+      "generation": "3. Generation",
+      "years": {"start": 2006, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/accent/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Accent",
+      "generation": "3. Generation",
+      "years": {"start": 2006, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/accent/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Accent",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1999},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accent, Accent (SOHC), Accent (Sporty))."},
+        {"url": "https://carbuzz.com/cars/hyundai/accent/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Accent",
+      "generation": "Third generation",
+      "years": {"start": 2006, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accent, Accent Blue)."},
+        {"url": "https://carbuzz.com/cars/hyundai/accent/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Accent",
+      "generation": "Fourth generation",
+      "years": {"start": 2012, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accent)."},
+        {"url": "https://carbuzz.com/cars/hyundai/accent/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Accent",
+      "generation": "Fifth generation",
+      "years": {"start": 2018, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accent)."},
+        {"url": "https://carbuzz.com/cars/hyundai/accent/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Atos",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/atos/1generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/atos/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/atos/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Atos Prime",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/atos-prime/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Azera",
+      "generation": "First generation",
+      "years": {"start": 2006, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Azera)."},
+        {"url": "https://www.cars.com/research/hyundai-azera/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Azera",
+      "generation": "Second generation",
+      "years": {"start": 2012, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Azera, Azera Limited)."},
+        {"url": "https://www.cars.com/research/hyundai-azera/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Bayon",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/bayon/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/bayon/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Bayon",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/bayon/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Coupé",
+      "generation": "2. Generation",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/coupe/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Coupé",
+      "generation": "3. Generation",
+      "years": {"start": 2002, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/coupe/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/coupe/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Elantra",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/elantra/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/elantra/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Elantra",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/elantra/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Elantra",
+      "generation": "Second generation",
+      "years": {"start": 1996, "end": 2000},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Elantra, Elantra Wagon)."},
+        {"url": "https://www.cars.com/research/hyundai-elantra/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Elantra",
+      "generation": "Third generation",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Elantra, Elantra Hatchback)."},
+        {"url": "https://www.cars.com/research/hyundai-elantra/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Elantra",
+      "generation": "Fourth generation",
+      "years": {"start": 2007, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Elantra, Elantra Blue)."},
+        {"url": "https://www.cars.com/research/hyundai-elantra/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Elantra",
+      "generation": "Fifth generation",
+      "years": {"start": 2011, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Elantra, Elantra Blue, Elantra Coupe)."},
+        {"url": "https://www.cars.com/research/hyundai-elantra/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Elantra",
+      "generation": "Sixth generation",
+      "years": {"start": 2017, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Elantra, Elantra SE)."},
+        {"url": "https://www.cars.com/research/hyundai-elantra/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Elantra",
+      "generation": "Seventh generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Elantra, Elantra N)."},
+        {"url": "https://www.cars.com/research/hyundai-elantra/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Elantra",
+      "generation": "Seventh generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Elantra Hybrid, Elantra Hybrid Blue)."},
+        {"url": "https://www.cars.com/research/hyundai-elantra/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Elantra GT",
+      "generation": "GD",
+      "years": {"start": 2013, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Elantra GT)."},
+        {"url": "https://en.wikipedia.org/wiki/Hyundai_i30", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Elantra GT",
+      "generation": "PD",
+      "years": {"start": 2018, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Elantra GT)."},
+        {"url": "https://en.wikipedia.org/wiki/Hyundai_i30", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Elantra Touring",
+      "generation": "FD",
+      "years": {"start": 2009, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Elantra Touring)."},
+        {"url": "https://en.wikipedia.org/wiki/Hyundai_i30", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Entourage",
+      "generation": "First generation",
+      "years": {"start": 2007, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Entourage)."},
+        {"url": "https://www.cars.com/research/hyundai-entourage/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Equus",
+      "generation": "Second generation",
+      "years": {"start": 2011, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Equus)."},
+        {"url": "https://www.cars.com/research/hyundai-equus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Genesis",
+      "generation": "2. Generation",
+      "years": {"start": 2014, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/genesis/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Genesis",
+      "generation": "First generation",
+      "years": {"start": 2009, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Genesis, Genesis R Spec, Genesis R-Spec)."},
+        {"url": "https://www.cars.com/research/hyundai-genesis/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Genesis",
+      "generation": "Second generation",
+      "years": {"start": 2015, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Genesis AWD, Genesis RWD)."},
+        {"url": "https://www.cars.com/research/hyundai-genesis/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Genesis Coupe",
+      "generation": "BK",
+      "years": {"start": 2010, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Genesis Coupe)."},
+        {"url": "https://en.wikipedia.org/wiki/Hyundai_Genesis_Coupe", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Genesis Coupé",
+      "generation": "BK",
+      "years": {"start": 2010, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/genesis/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/genesis/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Getz",
+      "generation": "1. Generation",
+      "years": {"start": 2002, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/getz/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/getz/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Getz",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/getz/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/getz/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grand Santa Fe",
+      "generation": "1. Generation",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/grand-santa-fe/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/grand-santa-fe/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grandeur",
+      "generation": "1. Generation",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/grandeur/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grandeur",
+      "generation": "1. Generation",
+      "years": {"start": 2007, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/grandeur/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "H-1",
+      "generation": "1. Generation",
+      "years": {"start": 2007, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/h-1/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "H-1",
+      "generation": "2. Generation",
+      "years": {"start": 2008, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/h-1/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/h-1/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "H350",
+      "generation": "1. Generation",
+      "years": {"start": 2016, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/h350/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i10",
+      "generation": "1. Generation",
+      "years": {"start": 2008, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i10/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i10",
+      "generation": "1. Generation",
+      "years": {"start": 2008, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i10/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i10/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i10",
+      "generation": "2. Generation",
+      "years": {"start": 2013, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i10/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i10/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i10",
+      "generation": "3. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i10/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i10/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i20",
+      "generation": "1. Generation",
+      "years": {"start": 2009, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i20",
+      "generation": "1. Generation",
+      "years": {"start": 2009, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i20",
+      "generation": "2. Generation",
+      "years": {"start": 2015, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i20",
+      "generation": "2. Generation",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i20",
+      "generation": "3. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i20",
+      "generation": "3. Generation",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i30",
+      "generation": "1. Generation",
+      "years": {"start": 2007, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i30",
+      "generation": "1. Generation",
+      "years": {"start": 2007, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i30",
+      "generation": "2. Generation",
+      "years": {"start": 2013, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i30",
+      "generation": "2. Generation",
+      "years": {"start": 2013, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i30",
+      "generation": "3. Generation",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/3generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i30",
+      "generation": "3. Generation",
+      "years": {"start": 2016, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/3generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/3generation-facelift-3/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i30",
+      "generation": "3. Generation",
+      "years": {"start": 2020, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/3generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i30",
+      "generation": "3. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/3generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/3generation-facelift-3/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i40",
+      "generation": "1. Generation",
+      "years": {"start": 2012, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i40/1generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i40/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i40/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i40",
+      "generation": "1. Generation",
+      "years": {"start": 2012, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i40/1generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i40/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i40/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Inster",
+      "generation": "1. Generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/inster/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "IONIQ",
+      "generation": "1. Generation",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.hyundai.news/de/articles/press-releases/hyundai-ioniq-hybrid-und-elektro-kommen-in-drei-ausstattungslinien.html", "note": "Hyundai Germany identifies 2016 IONIQ Electric market availability."},
+        {"url": "https://www.hyundai.news/eu/articles/press-releases/hyundai-announces-end-of-production-for-first-ioniq-series.html", "note": "Hyundai Europe documents the first IONIQ Electric production run ending in 2022."}
+      ]
+    },
+    {
+      "model": "IONIQ",
+      "generation": "1. Generation",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "IONIQ",
+      "generation": "1. Generation",
+      "years": {"start": 2017, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "IONIQ",
+      "generation": "First generation",
+      "years": {"start": 2017, "end": 2021},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Ioniq Electric)."},
+        {"url": "https://en.wikipedia.org/wiki/Hyundai_Ioniq", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "IONIQ",
+      "generation": "First generation",
+      "years": {"start": 2017, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Ioniq, Ioniq Blue)."},
+        {"url": "https://en.wikipedia.org/wiki/Hyundai_Ioniq", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "IONIQ",
+      "generation": "First generation",
+      "years": {"start": 2018, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Ioniq Plug-in Hybrid)."},
+        {"url": "https://en.wikipedia.org/wiki/Hyundai_Ioniq", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "IONIQ 5",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-5/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-5/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "IONIQ 5",
+      "generation": "First generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Ioniq 5 AWD (19 inch Wheels), Ioniq 5 AWD (20 inch Wheels), Ioniq 5 AWD XRT)."},
+        {"url": "https://www.cars.com/research/hyundai-ioniq_5/", "note": "US nameplate and series history."},
+        {"url": "https://www.hyundainews.com/assets/documents/original/50313-2023IONIQ5ProductSpecifications20220630.pdf", "note": "Hyundai's 2023 US IONIQ 5 technical specifications."}
+      ]
+    },
+    {
+      "model": "IONIQ 6",
+      "generation": "1. Generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-6/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "IONIQ 6",
+      "generation": "First generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Ioniq 6 AWD (18 inch Wheels), Ioniq 6 AWD (20 inch Wheels), Ioniq 6 Long range AWD (18 inch Wheels))."},
+        {"url": "https://www.cars.com/research/hyundai-ioniq_6/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "IONIQ 9",
+      "generation": "1. Generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-9/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "ix20",
+      "generation": "1. Generation",
+      "years": {"start": 2010, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ix20/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ix20/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "ix20",
+      "generation": "1. Generation",
+      "years": {"start": 2010, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ix20/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ix20/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "ix35",
+      "generation": "1. Generation",
+      "years": {"start": 2010, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ix35/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ix35/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "ix35",
+      "generation": "1. Generation",
+      "years": {"start": 2010, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ix35/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ix35/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "ix35 Fuel Cell",
+      "generation": "ix35 derivative",
+      "years": {"start": 2015, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "hydrogen-fuel-cell",
+      "source": [
+        {"url": "https://www.presseportal.de/pm/40743/3112390", "note": "Hyundai Germany documents ix35 Fuel Cell availability to private buyers in 2015."},
+        {"url": "https://www.hyundai.news/newsroom/dam/de/Pressemappen/ix35_Fuel_Cell/2018/ix35_Fuel_Cell_2018_2_Ausstattung.pdf", "note": "Hyundai's German 2018 ix35 Fuel Cell specification."}
+      ]
+    },
+    {
+      "model": "ix55",
+      "generation": "1. Generation",
+      "years": {"start": 2009, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ix55/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kona",
+      "generation": "1. Generation",
+      "years": {"start": 2017, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/kona/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/kona/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kona",
+      "generation": "1. Generation",
+      "years": {"start": 2018, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/kona/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kona",
+      "generation": "1. Generation",
+      "years": {"start": 2018, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.hyundai.news/de/articles/press-releases/neuer-hyundai-kona-elektro-startet-ab-attraktiven-41990-euro.html", "note": "Hyundai Germany describes the second-generation launch and the electric model's 2018 predecessor."}
+      ]
+    },
+    {
+      "model": "Kona",
+      "generation": "1. Generation",
+      "years": {"start": 2019, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/kona/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/kona/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kona",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/kona/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kona",
+      "generation": "2. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.hyundai.news/de/articles/press-releases/neuer-hyundai-kona-elektro-startet-ab-attraktiven-41990-euro.html", "note": "German second-generation Kona Electric launch in 2023."},
+        {"url": "https://www.hyundai.com/de/de/modelle/kona-elektro.html", "note": "German second-generation electric model listing."}
+      ]
+    },
+    {
+      "model": "Kona",
+      "generation": "2. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/kona/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kona",
+      "generation": "2. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/kona/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kona",
+      "generation": "First generation",
+      "years": {"start": 2018, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Kona AWD, Kona FWD, Kona N)."},
+        {"url": "https://www.cars.com/research/hyundai-kona/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Kona",
+      "generation": "First generation",
+      "years": {"start": 2019, "end": 2023},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Kona Electric)."},
+        {"url": "https://www.cars.com/research/hyundai-kona/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Kona",
+      "generation": "Second generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Kona Electric (17 inch Wheels), Kona Electric (19 inch Wheels), Kona Electric Long Range)."},
+        {"url": "https://www.cars.com/research/hyundai-kona/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Kona",
+      "generation": "Second generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Kona AWD, Kona FWD)."},
+        {"url": "https://www.cars.com/research/hyundai-kona/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Matrix",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/matrix/1generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/matrix/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/matrix/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Matrix",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/matrix/1generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/matrix/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/matrix/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Nexo",
+      "generation": "1. Generation",
+      "years": {"start": 2018, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "hydrogen-fuel-cell",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/nexo/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Nexo",
+      "generation": "First generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "hydrogen-fuel-cell",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Nexo, Nexo Blue)."},
+        {"url": "https://www.cars.com/research/hyundai-nexo/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Palisade",
+      "generation": "First generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Palisade AWD, Palisade FWD)."},
+        {"url": "https://www.cars.com/research/hyundai-palisade/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Santa Cruz",
+      "generation": "First generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Santa Cruz AWD, Santa Cruz FWD, Santa Cruz XRT AWD)."},
+        {"url": "https://www.cars.com/research/hyundai-santa_cruz/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Santa Fe",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Santa Fe",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Santa Fe",
+      "generation": "2. Generation",
+      "years": {"start": 2006, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Santa Fe",
+      "generation": "2. Generation",
+      "years": {"start": 2006, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Santa Fe",
+      "generation": "3. Generation",
+      "years": {"start": 2012, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Santa Fe",
+      "generation": "3. Generation",
+      "years": {"start": 2012, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Santa Fe",
+      "generation": "4. Generation",
+      "years": {"start": 2018, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/4generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Santa Fe",
+      "generation": "4. Generation",
+      "years": {"start": 2018, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Santa Fe",
+      "generation": "4. Generation",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/4generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Santa Fe",
+      "generation": "4. Generation",
+      "years": {"start": 2021, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/4generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Santa Fe",
+      "generation": "5. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/5generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Santa Fe",
+      "generation": "5. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/santa-fe/5generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Santa Fe",
+      "generation": "First generation",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Santa Fe 2WD, Santa Fe 4WD)."},
+        {"url": "https://carbuzz.com/cars/hyundai/santa-fe/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Santa Fe",
+      "generation": "Second generation",
+      "years": {"start": 2007, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Santa Fe 2WD, Santa Fe 4WD)."},
+        {"url": "https://carbuzz.com/cars/hyundai/santa-fe/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Santa Fe",
+      "generation": "Third generation",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Santa Fe 2WD, Santa Fe 4WD, Santa Fe AWD)."},
+        {"url": "https://carbuzz.com/cars/hyundai/santa-fe/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Santa Fe",
+      "generation": "Fourth generation",
+      "years": {"start": 2019, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Santa Fe AWD, Santa Fe FWD)."},
+        {"url": "https://carbuzz.com/cars/hyundai/santa-fe/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Santa Fe",
+      "generation": "Fourth generation",
+      "years": {"start": 2021, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Santa Fe Hybrid, Santa Fe Hybrid Blue)."},
+        {"url": "https://carbuzz.com/cars/hyundai/santa-fe/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Santa Fe",
+      "generation": "Fourth generation",
+      "years": {"start": 2022, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Santa Fe Plug-in Hybrid)."},
+        {"url": "https://carbuzz.com/cars/hyundai/santa-fe/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Santa Fe",
+      "generation": "Fifth generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Santa Fe AWD, Santa Fe AWD XRT, Santa Fe FWD)."},
+        {"url": "https://carbuzz.com/cars/hyundai/santa-fe/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Santa Fe",
+      "generation": "Fifth generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Santa Fe Hybrid AWD, Santa Fe Hybrid FWD)."},
+        {"url": "https://carbuzz.com/cars/hyundai/santa-fe/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Santa Fe Sport",
+      "generation": "DM short-wheelbase derivative",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Santa Fe Sport 2WD, Santa Fe Sport 4WD, Santa Fe Sport AWD)."},
+        {"url": "https://www.cars.com/research/hyundai-santa_fe_sport/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Santa Fe XL",
+      "generation": "NC long-wheelbase carryover",
+      "years": {"start": 2019, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Santa Fe XL AWD, Santa Fe XL FWD, Santa Fe XL Ultimate AWD)."},
+        {"url": "https://www.cars.com/research/hyundai-santa_fe_xl/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sonata",
+      "generation": "3. Generation",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/sonata/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/sonata/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sonata",
+      "generation": "4. Generation",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/sonata/4generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/sonata/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sonata",
+      "generation": "4. Generation",
+      "years": {"start": 2006, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/sonata/4generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/sonata/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sonata",
+      "generation": "Third generation",
+      "years": {"start": 1996, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sonata)."},
+        {"url": "https://carbuzz.com/cars/hyundai/sonata/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sonata",
+      "generation": "Fourth generation",
+      "years": {"start": 1999, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sonata)."},
+        {"url": "https://carbuzz.com/cars/hyundai/sonata/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sonata",
+      "generation": "Fifth generation",
+      "years": {"start": 2006, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sonata)."},
+        {"url": "https://carbuzz.com/cars/hyundai/sonata/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sonata",
+      "generation": "Sixth generation",
+      "years": {"start": 2011, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sonata)."},
+        {"url": "https://carbuzz.com/cars/hyundai/sonata/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sonata",
+      "generation": "Sixth generation",
+      "years": {"start": 2011, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sonata Hybrid, Sonata Hybrid Limited)."},
+        {"url": "https://carbuzz.com/cars/hyundai/sonata/generations/", "note": "US nameplate and series history."},
+        {"url": "https://www.hyundainews.com/releases/1991", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sonata",
+      "generation": "Seventh generation",
+      "years": {"start": 2015, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sonata, Sonata Limited, Sonata SE)."},
+        {"url": "https://carbuzz.com/cars/hyundai/sonata/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sonata",
+      "generation": "Seventh generation",
+      "years": {"start": 2016, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sonata Hybrid, Sonata Hybrid SE)."},
+        {"url": "https://carbuzz.com/cars/hyundai/sonata/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sonata",
+      "generation": "Seventh generation",
+      "years": {"start": 2016, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sonata Plug-in Hybrid)."},
+        {"url": "https://carbuzz.com/cars/hyundai/sonata/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sonata",
+      "generation": "Eighth generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sonata, Sonata AWD, Sonata FWD)."},
+        {"url": "https://carbuzz.com/cars/hyundai/sonata/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sonata",
+      "generation": "Eighth generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sonata Hybrid, Sonata Hybrid Blue)."},
+        {"url": "https://carbuzz.com/cars/hyundai/sonata/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Staria",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/staria/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Staria",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/staria/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Terracan",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/terracan/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/terracan/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tiburon",
+      "generation": "First generation",
+      "years": {"start": 1997, "end": 2001},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tiburon, Tiburon (Coupe))."},
+        {"url": "https://www.cars.com/research/hyundai-tiburon/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tiburon",
+      "generation": "Second generation",
+      "years": {"start": 2003, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tiburon)."},
+        {"url": "https://www.cars.com/research/hyundai-tiburon/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Trajet",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/trajet/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/trajet/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Trajet",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/trajet/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/trajet/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tucson",
+      "generation": "JM",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tucson",
+      "generation": "JM",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tucson",
+      "generation": "TL",
+      "years": {"start": 2015, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tucson",
+      "generation": "TL",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tucson",
+      "generation": "TL",
+      "years": {"start": 2019, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tucson",
+      "generation": "NX4",
+      "years": {"start": 2020, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tucson",
+      "generation": "NX4",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tucson",
+      "generation": "NX4",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tucson",
+      "generation": "NX4",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tucson",
+      "generation": "NX4",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tucson",
+      "generation": "First generation",
+      "years": {"start": 2005, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tucson 2WD, Tucson 4WD)."},
+        {"url": "https://carbuzz.com/cars/hyundai/tucson/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tucson",
+      "generation": "Second generation",
+      "years": {"start": 2010, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tucson 2WD, Tucson 4WD, Tucson AWD)."},
+        {"url": "https://carbuzz.com/cars/hyundai/tucson/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tucson",
+      "generation": "Third generation",
+      "years": {"start": 2016, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tucson AWD, Tucson Eco AWD, Tucson Eco FWD)."},
+        {"url": "https://carbuzz.com/cars/hyundai/tucson/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tucson",
+      "generation": "Fourth generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tucson AWD, Tucson FWD)."},
+        {"url": "https://carbuzz.com/cars/hyundai/tucson/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tucson",
+      "generation": "Fourth generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tucson Hybrid, Tucson Hybrid Blue)."},
+        {"url": "https://carbuzz.com/cars/hyundai/tucson/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tucson",
+      "generation": "Fourth generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tucson Plug-in Hybrid)."},
+        {"url": "https://carbuzz.com/cars/hyundai/tucson/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tucson Fuel Cell",
+      "generation": "Second Tucson generation derivative",
+      "years": {"start": 2015, "end": 2017},
+      "markets": ["us"],
+      "fuel": "hydrogen-fuel-cell",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tucson Fuel Cell)."},
+        {"url": "https://en.wikipedia.org/wiki/Hyundai_ix35_FCEV", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Veloster",
+      "generation": "1. Generation",
+      "years": {"start": 2011, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/veloster/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/veloster/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Veloster",
+      "generation": "First generation",
+      "years": {"start": 2012, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Veloster)."},
+        {"url": "https://www.cars.com/research/hyundai-veloster/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Veloster",
+      "generation": "Second generation",
+      "years": {"start": 2019, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Veloster)."},
+        {"url": "https://www.cars.com/research/hyundai-veloster/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Veloster N",
+      "generation": "Second Veloster generation derivative",
+      "years": {"start": 2019, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Veloster N)."},
+        {"url": "https://www.cars.com/research/hyundai-veloster_n/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Venue",
+      "generation": "First generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Venue)."},
+        {"url": "https://www.cars.com/research/hyundai-venue/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Veracruz",
+      "generation": "First generation",
+      "years": {"start": 2007, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Veracruz 2WD, Veracruz 4WD)."},
+        {"url": "https://www.cars.com/research/hyundai-veracruz/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "XG",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/xg/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/xg/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XG300",
+      "generation": "XG",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. XG300)."},
+        {"url": "https://en.wikipedia.org/wiki/Hyundai_Grandeur", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "XG350",
+      "generation": "XG",
+      "years": {"start": 2002, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. XG350)."},
+        {"url": "https://www.cars.com/research/hyundai-xg350/", "note": "US nameplate and series history."}
+      ]
+    }
+  ]
+}
