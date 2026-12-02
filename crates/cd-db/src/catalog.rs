@@ -1152,6 +1152,144 @@ mod tests {
     }
 
     #[test]
+    fn kia_engine_variants_preserve_outputs_and_sourced_years() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/kia.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (market, model, generation, fuel, year, expected) in [
+            (
+                Market::Us,
+                "EV6",
+                "CV",
+                Fuel::Electric,
+                2024,
+                &[125.0, 168.0, 239.0, 430.0][..],
+            ),
+            (
+                Market::Us,
+                "EV6",
+                "CV",
+                Fuel::Electric,
+                2025,
+                &[125.0, 168.0, 239.0, 448.0][..],
+            ),
+            (
+                Market::Us,
+                "EV9",
+                "MV1",
+                Fuel::Electric,
+                2025,
+                &[150.0, 160.0, 283.0][..],
+            ),
+            (
+                Market::Us,
+                "Soul EV",
+                "PS derivative",
+                Fuel::Electric,
+                2019,
+                &[81.4][..],
+            ),
+            (
+                Market::Us,
+                "K5",
+                "DL3",
+                Fuel::Petrol,
+                2025,
+                &[142.0, 216.0][..],
+            ),
+            (
+                Market::Us,
+                "Optima",
+                "TF",
+                Fuel::PetrolHybrid,
+                2016,
+                &[148.0][..],
+            ),
+            (
+                Market::Us,
+                "Sorento",
+                "MQ4",
+                Fuel::PetrolPlugInHybrid,
+                2022,
+                &[195.0][..],
+            ),
+            (
+                Market::Eu,
+                "PV5 Cargo",
+                "First generation",
+                Fuel::Electric,
+                2025,
+                &[89.0, 120.0][..],
+            ),
+            (
+                Market::Eu,
+                "Ceed",
+                "CD",
+                Fuel::PetrolPlugInHybrid,
+                2022,
+                &[104.0][..],
+            ),
+        ] {
+            let mut powers: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.markets == [market]
+                        && entry.model == model
+                        && entry.generation == generation
+                        && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .map(|engine| engine.power_kw.unwrap())
+                .collect();
+            powers.sort_by(f64::total_cmp);
+            assert_eq!(powers, expected, "{market:?} {model} {year}");
+        }
+
+        for entry in &catalog.entries {
+            for year in entry.years.start..=entry.years.end {
+                let known_gap = entry.markets == [Market::Eu]
+                    && matches!(
+                        (
+                            entry.model.as_str(),
+                            entry.generation.as_str(),
+                            entry.fuel,
+                            year
+                        ),
+                        ("Ceed", "ED", Fuel::Diesel | Fuel::Petrol, 2013)
+                            | ("Sportage", "QL", Fuel::Diesel, 2021 | 2022)
+                    );
+                assert!(
+                    known_gap
+                        || entry.engines.iter().flatten().any(|engine| {
+                            (engine.years.start..=engine.years.end).contains(&year)
+                        }),
+                    "no Kia engine for {:?} {} {} {:?} {year}",
+                    entry.markets,
+                    entry.model,
+                    entry.generation,
+                    entry.fuel
+                );
+            }
+        }
+
+        let mut sorento: Vec<_> = catalog
+            .entries
+            .iter()
+            .filter(|entry| {
+                entry.markets == [Market::Us]
+                    && entry.model == "Sorento"
+                    && entry.generation == "BL"
+            })
+            .flat_map(|entry| entry.engines.iter().flatten())
+            .filter(|engine| (engine.years.start..=engine.years.end).contains(&2007))
+            .map(|engine| engine.displacement_l.unwrap())
+            .collect();
+        sorento.sort_by(f64::total_cmp);
+        assert_eq!(sorento, [3.8]);
+    }
+
+    #[test]
     fn loads_nissan_catalog() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/nissan.json");
         let catalog = Catalog::load(path).unwrap();
