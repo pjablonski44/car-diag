@@ -1,0 +1,2471 @@
+{
+  "version": 1,
+  "make": "Volkswagen",
+  "entries": [
+    {
+      "model": "ABT e-Caddy",
+      "generation": "Caddy IV derivative",
+      "years": {"start": 2020, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.volkswagen-comerciales.es/comunicacion/2020/05/26/volkswagen-vehiculos-comerciales-ofrece-su-gama-completa-100-electrica-con-la-llegada-del-e-caddy-abt-y-e-transporter-abt/", "note": "Volkswagen Commercial Vehicles lists this electric model in its 2020 Spanish lineup."}
+      ]
+    },
+    {
+      "model": "ABT e-Transporter",
+      "generation": "T6 derivative",
+      "years": {"start": 2020, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.volkswagen-comerciales.es/comunicacion/2020/05/26/volkswagen-vehiculos-comerciales-ofrece-su-gama-completa-100-electrica-con-la-llegada-del-e-caddy-abt-y-e-transporter-abt/", "note": "Volkswagen Commercial Vehicles lists this electric model in its 2020 Spanish lineup."}
+      ]
+    },
+    {
+      "model": "Amarok",
+      "generation": "1. Generation",
+      "years": {"start": 2010, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/amarok/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/amarok/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Amarok",
+      "generation": "2. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/amarok/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Arteon",
+      "generation": "1. Generation",
+      "years": {"start": 2017, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/arteon/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/arteon/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Arteon",
+      "generation": "1. Generation",
+      "years": {"start": 2017, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/arteon/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/arteon/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Arteon",
+      "generation": "1. Generation",
+      "years": {"start": 2020, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/arteon/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Arteon",
+      "generation": "First generation",
+      "years": {"start": 2019, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Arteon, Arteon 4motion)."},
+        {"url": "https://www.cars.com/research/volkswagen-arteon/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Atlas",
+      "generation": "First generation",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Atlas, Atlas 4motion, Atlas 4motion Peak Edition)."},
+        {"url": "https://www.cars.com/research/volkswagen-atlas/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Atlas Cross Sport",
+      "generation": "First generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Atlas Cross Sport, Atlas Cross Sport 4motion)."},
+        {"url": "https://www.cars.com/research/volkswagen-atlas_cross_sport/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Beetle",
+      "generation": "2. Generation",
+      "years": {"start": 2011, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/beetle/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/beetle/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Beetle",
+      "generation": "2. Generation",
+      "years": {"start": 2011, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/beetle/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/beetle/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Beetle",
+      "generation": "A5",
+      "years": {"start": 2012, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Beetle, Beetle Convertible, Beetle Dune)."},
+        {"url": "https://en.wikipedia.org/wiki/Volkswagen_Beetle_(A5)", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Beetle",
+      "generation": "A5",
+      "years": {"start": 2013, "end": 2015},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Beetle, Beetle Convertible)."},
+        {"url": "https://en.wikipedia.org/wiki/Volkswagen_Beetle_(A5)", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Bora",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/bora/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Bora",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/bora/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Cabrio",
+      "generation": "Golf Mk3 Cabriolet",
+      "years": {"start": 1996, "end": 2002},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Cabrio)."},
+        {"url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk3", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Caddy",
+      "generation": "II",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/caddy/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Caddy",
+      "generation": "III",
+      "years": {"start": 2004, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/caddy/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/caddy/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Caddy",
+      "generation": "III",
+      "years": {"start": 2006, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/caddy/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/caddy/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Caddy",
+      "generation": "III",
+      "years": {"start": 2007, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/caddy/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/caddy/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Caddy",
+      "generation": "IV",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/caddy/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Caddy",
+      "generation": "IV",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/caddy/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Caddy",
+      "generation": "IV",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/caddy/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Caddy",
+      "generation": "V",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/caddy/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Caddy",
+      "generation": "V",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/caddy/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Caddy",
+      "generation": "V",
+      "years": {"start": 2022, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/caddy/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Caddy",
+      "generation": "V",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/caddy/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "California",
+      "generation": "T6",
+      "years": {"start": 2015, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t6/261587/", "note": "Dated German-market California Beach T6 diesel."}
+      ]
+    },
+    {
+      "model": "California",
+      "generation": "T6",
+      "years": {"start": 2021, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t61-facelift/322462/", "note": "Dated German-market T6.1 California diesel."}
+      ]
+    },
+    {
+      "model": "California",
+      "generation": "T7 (Multivan-based)",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t7/336080/", "note": "Dated German-market California 2.0 TSI."}
+      ]
+    },
+    {
+      "model": "California",
+      "generation": "T7 (Multivan-based)",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t7/337488/", "note": "Dated German-market California eHybrid."}
+      ]
+    },
+    {
+      "model": "California",
+      "generation": "T7 (Multivan-based)",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t7/340902/", "note": "Dated German-market California 2.0 TDI."}
+      ]
+    },
+    {
+      "model": "Caravelle",
+      "generation": "T6",
+      "years": {"start": 2015, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0360-vw-t6-2015-2024-diesel-bericht.pdf", "note": "ADAC covers T6 and T6.1 diesels including the Caravelle passenger van."}
+      ]
+    },
+    {
+      "model": "Caravelle",
+      "generation": "Seventh Transporter generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://de.motor1.com/news/750905/vw-transporter-caravelle-2025-marktstart/", "note": "German 2025 launch of the new Transporter and Caravelle with TDI engines."}
+      ]
+    },
+    {
+      "model": "Caravelle",
+      "generation": "Seventh Transporter generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.electrive.net/2025/02/18/lieferstart-erste-vw-e-transporter-gehen-an-kunden/", "note": "German 2025 launch and first deliveries of the electric Transporter family."}
+      ]
+    },
+    {
+      "model": "CC",
+      "generation": "1. Generation",
+      "years": {"start": 2008, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CC",
+      "generation": "1. Generation",
+      "years": {"start": 2008, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CC",
+      "generation": "First generation",
+      "years": {"start": 2009, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CC, CC 4motion)."},
+        {"url": "https://www.cars.com/research/volkswagen-cc/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Crafter",
+      "generation": "I",
+      "years": {"start": 2007, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/crafter/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/crafter/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Crafter",
+      "generation": "II",
+      "years": {"start": 2017, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/crafter/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "e-Crafter",
+      "generation": "Crafter II derivative",
+      "years": {"start": 2020, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.volkswagen-comerciales.es/comunicacion/2020/05/26/volkswagen-vehiculos-comerciales-ofrece-su-gama-completa-100-electrica-con-la-llegada-del-e-caddy-abt-y-e-transporter-abt/", "note": "Volkswagen Commercial Vehicles lists this electric model in its 2020 Spanish lineup."}
+      ]
+    },
+    {
+      "model": "e-Golf",
+      "generation": "Golf VII derivative",
+      "years": {"start": 2014, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.volkswagen-newsroom.com/en/press-releases/phasing-out-the-e-golf-volkswagen-prepares-to-launch-the-id3-at-the-transparent-factory-in-dresden-6739", "note": "Volkswagen dates the e-Golf's European series production from 2014 to 2020."}
+      ]
+    },
+    {
+      "model": "e-Golf",
+      "generation": "Golf Mk7 derivative",
+      "years": {"start": 2015, "end": 2019},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. e-Golf)."},
+        {"url": "https://media.vw.com/models/e-golf", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "e-up!",
+      "generation": "up! derivative",
+      "years": {"start": 2013, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.volkswagen.at/service-zubehoer/ueber-dein-auto/vorgaengermodelle/up/e-up-2013", "note": "Volkswagen Austria documents the 2013 original e-up!."},
+        {"url": "https://insideevs.de/news/690938/volkswagen-eup-produktionsende-2023/", "note": "German production history documents the 2023 end."}
+      ]
+    },
+    {
+      "model": "Eos",
+      "generation": "1. Generation",
+      "years": {"start": 2006, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/eos/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/eos/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Eos",
+      "generation": "1. Generation",
+      "years": {"start": 2006, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/eos/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/eos/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Eos",
+      "generation": "First generation",
+      "years": {"start": 2007, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Eos)."},
+        {"url": "https://www.cars.com/research/volkswagen-eos/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "EuroVan",
+      "generation": "T4",
+      "years": {"start": 1997, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Eurovan Camper)."},
+        {"url": "https://en.wikipedia.org/wiki/Volkswagen_Transporter_(T4)", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "EuroVan",
+      "generation": "T4",
+      "years": {"start": 1999, "end": 2003},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Eurovan, Eurovan Camper)."},
+        {"url": "https://en.wikipedia.org/wiki/Volkswagen_Transporter_(T4)", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Fox",
+      "generation": "1. Generation",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/fox/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Fox",
+      "generation": "1. Generation",
+      "years": {"start": 2005, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/fox/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "IV",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "V",
+      "years": {"start": 2003, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "V",
+      "years": {"start": 2004, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "VI",
+      "years": {"start": 2008, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/vi/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "VI",
+      "years": {"start": 2008, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/vi/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "VII",
+      "years": {"start": 2012, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/vii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/vii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "VII",
+      "years": {"start": 2012, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/vii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/vii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "VII",
+      "years": {"start": 2013, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/vii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/vii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "VII",
+      "years": {"start": 2014, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/vii/242952/", "note": "German-market Golf VII GTE from December 2014."},
+        {"url": "https://www.electrive.net/2018/05/24/vw-bestellstopp-fuer-golf-gte-passat-gte-in-deutschland/", "note": "German Golf GTE orders stop during calendar 2018."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "VIII",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/viii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/viii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "VIII",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/viii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/viii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "VIII",
+      "years": {"start": 2020, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/viii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "VIII",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/viii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/viii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "VIII",
+      "years": {"start": 2020, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/viii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "VIII",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/viii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "Mk3",
+      "years": {"start": 1996, "end": 1999},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Golf, Golf/GTI)."},
+        {"url": "https://media.vw.com/releases/1461", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "Mk3",
+      "years": {"start": 1997, "end": 1997},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Golf/GTI)."},
+        {"url": "https://media.vw.com/releases/1461", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "Mk4",
+      "years": {"start": 1999, "end": 2006},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Golf, New Golf)."},
+        {"url": "https://media.vw.com/releases/1461", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "Mk4",
+      "years": {"start": 1999, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Golf, New Golf)."},
+        {"url": "https://media.vw.com/releases/1461", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "Mk6",
+      "years": {"start": 2010, "end": 2014},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Golf)."},
+        {"url": "https://media.vw.com/releases/1461", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "Mk6",
+      "years": {"start": 2010, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Golf)."},
+        {"url": "https://media.vw.com/releases/1461", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "Mk7",
+      "years": {"start": 2015, "end": 2015},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Golf)."},
+        {"url": "https://media.vw.com/releases/1461", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Golf",
+      "generation": "Mk7",
+      "years": {"start": 2015, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Golf)."},
+        {"url": "https://media.vw.com/releases/1461", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Golf Alltrack",
+      "generation": "Mk7 derivative",
+      "years": {"start": 2017, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Golf Alltrack)."},
+        {"url": "https://media.vw.com/releases/1180", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Golf GTI",
+      "generation": "Mk3",
+      "years": {"start": 1996, "end": 1999},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GTI, GTI VR6)."},
+        {"url": "https://media.vw.com/releases/1461", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Golf GTI",
+      "generation": "Mk4",
+      "years": {"start": 1999, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GTI, New GTI)."},
+        {"url": "https://media.vw.com/releases/1461", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Golf GTI",
+      "generation": "Mk5",
+      "years": {"start": 2006, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GTI)."},
+        {"url": "https://media.vw.com/releases/1461", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Golf GTI",
+      "generation": "Mk6",
+      "years": {"start": 2010, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GTI)."},
+        {"url": "https://media.vw.com/releases/1461", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Golf GTI",
+      "generation": "Mk7",
+      "years": {"start": 2015, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GTI)."},
+        {"url": "https://media.vw.com/releases/1461", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Golf GTI",
+      "generation": "Mk8",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GTI)."},
+        {"url": "https://media.vw.com/releases/1461", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Golf R",
+      "generation": "Mk6",
+      "years": {"start": 2012, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Golf R)."},
+        {"url": "https://media.vw.com/press-kits/2012-golf-r-press-kit", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Golf R",
+      "generation": "Mk7",
+      "years": {"start": 2015, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Golf R)."},
+        {"url": "https://media.vw.com/releases/1564", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Golf R",
+      "generation": "Mk8",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Golf R, Golf-R)."},
+        {"url": "https://media.vw.com/releases/1852", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Golf SportWagen",
+      "generation": "Mk7 derivative",
+      "years": {"start": 2015, "end": 2015},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Golf SportWagen)."},
+        {"url": "https://www.cars.com/research/volkswagen-golf_sportwagen/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Golf SportWagen",
+      "generation": "Mk7 derivative",
+      "years": {"start": 2015, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Golf SportWagen, Golf SportWagen 4motion)."},
+        {"url": "https://www.cars.com/research/volkswagen-golf_sportwagen/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Grand California",
+      "generation": "1. Generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/grand-california/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/grand-california/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "ID. Buzz",
+      "generation": "1. Generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/id-buzz/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "ID. Buzz",
+      "generation": "First generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ID. Buzz, ID. Buzz 4motion)."},
+        {"url": "https://media.vw.com/press-kits/2025-id-buzz-press-kit", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "ID. Buzz Cargo",
+      "generation": "First generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.volkswagen-newsroom.com/en/the-new-id-buzz-and-id-buzz-cargo-international-media-drive-15144/overview-15145", "note": "Volkswagen documents the 2022 European Cargo launch."},
+        {"url": "https://www.porscheholding-newsroom.at/pressemeldungen/detail/2026-01-15-volkswagen-nutzfahrzeuge-auslieferungen-2025-multivan-mit-rekordjahr-id-buzz-mehr-als-verdoppelt-bev-quote-steigt-auf-ueber-16-prozent", "note": "Volkswagen's Austrian distributor reports 2025 Cargo deliveries."}
+      ]
+    },
+    {
+      "model": "ID.3",
+      "generation": "1. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id3/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id3/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "ID.4",
+      "generation": "1. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id4/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "ID.4",
+      "generation": "First generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ID.4, ID.4 1st, ID.4 AWD Pro)."},
+        {"url": "https://media.vw.com/models/id4", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "ID.5",
+      "generation": "1. Generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id5/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "ID.7",
+      "generation": "1. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id7/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "ID.7 Tourer",
+      "generation": "First generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.volkswagen-newsroom.com/en/press-releases/electrical-variability-volkswagen-starts-pre-sales-of-the-new-id7-tourer-18269", "note": "Volkswagen reports German presales of the electric ID.7 Tourer in 2024."},
+        {"url": "https://www.volkswagen.de/de/modelle/id-7-tourer.html", "note": "Volkswagen Germany's Tourer model listing."}
+      ]
+    },
+    {
+      "model": "Jetta",
+      "generation": "III",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/jetta/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Jetta",
+      "generation": "III",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/jetta/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Jetta",
+      "generation": "IV",
+      "years": {"start": 2011, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/jetta/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/jetta/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Jetta",
+      "generation": "IV",
+      "years": {"start": 2011, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/jetta/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/jetta/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Jetta",
+      "generation": "IV",
+      "years": {"start": 2013, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/jetta/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/jetta/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Jetta",
+      "generation": "Mk3",
+      "years": {"start": 1996, "end": 1999},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Jetta, Jetta GLX)."},
+        {"url": "https://media.vw.com/releases/1591", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Jetta",
+      "generation": "Mk3",
+      "years": {"start": 1997, "end": 1999},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Jetta)."},
+        {"url": "https://media.vw.com/releases/1591", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Jetta",
+      "generation": "Mk4",
+      "years": {"start": 1999, "end": 2005},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Jetta, New Jetta)."},
+        {"url": "https://media.vw.com/releases/1591", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Jetta",
+      "generation": "Mk4",
+      "years": {"start": 1999, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Jetta, New Jetta)."},
+        {"url": "https://media.vw.com/releases/1591", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Jetta",
+      "generation": "Mk5",
+      "years": {"start": 2005, "end": 2006},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Jetta)."},
+        {"url": "https://media.vw.com/releases/1591", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Jetta",
+      "generation": "Mk5",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Jetta)."},
+        {"url": "https://media.vw.com/releases/1591", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Jetta",
+      "generation": "Mk5",
+      "years": {"start": 2009, "end": 2010},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Jetta)."},
+        {"url": "https://media.vw.com/releases/1591", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Jetta",
+      "generation": "Mk6",
+      "years": {"start": 2011, "end": 2015},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Jetta)."},
+        {"url": "https://media.vw.com/releases/1591", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Jetta",
+      "generation": "Mk6",
+      "years": {"start": 2011, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Jetta)."},
+        {"url": "https://media.vw.com/releases/1591", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Jetta",
+      "generation": "Mk6",
+      "years": {"start": 2013, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Jetta Hybrid)."},
+        {"url": "https://media.vw.com/releases/1591", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Jetta",
+      "generation": "Mk7",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Jetta, Jetta SE/SEL, Jetta Sport/SE/SEL)."},
+        {"url": "https://media.vw.com/releases/1591", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Jetta GLI",
+      "generation": "Mk7",
+      "years": {"start": 2019, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Jetta GLI)."},
+        {"url": "https://media.vw.com/releases/1591", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Jetta GLI",
+      "generation": "Mk7",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GLI, Jetta GLI)."},
+        {"url": "https://media.vw.com/releases/1591", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Jetta SportWagen",
+      "generation": "Golf Mk5/Mk6 estate (A5 platform)",
+      "years": {"start": 2008, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Jetta SportWagen)."},
+        {"url": "https://www.cars.com/research/volkswagen-jetta_sportwagen/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Jetta SportWagen",
+      "generation": "Golf Mk5/Mk6 estate (A5 platform)",
+      "years": {"start": 2009, "end": 2014},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Jetta SportWagen)."},
+        {"url": "https://www.cars.com/research/volkswagen-jetta_sportwagen/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Jetta Wagon",
+      "generation": "Mk4 estate",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Jetta Wagon)."},
+        {"url": "https://media.vw.com/releases/1591", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Jetta Wagon",
+      "generation": "Mk4 estate",
+      "years": {"start": 2002, "end": 2005},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Jetta Wagon)."},
+        {"url": "https://media.vw.com/releases/1591", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LT",
+      "generation": "II",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/lt/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Lupo",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/lupo/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Lupo",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/lupo/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Multivan",
+      "generation": "T4",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t4-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Multivan",
+      "generation": "T5",
+      "years": {"start": 2003, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t5-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t5/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Multivan",
+      "generation": "T5",
+      "years": {"start": 2007, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t5-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t5/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Multivan",
+      "generation": "T6",
+      "years": {"start": 2015, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t6/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t61-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Multivan",
+      "generation": "T6",
+      "years": {"start": 2015, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t6/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Multivan",
+      "generation": "T7",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t7/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Multivan",
+      "generation": "T7",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t7/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Multivan",
+      "generation": "T7",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t7/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "New Beetle",
+      "generation": "A4",
+      "years": {"start": 2001, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/beetle/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/beetle/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "New Beetle",
+      "generation": "A4",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/beetle/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/beetle/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "New Beetle",
+      "generation": "A4",
+      "years": {"start": 1998, "end": 2006},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. New Beetle)."},
+        {"url": "https://en.wikipedia.org/wiki/Volkswagen_New_Beetle", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "New Beetle",
+      "generation": "A4",
+      "years": {"start": 1998, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. New Beetle, New Beetle Convertible)."},
+        {"url": "https://en.wikipedia.org/wiki/Volkswagen_New_Beetle", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "B5",
+      "years": {"start": 2001, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b5-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "B5",
+      "years": {"start": 2004, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b5-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "B6",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b6/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "B6",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b6/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "B6",
+      "years": {"start": 2009, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b6/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "B7",
+      "years": {"start": 2010, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b7/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "B7",
+      "years": {"start": 2010, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b7/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "B7",
+      "years": {"start": 2010, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b7/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "B8",
+      "years": {"start": 2014, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b8-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b8/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "B8",
+      "years": {"start": 2014, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b8-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b8/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "B8",
+      "years": {"start": 2015, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://autocatalogarchive.com/wp-content/uploads/2019/06/VW-Passat-GTE-2015-GER.pdf", "note": "German brochure introduces the B8 Passat GTE plug-in."},
+        {"url": "https://www.electrive.net/2018/05/24/vw-bestellstopp-fuer-golf-gte-passat-gte-in-deutschland/", "note": "German GTE orders stop during calendar 2018."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b8-facelift/304134/", "note": "ADAC lists the facelift Passat GTE."},
+        {"url": "https://www.auto-data.net/de/volkswagen-passat-variant-b8-facelift-2019-gte-1.4-tsi-218hp-plug-in-hybrid-dsg-41569", "note": "Facelift GTE wagon production from 2019 to 2023."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "B9",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b9/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "B9",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b9/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "B9",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b9/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "B9",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b9/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "B4",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Passat, Passat Wagon)."},
+        {"url": "https://media.vw.com/releases/1337", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "B4",
+      "years": {"start": 1997, "end": 1997},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Passat, Passat Wagon)."},
+        {"url": "https://media.vw.com/releases/1337", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "B5",
+      "years": {"start": 1998, "end": 1998},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Passat, Passat Wagon)."},
+        {"url": "https://media.vw.com/releases/1337", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "B5",
+      "years": {"start": 1998, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Passat, Passat 4motion, Passat Syncro)."},
+        {"url": "https://media.vw.com/releases/1337", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "B5",
+      "years": {"start": 2004, "end": 2005},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Passat, Passat Wagon)."},
+        {"url": "https://media.vw.com/releases/1337", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "B6",
+      "years": {"start": 2006, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Passat, Passat 4motion, Passat Wagon)."},
+        {"url": "https://media.vw.com/releases/1337", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "NMS",
+      "years": {"start": 2012, "end": 2015},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Passat)."},
+        {"url": "https://media.vw.com/releases/1337", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Passat",
+      "generation": "NMS",
+      "years": {"start": 2012, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Passat)."},
+        {"url": "https://media.vw.com/releases/1337", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Phaeton",
+      "generation": "1. Generation",
+      "years": {"start": 2002, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Phaeton",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Phaeton",
+      "generation": "First generation",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Phaeton)."},
+        {"url": "https://www.cars.com/research/volkswagen-phaeton/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Polo",
+      "generation": "III",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/polo/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Polo",
+      "generation": "IV",
+      "years": {"start": 2001, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/polo/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/polo/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Polo",
+      "generation": "IV",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/polo/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/polo/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Polo",
+      "generation": "V",
+      "years": {"start": 2009, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/polo/v-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/polo/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Polo",
+      "generation": "V",
+      "years": {"start": 2009, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/polo/v-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/polo/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Polo",
+      "generation": "VI",
+      "years": {"start": 2017, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/polo/vi-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/polo/vi/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Polo",
+      "generation": "VI",
+      "years": {"start": 2017, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/polo/vi/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Polo",
+      "generation": "VI",
+      "years": {"start": 2017, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/polo/vi-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/polo/vi/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "R32",
+      "generation": "Mk4 derivative",
+      "years": {"start": 2004, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. R32)."},
+        {"url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_R32", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "R32",
+      "generation": "Mk5 derivative",
+      "years": {"start": 2008, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. R32)."},
+        {"url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_R32", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Rabbit",
+      "generation": "Golf Mk5",
+      "years": {"start": 2006, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Rabbit)."},
+        {"url": "https://media.vw.com/releases/1461", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Routan",
+      "generation": "First generation",
+      "years": {"start": 2009, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Routan, Routan FWD)."},
+        {"url": "https://www.cars.com/research/volkswagen-routan/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Routan",
+      "generation": "First generation",
+      "years": {"start": 2011, "end": 2014},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Routan)."},
+        {"url": "https://www.cars.com/research/volkswagen-routan/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Scirocco",
+      "generation": "III",
+      "years": {"start": 2008, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/scirocco/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/scirocco/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Scirocco",
+      "generation": "III",
+      "years": {"start": 2008, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/scirocco/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/scirocco/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sharan",
+      "generation": "I",
+      "years": {"start": 2001, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/sharan/i-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/sharan/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sharan",
+      "generation": "I",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/sharan/i-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/sharan/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sharan",
+      "generation": "II",
+      "years": {"start": 2010, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/sharan/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/sharan/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sharan",
+      "generation": "II",
+      "years": {"start": 2010, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/sharan/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/sharan/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "T-Cross",
+      "generation": "1. Generation",
+      "years": {"start": 2019, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/t-cross/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "T-Cross",
+      "generation": "1. Generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/t-cross/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/t-cross/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "T-Roc",
+      "generation": "1. Generation",
+      "years": {"start": 2017, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/t-roc/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/t-roc/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "T-Roc",
+      "generation": "1. Generation",
+      "years": {"start": 2017, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/t-roc/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/t-roc/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "T-Roc",
+      "generation": "2. Generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/t-roc/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Taigo",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/taigo/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Taos",
+      "generation": "First generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Taos, Taos 4motion)."},
+        {"url": "https://www.cars.com/research/volkswagen-taos/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tayron",
+      "generation": "1. Generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tayron/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tayron",
+      "generation": "1. Generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tayron/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tayron",
+      "generation": "1. Generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tayron/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tayron",
+      "generation": "1. Generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tayron/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tiguan",
+      "generation": "I",
+      "years": {"start": 2007, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tiguan",
+      "generation": "I",
+      "years": {"start": 2007, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tiguan",
+      "generation": "II",
+      "years": {"start": 2016, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tiguan",
+      "generation": "II",
+      "years": {"start": 2016, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tiguan",
+      "generation": "II",
+      "years": {"start": 2020, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tiguan",
+      "generation": "III",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tiguan",
+      "generation": "III",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tiguan",
+      "generation": "III",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tiguan",
+      "generation": "III",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tiguan",
+      "generation": "First generation",
+      "years": {"start": 2009, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tiguan, Tiguan 4motion)."},
+        {"url": "https://carbuzz.com/cars/volkswagen/tiguan/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tiguan",
+      "generation": "Second generation",
+      "years": {"start": 2018, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tiguan, Tiguan 4motion, Tiguan R-Line 4motion)."},
+        {"url": "https://carbuzz.com/cars/volkswagen/tiguan/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tiguan",
+      "generation": "Third generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tiguan, Tiguan 4motion, Tiguan S)."},
+        {"url": "https://carbuzz.com/cars/volkswagen/tiguan/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tiguan Allspace",
+      "generation": "Tiguan II long-wheelbase derivative",
+      "years": {"start": 2017, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/ii/282437/", "note": "ADAC dates the original Tiguan Allspace diesel to 2017."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/ii-facelift/326952/", "note": "Dated German-market Allspace diesel through 2024."},
+        {"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0371-vw-tiguan-2016-2024-diesel-bericht.pdf", "note": "ADAC model-series diesel history."}
+      ]
+    },
+    {
+      "model": "Tiguan Allspace",
+      "generation": "Tiguan II long-wheelbase derivative",
+      "years": {"start": 2021, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.volkswagen-newsroom.com/en/press-releases/the-new-tiguan-allspace-available-to-order-now-7170", "note": "Volkswagen documents German-market facelift petrol variants in 2021."}
+      ]
+    },
+    {
+      "model": "Tiguan Limited",
+      "generation": "First generation carryover",
+      "years": {"start": 2018, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tiguan Limited, Tiguan Limited 4motion)."},
+        {"url": "https://www.cars.com/research/volkswagen-tiguan_limited-2018/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Touareg",
+      "generation": "I",
+      "years": {"start": 2002, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Touareg",
+      "generation": "I",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Touareg",
+      "generation": "II",
+      "years": {"start": 2010, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Touareg",
+      "generation": "II",
+      "years": {"start": 2010, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Touareg",
+      "generation": "II",
+      "years": {"start": 2010, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Touareg",
+      "generation": "III",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Touareg",
+      "generation": "III",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Touareg",
+      "generation": "III",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Touareg",
+      "generation": "7L",
+      "years": {"start": 2004, "end": 2004},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Touareg)."},
+        {"url": "https://en.wikipedia.org/wiki/Volkswagen_Touareg", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Touareg",
+      "generation": "7L",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Touareg)."},
+        {"url": "https://en.wikipedia.org/wiki/Volkswagen_Touareg", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Touareg",
+      "generation": "7L",
+      "years": {"start": 2006, "end": 2010},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Touareg)."},
+        {"url": "https://en.wikipedia.org/wiki/Volkswagen_Touareg", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Touareg",
+      "generation": "7P",
+      "years": {"start": 2011, "end": 2016},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Touareg)."},
+        {"url": "https://en.wikipedia.org/wiki/Volkswagen_Touareg", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Touareg",
+      "generation": "7P",
+      "years": {"start": 2011, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Touareg)."},
+        {"url": "https://en.wikipedia.org/wiki/Volkswagen_Touareg", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Touareg",
+      "generation": "7P",
+      "years": {"start": 2011, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Touareg Hybrid)."},
+        {"url": "https://en.wikipedia.org/wiki/Volkswagen_Touareg", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Touran",
+      "generation": "I",
+      "years": {"start": 2003, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touran/i-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touran/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touran/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Touran",
+      "generation": "I",
+      "years": {"start": 2004, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touran/i-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touran/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touran/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Touran",
+      "generation": "I",
+      "years": {"start": 2006, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touran/i-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touran/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touran/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Touran",
+      "generation": "II",
+      "years": {"start": 2015, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touran/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Touran",
+      "generation": "II",
+      "years": {"start": 2015, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touran/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Transporter",
+      "generation": "T5",
+      "years": {"start": 2007, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://de.wikipedia.org/wiki/VW_T5/T6", "note": "T5 German commercial-van diesel range and T6 transition; earlier class dates not inferred."}
+      ]
+    },
+    {
+      "model": "Transporter",
+      "generation": "T6",
+      "years": {"start": 2015, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0360-vw-t6-2015-2024-diesel-bericht.pdf", "note": "ADAC covers the T6/T6.1 diesel Transporter series, including cargo variants."}
+      ]
+    },
+    {
+      "model": "Transporter",
+      "generation": "Seventh Transporter generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://de.motor1.com/news/750905/vw-transporter-caravelle-2025-marktstart/", "note": "German 2025 launch of the new Transporter and Caravelle with TDI engines."}
+      ]
+    },
+    {
+      "model": "Transporter",
+      "generation": "Seventh Transporter generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.electrive.net/2025/02/18/lieferstart-erste-vw-e-transporter-gehen-an-kunden/", "note": "German 2025 launch and first deliveries of the electric Transporter family."}
+      ]
+    },
+    {
+      "model": "up!",
+      "generation": "1. Generation",
+      "years": {"start": 2011, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/up/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/up/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "up!",
+      "generation": "1. Generation",
+      "years": {"start": 2012, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/up/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/up/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XL1",
+      "generation": "1. Generation",
+      "years": {"start": 2014, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "diesel-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/xl1/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    }
+  ]
+}

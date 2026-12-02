@@ -265,6 +265,24 @@ mod tests {
     }
 
     #[test]
+    fn loads_volkswagen_catalog() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/volkswagen.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (market, model, fuel) in [
+            (Market::Eu, "Tayron", Fuel::PetrolPlugInHybrid),
+            (Market::Us, "ID. Buzz", Fuel::Electric),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.markets.contains(&market)
+                    && entry.fuel == fuel
+                    && entry.years.end == 2025
+            }));
+        }
+        assert_eq!(catalog.make, "Volkswagen");
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
