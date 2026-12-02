@@ -426,6 +426,52 @@ mod tests {
     }
 
     #[test]
+    fn loads_kia_catalog() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/kia.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert_eq!(catalog.make, "Kia");
+        for (model, generation, fuel, start, end) in [
+            ("Ceed", "CD", Fuel::DieselHybrid, 2020, 2023),
+            ("XCeed", "CD", Fuel::DieselHybrid, 2020, 2023),
+            ("Sportage", "QL", Fuel::DieselHybrid, 2018, 2022),
+            ("Sportage", "NQ5", Fuel::DieselHybrid, 2022, 2025),
+            ("Optima", "JF", Fuel::PetrolPlugInHybrid, 2016, 2019),
+            ("Ceed", "CD", Fuel::PetrolPlugInHybrid, 2020, 2024),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.generation == generation
+                    && entry.markets.contains(&Market::Eu)
+                    && entry.fuel == fuel
+                    && entry.years.start == start
+                    && entry.years.end == end
+            }));
+        }
+        for (generation, year) in [("ED", 2007), ("JD", 2012)] {
+            for fuel in [Fuel::Petrol, Fuel::Diesel] {
+                assert!(catalog.entries.iter().any(|entry| {
+                    entry.model == "Ceed"
+                        && entry.generation == generation
+                        && entry.markets.contains(&Market::Eu)
+                        && entry.fuel == fuel
+                        && entry.years.start == year
+                }));
+            }
+        }
+        for (market, model, fuel) in [
+            (Market::Eu, "EV4", Fuel::Electric),
+            (Market::Us, "Carnival", Fuel::PetrolHybrid),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.markets.contains(&market)
+                    && entry.fuel == fuel
+                    && entry.years.end == 2025
+            }));
+        }
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
