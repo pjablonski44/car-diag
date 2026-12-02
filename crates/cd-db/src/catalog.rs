@@ -580,6 +580,17 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/honda.json");
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "Honda");
+        assert!(catalog.entries.iter().any(|entry| {
+            entry.model == "Civic"
+                && entry.generation == "11. Generation"
+                && entry.markets.contains(&Market::Eu)
+                && entry.fuel == Fuel::Petrol
+                && entry
+                    .engines
+                    .iter()
+                    .flatten()
+                    .any(|engine| engine.displacement_l == Some(2.0) && engine.years.start == 2023)
+        }));
         for (market, model, fuel) in [
             (Market::Eu, "CR-V", Fuel::PetrolPlugInHybrid),
             (Market::Us, "CR-V e:FCEV", Fuel::HydrogenFuelCell),
