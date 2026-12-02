@@ -22,11 +22,13 @@ Treat these dates as catalog filters, not proof of compatibility. Explicitly doc
 2. Attach public, redistributable evidence for each entry's market, dates, generation and fuel. Keep an explicit gap list for missing years, unresolved aliases and markets with incomplete source coverage. A brand is not complete until those gaps are resolved or documented as exclusions.
 3. Use one PR per make, in ranking order. Review the source inventory and the catalog together; do not substitute guessed dates or rebadged model data to fill gaps.
 
-### Proposed catalog contract
+### Catalog contract
 
 Store one versioned JSON file per make at `crates/cd-db/catalog/<make>.json`, separate from `crates/cd-db/overlays/`. The document has `version`, `make` and `entries`. Each entry has `model`, `generation`, inclusive `years` (start and end), `markets` (`eu` and/or `us`), `fuel`, and `source` (one or more public URLs with notes on what each establishes). Split entries when the fuel or applicability dates differ. Use controlled fuel values that distinguish petrol, diesel, their hybrids and plug-in hybrids, and electric; add other fuels only with explicit eligibility rules.
 
-Before adding the first make, specify and test the schema in `cd-db`. Reject unknown fields, empty names or source lists, invalid years, years after 2025, and duplicate or overlapping entries for the same normalized make/model/generation/market/fuel. Check lower bounds against the applicable market and fuel rule, not a single global year; later phase-ins and non-emissions entries must be distinguishable and sourced. Keep catalog validation separate from any runtime compatibility or vehicle selection. The schema, loader and first brand data are follow-up work.
+The `cd-db` loader rejects unknown fields, empty names or source lists, invalid years, years after 2025, and duplicate or overlapping entries for the same normalized make/model/generation/market/fuel. It checks lower bounds against the market and fuel rule (including the 1997 US diesel screening year). Use an optional `obd2_from` and cite the applicable rule when a later emissions phase-in is established for the entry. Electric and hydrogen fuel-cell entries use the market's inventory window but are not emissions OBD-II entries. Catalog validation is separate from runtime compatibility and vehicle selection.
+
+Toyota is the first make: [catalog](../crates/cd-db/catalog/toyota.json) and [coverage gaps](vehicles/toyota-gaps.md).
 
 ## 3. Add and verify functions model by model
 

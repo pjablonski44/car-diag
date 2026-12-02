@@ -184,6 +184,21 @@ mod tests {
     }
 
     #[test]
+    fn loads_toyota_catalog() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/toyota.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert_eq!(catalog.make, "Toyota");
+        for market in [Market::Eu, Market::Us] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == "Corolla Cross"
+                    && entry.markets.contains(&market)
+                    && entry.fuel == Fuel::PetrolHybrid
+                    && entry.years.end == 2025
+            }));
+        }
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
