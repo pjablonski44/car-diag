@@ -83,6 +83,7 @@ pub(crate) struct Model {
     pub validate_path: String,
     pub validation: String,
     pub connected: bool,
+    pub adapter_ready: bool,
     pub busy: Option<&'static str>,
     pub error: Option<String>,
     pub details: Vec<String>,
@@ -139,6 +140,7 @@ impl Model {
             validate_path: String::new(),
             validation: String::new(),
             connected: false,
+            adapter_ready: false,
             busy: None,
             error: None,
             details: Vec::new(),
@@ -194,6 +196,7 @@ impl Model {
                     self.clearing = false;
                     self.coding.applying = false;
                     self.connected = false;
+                    self.adapter_ready = false;
                     self.error =
                         Some("The connection worker stopped. Restart the application.".into());
                     return;
@@ -244,6 +247,12 @@ impl Model {
             }
             Data::Connected(details) => {
                 self.connected = true;
+                self.adapter_ready = true;
+                self.details = details;
+            }
+            Data::AdapterReady(details) => {
+                self.adapter_ready = true;
+                self.connected = false;
                 self.details = details;
             }
             Data::ConnectionFailed(details, error) => {
@@ -273,10 +282,12 @@ impl Model {
                 rows,
                 result,
                 reconnected,
+                standard_obd,
             } => {
                 self.oem.rows = rows;
                 self.error = result.err();
-                self.connected = reconnected;
+                self.adapter_ready = reconnected;
+                self.connected = standard_obd;
             }
             Data::Clear(report) => {
                 self.clear_details = report.details;
@@ -286,6 +297,7 @@ impl Model {
                 if let Err(err) = report.result {
                     self.error = Some(if report.reconnect_required {
                         self.connected = false;
+                        self.adapter_ready = false;
                         format!("{err}. Reconnect and read the codes before retrying.")
                     } else {
                         err
@@ -313,8 +325,9 @@ impl Model {
 
     pub fn disconnect(&mut self) {
         if self.busy.is_none() {
-            let had_connection = self.connected;
+            let had_connection = self.connected || self.adapter_ready;
             self.connected = false;
+            self.adapter_ready = false;
             self.auto_live = false;
             self.confirm_clear = false;
             self.details.clear();
@@ -372,7 +385,7 @@ impl Model {
     }
 
     pub fn connect(&mut self) {
-        if self.connected || self.busy.is_some() {
+        if self.adapter_ready || self.connected || self.busy.is_some() {
             return;
         }
         let endpoint = match self.endpoint() {
@@ -572,7 +585,8 @@ impl Model {
     }
 
     pub fn request_oem(&mut self, action: crate::oem::Action) {
-        if self.connected && self.send(Job::Oem(action, self.sim), "Running read-only diagnostics")
+        if self.adapter_ready
+            && self.send(Job::Oem(action, self.sim), "Running read-only diagnostics")
         {
             self.oem.rows.clear();
         }

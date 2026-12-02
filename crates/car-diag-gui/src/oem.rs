@@ -232,7 +232,7 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
     let default_bus = model.default_bus();
     let form = &mut model.oem;
     let mut action = None;
-    ui.add_enabled_ui(model.connected && model.busy.is_none(), |ui| {
+    ui.add_enabled_ui(model.adapter_ready && model.busy.is_none(), |ui| {
         egui::ComboBox::from_label("Bundled overlay")
             .selected_text(if form.selector.is_empty() {
                 "Choose overlay"

@@ -131,7 +131,7 @@ fn connection(ui: &mut Ui, model: &mut Model) {
         "01  Choose an adapter",
         "Plug in the dongle, park safely and follow the vehicle manual for ignition.",
     );
-    let editable = model.busy.is_none() && !model.connected && !model.tpms.busy;
+    let editable = model.busy.is_none() && !model.adapter_ready && !model.tpms.busy;
     ui.add_enabled_ui(editable, |ui| {
         ui.horizontal_wrapped(|ui| {
             for (kind, label) in [(Kind::Usb, "USB serial"), (Kind::Bluetooth, "Bluetooth RFCOMM"), (Kind::Tcp, "Wi-Fi TCP"), (Kind::SocketCan, "SocketCAN")] {
@@ -252,7 +252,7 @@ fn connection(ui: &mut Ui, model: &mut Model) {
         }
         if ui
             .add_enabled(
-                model.connected && model.busy.is_none(),
+                model.adapter_ready && model.busy.is_none(),
                 egui::Button::new("Disconnect"),
             )
             .clicked()
@@ -285,7 +285,7 @@ fn connection(ui: &mut Ui, model: &mut Model) {
             )
         })
         .collect();
-    ui.add_enabled_ui(model.connected && model.busy.is_none(), |ui| {
+    ui.add_enabled_ui(model.adapter_ready && model.busy.is_none(), |ui| {
         ui.horizontal_wrapped(|ui| {
             for (label, target) in targets {
                 if ui.button(label).clicked() {

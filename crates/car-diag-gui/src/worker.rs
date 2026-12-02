@@ -94,6 +94,7 @@ pub(crate) enum Data {
     Ports(Vec<String>, Vec<String>),
     Profiles(Vec<VehicleProfile>),
     Connected(Vec<String>),
+    AdapterReady(Vec<String>),
     ConnectionFailed(Vec<String>, String),
     Disconnected,
     Vin(String),
@@ -109,6 +110,7 @@ pub(crate) enum Data {
         rows: Vec<String>,
         result: Answer<()>,
         reconnected: bool,
+        standard_obd: bool,
     },
 }
 
@@ -152,7 +154,7 @@ impl Worker {
 
 struct Session {
     adapter: Link,
-    protocol: Protocol,
+    protocol: Option<Protocol>,
     replay: bool,
     fixed_protocol: Option<Protocol>,
     pid_log: Option<File>,
@@ -179,29 +181,32 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                 .as_mut()
                 .ok_or("Run a successful connection test first.")?;
             let (mut rows, result) = crate::oem::execute(&mut link.adapter, action, sim);
-            let reset = link.adapter.initialize().and_then(|_| {
+            let reset = link.adapter.initialize().map(|_| ());
+            let reconnected = reset.is_ok();
+            let reset = reset.and_then(|_| {
                 if let Some(protocol) = link.fixed_protocol {
                     link.adapter.select_standard_protocol(protocol)?;
                 }
                 link.adapter.detect_protocol()
             });
-            let reconnected = match reset {
+            match reset {
                 Ok(negotiated) => {
-                    link.protocol = negotiated.protocol;
-                    true
+                    link.protocol = Some(negotiated.protocol);
                 }
                 Err(err) => {
-                    rows.push(format!(
-                        "Could not return to standard OBD: {err}. Reconnect before continuing."
-                    ));
-                    *session = None;
-                    false
+                    link.protocol = None;
+                    rows.push(format!("Standard OBD unavailable: {err}."));
                 }
-            };
+            }
+            let standard_obd = link.protocol.is_some();
+            if !reconnected {
+                *session = None;
+            }
             Ok(Data::Oem {
                 rows,
                 result,
                 reconnected,
+                standard_obd,
             })
         }
         Job::Scan(kind) => {
@@ -232,8 +237,13 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
             let mut details = Vec::new();
             match connect(endpoint, profile.as_ref(), &mut details) {
                 Ok(connected) => {
+                    let standard_obd = connected.protocol.is_some();
                     *session = Some(connected);
-                    Ok(Data::Connected(details))
+                    Ok(if standard_obd {
+                        Data::Connected(details)
+                    } else {
+                        Data::AdapterReady(details)
+                    })
                 }
                 Err(error) => Ok(Data::ConnectionFailed(details, error)),
             }
@@ -246,6 +256,9 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
             let link = session
                 .as_mut()
                 .ok_or("Run a successful connection test first.")?;
+            if link.protocol.is_none() && !matches!(job, Job::StopPidLog) {
+                return Err("Standard OBD is unavailable; OEM diagnostics can still use the initialized adapter.".into());
+            }
             match job {
                 Job::Vin => vin(link).map(Data::Vin),
                 Job::Dtcs => dtcs(link).map(Data::Dtcs),
@@ -281,7 +294,7 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                         .map_err(|err| err.to_string())
                 }
                 Job::Clear { backup } => {
-                    if link.replay || link.protocol == Protocol::SocketCan11Bit {
+                    if link.replay || link.protocol == Some(Protocol::SocketCan11Bit) {
                         return Err(
                             "DTC clearing is unavailable in replay and SocketCAN modes.".into()
                         );
@@ -413,7 +426,20 @@ fn test_connection(
             .select_standard_protocol(protocol)
             .map_err(|err| format!("Could not select {protocol:?}: {err}"))?;
     }
-    let protocol = adapter.detect_protocol().map_err(|err| format!("Adapter replied but the vehicle protocol could not be confirmed: {err}. Check ignition, OBD plug seating, and vehicle compatibility."))?.protocol;
+    let protocol = match adapter.detect_protocol() {
+        Ok(detected) => detected.protocol,
+        Err(err) => {
+            details.push(format!("Vehicle protocol could not be confirmed: {err}. Check ignition, OBD plug seating, and vehicle compatibility. OEM diagnostics remain available."));
+            adapter.initialize().map_err(|err| err.to_string())?;
+            return Ok(Session {
+                adapter,
+                protocol: None,
+                replay: false,
+                fixed_protocol,
+                pid_log: None,
+            });
+        }
+    };
     if fixed_protocol.is_some_and(|fixed| fixed != protocol) {
         return Err(format!(
             "Adapter negotiated {protocol:?} instead of the selected protocol."
@@ -454,7 +480,7 @@ fn test_connection(
     }
     Ok(Session {
         adapter,
-        protocol,
+        protocol: Some(protocol),
         replay: matches!(endpoint.underlying(), Endpoint::Replay(_)),
         fixed_protocol,
         pid_log: None,
@@ -462,7 +488,11 @@ fn test_connection(
 }
 
 fn vin(link: &mut Session) -> Answer<String> {
-    if link.protocol.standard_can_id_width().is_none() {
+    if link
+        .protocol
+        .and_then(Protocol::standard_can_id_width)
+        .is_none()
+    {
         return Err("VIN decoding currently requires CAN.".into());
     }
     let mut vins: Vec<_> = read::vin(&mut link.adapter)
@@ -496,8 +526,13 @@ fn read_dtcs(link: &mut Session, selected: Option<usize>) -> Answer<Vec<DtcRow>>
             text,
             permanent: matches!(request, ReadRequest::PermanentDtcs),
         };
-        let replies = read::dtcs(&mut link.adapter, mode, request, link.protocol)
-            .map_err(|err| err.to_string())?;
+        let replies = read::dtcs(
+            &mut link.adapter,
+            mode,
+            request,
+            link.protocol.ok_or("Standard OBD is unavailable.")?,
+        )
+        .map_err(|err| err.to_string())?;
         if replies.is_empty() {
             rows.push(row(format!(
                 "{category}: no reply (not equivalent to zero codes)"
@@ -624,7 +659,7 @@ mod tests {
         };
         let report = execute(&mut session, Job::Oem(action, true)).unwrap();
         assert!(
-            matches!(report, Data::Oem { rows, result: Ok(()), reconnected: true }
+            matches!(report, Data::Oem { rows, result: Ok(()), reconnected: true, .. }
             if rows.iter().any(|row| row.contains("outside range"))
             && rows.iter().any(|row| row.contains("unverified")))
         );
@@ -651,9 +686,28 @@ mod tests {
             None,
             &mut details,
         );
+        let mut session = Some(result.unwrap());
+        assert!(session.as_ref().unwrap().protocol.is_none());
         assert!(
-            matches!(result, Err(error) if error.contains("vehicle protocol could not be confirmed"))
+            matches!(execute(&mut session, Job::Dtcs), Err(error) if error.contains("Standard OBD is unavailable"))
         );
+        let action = crate::oem::Action::Direct {
+            target: cd_adapter::UdsTarget {
+                bus: CanBus::HsCan,
+                request_id: 0x7e0,
+                response_id: 0x7e8,
+            },
+            did: 0xf190,
+        };
+        assert!(matches!(
+            execute(&mut session, Job::Oem(action, true)),
+            Ok(Data::Oem {
+                result: Ok(()),
+                reconnected: true,
+                standard_obd: false,
+                ..
+            })
+        ));
         assert!(details.iter().any(|line| line.starts_with("Adapter:")));
         assert!(details
             .iter()
