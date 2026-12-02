@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "toyota-corolla-2025",
+  "vehicle": {
+    "make": "Toyota",
+    "model": "Corolla",
+    "year": 2025,
+    "engine": "2ZR-FXE"
+  },
+  "simulator_only": true,
+  "source": "Synthetic cd-sim fixture for the 1.8 L hybrid; ECU addresses and DID mapping are not Toyota service data.",
+  "verified": false,
+  "ecus": [
+    {
+      "id": "engine",
+      "name": "Engine ECU",
+      "bus": "hs-can",
+      "request_id": 2016,
+      "response_id": 2024,
+      "dids": [
+        {
+          "did": 57600,
+          "description": "Example engine coolant temperature",
+          "hints": [
+            "Use the simulated reading to exercise coolant-temperature decoding, not as a model-specific diagnostic threshold."
+          ],
+          "source": "Synthetic cd-sim engine coolant fixture (DID 0xE100); not a verified OEM mapping.",
+          "verified": false,
+          "fields": [
+            {
+              "label": "Coolant temperature",
+              "unit": "°C",
+              "width": 1,
+              "scale": 1,
+              "bias": -40,
+              "offset": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
