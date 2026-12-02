@@ -580,6 +580,30 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/honda.json");
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "Honda");
+        for (model, fuel, year, ratings) in [
+            ("EV Plus", Fuel::Electric, 1997, &[49.0][..]),
+            ("FCX", Fuel::HydrogenFuelCell, 2002, &[60.0][..]),
+            ("FCX Clarity", Fuel::HydrogenFuelCell, 2014, &[100.0][..]),
+            ("Fit EV", Fuel::Electric, 2014, &[92.0][..]),
+            ("Clarity", Fuel::Electric, 2019, &[120.0][..]),
+            ("Clarity", Fuel::HydrogenFuelCell, 2021, &[130.0][..]),
+            ("CR-V e:FCEV", Fuel::HydrogenFuelCell, 2025, &[130.0][..]),
+            ("Prologue", Fuel::Electric, 2024, &[158.0, 215.0][..]),
+            ("Prologue", Fuel::Electric, 2025, &[164.0, 224.0][..]),
+        ] {
+            let mut power: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model && entry.markets == [Market::Us] && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .filter_map(|engine| engine.power_kw)
+                .collect();
+            power.sort_by(f64::total_cmp);
+            assert_eq!(power, ratings, "{model} {year}");
+        }
         assert!(catalog.entries.iter().any(|entry| {
             entry.model == "Civic"
                 && entry.generation == "11. Generation"

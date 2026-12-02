@@ -624,7 +624,7 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/44131.shtml", "note": "EPA model year 2022 Civic 4Dr lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48178.shtml", "note": "EPA model year 2025 Civic 4Dr lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/44131.shtml", "note": "EPA model year 2022 Civic 4Dr lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48178.shtml", "note": "EPA model year 2025 Civic 4Dr lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}, {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-410d07897fdd63d8043cb7275002c6b3-2025-honda-civic-si-specifications-features", "note": "Honda confirms that the 2025 US Civic Si retains a 1,498 cc turbo engine."}]},
         {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/44133.shtml", "note": "EPA model year 2022 Civic 4Dr lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48016.shtml", "note": "EPA model year 2025 Civic 4Dr lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
       ],
       "source": [
@@ -654,7 +654,7 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
-        {"power_kw": 120, "fuel": "electric", "years": {"start": 2017, "end": 2019}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/39191.shtml", "note": "EPA model year 2017 Clarity EV lists 120 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/noframes/41185.shtml", "note": "EPA model year 2019 Clarity EV lists 120 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"power_kw": 120, "fuel": "electric", "years": {"start": 2017, "end": 2019}, "source": [{"url": "https://hondanews.com/en-US/releases/release-79a636b2660e457fbeecb5603a9b9ce2-2017-clarity-electric-specifications-features", "note": "Honda specifies the 2017 traction motor at 120 kW."}, {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-fe891a254a2147209db7ee683d331937-2019-clarity-electric-specifications-features", "note": "Honda specifies 120 kW for the 2019 traction motor."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA supplies the annual US Clarity Electric model-year records."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Clarity EV)."},
@@ -668,7 +668,7 @@
       "markets": ["us"],
       "fuel": "hydrogen-fuel-cell",
       "engines": [
-        {"power_kw": 130, "fuel": "hydrogen-fuel-cell", "years": {"start": 2017, "end": 2021}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/47526.shtml", "note": "EPA model year 2017 Clarity FCV lists 130 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/noframes/47539.shtml", "note": "EPA model year 2021 Clarity FCV lists 130 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"power_kw": 130, "fuel": "hydrogen-fuel-cell", "years": {"start": 2017, "end": 2021}, "source": [{"url": "https://hondanews.com/en-US/releases/release-fdf2b7a7fd6542489b0d45ede2248a55-2017-honda-clarity-fuel-cell-specifications", "note": "Honda rates the 2017 traction motor at 174 SAE hp (approximately 130 kW)."}, {"url": "https://hondanews.com/en-US/releases/release-0748feefcc68437a94892c160e085aa7-2019-clarity-fuel-cell-specifications-features", "note": "Honda specifies 174 SAE hp for the 2019 traction motor."}, {"url": "https://hondanews.com/en-US/releases/release-e5acc507e4de63e57f698856f5007aba-2020-clarity-fuel-cell-specifications-features", "note": "Honda specifies 174 hp for the 2020 traction motor."}, {"url": "https://hondanews.com/en-US/honda-automobiles/releases/2021-clarity-fuel-cell-specifications-features", "note": "Honda specifies 174 hp for the 2021 traction motor."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA supplies the annual US Clarity Fuel Cell model-year records."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Clarity FCV)."},
@@ -950,7 +950,7 @@
       "markets": ["us"],
       "fuel": "hydrogen-fuel-cell",
       "engines": [
-        {"power_kw": 130, "fuel": "hydrogen-fuel-cell", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/50270.shtml", "note": "EPA model year 2025 CR-V e-FCEV lists 130 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"power_kw": 130, "fuel": "hydrogen-fuel-cell", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://hondanews.com/en-US/honda-automobiles/releases/2025-honda-cr-v-efcev-specifications-features", "note": "Honda rates the traction motor at 174 hp (approximately 130 kW)."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CR-V e-FCEV)."},
@@ -1055,7 +1055,7 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
-        {"power_kw": 49, "fuel": "electric", "years": {"start": 1998, "end": 1998}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/30975.shtml", "note": "EPA model year 1998 EV Plus lists 49 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"code": "MCF11", "power_kw": 49, "fuel": "electric", "years": {"start": 1997, "end": 1998}, "source": [{"url": "https://global.honda/jp/technical-review/PDF/010/010_24.pdf", "note": "Honda's technical review identifies the MCF11 propulsion motor for the 1997 EV Plus and rates it at 49 kW."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30975.shtml", "note": "EPA documents the corresponding 49 kW motor in the 1998 US EV Plus."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. EV Plus)."},
@@ -1068,6 +1068,9 @@
       "years": {"start": 2002, "end": 2002},
       "markets": ["us"],
       "fuel": "hydrogen-fuel-cell",
+      "engines": [
+        {"power_kw": 60, "fuel": "hydrogen-fuel-cell", "years": {"start": 2002, "end": 2002}, "source": [{"url": "https://global.honda/en/newsroom/news/2002/4021203-fcx-eng.html", "note": "Honda specifies a 60 kW maximum traction-motor output for the FCX delivered in Los Angeles."}]}
+      ],
       "source": [
         {"url": "https://global.honda/en/newsroom/news/2002/4021203-fcx-eng.html", "note": "Honda documents first fuel-cell FCX fleet delivery to the City of Los Angeles in 2002."}
       ]
@@ -1079,7 +1082,7 @@
       "markets": ["us"],
       "fuel": "hydrogen-fuel-cell",
       "engines": [
-        {"power_kw": 100, "fuel": "hydrogen-fuel-cell", "years": {"start": 2014, "end": 2014}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/47522.shtml", "note": "EPA model year 2014 FCX Clarity lists 100 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"power_kw": 100, "fuel": "hydrogen-fuel-cell", "years": {"start": 2014, "end": 2014}, "source": [{"url": "https://global.honda/en/technical-review/PDF/021-1/21-1_7e.pdf", "note": "Honda's development report identifies the FCX Clarity's 100 kW traction motor."}, {"url": "https://www.fueleconomy.gov/feg/noframes/47522.shtml", "note": "EPA corroborates the rating for the 2014 US lease model."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. FCX Clarity)."},
@@ -1135,7 +1138,7 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
-        {"power_kw": 92, "fuel": "electric", "years": {"start": 2013, "end": 2014}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/33265.shtml", "note": "EPA model year 2013 Fit EV lists 92 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33905.shtml", "note": "EPA model year 2014 Fit EV lists 92 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"power_kw": 92, "fuel": "electric", "years": {"start": 2013, "end": 2014}, "source": [{"url": "https://hondanews.com/en-US/releases/release-e400f29f82ff4078ab783af32769c640-2013-honda-fit-ev-powertrain", "note": "Honda's 2013 press kit identifies the traction motor's 92 kW maximum output."}, {"url": "https://xr793.com/wp-content/uploads/2020/09/2014-Honda-Fit-EV.pdf", "note": "Honda's 2014 US brochure specifies 123 hp in Sport mode (approximately 92 kW)."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Fit EV)."},
@@ -1669,8 +1672,10 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
-        {"power_kw": 180, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/49091.shtml", "note": "EPA model year 2025 Prologue FWD lists 180 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"power_kw": 212, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/47828.shtml", "note": "EPA model year 2024 Prologue FWD lists 212 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"power_kw": 158, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://hondanews.com/en-US/honda-automobiles/releases/2024-honda-prologue-specifications-features", "note": "Honda rates the 2024 FWD system at 212 hp (approximately 158 kW)."}]},
+        {"power_kw": 215, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://hondanews.com/en-US/honda-automobiles/releases/2024-honda-prologue-specifications-features", "note": "Honda rates the 2024 AWD system at 288 hp (approximately 215 kW)."}]},
+        {"power_kw": 164, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-28556cec8c60d45354dbdd1404019b30-2025-honda-prologue-specifications-features", "note": "Honda rates the 2025 FWD system at 220 hp (approximately 164 kW)."}]},
+        {"power_kw": 224, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-28556cec8c60d45354dbdd1404019b30-2025-honda-prologue-specifications-features", "note": "Honda rates the 2025 AWD system at 300 hp (approximately 224 kW)."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Prologue AWD Elite, Prologue AWD Touring, Prologue FWD)."},
