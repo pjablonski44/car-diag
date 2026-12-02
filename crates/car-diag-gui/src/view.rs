@@ -626,10 +626,12 @@ fn fault_table(ui: &mut Ui, model: &mut Model) {
 
 fn live(ui: &mut Ui, model: &mut Model) {
     crate::dashboard::show(ui, model);
-    for reading in &model.live {
-        ui.monospace(reading);
+    if !model.dashboard.analyzing() {
+        for reading in &model.live {
+            ui.monospace(reading);
+        }
+        crate::live::show(ui, model);
     }
-    crate::live::show(ui, model);
 }
 
 #[cfg(test)]

@@ -184,6 +184,8 @@ pub(crate) struct Dashboard {
     cursor: usize,
     origin: Option<f64>,
     search: String,
+    imported_path: String,
+    playback: crate::playback::Playback,
 }
 
 impl Default for Dashboard {
@@ -200,6 +202,8 @@ impl Default for Dashboard {
             cursor: 0,
             origin: None,
             search: String::new(),
+            imported_path: String::new(),
+            playback: Default::default(),
         }
     }
 }
@@ -207,6 +211,7 @@ impl Default for Dashboard {
 impl Dashboard {
     pub fn reset(&mut self) {
         self.imported.clear();
+        self.playback.stop();
         self.clear_samples();
         self.origin = None;
         self.clock = 0.0;
@@ -230,6 +235,10 @@ impl Dashboard {
 
     pub fn pids(&self) -> Vec<u8> {
         self.selected.keys().copied().collect()
+    }
+
+    pub fn analyzing(&self) -> bool {
+        !self.imported.is_empty()
     }
 
     fn select_preset(&mut self, pids: &[u8]) {
@@ -272,6 +281,7 @@ impl Dashboard {
 
     pub fn load(&mut self, entries: Vec<Entry>) {
         self.reset();
+        self.imported_path = self.path.trim().into();
         for entry in &entries {
             self.selected.entry(entry.sample.pid).or_default();
         }
@@ -364,6 +374,22 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
     }
     let dashboard = &mut model.dashboard;
     if !dashboard.imported.is_empty() {
+        let start = dashboard.imported[0].time;
+        let end = dashboard.imported.last().unwrap().time - start;
+        ui.strong(format!("Imported PID log · {}", dashboard.imported_path));
+        if ui.button("Return to live PIDs").clicked() {
+            dashboard.reset();
+            return;
+        }
+        if let Some(position) = dashboard.playback.controls(ui, dashboard.clock, end) {
+            let index = dashboard
+                .imported
+                .partition_point(|entry| entry.time - start <= position)
+                .saturating_sub(1);
+            if index != dashboard.cursor {
+                dashboard.scrub(index);
+            }
+        }
         let mut cursor = dashboard.cursor;
         let label = ui.label(format!("Log timeline · {:.2} s", dashboard.clock));
         if ui
@@ -371,8 +397,13 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
             .labelled_by(label.id)
             .changed()
         {
+            dashboard.playback.stop();
             dashboard.scrub(cursor);
         }
+    } else if dashboard.recording {
+        ui.strong(format!("Recording PIDs · {:.2} s", dashboard.clock));
+    } else {
+        ui.strong("Live PID workspace");
     }
     ui.checkbox(&mut dashboard.follow, "Follow latest chart sample");
     ui.collapsing("Select live PIDs", |ui| {
@@ -420,7 +451,7 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
     let notes = titles.map(|(notes, verified)| (notes.clone(), verified));
     let now = ui.input(|input| input.time);
     let dashboard = &mut model.dashboard;
-    let ready = model.connected && !dashboard.selected.is_empty();
+    let ready = model.connected && !dashboard.analyzing() && !dashboard.selected.is_empty();
     let mut read_all = false;
     ui.horizontal(|ui| {
         read_all = ui

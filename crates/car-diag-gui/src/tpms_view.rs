@@ -11,6 +11,13 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
         model.navigate(Screen::Help);
     }
     let tpms = &mut model.tpms;
+    if let Some(path) = &tpms.imported {
+        ui.strong(format!("Imported capture · {path}"));
+    } else if tpms.capture_pending() {
+        ui.strong("Radio capture in progress");
+    } else {
+        ui.strong("Live capture workspace");
+    }
     ui.add_space(8.0);
     ui.add_enabled_ui(!tpms.busy, |ui| {
         if model.sim {
@@ -197,7 +204,13 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
             .values()
             .filter_map(|points| points.last().map(|p| p[0]))
             .fold(0.0, f64::max);
-        ui.checkbox(&mut tpms.follow, "Follow latest sensor frame");
+        if tpms.imported.is_some() {
+            if let Some(position) = tpms.playback.controls(ui, tpms.cursor, end) {
+                tpms.cursor = position;
+            }
+        } else {
+            ui.checkbox(&mut tpms.follow, "Follow latest sensor frame");
+        }
         if tpms.follow {
             tpms.cursor = tpms
                 .sensor
@@ -212,6 +225,7 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
             .changed()
         {
             tpms.follow = false;
+            tpms.playback.stop();
         }
         if let Some((sensor, points)) = tpms
             .sensor

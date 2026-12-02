@@ -3,6 +3,7 @@ mod dashboard;
 mod help;
 mod live;
 mod oem;
+mod playback;
 mod state;
 mod tpms;
 mod tpms_view;
