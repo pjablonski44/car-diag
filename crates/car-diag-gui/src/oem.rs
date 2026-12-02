@@ -171,7 +171,7 @@ pub(crate) struct Form {
     interval_ms: u64,
     request: String,
     response: String,
-    bus: CanBus,
+    bus: Option<CanBus>,
     pub rows: Vec<String>,
 }
 
@@ -186,7 +186,7 @@ impl Default for Form {
             interval_ms: 500,
             request: String::new(),
             response: String::new(),
-            bus: CanBus::HsCan,
+            bus: None,
             rows: Vec::new(),
         }
     }
@@ -211,8 +211,25 @@ fn hex(value: &str) -> Option<u16> {
     .ok()
 }
 
+pub(crate) fn bus_picker(
+    ui: &mut egui::Ui,
+    label: &str,
+    selection: &mut Option<CanBus>,
+    fallback: &str,
+) {
+    egui::ComboBox::from_label(label)
+        .selected_text(selection.map_or_else(|| fallback.into(), |bus| bus.to_string()))
+        .show_ui(ui, |ui| {
+            ui.selectable_value(selection, None, fallback);
+            for bus in [CanBus::HsCan, CanBus::MsCan] {
+                ui.selectable_value(selection, Some(bus), bus.to_string());
+            }
+        });
+}
+
 pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
     ui.label("After OEM operations the adapter returns to its normal OBD mode. Run the connection test first.");
+    let default_bus = model.default_bus();
     let form = &mut model.oem;
     let mut action = None;
     ui.add_enabled_ui(model.connected && model.busy.is_none(), |ui| {
@@ -322,17 +339,16 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
         ui.heading("Direct physical address");
         field(ui, "Request ID (hex)", &mut form.request);
         field(ui, "Response ID (hex)", &mut form.response);
-        egui::ComboBox::from_label("CAN bus")
-            .selected_text(form.bus.to_string())
-            .show_ui(ui, |ui| {
-                for bus in [CanBus::HsCan, CanBus::MsCan] {
-                    ui.selectable_value(&mut form.bus, bus, bus.to_string());
-                }
-            });
+        bus_picker(
+            ui,
+            "CAN bus",
+            &mut form.bus,
+            &format!("Connection default ({default_bus})"),
+        );
         let target = hex(&form.request)
             .zip(hex(&form.response))
             .map(|(request, response)| UdsTarget {
-                bus: form.bus,
+                bus: form.bus.unwrap_or(default_bus),
                 request_id: request.into(),
                 response_id: response.into(),
             });

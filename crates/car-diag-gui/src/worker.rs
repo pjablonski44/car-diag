@@ -1,4 +1,4 @@
-use cd_adapter::{Adapter, Protocol, ReadRequest};
+use cd_adapter::{Adapter, CanBus, Protocol, ReadRequest};
 use cd_db::{generic, vehicle::VehicleProfile};
 use cd_diag::{
     read::{self, EcuTarget, ProbeResult},
@@ -39,20 +39,31 @@ pub(crate) enum Endpoint {
     Replay(PathBuf),
     Record(Box<Endpoint>, PathBuf),
     FixedProtocol(Box<Endpoint>, Protocol),
+    DefaultBus(Box<Endpoint>, CanBus),
 }
 
 impl Endpoint {
     fn underlying(&self) -> &Self {
         match self {
-            Self::Record(inner, _) | Self::FixedProtocol(inner, _) => inner.underlying(),
+            Self::Record(inner, _) | Self::FixedProtocol(inner, _) | Self::DefaultBus(inner, _) => {
+                inner.underlying()
+            }
             _ => self,
         }
     }
 
     fn protocol(&self) -> Option<Protocol> {
         match self {
-            Self::Record(inner, _) => inner.protocol(),
+            Self::Record(inner, _) | Self::DefaultBus(inner, _) => inner.protocol(),
             Self::FixedProtocol(_, protocol) => Some(*protocol),
+            _ => None,
+        }
+    }
+
+    fn bus(&self) -> Option<CanBus> {
+        match self {
+            Self::Record(inner, _) | Self::FixedProtocol(inner, _) => inner.bus(),
+            Self::DefaultBus(_, bus) => Some(*bus),
             _ => None,
         }
     }
@@ -337,7 +348,7 @@ fn open_transport(endpoint: &Endpoint) -> Answer<Box<dyn Transport>> {
         Endpoint::Simulator => Box::new(cd_sim::Vehicle::default().stationary(true).transport()),
         Endpoint::Replay(path) => Box::new(replay(BufReader::new(File::open(path).map_err(|err| err.to_string())?)).map_err(|err| err.to_string())?),
         Endpoint::Record(inner, path) => Box::new(RecordingTransport::new(open_transport(inner)?, cd_diag::new_private_file(path).map_err(|err| err.to_string())?)),
-        Endpoint::FixedProtocol(inner, _) => return open_transport(inner),
+        Endpoint::FixedProtocol(inner, _) | Endpoint::DefaultBus(inner, _) => return open_transport(inner),
     };
     Ok(transport)
 }
@@ -382,6 +393,11 @@ fn test_connection(
     if let Some(sti) = identity.sti {
         details.push(format!("STN identity: {sti}"));
     }
+    if let Some(bus) = endpoint.bus() {
+        adapter.select_stn_bus(bus).map_err(|err| err.to_string())?;
+        adapter.initialize().map_err(|err| err.to_string())?;
+        details.push(format!("STN default for physical diagnostics: {bus}."));
+    }
     details.push(match adapter.voltage() {
         Ok(volts) => format!("Adapter supply: {volts:.1} V"),
         Err(err) => format!("Adapter supply measurement unavailable: {err}"),
@@ -402,12 +418,7 @@ fn test_connection(
     let targets: Vec<_> = profile
         .into_iter()
         .flat_map(|profile| &profile.ecus)
-        .map(|ecu| EcuTarget {
-            name: &ecu.name,
-            bus: ecu.bus,
-            request_id: ecu.request_id,
-            response_id: ecu.response_id,
-        })
+        .map(|ecu| EcuTarget::from_profile(ecu, endpoint.bus().unwrap_or(CanBus::HsCan)))
         .collect();
     read::probe(&mut adapter, protocol, &targets, |event| {
         details.push(match event {

@@ -364,7 +364,14 @@ fn test_connection(
         profile
             .ecus
             .iter()
-            .map(|ecu| (ecu.request_id, ecu.response_id, ecu.name.clone(), ecu.bus))
+            .map(|ecu| {
+                (
+                    ecu.request_id,
+                    ecu.response_id,
+                    ecu.name.clone(),
+                    ecu.bus.unwrap_or_default(),
+                )
+            })
             .collect()
     } else {
         (0x7e0..=0x7e7)
@@ -573,7 +580,7 @@ mod tests {
         });
         let mut profile = VehicleProfile::load_named("simulator").unwrap();
         profile.ecus.truncate(1);
-        profile.ecus[0].bus = cd_db::vehicle::Bus::MsCan;
+        profile.ecus[0].bus = Some(cd_db::vehicle::Bus::MsCan);
         profile.ecus[0].request_id = 0x760;
         profile.ecus[0].response_id = 0x768;
         test_connection(&mut adapter, Protocol::Can11Bit500, Some(&profile)).unwrap();

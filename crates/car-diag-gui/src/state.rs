@@ -71,6 +71,7 @@ pub(crate) struct Model {
     pub can_interface: String,
     pub can_bitrate: u32,
     pub protocol: Option<cd_adapter::Protocol>,
+    pub stn_bus: Option<cd_adapter::CanBus>,
     pub tcp_port: String,
     pub tcp: String,
     pub replay: String,
@@ -125,6 +126,7 @@ impl Model {
             can_interface: "can0".into(),
             can_bitrate: 500_000,
             protocol: None,
+            stn_bus: None,
             tcp_port: String::new(),
             tcp: String::new(),
             replay: String::new(),
@@ -480,6 +482,9 @@ impl Model {
         }) {
             endpoint = Endpoint::FixedProtocol(Box::new(endpoint), protocol);
         }
+        if let Some(bus) = self.configured_stn_bus() {
+            endpoint = Endpoint::DefaultBus(Box::new(endpoint), bus);
+        }
         if !self.replaying() && !self.socket_can() && !self.trace.trim().is_empty() {
             endpoint = Endpoint::Record(Box::new(endpoint), PathBuf::from(self.trace.trim()));
         }
@@ -523,6 +528,16 @@ impl Model {
 
     pub fn socket_can(&self) -> bool {
         !self.sim && !self.replaying() && self.kind == Kind::SocketCan
+    }
+
+    fn configured_stn_bus(&self) -> Option<cd_adapter::CanBus> {
+        self.stn_bus
+            .filter(|_| self.manual && !self.sim && !self.replaying() && !self.socket_can())
+    }
+
+    pub fn default_bus(&self) -> cd_adapter::CanBus {
+        self.configured_stn_bus()
+            .unwrap_or(cd_adapter::CanBus::HsCan)
     }
 
     pub fn can_clear_dtcs(&self) -> bool {

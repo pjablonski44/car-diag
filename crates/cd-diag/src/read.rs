@@ -1,5 +1,5 @@
 use cd_adapter::{Adapter, CanBus, Error, Protocol, ReadRequest, UdsTarget};
-use cd_db::vehicle::Bus;
+use cd_db::vehicle::{Bus, EcuProfile};
 use cd_protocol::{obd, Mode, ProtocolError};
 use cd_transport::Transport;
 
@@ -36,7 +36,20 @@ pub fn probe_named(
     }
 }
 
-impl EcuTarget<'_> {
+impl<'a> EcuTarget<'a> {
+    pub fn from_profile(ecu: &'a EcuProfile, default_bus: CanBus) -> Self {
+        let bus = ecu.bus.unwrap_or(match default_bus {
+            CanBus::HsCan => Bus::HsCan,
+            CanBus::MsCan => Bus::MsCan,
+        });
+        Self {
+            name: &ecu.name,
+            bus,
+            request_id: ecu.request_id,
+            response_id: ecu.response_id,
+        }
+    }
+
     pub fn address(&self) -> UdsTarget {
         UdsTarget {
             bus: match self.bus {
@@ -145,4 +158,30 @@ pub fn vin(adapter: &mut Adapter<impl Transport>) -> Result<Vec<Reply<String>>, 
     read(adapter, ReadRequest::VehicleInfo(2), |data| {
         obd::can_vin(data).map(str::to_owned)
     })
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn a_declared_bus_overrides_the_connection_default() {
+        let mut ecu: EcuProfile =
+            serde_json::from_str(r#"{"name":"test","request_id":2016,"response_id":2024}"#)
+                .unwrap();
+        assert_eq!(
+            EcuTarget::from_profile(&ecu, CanBus::MsCan).address().bus,
+            CanBus::MsCan
+        );
+        ecu.bus = Some(Bus::HsCan);
+        assert_eq!(
+            EcuTarget::from_profile(&ecu, CanBus::MsCan).address().bus,
+            CanBus::HsCan
+        );
+        ecu.bus = Some(Bus::MsCan);
+        assert_eq!(
+            EcuTarget::from_profile(&ecu, CanBus::HsCan).address().bus,
+            CanBus::MsCan
+        );
+    }
 }

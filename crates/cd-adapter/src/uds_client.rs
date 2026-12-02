@@ -31,6 +31,30 @@ pub struct UdsTarget {
 }
 
 impl<T: Transport> Adapter<T> {
+    pub fn select_stn_bus(&mut self, bus: CanBus) -> Result<(), Error> {
+        self.protocol = None;
+        self.header_width = None;
+        self.uds_bus = None;
+        self.capabilities.can_flow_control = false;
+        self.capabilities.can_rx_filter = false;
+        let command = match bus {
+            CanBus::HsCan => "STP33",
+            CanBus::MsCan => "STP53",
+        };
+        if !self.capabilities.reports_stn || !self.probe_ok(command)? {
+            return Err(Error::BusUnavailable(bus));
+        }
+        let confirmed = match self.command("STPR") {
+            Ok(reply) => stn_preset(&reply) == Some(bus),
+            Err(Error::Rejected(_) | Error::NoData | Error::Malformed(_)) => false,
+            Err(err) => return Err(err),
+        };
+        if !confirmed {
+            return Err(Error::BusUnconfirmed(bus));
+        }
+        Ok(())
+    }
+
     /// Switch to a physical 11-bit CAN diagnostic target. Reinitialize before
     /// returning to functional OBD diagnostics.
     pub fn uds(&mut self, target: UdsTarget) -> Result<UdsSession<'_, T>, Error> {
@@ -69,21 +93,7 @@ impl<T: Transport> Adapter<T> {
             self.capabilities.can_flow_control = false;
             self.capabilities.can_rx_filter = false;
             if self.capabilities.reports_stn {
-                let command = match target.bus {
-                    CanBus::HsCan => "STP33",
-                    CanBus::MsCan => "STP53",
-                };
-                if !self.probe_ok(command)? {
-                    return Err(Error::BusUnavailable(target.bus));
-                }
-                let confirmed = match self.command("STPR") {
-                    Ok(reply) => stn_preset(&reply) == Some(target.bus),
-                    Err(Error::Rejected(_) | Error::NoData | Error::Malformed(_)) => false,
-                    Err(err) => return Err(err),
-                };
-                if !confirmed {
-                    return Err(Error::BusUnconfirmed(target.bus));
-                }
+                self.select_stn_bus(target.bus)?;
             } else if !self.probe_ok("ATSP6")? {
                 return Err(Error::BusUnavailable(target.bus));
             }

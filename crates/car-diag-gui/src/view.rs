@@ -216,7 +216,8 @@ fn connection(ui: &mut Ui, model: &mut Model) {
                             ui.selectable_value(&mut model.protocol, Some(protocol), format!("{protocol:?}"));
                         }
                     });
-                ui.label("For an STN physical ECU, choose HS-CAN or MS-CAN in the explicit bus test below.");
+                crate::oem::bus_picker(ui, "STN default bus", &mut model.stn_bus, "Automatic (HS-CAN)");
+                ui.label("This default applies to physical diagnostics unless the ECU or request declares a bus. Generic emissions OBD remains on its standard protocol.");
             }
         }
         if !model.sim {
@@ -277,12 +278,7 @@ fn connection(ui: &mut Ui, model: &mut Model) {
         .into_iter()
         .flat_map(|profile| &profile.ecus)
         .map(|ecu| {
-            let target = cd_diag::read::EcuTarget {
-                name: &ecu.name,
-                bus: ecu.bus,
-                request_id: ecu.request_id,
-                response_id: ecu.response_id,
-            };
+            let target = cd_diag::read::EcuTarget::from_profile(ecu, model.default_bus());
             (
                 format!("Probe {} ({})", target.name, target.address().bus),
                 target.address(),
