@@ -10,7 +10,7 @@ Platform and year ranges help identify candidates. An overlay applies to an exac
 | --- | --- | --- | --- | --- |
 | Toyota | Corolla Cross 2.0 L Hybrid (M20A-FXS) | 2025 | TNGA GA-C | Added · `toyota-corolla-cross-2025` |
 | Lexus | LBX 1.5 L Hybrid (M15A-FXE) | 2025 | TNGA GA-B | Added · `lexus-lbx-2025` |
-| Toyota | Corolla Cross 1.8 L Hybrid | 2025 | TNGA GA-C | Planned |
+| Toyota | Corolla Cross 1.8 L Hybrid (2ZR-FXE) | 2025 | TNGA GA-C | Added · `toyota-corolla-cross-2025-2zr-fxe` |
 | Toyota | Yaris Cross Hybrid | 2021–2025 | TNGA GA-B | Planned |
 | Toyota | Yaris Hybrid | 2020–2025 | TNGA GA-B | Planned |
 | Toyota | Corolla Hybrid | 2019–2025 | TNGA GA-C | Planned |
@@ -42,11 +42,12 @@ Platform and year ranges help identify candidates. An overlay applies to an exac
 | Renault | Clio (fifth generation) | 2019–2025 | CMF-B | Planned |
 | Dacia | Sandero (third generation) | 2021–2025 | CMF-B | Planned |
 
-## Try the two 2025 overlays
+## Try the 2025 overlays
 
 ```sh
 car-diag --sim uds read E100 --overlay toyota-corolla-cross-2025 --ecu engine
+car-diag --sim uds read E100 --overlay toyota-corolla-cross-2025-2zr-fxe --ecu engine
 car-diag --sim uds read E100 --overlay lexus-lbx-2025 --ecu engine
 ```
 
-Both examples decode a synthetic engine coolant temperature on HS-CAN, not a Toyota or Lexus service DID. See [adding a vehicle profile](ADDING_VEHICLES.md) for the evidence required to verify a real-vehicle definition.
+These examples decode a synthetic engine coolant temperature on HS-CAN, not a Toyota or Lexus service DID. See [adding a vehicle profile](ADDING_VEHICLES.md) for the evidence required to verify a real-vehicle definition.
