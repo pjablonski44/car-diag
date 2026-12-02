@@ -476,6 +476,57 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/nissan.json");
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "Nissan");
+        for (market, model, generation, fuel, start, end) in [
+            (Market::Us, "370Z", "Z34", Fuel::Petrol, 2009, 2020),
+            (
+                Market::Us,
+                "Pathfinder",
+                "R52",
+                Fuel::PetrolHybrid,
+                2014,
+                2014,
+            ),
+            (Market::Eu, "Micra", "K15", Fuel::Electric, 2025, 2025),
+            (
+                Market::Eu,
+                "Interstar",
+                "NDA/NDB/NDC",
+                Fuel::Electric,
+                2024,
+                2025,
+            ),
+            (Market::Eu, "NV400", "M*", Fuel::Diesel, 2011, 2022),
+            (Market::Eu, "NV200", "M20M/M20N", Fuel::Diesel, 2009, 2020),
+            (Market::Eu, "NV200", "M20M/M20N", Fuel::Petrol, 2009, 2019),
+            (Market::Eu, "Leaf", "ZE0", Fuel::Electric, 2012, 2018),
+            (Market::Eu, "Note", "E12", Fuel::Petrol, 2013, 2017),
+        ] {
+            assert!(
+                catalog.entries.iter().any(|entry| {
+                    entry.model == model
+                        && entry.generation == generation
+                        && entry.markets.contains(&market)
+                        && entry.fuel == fuel
+                        && entry.years.start == start
+                        && entry.years.end == end
+                }),
+                "missing {market:?} {model} {generation} {fuel:?} ({start}–{end})"
+            );
+        }
+        for (model, fuel, year) in [
+            ("370Z", Fuel::Petrol, 2021),
+            ("Pathfinder", Fuel::PetrolHybrid, 2015),
+        ] {
+            assert!(
+                !catalog.entries.iter().any(|entry| {
+                    entry.model == model
+                        && entry.markets.contains(&Market::Us)
+                        && entry.fuel == fuel
+                        && (entry.years.start..=entry.years.end).contains(&year)
+                }),
+                "unexpected US {model} {fuel:?} for {year}"
+            );
+        }
         for (model, generation, fuel, year) in [
             ("NV200", "M20M/M20N", Fuel::Diesel, 2009),
             ("NV200", "M20M/M20N", Fuel::Petrol, 2009),

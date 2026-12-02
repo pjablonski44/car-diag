@@ -71,12 +71,13 @@
     {
       "model": "370Z",
       "generation": "Z34",
-      "years": {"start": 2009, "end": 2021},
+      "years": {"start": 2009, "end": 2020},
       "markets": ["us"],
       "fuel": "petrol",
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 370Z, 370Z Roadster, 370z)."},
-        {"url": "https://en.wikipedia.org/wiki/Nissan_Z-car", "note": "US nameplate and series history."}
+        {"url": "https://en.wikipedia.org/wiki/Nissan_Z-car", "note": "US nameplate and series history."},
+        {"url": "https://www.motorauthority.com/news/1131059_there-is-no-2021-nissan-370z", "note": "A Nissan US spokesperson confirmed that 2021 sales were of 2020 model-year stock."}
       ]
     },
     {
@@ -435,6 +436,19 @@
       ]
     },
     {
+      "model": "Interstar",
+      "generation": "NDA/NDB/NDC",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://europe.nissannews.com/en-GB/releases/the-big-van-for-bold-business-all-new-interstar-available-now-in-dealerships", "note": "Nissan Europe announces dealer availability of the Interstar-e in November 2024."},
+        {"url": "https://france.nissannews.com/fr-FR/releases/le-nissan-interstar-e-100-electrique-accessible-des-47-600-euros", "note": "Nissan France publishes local Interstar-e pricing in November 2024."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/interstar/nda-ndb-ndc/339396/", "note": "ADAC dates the German electric NDA/NDB/NDC variant from February 2025."},
+        {"url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=count%28*%29&%24where=merk%3D%27NISSAN%27+and+datum_eerste_toelating%3Ddatum_eerste_tenaamstelling_in_nederland+and+handelsbenaming%3D%27NISSAN+INTERSTAR-E%27+and+type%3D%27NDA%27+and+datum_eerste_toelating+between+20250101+and+20251231", "note": "Dutch RDW confirms first registrations of the Interstar-e type NDA in 2025."}
+      ]
+    },
+    {
       "model": "Juke",
       "generation": "F15",
       "years": {"start": 2010, "end": 2019},
@@ -545,10 +559,11 @@
     {
       "model": "Leaf",
       "generation": "ZE0",
-      "years": {"start": 2012, "end": 2017},
+      "years": {"start": 2012, "end": 2018},
       "markets": ["eu"],
       "fuel": "electric",
       "source": [
+        {"url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=count%28*%29&%24where=merk%3D%27NISSAN%27+and+datum_eerste_toelating%3Ddatum_eerste_tenaamstelling_in_nederland+and+handelsbenaming%3D%27NISSAN+LEAF+30KWH%27+and+type%3D%27ZE0%27+and+datum_eerste_toelating+between+20180101+and+20181231", "note": "Dutch RDW records 2018 first registrations of the outgoing ZE0 30 kWh, distinct from the ZE1."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/leaf/ze0-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/leaf/ze0/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -716,6 +731,17 @@
       ]
     },
     {
+      "model": "Micra",
+      "generation": "K15",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://france.nissannews.com/fr-FR/releases/joueuse-compacte-et-agile-la-nouvelle-nissan-micra-100-electrique-debarque-en-ville-a-partir-de-28-000", "note": "Nissan France opened orders on July 10, 2025, with deliveries planned from October."},
+        {"url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=count%28*%29&%24where=merk%3D%27NISSAN%27+and+datum_eerste_toelating%3Ddatum_eerste_tenaamstelling_in_nederland+and+handelsbenaming%3D%27NISSAN+MICRA%27+and+type%3D%27K15%27+and+datum_eerste_toelating+between+20250101+and+20251231", "note": "Dutch RDW identifies Micra type K15 and confirms Dutch first registrations in 2025."}
+      ]
+    },
+    {
       "model": "Murano",
       "generation": "Z50",
       "years": {"start": 2005, "end": 2008},
@@ -869,10 +895,11 @@
     {
       "model": "Note",
       "generation": "E12",
-      "years": {"start": 2013, "end": 2016},
+      "years": {"start": 2013, "end": 2017},
       "markets": ["eu"],
       "fuel": "petrol",
       "source": [
+        {"url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=count%28*%29&%24where=merk%3D%27NISSAN%27+and+datum_eerste_toelating%3Ddatum_eerste_tenaamstelling_in_nederland+and+handelsbenaming+in+%28%27NOTE%27%2C%27NISSAN+NOTE%27%29+and+type%3D%27E12%27+and+cilinderinhoud%3D1198+and+datum_eerste_toelating+between+20170101+and+20171231", "note": "Dutch RDW dates first registrations of the E12 1.2-litre petrol Note to 2017."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/note/e12/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
     },
@@ -889,10 +916,12 @@
     {
       "model": "NV200",
       "generation": "M20M/M20N",
-      "years": {"start": 2009, "end": 2018},
+      "years": {"start": 2009, "end": 2020},
       "markets": ["eu"],
       "fuel": "diesel",
       "source": [
+        {"url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=count%28*%29&%24where=merk%3D%27NISSAN%27+and+datum_eerste_toelating%3Ddatum_eerste_tenaamstelling_in_nederland+and+handelsbenaming%3D%27NISSAN+NV200%27+and+type%3D%27M20N%27+and+cilinderinhoud%3D1461+and+datum_eerste_toelating+between+20190101+and+20201231", "note": "Dutch RDW dates first registrations of the M20N 1461 cc NV200 to 2019–2020; Nissan Netherlands identifies the 1461 cc engine as diesel."},
+        {"url": "https://www.nissan.nl/content/dam/Nissan/nissan_europe/NL/brochures/tds/TDS_Nissan_NV200-VAN_NL.pdf", "note": "Nissan Netherlands technical sheet identifies the 1461 cc diesel and 1598 cc petrol variants."},
         {"url": "https://www.autoservicepraxis.de/automobile/artikel/kleintransporter-nissan-nv-kostet-ab-13-100-euro-2505714", "note": "Period German reporting confirms the 1.5-litre diesel van and five-seat combi at the 2009 launch."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/nv200/m20m-m20n/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -900,10 +929,12 @@
     {
       "model": "NV200",
       "generation": "M20M/M20N",
-      "years": {"start": 2009, "end": 2018},
+      "years": {"start": 2009, "end": 2019},
       "markets": ["eu"],
       "fuel": "petrol",
       "source": [
+        {"url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=count%28*%29&%24where=merk%3D%27NISSAN%27+and+datum_eerste_toelating%3Ddatum_eerste_tenaamstelling_in_nederland+and+handelsbenaming%3D%27NISSAN+NV200%27+and+type%3D%27M20N%27+and+cilinderinhoud%3D1598+and+datum_eerste_toelating+between+20190101+and+20191231", "note": "Dutch RDW dates first registrations of the M20N 1598 cc NV200 to 2019; Nissan Netherlands identifies the 1598 cc engine as petrol."},
+        {"url": "https://www.nissan.nl/content/dam/Nissan/nissan_europe/NL/brochures/tds/TDS_Nissan_NV200-VAN_NL.pdf", "note": "Nissan Netherlands technical sheet identifies the 1598 cc petrol variant."},
         {"url": "https://www.autoservicepraxis.de/automobile/artikel/kleintransporter-nissan-nv-kostet-ab-13-100-euro-2505714", "note": "Period German reporting confirms the 1.6-litre petrol van and five-seat combi at the 2009 launch."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/nv200/m20m-m20n/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -943,10 +974,11 @@
     {
       "model": "NV400",
       "generation": "M*",
-      "years": {"start": 2011, "end": 2018},
+      "years": {"start": 2011, "end": 2022},
       "markets": ["eu"],
       "fuel": "diesel",
       "source": [
+        {"url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=count%28*%29&%24where=merk%3D%27NISSAN%27+and+datum_eerste_toelating%3Ddatum_eerste_tenaamstelling_in_nederland+and+handelsbenaming%3D%27NISSAN+NV400%27+and+type%3D%27M1%27+and+cilinderinhoud%3D2299+and+datum_eerste_toelating+between+20190101+and+20221231", "note": "Dutch RDW records the 2299 cc M1 NV400 first registered in each year from 2019 through 2022, including late registrations during the Interstar transition."},
         {"url": "https://netherlands.nissannews.com/nl-NL/releases/nieuw-offensief", "note": "Nissan Netherlands records the NV400 van launch in November 2011."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/nv400/m/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1018,12 +1050,12 @@
     {
       "model": "Pathfinder",
       "generation": "R52",
-      "years": {"start": 2014, "end": 2015},
+      "years": {"start": 2014, "end": 2014},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
       "source": [
-        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Pathfinder Hybrid 2WD, Pathfinder Hybrid 4WD)."},
-        {"url": "https://www.cars.com/research/nissan-pathfinder/", "note": "US nameplate and series history."}
+        {"url": "https://usa.nissannews.com/en-US/releases/us-2014-nissan-pathfinder-hybrid", "note": "Nissan US documents the 2014 Pathfinder Hybrid."},
+        {"url": "https://usa.nissannews.com/en-US/releases/us-2015-nissan-pathfinder-press-kit", "note": "Nissan US specifies only the 3.5-litre petrol V6 for the 2015 model."}
       ]
     },
     {
