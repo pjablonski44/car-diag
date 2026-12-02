@@ -1,0 +1,2101 @@
+{
+  "version": 1,
+  "make": "Chevrolet",
+  "entries": [
+    {
+      "model": "Alero",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/alero/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Astro",
+      "generation": "Second generation",
+      "years": {"start": 1996, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Astro 2WD (cargo), Astro 2WD (cargo) Conversion, Astro 2WD (passenger))."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Astro", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Avalanche",
+      "generation": "First generation",
+      "years": {"start": 2002, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Avalanche 1500 2WD, Avalanche 1500 4WD, Avalanche 1500 AWD)."},
+        {"url": "https://www.cars.com/research/chevrolet-avalanche/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Avalanche",
+      "generation": "First generation",
+      "years": {"start": 2003, "end": 2006},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Avalanche 1500 2WD, Avalanche 1500 4WD, Avalanche 1500 AWD)."},
+        {"url": "https://www.cars.com/research/chevrolet-avalanche/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Avalanche",
+      "generation": "Second generation",
+      "years": {"start": 2007, "end": 2013},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Avalanche 1500 2WD, Avalanche 1500 4WD)."},
+        {"url": "https://www.cars.com/research/chevrolet-avalanche/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Avalanche",
+      "generation": "Second generation",
+      "years": {"start": 2007, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Avalanche 1500 2WD, Avalanche 1500 4WD)."},
+        {"url": "https://www.cars.com/research/chevrolet-avalanche/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Aveo",
+      "generation": "T200/T250",
+      "years": {"start": 2008, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/aveo/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Aveo",
+      "generation": "T300",
+      "years": {"start": 2011, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/aveo/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Aveo",
+      "generation": "T300",
+      "years": {"start": 2012, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/aveo/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Aveo",
+      "generation": "T200/T250",
+      "years": {"start": 2004, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Aveo, Aveo 5)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Aveo", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Beretta",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1996},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Beretta)."},
+        {"url": "https://www.cars.com/research/chevrolet-beretta/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Blazer",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/blazer/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Blazer",
+      "generation": "Second S-10 Blazer generation",
+      "years": {"start": 1996, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Blazer 2WD, Blazer 4WD, Blazer AWD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Blazer", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Blazer",
+      "generation": "First crossover generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Blazer AWD, Blazer FWD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Blazer", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Blazer EV",
+      "generation": "First generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Blazer EV AWD, Blazer EV AWD SS, Blazer EV FWD)."},
+        {"url": "https://www.cars.com/research/chevrolet-blazer_ev/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Bolt EUV",
+      "generation": "First generation",
+      "years": {"start": 2022, "end": 2023},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Bolt EUV)."},
+        {"url": "https://www.cars.com/research/chevrolet-bolt_euv/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Bolt EV",
+      "generation": "First generation",
+      "years": {"start": 2017, "end": 2023},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Bolt EV)."},
+        {"url": "https://www.cars.com/research/chevrolet-bolt_ev/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "C/K 1500",
+      "generation": "GMT400",
+      "years": {"start": 1996, "end": 1999},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. C1500 Pickup 2WD, K1500 Pickup 4WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_C/K_(fourth_generation)", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "C/K 1500",
+      "generation": "GMT400",
+      "years": {"start": 1997, "end": 1998},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. K1500 Pickup 4WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_C/K_(fourth_generation)", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "C/K 2500",
+      "generation": "GMT400",
+      "years": {"start": 1996, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Pickup 2500 2WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_C/K_(fourth_generation)", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "C/K 2500",
+      "generation": "GMT400",
+      "years": {"start": 1997, "end": 1998},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Pickup 2500 2WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_C/K_(fourth_generation)", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Camaro",
+      "generation": "4. Generation",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/camaro/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Camaro",
+      "generation": "5. Generation",
+      "years": {"start": 2011, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/camaro/5generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/camaro/5generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Camaro",
+      "generation": "6. Generation",
+      "years": {"start": 2016, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/camaro/6generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Camaro",
+      "generation": "Fourth generation",
+      "years": {"start": 1996, "end": 2002},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Camaro)."},
+        {"url": "https://www.cars.com/research/chevrolet-camaro/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Camaro",
+      "generation": "Fifth generation",
+      "years": {"start": 2010, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Camaro)."},
+        {"url": "https://www.cars.com/research/chevrolet-camaro/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Camaro",
+      "generation": "Sixth generation",
+      "years": {"start": 2016, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Camaro)."},
+        {"url": "https://www.cars.com/research/chevrolet-camaro/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Caprice",
+      "generation": "Fourth generation",
+      "years": {"start": 1996, "end": 1996},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Caprice/Impala, Caprice/Impala Wagon)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Caprice", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Captiva",
+      "generation": "1. Generation",
+      "years": {"start": 2006, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/captiva/1generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/captiva/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/captiva/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Captiva",
+      "generation": "1. Generation",
+      "years": {"start": 2006, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/captiva/1generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/captiva/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/captiva/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Captiva Sport",
+      "generation": "First US generation",
+      "years": {"start": 2012, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Captiva AWD, Captiva FWD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Captiva_Sport", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Captiva Sport",
+      "generation": "First US generation",
+      "years": {"start": 2013, "end": 2015},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Captiva AWD, Captiva FWD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Captiva_Sport", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Cavalier",
+      "generation": "Third generation",
+      "years": {"start": 1996, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Cavalier)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Cavalier", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Cavalier",
+      "generation": "Third generation",
+      "years": {"start": 2000, "end": 2004},
+      "markets": ["us"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Cavalier (Bi-fuel CNG), Cavalier Dual-fuel)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Cavalier", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "City Express",
+      "generation": "First generation",
+      "years": {"start": 2015, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. City Express Cargo Van)."},
+        {"url": "https://www.cars.com/research/chevrolet-city_express/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Classic",
+      "generation": "Fifth Malibu generation (fleet carryover)",
+      "years": {"start": 2004, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Classic)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Malibu", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Classic",
+      "generation": "Sixth Malibu generation (fleet carryover)",
+      "years": {"start": 2008, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Classic)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Malibu", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Cobalt",
+      "generation": "First generation",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Cobalt, Cobalt Coupe, Cobalt SS Coupe)."},
+        {"url": "https://www.cars.com/research/chevrolet-cobalt/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Colorado",
+      "generation": "First generation",
+      "years": {"start": 2004, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Colorado 2WD, Colorado 4WD, Colorado Cab Chassis inc 2WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/colorado/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Colorado",
+      "generation": "Second generation",
+      "years": {"start": 2015, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Colorado 2WD, Colorado 4WD, Colorado Cab Chassis 2WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/colorado/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Colorado",
+      "generation": "Second generation",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Colorado 2WD, Colorado 4WD, Colorado ZR2 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/colorado/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Colorado",
+      "generation": "Third generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Colorado 2WD, Colorado 4WD, Colorado Mud Terrain Tires 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/colorado/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Corsica",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1996},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Corsica)."},
+        {"url": "https://www.cars.com/research/chevrolet-corsica/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Corvette",
+      "generation": "C5",
+      "years": {"start": 2001, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/corvette/c5/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Corvette",
+      "generation": "C6",
+      "years": {"start": 2005, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/corvette/c6-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/corvette/c6/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Corvette",
+      "generation": "C7",
+      "years": {"start": 2014, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/corvette/c7/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Corvette",
+      "generation": "C8",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/corvette/c8/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Corvette",
+      "generation": "C8",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://news.chevroleteurope.com/en/chevrolet/newsroom.detail.html/Pages/news/eur/en/chevrolet/2025/06-06-Chevrolet-Corvette-E-Ray.html", "note": "Chevrolet Europe's 2025 C8 E-Ray launch and non-plug-in hybrid powertrain."},
+        {"url": "https://www.chevroleteurope.com/de-de/corvette/e-ray", "note": "German-market E-Ray listing."}
+      ]
+    },
+    {
+      "model": "Corvette",
+      "generation": "C4",
+      "years": {"start": 1996, "end": 1996},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Corvette)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Corvette",
+      "generation": "C5",
+      "years": {"start": 1997, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Corvette)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Corvette",
+      "generation": "C6",
+      "years": {"start": 2005, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Corvette)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Corvette",
+      "generation": "C7",
+      "years": {"start": 2014, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Corvette, Corvette Z06, Corvette ZR1)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Corvette",
+      "generation": "C8",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Corvette, Corvette Z06, Corvette Z06 Carbon Aero)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Corvette",
+      "generation": "C8",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Corvette E-RAY, Corvette E-Ray)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Cruze",
+      "generation": "1. Generation",
+      "years": {"start": 2011, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Cruze",
+      "generation": "1. Generation",
+      "years": {"start": 2011, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Cruze",
+      "generation": "J300",
+      "years": {"start": 2011, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Cruze, Cruze Eco)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Cruze", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Cruze",
+      "generation": "J300",
+      "years": {"start": 2014, "end": 2015},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Cruze)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Cruze", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Cruze",
+      "generation": "D2LC",
+      "years": {"start": 2016, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Cruze, Cruze Hatchback, Cruze Premier)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Cruze", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Cruze",
+      "generation": "D2LC",
+      "years": {"start": 2017, "end": 2019},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Cruze, Cruze Hatchback)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Cruze", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Cruze Limited",
+      "generation": "J300 carryover",
+      "years": {"start": 2016, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Cruze Limited, Cruze Limited  Eco)."},
+        {"url": "https://www.cars.com/research/chevrolet-cruze_limited-2016/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Epica",
+      "generation": "1. Generation",
+      "years": {"start": 2006, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/epica/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Epica",
+      "generation": "1. Generation",
+      "years": {"start": 2007, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/epica/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Equinox",
+      "generation": "First generation",
+      "years": {"start": 2005, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Equinox AWD, Equinox FWD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/equinox/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Equinox",
+      "generation": "Second generation",
+      "years": {"start": 2010, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Equinox AWD, Equinox FWD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/equinox/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Equinox",
+      "generation": "Second generation",
+      "years": {"start": 2011, "end": 2017},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Equinox AWD, Equinox FWD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/equinox/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Equinox",
+      "generation": "Third generation",
+      "years": {"start": 2018, "end": 2019},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Equinox AWD, Equinox FWD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/equinox/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Equinox",
+      "generation": "Third generation",
+      "years": {"start": 2018, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Equinox AWD, Equinox FWD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/equinox/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Equinox",
+      "generation": "Fourth generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Equinox AWD, Equinox FWD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/equinox/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Equinox EV",
+      "generation": "First generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Equinox EV AWD, Equinox EV AWD (11 kW Charger), Equinox EV AWD (19 kW Charger))."},
+        {"url": "https://www.cars.com/research/chevrolet-equinox_ev/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Evanda",
+      "generation": "1. Generation",
+      "years": {"start": 2005, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/evanda/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Express",
+      "generation": "GMT600",
+      "years": {"start": 1996, "end": 2002},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Express 1500/2500 2WD, Van 1500/2500 2WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Express", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Express",
+      "generation": "GMT610",
+      "years": {"start": 2003, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Express 1500 2WD Cargo, Express 1500 2WD Passenger, Express 1500 AWD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Express", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Express",
+      "generation": "GMT610",
+      "years": {"start": 2004, "end": 2004},
+      "markets": ["us"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Express Cargo (Bi-fuel), Express Cargo (dedicated CNG), Express Passenger (Bi-fuel))."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Express", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Express",
+      "generation": "GMT610",
+      "years": {"start": 2007, "end": 2015},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Express 1500 2WD Cargo, Express 1500 2WD Conversion Cargo, Express 1500 2WD Passenger)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Express", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "HHR",
+      "generation": "1. Generation",
+      "years": {"start": 2008, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/hhr/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "HHR",
+      "generation": "First generation",
+      "years": {"start": 2006, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. HHR FWD, HHR Panel FWD)."},
+        {"url": "https://www.cars.com/research/chevrolet-hhr/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "HHR",
+      "generation": "First generation",
+      "years": {"start": 2009, "end": 2011},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. HHR FWD, HHR Panel FWD)."},
+        {"url": "https://www.cars.com/research/chevrolet-hhr/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Impala",
+      "generation": "Seventh generation",
+      "years": {"start": 1996, "end": 1996},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.chevrolet.com/legacy/impala", "note": "Chevrolet's retrospective identifies the 1996 Impala SS."},
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA groups the 1996 gasoline sedan with Caprice."}
+      ]
+    },
+    {
+      "model": "Impala",
+      "generation": "Eighth generation",
+      "years": {"start": 2000, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Impala, Impala Police)."},
+        {"url": "https://www.cars.com/research/chevrolet-impala/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Impala",
+      "generation": "Ninth generation",
+      "years": {"start": 2006, "end": 2013},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Impala)."},
+        {"url": "https://www.cars.com/research/chevrolet-impala/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Impala",
+      "generation": "Ninth generation",
+      "years": {"start": 2006, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Impala)."},
+        {"url": "https://www.cars.com/research/chevrolet-impala/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Impala",
+      "generation": "Ninth generation",
+      "years": {"start": 2012, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Impala)."},
+        {"url": "https://www.cars.com/research/chevrolet-impala/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Impala",
+      "generation": "Tenth generation",
+      "years": {"start": 2014, "end": 2020},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Impala)."},
+        {"url": "https://www.cars.com/research/chevrolet-impala/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Impala",
+      "generation": "Tenth generation",
+      "years": {"start": 2014, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Impala)."},
+        {"url": "https://www.cars.com/research/chevrolet-impala/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Impala",
+      "generation": "Tenth generation",
+      "years": {"start": 2014, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Impala eAssist)."},
+        {"url": "https://www.cars.com/research/chevrolet-impala/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Impala",
+      "generation": "Tenth generation",
+      "years": {"start": 2015, "end": 2016},
+      "markets": ["us"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Impala Bi-Fuel  (CNG))."},
+        {"url": "https://www.cars.com/research/chevrolet-impala/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Impala Limited",
+      "generation": "Ninth generation (fleet carryover)",
+      "years": {"start": 2014, "end": 2016},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Impala Limited)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Impala", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Kalos",
+      "generation": "1. Generation",
+      "years": {"start": 2005, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/kalos/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Lacetti",
+      "generation": "1. Generation",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/lacetti/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Lacetti",
+      "generation": "1. Generation",
+      "years": {"start": 2007, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/lacetti/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Lumina",
+      "generation": "Second generation",
+      "years": {"start": 1996, "end": 2001},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Lumina, Lumina/Monte Carlo)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Lumina", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Lumina APV",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1996},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Lumina Minivan 2WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Lumina_APV", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Malibu",
+      "generation": "1. Generation",
+      "years": {"start": 2012, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/malibu/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Malibu",
+      "generation": "1. Generation",
+      "years": {"start": 2012, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/malibu/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Malibu",
+      "generation": "Fifth generation",
+      "years": {"start": 1997, "end": 2003},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Malibu)."},
+        {"url": "https://www.cars.com/research/chevrolet-malibu/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Malibu",
+      "generation": "Sixth generation",
+      "years": {"start": 2004, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Malibu, Malibu Maxx)."},
+        {"url": "https://www.cars.com/research/chevrolet-malibu/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Malibu",
+      "generation": "Seventh generation",
+      "years": {"start": 2008, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Malibu)."},
+        {"url": "https://www.cars.com/research/chevrolet-malibu/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Malibu",
+      "generation": "Seventh generation",
+      "years": {"start": 2008, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Malibu Hybrid)."},
+        {"url": "https://www.cars.com/research/chevrolet-malibu/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Malibu",
+      "generation": "Seventh generation",
+      "years": {"start": 2009, "end": 2012},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Malibu)."},
+        {"url": "https://www.cars.com/research/chevrolet-malibu/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Malibu",
+      "generation": "Eighth generation",
+      "years": {"start": 2013, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Malibu)."},
+        {"url": "https://www.cars.com/research/chevrolet-malibu/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Malibu",
+      "generation": "Eighth generation",
+      "years": {"start": 2013, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Malibu eAssist)."},
+        {"url": "https://www.cars.com/research/chevrolet-malibu/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Malibu",
+      "generation": "Ninth generation",
+      "years": {"start": 2016, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Malibu)."},
+        {"url": "https://www.cars.com/research/chevrolet-malibu/", "note": "US nameplate and series history."},
+        {"url": "https://www.caranddriver.com/chevrolet/malibu", "note": "US model-year 2025 Malibu was sold unchanged, despite production ending in calendar 2024."}
+      ]
+    },
+    {
+      "model": "Malibu",
+      "generation": "Ninth generation",
+      "years": {"start": 2016, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Malibu Hybrid)."},
+        {"url": "https://www.cars.com/research/chevrolet-malibu/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Malibu Limited",
+      "generation": "Eighth generation (fleet carryover)",
+      "years": {"start": 2016, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Malibu Limited)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Malibu", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Matiz",
+      "generation": "1. Generation",
+      "years": {"start": 2005, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/matiz/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Matiz",
+      "generation": "2. Generation",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/matiz/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/matiz/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Metro",
+      "generation": "Third Metro generation",
+      "years": {"start": 1998, "end": 2001},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Metro)."},
+        {"url": "https://en.wikipedia.org/wiki/Geo_Metro", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Monte Carlo",
+      "generation": "Fifth generation",
+      "years": {"start": 1996, "end": 1999},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Monte_Carlo", "note": "Fifth-generation Monte Carlo model years."},
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA lists the gasoline Monte Carlo together with Lumina in this period."}
+      ]
+    },
+    {
+      "model": "Monte Carlo",
+      "generation": "Sixth generation",
+      "years": {"start": 2000, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA combines gasoline Lumina/Monte Carlo records for model year 2000."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Monte_Carlo", "note": "Sixth-generation Monte Carlo launches for 2000."}
+      ]
+    },
+    {
+      "model": "Monte Carlo",
+      "generation": "Sixth generation",
+      "years": {"start": 2006, "end": 2007},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Monte Carlo)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Monte_Carlo", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Nubira",
+      "generation": "1. Generation",
+      "years": {"start": 2005, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/nubira/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Orlando",
+      "generation": "1. Generation",
+      "years": {"start": 2011, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/orlando/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Orlando",
+      "generation": "1. Generation",
+      "years": {"start": 2011, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/orlando/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Prizm",
+      "generation": "Third Prizm generation",
+      "years": {"start": 1998, "end": 2002},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Prizm)."},
+        {"url": "https://en.wikipedia.org/wiki/Geo_Prizm", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Rezzo",
+      "generation": "1. Generation",
+      "years": {"start": 2005, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/rezzo/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S-10",
+      "generation": "Second generation",
+      "years": {"start": 1996, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S10 Pickup 2WD, S10 Pickup 4WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_S-10", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "S-10",
+      "generation": "Second generation",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S10 Pickup 2WD FFV)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_S-10", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "S-10 Electric",
+      "generation": "Second S-10 generation derivative",
+      "years": {"start": 1998, "end": 1998},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S10 Electric)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_S-10_EV", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "S10 Pickup",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/s10-pickup/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Silverado 1500",
+      "generation": "GMT800",
+      "years": {"start": 1999, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado 1500 2WD, Silverado 1500 4WD, Silverado 1500 AWD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/silverado-1500/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Silverado 1500",
+      "generation": "GMT800",
+      "years": {"start": 2003, "end": 2006},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado 1500 2WD, Silverado 1500 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/silverado-1500/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Silverado 1500",
+      "generation": "GMT800",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado 15 Hybrid 2WD, Silverado 15 Hybrid 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/silverado-1500/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Silverado 1500",
+      "generation": "GMT900",
+      "years": {"start": 2007, "end": 2013},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado C15 2WD, Silverado C15 XFE 2WD, Silverado K15 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/silverado-1500/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Silverado 1500",
+      "generation": "GMT900",
+      "years": {"start": 2007, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado C15 2WD, Silverado K15 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/silverado-1500/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Silverado 1500",
+      "generation": "GMT900",
+      "years": {"start": 2009, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado 15 Hybrid 2WD, Silverado 15 Hybrid 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/silverado-1500/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Silverado 1500",
+      "generation": "K2XX",
+      "years": {"start": 2014, "end": 2018},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado C15 2WD, Silverado C15 Cab Chassis 2WD, Silverado K15 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/silverado-1500/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Silverado 1500",
+      "generation": "K2XX",
+      "years": {"start": 2014, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado C15 2WD, Silverado C15 Cab Chassis 2WD, Silverado K15 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/silverado-1500/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Silverado 1500",
+      "generation": "K2XX",
+      "years": {"start": 2016, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado 15 Hybrid 2WD, Silverado 15 Hybrid 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/silverado-1500/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Silverado 1500",
+      "generation": "T1XX",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado 2WD, Silverado 4WD, Silverado C10 2WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/silverado-1500/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Silverado 1500",
+      "generation": "T1XX",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado 2WD, Silverado 4WD, Silverado 4WD TrailBoss)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/silverado-1500/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Silverado 1500",
+      "generation": "T1XX",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado 2WD, Silverado 4WD, Silverado 4WD ZR2)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/silverado-1500/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Silverado 1500 Classic",
+      "generation": "GMT800 carryover",
+      "years": {"start": 2007, "end": 2007},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado Classic 1500 2WD, Silverado Classic 1500 4WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Silverado 1500 Classic",
+      "generation": "GMT800 carryover",
+      "years": {"start": 2007, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado Classic 1500 2WD, Silverado Classic 1500 4WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Silverado 1500 Classic",
+      "generation": "GMT800 carryover",
+      "years": {"start": 2007, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado Classic 15 Hybrid 2WD, Silverado Classic 15 Hybrid 4WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Silverado 1500 LD",
+      "generation": "K2XX carryover",
+      "years": {"start": 2019, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado LD C15 2WD, Silverado LD K15 4WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Silverado 2500",
+      "generation": "GMT800",
+      "years": {"start": 1999, "end": 2000},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado 2500 2WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Silverado 2500",
+      "generation": "GMT800",
+      "years": {"start": 2002, "end": 2002},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado 2500 2WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Silverado 2500",
+      "generation": "GMT800",
+      "years": {"start": 2003, "end": 2003},
+      "markets": ["us"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado 2500 2WD (Bifuel))."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Silverado 2500 HD",
+      "generation": "GMT800 HD",
+      "years": {"start": 2004, "end": 2005},
+      "markets": ["us"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado 2500 HD 2WD CNG, Silverado 2500 HD 4WD CNG)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Silverado 2500 HD",
+      "generation": "GMT800 HD",
+      "years": {"start": 2005, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado 2500 HD 2WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Silverado EV",
+      "generation": "First generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado EV, Silverado EV (11 kW Charger), Silverado EV (19 kW Charger))."},
+        {"url": "https://www.cars.com/research/chevrolet-silverado_ev/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sonic",
+      "generation": "T300",
+      "years": {"start": 2012, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sonic, Sonic 5, Sonic 5 RS)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Aveo", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Spark",
+      "generation": "1. Generation",
+      "years": {"start": 2010, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/spark/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/spark/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Spark",
+      "generation": "M300",
+      "years": {"start": 2013, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Spark)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Spark", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Spark",
+      "generation": "M400",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Spark, Spark ACTIV)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Spark", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Spark EV",
+      "generation": "M300 derivative",
+      "years": {"start": 2014, "end": 2016},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Spark EV)."},
+        {"url": "https://www.cars.com/research/chevrolet-spark_ev/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "SS",
+      "generation": "First generation",
+      "years": {"start": 2014, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. SS)."},
+        {"url": "https://www.cars.com/research/chevrolet-ss/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "SSR",
+      "generation": "First generation",
+      "years": {"start": 2003, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. SSR Pickup 2WD)."},
+        {"url": "https://www.cars.com/research/chevrolet-ssr/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Suburban",
+      "generation": "Eighth generation",
+      "years": {"start": 1996, "end": 1999},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Suburban 1500 2WD, Suburban 1500 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/suburban/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Suburban",
+      "generation": "Ninth generation",
+      "years": {"start": 2000, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Suburban 1500 2WD, Suburban 1500 4WD, Suburban 1500 AWD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/suburban/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Suburban",
+      "generation": "Ninth generation",
+      "years": {"start": 2002, "end": 2006},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Suburban 1500 2WD, Suburban 1500 4WD, Suburban 1500 AWD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/suburban/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Suburban",
+      "generation": "Tenth generation",
+      "years": {"start": 2007, "end": 2014},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Suburban 1500 2WD, Suburban 1500 4WD, Suburban C10 2WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/suburban/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Suburban",
+      "generation": "Tenth generation",
+      "years": {"start": 2007, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Suburban 1500 2WD, Suburban 1500 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/suburban/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Suburban",
+      "generation": "Tenth generation",
+      "years": {"start": 2011, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Suburban 2500 2WD, Suburban 2500 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/suburban/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Suburban",
+      "generation": "Eleventh generation",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Suburban C1500 2WD, Suburban K1500 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/suburban/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Suburban",
+      "generation": "Eleventh generation",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Suburban C1500 2WD, Suburban K1500 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/suburban/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Suburban",
+      "generation": "Twelfth generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Suburban 2WD, Suburban 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/suburban/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Suburban",
+      "generation": "Twelfth generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Suburban 2WD, Suburban 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/suburban/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tahoe",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/tahoe/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tahoe",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1999},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tahoe 1500 2WD, Tahoe 1500 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/tahoe/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tahoe",
+      "generation": "First generation",
+      "years": {"start": 1997, "end": 1999},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tahoe 1500 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/tahoe/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tahoe",
+      "generation": "Second generation",
+      "years": {"start": 2000, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tahoe 1500 2WD, Tahoe 1500 4WD, Tahoe 1500 AWD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/tahoe/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tahoe",
+      "generation": "Second generation",
+      "years": {"start": 2002, "end": 2006},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tahoe 1500 2WD, Tahoe 1500 4WD, Tahoe 1500 AWD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/tahoe/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tahoe",
+      "generation": "Third generation",
+      "years": {"start": 2007, "end": 2014},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tahoe 1500 2WD, Tahoe 1500 4WD, Tahoe 1500 XFE 2WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/tahoe/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tahoe",
+      "generation": "Third generation",
+      "years": {"start": 2007, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tahoe 1500 2WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/tahoe/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tahoe",
+      "generation": "Third generation",
+      "years": {"start": 2008, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tahoe Hybrid 2WD, Tahoe Hybrid 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/tahoe/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tahoe",
+      "generation": "Fourth generation",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tahoe C1500 2WD, Tahoe K1500 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/tahoe/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tahoe",
+      "generation": "Fourth generation",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tahoe C1500 2WD, Tahoe K1500 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/tahoe/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tahoe",
+      "generation": "Fifth generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tahoe 2WD, Tahoe 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/tahoe/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tahoe",
+      "generation": "Fifth generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tahoe 2WD, Tahoe 4WD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/tahoe/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tracker",
+      "generation": "First generation",
+      "years": {"start": 1998, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tracker 2WD Convertible, Tracker 2WD Hardtop, Tracker 4WD Convertible)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Tracker_(Americas)", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tracker",
+      "generation": "Second generation",
+      "years": {"start": 1999, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tracker 2WD Convertible, Tracker 2WD Hardtop, Tracker 4WD Convertible)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Tracker_(Americas)", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Trailblazer",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/trailblazer/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Trailblazer",
+      "generation": "GMT360",
+      "years": {"start": 2002, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. TrailBlazer 2WD, TrailBlazer 4WD, TrailBlazer AWD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Trailblazer", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Trailblazer",
+      "generation": "VSS-F crossover",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Trailblazer AWD, Trailblazer FWD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Trailblazer", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Trailblazer",
+      "generation": "VSS-F crossover",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Trailblazer FWD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Trailblazer", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Trans Sport",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/trans-sport/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Traverse",
+      "generation": "First generation",
+      "years": {"start": 2009, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Traverse AWD, Traverse FWD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/traverse/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Traverse",
+      "generation": "Second generation",
+      "years": {"start": 2018, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Traverse AWD, Traverse FWD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/traverse/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Traverse",
+      "generation": "Third generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Traverse AWD, Traverse FWD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/traverse/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Traverse Limited",
+      "generation": "Second generation (carryover)",
+      "years": {"start": 2024, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Traverse Limited AWD, Traverse Limited FWD)."},
+        {"url": "https://carbuzz.com/cars/chevrolet/traverse/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Trax",
+      "generation": "1. Generation",
+      "years": {"start": 2013, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/trax/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Trax",
+      "generation": "1. Generation",
+      "years": {"start": 2013, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/trax/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Trax",
+      "generation": "First generation",
+      "years": {"start": 2015, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Trax, Trax AWD, Trax FWD)."},
+        {"url": "https://www.cars.com/research/chevrolet-trax/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Trax",
+      "generation": "Second generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Trax)."},
+        {"url": "https://www.cars.com/research/chevrolet-trax/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Trax",
+      "generation": "Second generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Trax)."},
+        {"url": "https://www.cars.com/research/chevrolet-trax/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Uplander",
+      "generation": "First generation",
+      "years": {"start": 2005, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Uplander AWD, Uplander FWD)."},
+        {"url": "https://www.cars.com/research/chevrolet-uplander/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Uplander",
+      "generation": "First generation",
+      "years": {"start": 2007, "end": 2008},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Uplander FWD)."},
+        {"url": "https://www.cars.com/research/chevrolet-uplander/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Venture",
+      "generation": "First generation",
+      "years": {"start": 1997, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Venture 2WD, Venture AWD, Venture FWD)."},
+        {"url": "https://www.cars.com/research/chevrolet-venture/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Volt",
+      "generation": "1. Generation",
+      "years": {"start": 2011, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/volt/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Volt",
+      "generation": "First generation",
+      "years": {"start": 2011, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Volt)."},
+        {"url": "https://www.cars.com/research/chevrolet-volt/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Volt",
+      "generation": "Second generation",
+      "years": {"start": 2016, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Volt)."},
+        {"url": "https://www.cars.com/research/chevrolet-volt/", "note": "US nameplate and series history."}
+      ]
+    }
+  ]
+}
