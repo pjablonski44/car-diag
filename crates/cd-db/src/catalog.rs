@@ -461,6 +461,71 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/chevrolet.json");
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "Chevrolet");
+        for (model, expected) in [("Lumina", &[3.1][..]), ("Monte Carlo", &[3.4, 3.8][..])] {
+            let mut displacements: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model
+                        && entry.markets == [Market::Us]
+                        && entry.fuel == Fuel::Petrol
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&2000))
+                .filter_map(|engine| engine.displacement_l)
+                .collect();
+            displacements.sort_by(f64::total_cmp);
+            assert_eq!(displacements, expected, "{model} 2000");
+        }
+        for model in ["Avalanche", "Suburban"] {
+            let engines: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model
+                        && entry.markets == [Market::Us]
+                        && entry.fuel == Fuel::FlexFuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&2010))
+                .filter_map(|engine| engine.displacement_l)
+                .collect();
+            assert_eq!(engines, [5.3], "{model} 2010");
+        }
+        for (model, year, ratings) in [
+            ("Bolt EV", 2023, &[150.0][..]),
+            ("Bolt EUV", 2023, &[150.0][..]),
+            ("Silverado EV", 2025, &[380.0, 481.0, 567.0][..]),
+        ] {
+            let mut power: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model
+                        && entry.markets == [Market::Us]
+                        && entry.fuel == Fuel::Electric
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .filter_map(|engine| engine.power_kw)
+                .collect();
+            power.sort_by(f64::total_cmp);
+            assert_eq!(power, ratings, "{model} {year}");
+        }
+        for (fuel, displacement) in [
+            (Fuel::Petrol, 2.7),
+            (Fuel::Petrol, 6.2),
+            (Fuel::Diesel, 3.0),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == "Silverado 1500"
+                    && entry.markets.contains(&Market::Us)
+                    && entry.fuel == fuel
+                    && entry.engines.iter().flatten().any(|engine| {
+                        engine.displacement_l == Some(displacement) && engine.years.end == 2025
+                    })
+            }));
+        }
         for (market, model, fuel) in [
             (Market::Eu, "Corvette", Fuel::PetrolHybrid),
             (Market::Us, "Equinox EV", Fuel::Electric),
