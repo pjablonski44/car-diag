@@ -329,6 +329,20 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "Ford");
+        let mut mach_e: Vec<_> = catalog
+            .entries
+            .iter()
+            .filter(|entry| {
+                entry.model == "Mustang Mach-E"
+                    && entry.markets == [Market::Us]
+                    && entry.fuel == Fuel::Electric
+            })
+            .flat_map(|entry| entry.engines.iter().flatten())
+            .filter(|engine| (engine.years.start..=engine.years.end).contains(&2025))
+            .filter_map(|engine| engine.power_kw)
+            .collect();
+        mach_e.sort_by(f64::total_cmp);
+        assert_eq!(mach_e, [197.0, 203.0, 242.0, 276.0, 358.0]);
         for displacement in [2.3, 2.7, 3.0] {
             assert!(catalog.entries.iter().any(|entry| {
                 entry.model == "Ranger"
