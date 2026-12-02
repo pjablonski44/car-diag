@@ -265,6 +265,7 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
     ui.label("Select several parameters. Continuous polling reads them in turn and updates each row in place.");
     let dashboard = &mut model.dashboard;
     let mut log_job = None;
+    let mut stop_recording = false;
     ui.horizontal_wrapped(|ui| {
         let label = ui.label("PID log JSONL path");
         ui.add_enabled(
@@ -274,12 +275,12 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
         .labelled_by(label.id);
         let path = dashboard.path.trim();
         if dashboard.recording {
-            if ui
-                .add_enabled(model.busy.is_none(), egui::Button::new("Stop recording"))
-                .clicked()
-            {
-                log_job = Some(crate::worker::Job::StopPidLog);
-            }
+            stop_recording = ui
+                .add_enabled(
+                    !model.pid_stop_pending && model.busy != Some("Stopping PID recording"),
+                    egui::Button::new("Stop recording"),
+                )
+                .clicked();
         } else {
             if ui
                 .add_enabled(
@@ -301,6 +302,9 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
             }
         }
     });
+    if stop_recording {
+        model.stop_pid_recording();
+    }
     if let Some(job) = log_job {
         model.auto_live = false;
         model.send(job, "Opening PID log");

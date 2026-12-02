@@ -97,6 +97,7 @@ pub(crate) struct Model {
     pub live: Vec<String>,
     pub live_batch: crate::live::Form,
     pub auto_live: bool,
+    pub pid_stop_pending: bool,
     next_live: f64,
 }
 
@@ -152,6 +153,7 @@ impl Model {
             live: Vec::new(),
             live_batch: crate::live::Form::default(),
             auto_live: false,
+            pid_stop_pending: false,
             next_live: 0.0,
         }
     }
@@ -197,6 +199,11 @@ impl Model {
                     return;
                 }
             }
+        }
+        if self.pid_stop_pending && self.busy.is_none() {
+            self.pid_stop_pending = false;
+            self.send(Job::StopPidLog, "Stopping PID recording");
+            return;
         }
         if self.startup_scan && self.busy.is_none() {
             self.startup_scan = false;
@@ -316,6 +323,7 @@ impl Model {
             self.live.clear();
             self.dashboard.reset();
             self.dashboard.recording = false;
+            self.pid_stop_pending = false;
             self.clear_details.clear();
             self.oem.rows.clear();
             self.backup.clear();
@@ -515,6 +523,17 @@ impl Model {
             && (self.screen == Screen::Live || self.dashboard.recording)
     }
 
+    pub fn stop_pid_recording(&mut self) {
+        if self.dashboard.recording && !self.pid_stop_pending {
+            self.auto_live = false;
+            if self.busy.is_some() {
+                self.pid_stop_pending = true;
+            } else {
+                self.send(Job::StopPidLog, "Stopping PID recording");
+            }
+        }
+    }
+
     pub fn request_live(&mut self) -> bool {
         let pids = self.dashboard.pids();
         self.connected
@@ -563,6 +582,26 @@ impl Model {
 #[cfg(test)]
 pub(crate) mod tests {
     use super::*;
+
+    #[test]
+    fn stop_recording_waits_for_a_slow_read_and_wins_over_the_next_poll() {
+        let (mut model, jobs, replies) = fixture();
+        model.connected = true;
+        model.screen = Screen::Live;
+        model.auto_live = true;
+        model.dashboard.recording = true;
+        model.update(1.0);
+        assert!(matches!(jobs.try_recv(), Ok(Job::Dashboard(_))));
+        model.stop_pid_recording();
+        assert!(jobs.try_recv().is_err());
+        replies.send(Ok(Data::Dashboard(Vec::new()))).unwrap();
+        model.update(5.0);
+        assert!(matches!(jobs.try_recv(), Ok(Job::StopPidLog)));
+        replies.send(Ok(Data::PidRecording(false))).unwrap();
+        model.update(6.0);
+        assert!(!model.dashboard.recording);
+        assert!(jobs.try_recv().is_err());
+    }
 
     #[test]
     fn manual_connection_validates_transport_parameters_before_dispatch() {
