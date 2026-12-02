@@ -225,13 +225,10 @@ fn run(
                 (Some(_), false) => " No raw output to save.".into(),
                 _ => String::new(),
             };
+            let (observation, warning) = finish_capture(&recording, options.speed, wheels);
             Ok((
-                Some(Observation::from_recording(
-                    &recording,
-                    &load_speed(options.speed)?,
-                    wheels,
-                )),
-                format!("Capture on {band} {ended}.{saved}"),
+                Some(observation),
+                format!("Capture on {band} {ended}.{saved}{warning}"),
             ))
         }
         Job::Simulate { raw, wheels } => {
@@ -266,6 +263,20 @@ fn run(
                 format!("Suggested IDs exported to {}.", path.display()),
             ))
         }
+    }
+}
+
+fn finish_capture(
+    recording: &Recording,
+    speed_path: Option<PathBuf>,
+    wheels: WheelCount,
+) -> (Observation, String) {
+    match load_speed(speed_path) {
+        Ok(speed) => (Observation::from_recording(recording, &speed, wheels), String::new()),
+        Err(error) => (
+            Observation::from_recording(recording, &[], wheels),
+            format!(" Warning: Could not read the speed CSV ({error}); ranking uses capture time instead."),
+        ),
     }
 }
 
@@ -548,6 +559,19 @@ fn path(value: &str) -> Option<PathBuf> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn completed_capture_keeps_its_final_ranking_if_speed_csv_cannot_be_opened() {
+        let mut raw = Vec::new();
+        cd_sim::tpms::write_tpms_drive(4, &mut raw, &mut io::sink()).unwrap();
+        let recording = read_json_log(raw.as_slice()).unwrap();
+        let missing = Path::new(env!("CARGO_MANIFEST_DIR")).join("Cargo.toml/speed.csv");
+        let (observation, warning) = finish_capture(&recording, Some(missing), WheelCount::Four);
+        assert!(!observation.analysis.has_speed);
+        assert_eq!(observation.analysis.suggestions.len(), 4);
+        assert!(!observation.timeline.is_empty());
+        assert!(warning.contains("ranking uses capture time"));
+    }
 
     #[test]
     fn capture_rejects_missing_folders_and_existing_logs_before_checking_radio() {
