@@ -1,0 +1,1139 @@
+{
+  "version": 1,
+  "make": "Renault",
+  "entries": [
+    {
+      "model": "Alaskan",
+      "generation": "1. Generation",
+      "years": {"start": 2017, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/alaskan/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Arkana",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/arkana/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Arkana",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/arkana/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/arkana/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Austral",
+      "generation": "1. Generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/austral/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/austral/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Avantime",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/avantime/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Captur",
+      "generation": "I",
+      "years": {"start": 2013, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/captur/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/captur/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Captur",
+      "generation": "I",
+      "years": {"start": 2013, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/captur/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/captur/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Captur",
+      "generation": "II",
+      "years": {"start": 2020, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/captur/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Captur",
+      "generation": "II",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/captur/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/captur/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Captur",
+      "generation": "II",
+      "years": {"start": 2020, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/captur/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Captur",
+      "generation": "II",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/captur/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/captur/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Clio",
+      "generation": "II",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Clio",
+      "generation": "II",
+      "years": {"start": 2004, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Clio",
+      "generation": "III",
+      "years": {"start": 2005, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Clio",
+      "generation": "III",
+      "years": {"start": 2005, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Clio",
+      "generation": "II",
+      "years": {"start": 2009, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii-facelift-3/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Clio",
+      "generation": "II",
+      "years": {"start": 2009, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii-facelift-3/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Clio",
+      "generation": "IV",
+      "years": {"start": 2012, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Clio",
+      "generation": "IV",
+      "years": {"start": 2012, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Clio",
+      "generation": "V",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/v-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Clio",
+      "generation": "V",
+      "years": {"start": 2020, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Clio",
+      "generation": "V",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/v-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Espace",
+      "generation": "III",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/espace/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Espace",
+      "generation": "IV",
+      "years": {"start": 2002, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/espace/iv-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/espace/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/espace/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Espace",
+      "generation": "IV",
+      "years": {"start": 2004, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/espace/iv-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/espace/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/espace/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Espace",
+      "generation": "V",
+      "years": {"start": 2015, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/espace/v-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/espace/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Espace",
+      "generation": "V",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/espace/v-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/espace/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Espace",
+      "generation": "VI",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/espace/vi-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/espace/vi/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Express",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/express/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Express",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/express/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Fluence",
+      "generation": "1. Generation",
+      "years": {"start": 2010, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/fluence/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Fluence",
+      "generation": "1. Generation",
+      "years": {"start": 2010, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/fluence/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Fluence",
+      "generation": "1. Generation",
+      "years": {"start": 2011, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.autobild.de/marken-modelle/renault/fluence-z-e/", "note": "German model archive dates production of the Fluence Z.E. from November 2011 to February 2014."},
+        {"url": "https://nl.media.renaultgroup.com/renault-fluence-z-e/", "note": "Renault Netherlands documents the battery-electric Fluence Z.E."}
+      ]
+    },
+    {
+      "model": "Kadjar",
+      "generation": "1. Generation",
+      "years": {"start": 2015, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/kadjar/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/kadjar/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kadjar",
+      "generation": "1. Generation",
+      "years": {"start": 2015, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/kadjar/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/kadjar/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kangoo",
+      "generation": "I",
+      "years": {"start": 2001, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/kangoo/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/kangoo/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kangoo",
+      "generation": "I",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/kangoo/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kangoo",
+      "generation": "I",
+      "years": {"start": 2006, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/kangoo/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kangoo",
+      "generation": "II",
+      "years": {"start": 2008, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/kangoo/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/kangoo/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kangoo",
+      "generation": "II",
+      "years": {"start": 2008, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/kangoo/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/kangoo/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kangoo",
+      "generation": "II",
+      "years": {"start": 2011, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://presse.renault.de/zehn-jahre-renault-kangoo-ze-der-pionier-unter-den-elektrischen-lieferwagen/?lang=deu", "note": "Renault Germany marks ten years of Kangoo Z.E. availability in 2021 and dates its November 2011 launch."}
+      ]
+    },
+    {
+      "model": "Kangoo",
+      "generation": "III",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/kangoo/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kangoo",
+      "generation": "III",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/kangoo/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kangoo",
+      "generation": "III",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://media.renault.com/renault-lance-le-renouvellement-de-sa-gamme-utilitaire-100-electrique-avec-nouveau-kangoo-van-e-tech-master-e-tech-52-kwh/?lang=eng", "note": "Renault France announces the next-generation Kangoo Van E-Tech in 2022."},
+        {"url": "https://presse.renault.de/der-neue-renault-kangoo-e-tech-electric-elektrisierender-kombivan/?lang=deu", "note": "Renault Germany describes the 2023 electric passenger version."},
+        {"url": "https://e-brochure.renault.fr/kangoo/mobile/ct_mobile_grand_kangoo_kfk_fr_avril_2025.pdf", "note": "Renault France's April 2025 Grand Kangoo technical brochure documents the electric powertrain."}
+      ]
+    },
+    {
+      "model": "Koleos",
+      "generation": "I",
+      "years": {"start": 2008, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/koleos/i-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/koleos/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/koleos/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Koleos",
+      "generation": "I",
+      "years": {"start": 2008, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/koleos/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/koleos/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Koleos",
+      "generation": "II",
+      "years": {"start": 2017, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/koleos/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/koleos/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Koleos",
+      "generation": "II",
+      "years": {"start": 2020, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/koleos/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Laguna",
+      "generation": "I",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Laguna",
+      "generation": "II",
+      "years": {"start": 2001, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Laguna",
+      "generation": "II",
+      "years": {"start": 2004, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Laguna",
+      "generation": "III",
+      "years": {"start": 2007, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Laguna",
+      "generation": "III",
+      "years": {"start": 2007, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Laguna",
+      "generation": "III",
+      "years": {"start": 2010, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Latitude",
+      "generation": "1. Generation",
+      "years": {"start": 2011, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/latitude/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Latitude",
+      "generation": "1. Generation",
+      "years": {"start": 2011, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/latitude/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Latitude",
+      "generation": "1. Generation",
+      "years": {"start": 2011, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/latitude/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Master",
+      "generation": "II",
+      "years": {"start": 2007, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/master/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Master",
+      "generation": "III",
+      "years": {"start": 2011, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/master/iii-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/master/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/master/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Master",
+      "generation": "III",
+      "years": {"start": 2018, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://presse.renault.de/renault-master-ze-neuer-elektrotransporter-fur-die-city/", "note": "Renault Germany documents the 2018 Master Z.E. launch."},
+        {"url": "https://e-brochure.renault.fr/master%5Fx62/mobile/m%5Fmaster%5Fx62%5Ffr%5Fseptembre%5F2023.pdf", "note": "Renault France lists the outgoing electric Master in its September 2023 brochure."}
+      ]
+    },
+    {
+      "model": "Master",
+      "generation": "IV",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/master/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Master",
+      "generation": "IV",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://e-brochure.renault.fr/master_xdd/mobile/ct_master_xdd_fr_septembre_2024.pdf", "note": "Renault France's September 2024 brochure lists the new Master electric powertrains."},
+        {"url": "https://www.renaultgroup.com/groupe/implantations/usine-batilly-sovab/", "note": "Renault's Batilly plant records the new Master and its electric version."}
+      ]
+    },
+    {
+      "model": "Modus",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/modus/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/modus/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Modus",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/modus/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/modus/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mégane",
+      "generation": "I",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/megane/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mégane",
+      "generation": "II",
+      "years": {"start": 2002, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/megane/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/megane/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mégane",
+      "generation": "II",
+      "years": {"start": 2004, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/megane/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/megane/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mégane",
+      "generation": "III",
+      "years": {"start": 2008, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/megane/iii-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/megane/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/megane/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mégane",
+      "generation": "III",
+      "years": {"start": 2008, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/megane/iii-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/megane/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/megane/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mégane",
+      "generation": "III",
+      "years": {"start": 2009, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/megane/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mégane",
+      "generation": "IV",
+      "years": {"start": 2016, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/megane/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/megane/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mégane",
+      "generation": "IV",
+      "years": {"start": 2016, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/megane/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/megane/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mégane",
+      "generation": "IV",
+      "years": {"start": 2021, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/megane/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mégane",
+      "generation": "V",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/megane/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "R4",
+      "generation": "2. Generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/r4/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "R5",
+      "generation": "III",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/r5/iii/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://media.renaultgroup.com/in-2024-all-the-groups-brands-are-growing-thanks-to-10-launches/?lang=eng", "note": "Renault's year-end sales report records the R5 E-Tech electric launch and sales in 2024."}
+      ]
+    },
+    {
+      "model": "Rafale",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/rafale/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Rafale",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/rafale/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Scénic",
+      "generation": "I (Mégane Scénic)",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/scenic/i-megane-scenic/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Scénic",
+      "generation": "II",
+      "years": {"start": 2003, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/scenic/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/scenic/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Scénic",
+      "generation": "II",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/scenic/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/scenic/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Scénic",
+      "generation": "III",
+      "years": {"start": 2009, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/scenic/iii-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/scenic/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/scenic/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Scénic",
+      "generation": "III",
+      "years": {"start": 2009, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/scenic/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Scénic",
+      "generation": "III",
+      "years": {"start": 2009, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/scenic/iii-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/scenic/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/scenic/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Scénic",
+      "generation": "IV",
+      "years": {"start": 2016, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/scenic/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Scénic",
+      "generation": "IV",
+      "years": {"start": 2016, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/scenic/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Scénic",
+      "generation": "IV",
+      "years": {"start": 2017, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/scenic/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Scénic",
+      "generation": "V",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/scenic/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Symbioz",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/symbioz/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Talisman",
+      "generation": "1. Generation",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/talisman/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/talisman/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Talisman",
+      "generation": "1. Generation",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/talisman/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/talisman/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Thalia",
+      "generation": "I",
+      "years": {"start": 2001, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.autocentrum.pl/renault/thalia/i/silnik-benzynowy-1.4-75km-2001-2008/", "note": "Polish model archive records the first-generation 1.4 petrol Thalia from 2001 to 2008."}
+      ]
+    },
+    {
+      "model": "Thalia",
+      "generation": "II",
+      "years": {"start": 2008, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/renault-nowa-thalia-juz-w-listopadzie-ceny-od-35-750-zlotych/y5g6svb", "note": "Period Polish launch reporting confirms the 2008 Thalia successor and local pricing."},
+        {"url": "https://www.autocentrum.pl/publikacje/testy-aut-uzywanych/czy-warto-kupic-uzywane-renault-thalia-od-2008-do-2012/", "note": "Polish model review documents second-generation engines and years through 2012."}
+      ]
+    },
+    {
+      "model": "Trafic",
+      "generation": "II",
+      "years": {"start": 2002, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/trafic/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Trafic",
+      "generation": "II",
+      "years": {"start": 2007, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/trafic/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Trafic",
+      "generation": "III",
+      "years": {"start": 2014, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/trafic/iii-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/trafic/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/trafic/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Trafic",
+      "generation": "III",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://media.renault.com/ouverture-des-commandes-de-renault-trafic-van-e-tech-100-electrique/?lang=fra", "note": "Renault France opened orders for the Trafic E-Tech electric in 2023."},
+        {"url": "https://e-brochure.renault.fr/trafic_vu/mobile/m_trafic_vu_ph2_fr_avril_2025.pdf", "note": "Renault France documents the electric Trafic in its April 2025 brochure."}
+      ]
+    },
+    {
+      "model": "Twingo",
+      "generation": "I",
+      "years": {"start": 2001, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/twingo/i-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/twingo/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Twingo",
+      "generation": "II",
+      "years": {"start": 2007, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/twingo/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/twingo/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Twingo",
+      "generation": "II",
+      "years": {"start": 2007, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/twingo/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/twingo/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Twingo",
+      "generation": "III",
+      "years": {"start": 2014, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/twingo/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/twingo/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Twingo",
+      "generation": "III",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://presse.renault.de/rein-elektrischer-renault-twingo-electric-startet-exklusiv-als-sondermodell-vibes/?lang=deu", "note": "Renault Germany announces the 2020 Twingo Electric market launch."},
+        {"url": "https://www.electrive.net/2024/08/24/renault-nimmt-twingo-electric-aus-dem-programm/", "note": "Period reporting documents the 2024 end of German orders and remaining French availability."}
+      ]
+    },
+    {
+      "model": "Vel Satis",
+      "generation": "1. Generation",
+      "years": {"start": 2002, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/vel-satis/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/vel-satis/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Vel Satis",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/vel-satis/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/vel-satis/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Wind",
+      "generation": "1. Generation",
+      "years": {"start": 2010, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/wind/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Zoe",
+      "generation": "1. Generation",
+      "years": {"start": 2013, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/zoe/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/zoe/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    }
+  ]
+}

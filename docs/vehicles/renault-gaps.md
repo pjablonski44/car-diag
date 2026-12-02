@@ -1,0 +1,10 @@
+# Renault catalog coverage and gaps
+
+Renault is [rank 16](brands.md). The [catalog](../../crates/cd-db/catalog/renault.json) records EU calendar years for Renault-badged vehicles, not diagnostic or coding compatibility.
+
+| Scope | Unresolved coverage or exclusion |
+| --- | --- |
+| US market and rebadges | The [EPA US model-year download](https://www.fueleconomy.gov/feg/download.shtml) contains no Renault sales records in scope. Earlier Alliance/Encore sales and later private imports do not establish in-window US sales; related Nissan, Dacia, Alpine, Mobilize and Renault Samsung vehicles are not counted as Renault-badged models. |
+| National model and trim ranges | [ADAC's German listings](https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/) are supplemented with French, Dutch and Polish evidence. The Polish petrol Thalia does not establish diesel dates or where the Symbol alias was sold. Grand Scénic, Grand Kangoo, other sedan and longer-wheelbase variants and fleet ranges still need local guides and [EEA registrations](https://www.eea.europa.eu/en/datahub/datahubitem-view/fa8b1229-3db6-495d-b18e-9c9b3267c02b). |
+| Fuels and vehicle classes | LPG/Eco-G is outside the fuel schema. E-Tech can denote a battery EV, full hybrid or plug-in; Scénic Hybrid Assist uses diesel. Twizy quadricycles are outside the passenger-car and light-van inventory. The catalog uses the conservative 2007 screen for commercial diesels; resolve earlier van and pickup phase-ins and heavy, chassis-cab and camper variants by homologation class. |
+| Electric vans and late launches | Renault sources supplement ADAC for Kangoo, Master and Trafic electric vans, but individual body, payload and order-to-delivery dates remain unresolved. [Clio VI French orders](https://media.renault.com/new-renault-clio-orders-open-in-france/?lang=eng) opened in 2025 for first deliveries planned in 2026. The new-generation Twingo and announced Estafette and Goelette are not counted without in-window sales evidence. |
