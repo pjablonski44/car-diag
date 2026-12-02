@@ -3868,6 +3868,32 @@ mod tests {
     }
 
     #[test]
+    fn loads_lexus_catalog() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/lexus.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert_eq!(catalog.make, "Lexus");
+        for (market, model, fuel, year) in [
+            (Market::Eu, "LBX", Fuel::PetrolHybrid, 2025),
+            (Market::Eu, "UX", Fuel::Electric, 2025),
+            (Market::Eu, "IS", Fuel::Diesel, 2005),
+            (Market::Us, "LS", Fuel::Petrol, 1996),
+            (Market::Us, "IS C", Fuel::Petrol, 2010),
+            (Market::Us, "RX", Fuel::PetrolPlugInHybrid, 2024),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.markets.contains(&market)
+                    && entry.fuel == fuel
+                    && (entry.years.start..=entry.years.end).contains(&year)
+            }));
+        }
+        assert!(!catalog
+            .entries
+            .iter()
+            .any(|entry| { entry.model == "LBX" && entry.markets.contains(&Market::Us) }));
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
