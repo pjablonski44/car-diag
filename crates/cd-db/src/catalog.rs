@@ -391,6 +391,13 @@ mod tests {
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "Hyundai");
         assert!(catalog.entries.iter().any(|entry| {
+            entry.model == "Tucson"
+                && entry.generation == "TL"
+                && entry.markets.contains(&Market::Eu)
+                && entry.fuel == Fuel::DieselHybrid
+                && entry.years.start == 2018
+        }));
+        assert!(catalog.entries.iter().any(|entry| {
             entry.model == "H350"
                 && entry.generation == "1. Generation"
                 && entry.markets.contains(&Market::Eu)
