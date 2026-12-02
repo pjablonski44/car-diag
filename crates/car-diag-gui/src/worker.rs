@@ -1,3 +1,4 @@
+use crate::dashboard::PidLog;
 use cd_adapter::{Adapter, CanBus, Protocol, ReadRequest};
 use cd_db::{generic, vehicle::VehicleProfile};
 use cd_diag::{
@@ -12,7 +13,7 @@ use std::{
     io::{self, BufReader},
     path::{Path, PathBuf},
     process::Command,
-    sync::mpsc,
+    sync::{atomic::AtomicBool, mpsc, Arc},
     time::Duration,
 };
 
@@ -79,7 +80,7 @@ pub(crate) enum Job {
     Dtcs,
     Clear { backup: PathBuf },
     Dashboard(Vec<u8>),
-    StartPidLog(PathBuf),
+    StartPidLog(PathBuf, Arc<AtomicBool>),
     StopPidLog,
     ImportPidLog(PathBuf),
     Coding(crate::coding::Action),
@@ -157,7 +158,7 @@ struct Session {
     protocol: Option<Protocol>,
     replay: bool,
     fixed_protocol: Option<Protocol>,
-    pid_log: Option<File>,
+    pid_log: Option<PidLog>,
 }
 
 fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
@@ -263,9 +264,8 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                 Job::Vin => vin(link).map(Data::Vin),
                 Job::Dtcs => dtcs(link).map(Data::Dtcs),
                 Job::DtcsFiltered(category) => read_dtcs(link, Some(category)).map(Data::Dtcs),
-                Job::StartPidLog(path) => {
-                    link.pid_log =
-                        Some(crate::dashboard::open_log(&path).map_err(|err| err.to_string())?);
+                Job::StartPidLog(path, stop) => {
+                    link.pid_log = Some(PidLog::open(&path, stop).map_err(|err| err.to_string())?);
                     Ok(Data::PidRecording(true))
                 }
                 Job::StopPidLog => {
@@ -273,13 +273,15 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                     Ok(Data::PidRecording(false))
                 }
                 Job::Dashboard(pids) => {
-                    let samples: Vec<_> = pids
-                        .into_iter()
-                        .map(|pid| crate::dashboard::read_sample(&mut link.adapter, pid))
-                        .collect();
-                    if let Some(file) = &mut link.pid_log {
-                        crate::dashboard::record(file, &samples)
-                            .map_err(|err| format!("Could not append PID log: {err}"))?;
+                    let mut samples = Vec::with_capacity(pids.len());
+                    for pid in pids {
+                        let log_file = link.pid_log.as_mut().and_then(PidLog::active_file);
+                        let sample = crate::dashboard::read_sample(&mut link.adapter, pid);
+                        if let Some(file) = log_file {
+                            crate::dashboard::record(file, std::slice::from_ref(&sample))
+                                .map_err(|err| format!("Could not append PID log: {err}"))?;
+                        }
+                        samples.push(sample);
                     }
                     Ok(Data::Dashboard(samples))
                 }
@@ -770,6 +772,59 @@ fn bluetooth_hint() -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use std::sync::atomic::Ordering;
+
+    #[test]
+    fn stopping_during_a_batch_read_logs_only_through_that_read() {
+        let path = std::env::temp_dir().join(format!(
+            "car-diag-batch-stop-{}-{}.jsonl",
+            std::process::id(),
+            std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)
+                .unwrap()
+                .as_nanos(),
+        ));
+        let stop = Arc::new(AtomicBool::new(false));
+        let stop_from_gui = Arc::clone(&stop);
+        let mut vehicle = cd_sim::Vehicle::default();
+        let mut reads = 0;
+        let transport = cd_transport::MemoryTransport::new(move |command: &[u8]| {
+            if command == b"010D" {
+                reads += 1;
+                if reads == 2 {
+                    stop_from_gui.store(true, Ordering::Relaxed);
+                }
+            }
+            vehicle.respond(command)
+        });
+        let mut session = Some(
+            test_connection(
+                Box::new(transport),
+                &Endpoint::Simulator,
+                None,
+                &mut Vec::new(),
+            )
+            .unwrap(),
+        );
+        execute(&mut session, Job::StartPidLog(path.clone(), stop)).unwrap();
+        let batch = execute(
+            &mut session,
+            Job::LiveBatch(crate::live::Request {
+                pids: vec![0x0d],
+                samples: 4,
+                interval_ms: 0,
+                speed_path: None,
+            }),
+        )
+        .unwrap();
+        assert!(
+            matches!(batch, Data::Live(rows) if rows.iter().any(|row| row.starts_with("Sample 4")))
+        );
+        execute(&mut session, Job::StopPidLog).unwrap();
+        let log = crate::dashboard::import(&path).unwrap();
+        std::fs::remove_file(&path).unwrap();
+        assert_eq!(log.len(), 2);
+    }
 
     #[test]
     fn recording_contains_batch_samples_and_subsequent_polls() {
@@ -783,7 +838,11 @@ mod tests {
         ));
         let mut session = None;
         execute(&mut session, Job::Connect(Endpoint::Simulator, None)).unwrap();
-        execute(&mut session, Job::StartPidLog(path.clone())).unwrap();
+        execute(
+            &mut session,
+            Job::StartPidLog(path.clone(), Arc::new(AtomicBool::new(false))),
+        )
+        .unwrap();
         execute(
             &mut session,
             Job::LiveBatch(crate::live::Request {

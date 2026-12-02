@@ -10,6 +10,10 @@ use std::{
     fs::File,
     io::{self, BufRead, BufReader, Write},
     path::Path,
+    sync::{
+        atomic::{AtomicBool, Ordering},
+        Arc,
+    },
     time::{SystemTime, UNIX_EPOCH},
 };
 
@@ -33,6 +37,24 @@ pub(crate) struct Sample {
 pub(crate) struct Entry {
     time: f64,
     sample: Sample,
+}
+
+pub(crate) struct PidLog {
+    file: File,
+    stop: Arc<AtomicBool>,
+}
+
+impl PidLog {
+    pub fn open(path: &Path, stop: Arc<AtomicBool>) -> io::Result<Self> {
+        Ok(Self {
+            file: open_log(path)?,
+            stop,
+        })
+    }
+
+    pub fn active_file(&mut self) -> Option<&mut File> {
+        (!self.stop.load(Ordering::Relaxed)).then_some(&mut self.file)
+    }
 }
 
 pub(crate) fn open_log(path: &Path) -> io::Result<File> {
@@ -271,7 +293,7 @@ impl Dashboard {
 pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
     ui.label("Select several parameters. Continuous polling reads them in turn and updates each row in place.");
     let dashboard = &mut model.dashboard;
-    let mut log_job = None;
+    let mut log_action = None;
     let mut stop_recording = false;
     ui.horizontal_wrapped(|ui| {
         let label = ui.label("PID log JSONL path");
@@ -296,7 +318,7 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
                 )
                 .clicked()
             {
-                log_job = Some(crate::worker::Job::StartPidLog(path.into()));
+                log_action = Some((true, path.into()));
             }
             if ui
                 .add_enabled(
@@ -305,16 +327,20 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
                 )
                 .clicked()
             {
-                log_job = Some(crate::worker::Job::ImportPidLog(path.into()));
+                log_action = Some((false, path.into()));
             }
         }
     });
     if stop_recording {
         model.stop_pid_recording();
     }
-    if let Some(job) = log_job {
+    if let Some((record, path)) = log_action {
         model.auto_live = false;
-        model.send(job, "Opening PID log");
+        if record {
+            model.start_pid_recording(path);
+        } else {
+            model.send(crate::worker::Job::ImportPidLog(path), "Opening PID log");
+        }
     }
     let dashboard = &mut model.dashboard;
     if !dashboard.imported.is_empty() {

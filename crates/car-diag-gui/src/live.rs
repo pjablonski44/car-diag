@@ -39,7 +39,7 @@ pub(crate) fn run(
     adapter: &mut Adapter<impl Transport>,
     request: Request,
     replay: bool,
-    mut pid_log: Option<&mut std::fs::File>,
+    mut pid_log: Option<&mut crate::dashboard::PidLog>,
 ) -> Result<Vec<String>, Box<dyn std::error::Error + Send + Sync>> {
     let Request {
         pids,
@@ -60,6 +60,9 @@ pub(crate) fn run(
     for sample in 1..=samples {
         let mut speed_recorded = false;
         for &pid in &pids {
+            let log_file = pid_log
+                .as_deref_mut()
+                .and_then(crate::dashboard::PidLog::active_file);
             let replies = read::pid(adapter, pid)?;
             if replies.is_empty() {
                 rows.push(format!(
@@ -83,7 +86,7 @@ pub(crate) fn run(
                     source(reply.source)
                 ));
             }
-            if let Some(file) = pid_log.as_deref_mut() {
+            if let Some(file) = log_file {
                 crate::dashboard::record(
                     file,
                     &[crate::dashboard::sample_from_replies(pid, Ok(replies))],

@@ -1,6 +1,12 @@
 use crate::worker::{Data, Endpoint, Job, Kind, Worker};
 use cd_db::vehicle::VehicleProfile;
-use std::{path::PathBuf, sync::mpsc};
+use std::{
+    path::PathBuf,
+    sync::{
+        atomic::{AtomicBool, Ordering},
+        mpsc, Arc,
+    },
+};
 
 #[derive(Clone, Copy, Debug, Default, Eq, PartialEq)]
 pub(crate) enum Screen {
@@ -99,6 +105,7 @@ pub(crate) struct Model {
     pub live_batch: crate::live::Form,
     pub auto_live: bool,
     pub pid_stop_pending: bool,
+    pid_log_stop: Option<Arc<AtomicBool>>,
     next_live: f64,
 }
 
@@ -156,6 +163,7 @@ impl Model {
             live_batch: crate::live::Form::default(),
             auto_live: false,
             pid_stop_pending: false,
+            pid_log_stop: None,
             next_live: 0.0,
         }
     }
@@ -270,6 +278,8 @@ impl Model {
                 self.dashboard.recording = recording;
                 if recording {
                     self.dashboard.reset();
+                } else {
+                    self.pid_log_stop = None;
                 }
                 self.auto_live = recording;
             }
@@ -337,6 +347,7 @@ impl Model {
             self.dashboard.reset();
             self.dashboard.recording = false;
             self.pid_stop_pending = false;
+            self.pid_log_stop = None;
             self.clear_details.clear();
             self.oem.rows.clear();
             self.backup.clear();
@@ -536,9 +547,19 @@ impl Model {
             && (self.screen == Screen::Live || self.dashboard.recording)
     }
 
+    pub fn start_pid_recording(&mut self, path: PathBuf) {
+        let stop = Arc::new(AtomicBool::new(false));
+        if self.send(Job::StartPidLog(path, Arc::clone(&stop)), "Opening PID log") {
+            self.pid_log_stop = Some(stop);
+        }
+    }
+
     pub fn stop_pid_recording(&mut self) {
         if self.dashboard.recording && !self.pid_stop_pending {
             self.auto_live = false;
+            if let Some(stop) = &self.pid_log_stop {
+                stop.store(true, Ordering::Relaxed);
+            }
             if self.busy.is_some() {
                 self.pid_stop_pending = true;
             } else {
@@ -602,11 +623,15 @@ pub(crate) mod tests {
         let (mut model, jobs, replies) = fixture();
         model.connected = true;
         model.screen = Screen::Live;
-        model.auto_live = true;
-        model.dashboard.recording = true;
+        model.start_pid_recording("test.jsonl".into());
+        let Ok(Job::StartPidLog(_, stop)) = jobs.try_recv() else {
+            panic!("Expected a start-recording job");
+        };
+        replies.send(Ok(Data::PidRecording(true))).unwrap();
         model.update(1.0);
         assert!(matches!(jobs.try_recv(), Ok(Job::Dashboard(_))));
         model.stop_pid_recording();
+        assert!(stop.load(Ordering::Relaxed));
         assert!(jobs.try_recv().is_err());
         replies.send(Ok(Data::Dashboard(Vec::new()))).unwrap();
         model.update(5.0);
