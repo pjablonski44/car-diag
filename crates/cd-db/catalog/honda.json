@@ -341,7 +341,8 @@
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
-        {"displacement_l": 1.4, "fuel": "petrol", "years": {"start": 2005, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/8generation/203862/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.4 (5-Türer) (09/05 - 12/08)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/8generation-facelift/216219/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.4 Type S (3-Türer) (01/09 - 12/11)."}]},
+        {"code": "L13A7", "displacement_l": 1.3, "power_kw": 61, "fuel": "petrol", "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/8generation/203862/", "note": "ADAC technical data for Honda Civic 1.4 (5-Türer) (09/05 - 12/08); 1339 cc, L13A7, 61 kW system output."}]},
+        {"code": "L13Z1", "displacement_l": 1.3, "power_kw": 73, "fuel": "petrol", "years": {"start": 2009, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/8generation-facelift/216219/", "note": "ADAC technical data for Honda Civic 1.4 Type S (3-Türer) (01/09 - 12/11); 1339 cc, L13Z1, 73 kW system output."}]},
         {"displacement_l": 1.8, "fuel": "petrol", "years": {"start": 2005, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/8generation/203863/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.8 Comfort (5-Türer) (09/05 - 12/08)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/8generation-facelift/216228/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.8 Type S (3-Türer) (01/09 - 12/11)."}]}
       ],
       "source": [
@@ -382,7 +383,7 @@
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
-        {"displacement_l": 1.4, "fuel": "petrol", "years": {"start": 2012, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/9generation/230891/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.4 S (02/12 - 01/15)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/9generation-facelift/245014/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.4 S (01/15 - 06/17)."}]},
+        {"code": "L13Z4", "displacement_l": 1.3, "power_kw": 73, "fuel": "petrol", "years": {"start": 2012, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/9generation/230891/", "note": "ADAC technical data for Honda Civic 1.4 S (02/12 - 01/15); 1339 cc, L13Z4, 73 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/9generation-facelift/245014/", "note": "ADAC technical data for Honda Civic 1.4 S (01/15 - 06/17); 1339 cc, L13Z4, 73 kW system output."}]},
         {"displacement_l": 1.8, "fuel": "petrol", "years": {"start": 2012, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/9generation/230895/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.8 S (02/12 - 01/15)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/9generation-facelift/245017/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.8 S (01/15 - 06/17)."}]}
       ],
       "source": [
@@ -397,7 +398,8 @@
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
-        {"displacement_l": 1.0, "fuel": "petrol", "years": {"start": 2017, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/10generation/302932/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.0 Turbo S (12/19 - 07/22)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/10generation/267874/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.0 Turbo S (03/17 - 08/18)."}]},
+        {"code": "P10A2", "displacement_l": 1, "power_kw": 95, "fuel": "petrol", "years": {"start": 2017, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/10generation/267874/", "note": "ADAC technical data for Honda Civic 1.0 Turbo S (03/17 - 08/18); 988 cc, P10A2, 95 kW system output."}]},
+        {"code": "P10A2", "displacement_l": 1, "power_kw": 93, "fuel": "petrol", "years": {"start": 2018, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/10generation/302932/", "note": "ADAC technical data for Honda Civic 1.0 Turbo S (12/19 - 07/22); 988 cc, P10A2, 93 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/10generation/293258/", "note": "ADAC technical data for Honda Civic 1.0 Turbo S (08/18 - 08/19); 988 cc, P10A2, 93 kW system output."}]},
         {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2017, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/10generation/302929/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.5 Turbo Sport Plus (12/19 - 07/22)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/10generation/267879/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Civic 1.5 Turbo Sport (03/17 - 08/18)."}]}
       ],
       "source": [
@@ -727,7 +729,8 @@
       "markets": ["eu"],
       "fuel": "diesel",
       "engines": [
-        {"displacement_l": 2.2, "fuel": "diesel", "years": {"start": 2007, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/3generation/207730/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda CR-V 2.2 i-CTDi Comfort (01/07 - 02/10)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/3generation-facelift/222327/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda CR-V 2.2 i-DTEC Comfort (04/10 - 10/12)."}]}
+        {"code": "N22A2", "displacement_l": 2.2, "power_kw": 103, "fuel": "diesel", "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/3generation/207730/", "note": "ADAC technical data for Honda CR-V 2.2 i-CTDi Comfort (01/07 - 02/10); 2204 cc, N22A2, 103 kW system output."}]},
+        {"code": "N22B4", "displacement_l": 2.2, "power_kw": 110, "fuel": "diesel", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/3generation-facelift/222327/", "note": "ADAC technical data for Honda CR-V 2.2 i-DTEC Comfort (04/10 - 10/12); 2199 cc, N22B4, 110 kW system output."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -964,7 +967,8 @@
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
       "engines": [
-        {"displacement_l": 1.5, "fuel": "petrol-hybrid", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-z/1generation/223039/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda CR-Z 1.5 Hybrid S (06/10 - 12/12)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-z/1generation-facelift/316992/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda CR-Z 1.5 Hybrid S (01/13 - 12/13)."}]}
+        {"code": "LEA1", "displacement_l": 1.5, "power_kw": 91, "fuel": "petrol-hybrid", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-z/1generation/223039/", "note": "ADAC technical data for Honda CR-Z 1.5 Hybrid S (06/10 - 12/12); 1497 cc, LEA1, 91 kW system output."}]},
+        {"code": "LEA3", "displacement_l": 1.5, "power_kw": 101, "fuel": "petrol-hybrid", "years": {"start": 2013, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-z/1generation-facelift/316992/", "note": "ADAC technical data for Honda CR-Z 1.5 Hybrid S (01/13 - 12/13); 1497 cc, LEA3, 101 kW system output."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-z/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1339,7 +1343,7 @@
       "fuel": "petrol",
       "engines": [
         {"displacement_l": 1.2, "fuel": "petrol", "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/2generation-facelift/200558/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Jazz 1.2 (11/04 - 11/08)."}]},
-        {"displacement_l": 1.4, "fuel": "petrol", "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/2generation-facelift/200560/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Jazz 1.4 LS (11/04 - 01/08)."}]}
+        {"code": "L13A6", "displacement_l": 1.3, "power_kw": 61, "fuel": "petrol", "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/2generation-facelift/200560/", "note": "ADAC technical data for Honda Jazz 1.4 LS (11/04 - 01/08); 1339 cc, L13A6, 61 kW system output."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1354,7 +1358,7 @@
       "fuel": "petrol",
       "engines": [
         {"displacement_l": 1.2, "fuel": "petrol", "years": {"start": 2008, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/3generation-facelift/227648/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Jazz 1.2 S (04/11 - 08/15)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/3generation/214787/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Jazz 1.2 (11/08 - 10/10)."}]},
-        {"displacement_l": 1.4, "fuel": "petrol", "years": {"start": 2008, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/3generation-facelift/227649/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Jazz 1.4 Trend (04/11 - 08/15)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/3generation/214788/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Jazz 1.4 Comfort (11/08 - 10/10)."}]}
+        {"code": "L13Z2", "displacement_l": 1.3, "power_kw": 73, "fuel": "petrol", "years": {"start": 2008, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/3generation-facelift/227649/", "note": "ADAC technical data for Honda Jazz 1.4 Trend (04/11 - 08/15); 1339 cc, L13Z2, 73 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/3generation/214788/", "note": "ADAC technical data for Honda Jazz 1.4 Comfort (11/08 - 10/10); 1339 cc, L13Z2, 73 kW system output."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1396,7 +1400,8 @@
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
       "engines": [
-        {"displacement_l": 1.5, "fuel": "petrol-hybrid", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/5generation/311863/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Jazz 1.5 i-MMD e:HEV Comfort (07/20 - 03/23)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/5generation-facelift/327484/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Jazz 1.5 i-MMD e:HEV Elegance (03/23 - 11/25)."}]}
+        {"code": "LEB8", "displacement_l": 1.5, "power_kw": 80, "fuel": "petrol-hybrid", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/5generation/311863/", "note": "ADAC technical data for Honda Jazz 1.5 i-MMD e:HEV Comfort (07/20 - 03/23); 1498 cc, LEB8, 80 kW system output."}]},
+        {"code": "LEB8", "displacement_l": 1.5, "power_kw": 90, "fuel": "petrol-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/5generation-facelift/327484/", "note": "ADAC technical data for Honda Jazz 1.5 i-MMD e:HEV Elegance (03/23 - 11/25); 1498 cc, LEB8, 90 kW system output."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/5generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
