@@ -183,6 +183,7 @@ pub(crate) struct Dashboard {
     imported: Vec<Entry>,
     cursor: usize,
     origin: Option<f64>,
+    search: String,
 }
 
 impl Default for Dashboard {
@@ -198,6 +199,7 @@ impl Default for Dashboard {
             imported: Vec::new(),
             cursor: 0,
             origin: None,
+            search: String::new(),
         }
     }
 }
@@ -228,6 +230,14 @@ impl Dashboard {
 
     pub fn pids(&self) -> Vec<u8> {
         self.selected.keys().copied().collect()
+    }
+
+    fn select_preset(&mut self, pids: &[u8]) {
+        self.selected.retain(|id, _| pids.contains(id));
+        for &id in pids {
+            self.selected.entry(id).or_default();
+        }
+        self.next = 0;
     }
 
     pub fn apply(&mut self, samples: Vec<Sample>, time: f64) {
@@ -288,6 +298,16 @@ impl Dashboard {
             self.apply(vec![sample], time);
         }
     }
+}
+
+fn matches_signal(pid: &cd_db::Pid, query: &str) -> bool {
+    let query = query.trim().to_ascii_lowercase();
+    pid.name.to_ascii_lowercase().contains(&query)
+        || format!("{:02x}", pid.id).starts_with(query.strip_prefix("0x").unwrap_or(&query))
+        || pid
+            .fields
+            .iter()
+            .any(|field| field.unit.to_ascii_lowercase().contains(&query))
 }
 
 pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
@@ -357,16 +377,37 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
     ui.checkbox(&mut dashboard.follow, "Follow latest chart sample");
     ui.collapsing("Select live PIDs", |ui| {
         ui.horizontal_wrapped(|ui| {
+            ui.label("Replace selection with:");
+            if ui.button("Engine overview").clicked() {
+                dashboard.select_preset(&[0x05, 0x0c, 0x0d]);
+            }
+            if ui.button("Fuel trims").clicked() {
+                dashboard.select_preset(&[0x06, 0x07]);
+            }
+        });
+        let label = ui.label("Search by signal, PID hex or unit");
+        ui.text_edit_singleline(&mut dashboard.search)
+            .labelled_by(label.id);
+        ui.columns(2, |columns| {
+            columns[0].strong("Available signals");
+            columns[1].strong("Selected signals");
             for pid in &cd_db::generic().pids {
-                let mut selected = dashboard.selected.contains_key(&pid.id);
-                if ui
-                    .checkbox(&mut selected, format!("{:02X} · {}", pid.id, pid.name))
-                    .changed()
+                let selected = dashboard.selected.contains_key(&pid.id);
+                let column = if selected { 1 } else { 0 };
+                if (selected || matches_signal(pid, &dashboard.search))
+                    && columns[column]
+                        .button(format!(
+                            "{} {:02X} · {}",
+                            if selected { "−" } else { "+" },
+                            pid.id,
+                            pid.name
+                        ))
+                        .clicked()
                 {
                     if selected {
-                        dashboard.selected.entry(pid.id).or_default();
-                    } else {
                         dashboard.selected.remove(&pid.id);
+                    } else {
+                        dashboard.selected.entry(pid.id).or_default();
                     }
                     dashboard.next = 0;
                 }
@@ -377,6 +418,7 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
         .selected_profile()
         .map(|profile| (&profile.pid_descriptions, profile.verified));
     let notes = titles.map(|(notes, verified)| (notes.clone(), verified));
+    let now = ui.input(|input| input.time);
     let dashboard = &mut model.dashboard;
     let ready = model.connected && !dashboard.selected.is_empty();
     let mut read_all = false;
@@ -431,6 +473,31 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
         }
         for reading in &row.values {
             ui.monospace(reading);
+        }
+        for ((source, label), series) in row.series.iter().filter(|(_, series)| series.current) {
+            if let Some(time) = series.points.back().map(|point| point[0]) {
+                let current = if dashboard.imported.is_empty() {
+                    now - dashboard.origin.unwrap_or(now)
+                } else {
+                    dashboard.clock
+                };
+                let age = (current - time).max(0.0);
+                let cadence = series
+                    .points
+                    .iter()
+                    .rev()
+                    .nth(1)
+                    .map(|previous| time - previous[0])
+                    .filter(|interval| *interval > 0.0)
+                    .map_or_else(
+                        || "cadence not measured".into(),
+                        |interval| format!("{:.2} Hz last interval", 1.0 / interval),
+                    );
+                ui.small(format!(
+                    "{} · {label} · {age:.1} s old · {cadence}",
+                    cd_diag::source(*source)
+                ));
+            }
         }
         match row.display {
             Display::Value => {}
@@ -565,6 +632,22 @@ fn meter(ui: &mut egui::Ui, series: &Series, gauge: bool) {
 
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn signal_picker_matches_name_hex_and_unit_and_presets_reset_polling() {
+        let rpm = cd_db::generic().pid(0x0c).unwrap();
+        for query in ["Engine speed", "0x0C", "rpm"] {
+            assert!(super::matches_signal(rpm, query));
+        }
+        assert!(!super::matches_signal(rpm, "coolant"));
+        let mut dashboard = super::Dashboard::default();
+        dashboard.select_preset(&[0x05, 0x0c, 0x0d]);
+        dashboard.advance();
+        dashboard.advance();
+        assert_eq!(dashboard.next_pid(), Some(0x0d));
+        dashboard.select_preset(&[0x06, 0x07]);
+        assert_eq!(dashboard.pids(), vec![0x06, 0x07]);
+        assert_eq!(dashboard.next_pid(), Some(0x06));
+    }
     use super::*;
 
     #[test]
