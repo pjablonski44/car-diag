@@ -10,6 +10,8 @@ Each row maps public CLI commands and arguments to the corresponding desktop con
 | `connect-test`, `connect-test --vehicle` | Vehicle → installed profile; Connection → Run connection test or explicit per-bus ECU probes. |
 | `validate-vehicle`, `validate-vehicle path` | Vehicle → Vehicle profile JSON path → Validate profile. |
 | `dtc`, `dtc read`, `dtc read --category` | DTCs → DTC category → Read DTCs. |
+| `dtc export`, `dtc export --category`, `dtc export --output` | DTCs → read the selected category → enter a new report path → Export DTC report. |
+| `dtc freeze-frame`, `dtc freeze-frame --frame`, `dtc freeze-frame --pid` | DTCs → select a fault → Frame index and Snapshot PID → Read freeze frame. The desktop displays the frame only if it matches the selected fault and ECU. |
 | `dtc clear`, `dtc clear --confirm`, `dtc clear --backup` | DTCs → Evidence file path, confirmation checkbox, Clear emissions DTCs. |
 | `live`, `live pids`, `live --samples`, `live --interval-ms`, `live --speed-log` | Live PIDs → select and poll multiple PIDs, or use Batch sampling and speed CSV for arbitrary hexadecimal PIDs, count, interval and optional speed CSV. Per-PID displays and PID JSONL recording/import are desktop features. |
 | `uds`, `uds read`, `uds read did`, `uds read --overlay`, `uds read --ecu`, `uds read --request-id`, `uds read --response-id`, `uds read --bus` | OEM → Read overlay DID or Read direct DID. An explicit ECU or request bus takes precedence over the connection-wide STN default. |

@@ -513,6 +513,29 @@ fn dtcs(ui: &mut Ui, model: &mut Model) {
         );
     }
     fault_table(ui, model);
+    if !model.dtcs.is_empty() {
+        ui.horizontal_wrapped(|ui| {
+            let label = ui.label("New read-only report path");
+            ui.text_edit_singleline(&mut model.fault_report)
+                .labelled_by(label.id);
+            if ui
+                .add_enabled(
+                    model.busy.is_none() && !model.fault_report.trim().is_empty(),
+                    egui::Button::new("Export DTC report"),
+                )
+                .clicked()
+            {
+                model.fault_report_status.clear();
+                model.send(
+                    Job::ExportFaults(model.fault_report.trim().into(), model.dtcs.clone()),
+                    "Saving read-only fault report",
+                );
+            }
+        });
+        if !model.fault_report_status.is_empty() {
+            ui.label(&model.fault_report_status);
+        }
+    }
     ui.add_space(16.0);
     section(
         ui,
@@ -563,20 +586,23 @@ fn fault_table(ui: &mut Ui, model: &mut Model) {
     let sources: std::collections::BTreeSet<_> =
         model.dtcs.iter().filter_map(|dtc| dtc.source).collect();
     let previous_source = model.dtc_source;
-    egui::ComboBox::from_label("Filter results by ECU")
-        .selected_text(
-            model
-                .dtc_source
-                .map_or_else(|| "All results".into(), |ecu| format!("{ecu:X}")),
-        )
-        .show_ui(ui, |ui| {
-            ui.selectable_value(&mut model.dtc_source, None, "All results");
-            for ecu in sources {
-                ui.selectable_value(&mut model.dtc_source, Some(ecu), format!("{ecu:X}"));
-            }
-        });
+    ui.add_enabled_ui(model.busy.is_none(), |ui| {
+        egui::ComboBox::from_label("Filter results by ECU")
+            .selected_text(
+                model
+                    .dtc_source
+                    .map_or_else(|| "All results".into(), |ecu| format!("{ecu:X}")),
+            )
+            .show_ui(ui, |ui| {
+                ui.selectable_value(&mut model.dtc_source, None, "All results");
+                for ecu in sources {
+                    ui.selectable_value(&mut model.dtc_source, Some(ecu), format!("{ecu:X}"));
+                }
+            })
+    });
     if previous_source != model.dtc_source {
         model.selected_dtc = None;
+        model.freeze_rows.clear();
     }
     egui::Grid::new("dtc_table").striped(true).show(ui, |ui| {
         for column in ["ECU", "Category", "Code", "Description / reply"] {
@@ -594,10 +620,14 @@ fn fault_table(ui: &mut Ui, model: &mut Model) {
             ui.label(dtc.category);
             if let Some(code) = &dtc.code {
                 if ui
-                    .selectable_label(model.selected_dtc == Some(index), code)
+                    .add_enabled(
+                        model.busy.is_none(),
+                        egui::Button::selectable(model.selected_dtc == Some(index), code),
+                    )
                     .clicked()
                 {
                     model.selected_dtc = Some(index);
+                    model.freeze_rows.clear();
                 }
             } else {
                 ui.label("—");
@@ -607,6 +637,7 @@ fn fault_table(ui: &mut Ui, model: &mut Model) {
         }
     });
     if let Some(dtc) = model.selected_dtc.and_then(|index| model.dtcs.get(index)) {
+        let mut snapshot = None;
         ui.group(|ui| {
             ui.strong(format!(
                 "{} details",
@@ -620,7 +651,52 @@ fn fault_table(ui: &mut Ui, model: &mut Model) {
                     "The ECU has retained this emissions fault. It cannot be cleared by this tool."
                 }
             });
+            ui.label("Freeze frame (when reported by this ECU for this code)");
+            if let (Some(source), Some(code)) = (dtc.source, dtc.code.as_ref()) {
+                ui.add_enabled_ui(model.connected && model.busy.is_none(), |ui| {
+                    ui.horizontal_wrapped(|ui| {
+                        let label = ui.label("Frame index");
+                        if ui
+                            .add(egui::DragValue::new(&mut model.freeze_index))
+                            .labelled_by(label.id)
+                            .changed()
+                        {
+                            model.freeze_rows.clear();
+                        }
+                        let label = ui.label("Snapshot PID (hex)");
+                        if ui
+                            .add(
+                                egui::DragValue::new(&mut model.freeze_pid)
+                                    .hexadecimal(2, false, true),
+                            )
+                            .labelled_by(label.id)
+                            .changed()
+                        {
+                            model.freeze_rows.clear();
+                        }
+                        if ui.button("Read freeze frame").clicked() {
+                            snapshot = Some(Job::FreezeFrame {
+                                index: model.freeze_index,
+                                pid: model.freeze_pid,
+                                source,
+                                code: code.clone(),
+                            });
+                        }
+                    });
+                });
+            } else {
+                ui.label("A reply without an ECU address cannot be attributed to this fault.");
+            }
+            if model.selected_dtc.is_some() {
+                for row in &model.freeze_rows {
+                    ui.label(row);
+                }
+            }
         });
+        if let Some(snapshot) = snapshot {
+            model.freeze_rows.clear();
+            model.send(snapshot, "Reading freeze frame");
+        }
     }
 }
 

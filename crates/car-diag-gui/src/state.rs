@@ -98,6 +98,11 @@ pub(crate) struct Model {
     pub dtcs: Vec<crate::worker::DtcRow>,
     pub dtc_source: Option<u32>,
     pub selected_dtc: Option<usize>,
+    pub freeze_index: u8,
+    pub freeze_pid: u8,
+    pub freeze_rows: Vec<String>,
+    pub fault_report: String,
+    pub fault_report_status: String,
     pub dtc_category: Option<usize>,
     pub clear_details: Vec<String>,
     pub backup: String,
@@ -159,6 +164,11 @@ impl Model {
             dtcs: Vec::new(),
             dtc_source: None,
             selected_dtc: None,
+            freeze_index: 0,
+            freeze_pid: 0x0c,
+            freeze_rows: Vec::new(),
+            fault_report: String::new(),
+            fault_report_status: String::new(),
             dtc_category: None,
             clear_details: Vec::new(),
             backup: String::new(),
@@ -283,6 +293,11 @@ impl Model {
                 self.dtcs = codes;
                 self.dtc_source = None;
                 self.selected_dtc = None;
+                self.freeze_rows.clear();
+            }
+            Data::FreezeFrame(rows) => self.freeze_rows = rows,
+            Data::FaultReportSaved(path) => {
+                self.fault_report_status = format!("Saved report: {}", path.display())
             }
             Data::Live(rows) => self.live = rows,
             Data::Dashboard(samples) => self.dashboard.apply(samples, 0.0),
@@ -316,6 +331,7 @@ impl Model {
                 if report.verified || report.reconnect_required {
                     self.dtcs.retain(|row| row.permanent);
                     self.selected_dtc = None;
+                    self.freeze_rows.clear();
                     self.dtc_source = None;
                 }
                 if let Err(err) = report.result {
@@ -359,6 +375,7 @@ impl Model {
             self.dtcs.clear();
             self.dtc_source = None;
             self.selected_dtc = None;
+            self.freeze_rows.clear();
             self.live.clear();
             self.dashboard.reset();
             self.dashboard.recording = false;

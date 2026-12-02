@@ -99,6 +99,20 @@ enum DtcAction {
         #[arg(long, value_enum, default_value_t = Category::All)]
         category: Category,
     },
+    /// Export a new read-only emissions DTC report; does not clear codes.
+    Export {
+        #[arg(long, value_enum, default_value_t = Category::All)]
+        category: Category,
+        #[arg(long)]
+        output: PathBuf,
+    },
+    /// Read an attributable generic emissions freeze frame.
+    FreezeFrame {
+        #[arg(long, default_value_t = 0)]
+        frame: u8,
+        #[arg(long, default_value = "0C", value_parser = parse_pid)]
+        pid: u8,
+    },
     /// Clear emissions DTCs and reset readiness; cannot restore them from the backup.
     Clear {
         /// Confirm that you intend to erase emissions DTCs, freeze frames and readiness state.
@@ -281,6 +295,19 @@ fn run(args: Args) -> Result<()> {
         Command::Dtc {
             action: DtcAction::Read { category },
         } => read_dtcs(&mut adapter, protocol, category),
+        Command::Dtc { action: DtcAction::Export { category, output } } => {
+            let faults = read::faults(&mut adapter, protocol, categories(category))?;
+            read::export_faults(&output, &faults).map_err(|err| err.to_string())?;
+            println!("Saved report: {}", output.display());
+            Ok(())
+        }
+        Command::Dtc { action: DtcAction::FreezeFrame { frame, pid } } => {
+            let frames = read::freeze_frames(&mut adapter, frame, pid)?;
+            for line in read::freeze_frame_lines(&frames, frame, pid) {
+                println!("{line}");
+            }
+            Ok(())
+        }
         Command::Dtc {
             action: DtcAction::Clear { backup, confirm },
         } => clear_dtcs(&mut adapter, &backup, confirm, |event| match event {

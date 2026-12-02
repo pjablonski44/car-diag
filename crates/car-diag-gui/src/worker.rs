@@ -78,7 +78,9 @@ pub(crate) enum Job {
     Disconnect,
     Vin,
     Dtcs,
-    Clear { backup: PathBuf },
+    Clear {
+        backup: PathBuf,
+    },
     Dashboard(Vec<u8>),
     StartPidLog(PathBuf, Arc<AtomicBool>),
     StopPidLog,
@@ -87,6 +89,13 @@ pub(crate) enum Job {
     Oem(crate::oem::Action, bool),
     Validate(PathBuf),
     DtcsFiltered(usize),
+    FreezeFrame {
+        index: u8,
+        pid: u8,
+        source: u32,
+        code: String,
+    },
+    ExportFaults(PathBuf, Vec<DtcRow>),
     LiveBatch(crate::live::Request),
 }
 
@@ -100,6 +109,8 @@ pub(crate) enum Data {
     Disconnected,
     Vin(String),
     Dtcs(Vec<DtcRow>),
+    FreezeFrame(Vec<String>),
+    FaultReportSaved(PathBuf),
     Clear(ClearReport),
     Live(Vec<String>),
     Dashboard(Vec<crate::dashboard::Sample>),
@@ -141,14 +152,7 @@ pub(crate) struct ClearReport {
     pub verified: bool,
 }
 
-#[derive(Debug)]
-pub(crate) struct DtcRow {
-    pub category: &'static str,
-    pub source: Option<u32>,
-    pub code: Option<String>,
-    pub description: String,
-    pub permanent: bool,
-}
+pub(crate) use cd_diag::read::Fault as DtcRow;
 
 impl Worker {
     pub fn start(wake: impl Fn() + Send + 'static) -> io::Result<Self> {
@@ -181,6 +185,10 @@ struct Session {
 
 fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
     match job {
+        Job::ExportFaults(path, rows) => {
+            read::export_faults(&path, &rows).map_err(|err| err.to_string())?;
+            Ok(Data::FaultReportSaved(path))
+        }
         Job::ImportPidLog(path) => crate::dashboard::import(&path)
             .map(Data::PidLog)
             .map_err(|err| err.to_string()),
@@ -287,6 +295,19 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                 Job::Vin => vin(link).map(Data::Vin),
                 Job::Dtcs => dtcs(link).map(Data::Dtcs),
                 Job::DtcsFiltered(category) => read_dtcs(link, Some(category)).map(Data::Dtcs),
+                Job::FreezeFrame {
+                    index,
+                    pid,
+                    source,
+                    code,
+                } => {
+                    let mut frames = read::freeze_frames(&mut link.adapter, index, pid)
+                        .map_err(|err| err.to_string())?;
+                    frames.retain(|frame| frame.source == source && frame.code == code);
+                    Ok(Data::FreezeFrame(read::freeze_frame_lines(
+                        &frames, index, pid,
+                    )))
+                }
                 Job::StartPidLog(path, stop) => {
                     link.pid_log = Some(PidLog::open(&path, stop).map_err(|err| err.to_string())?);
                     Ok(Data::PidRecording(true))
@@ -683,52 +704,13 @@ fn dtcs(link: &mut Session) -> Answer<Vec<DtcRow>> {
 }
 
 fn read_dtcs(link: &mut Session, selected: Option<usize>) -> Answer<Vec<DtcRow>> {
-    let mut rows = Vec::new();
-    for (index, (mode, request, category)) in DTC_CATEGORIES.into_iter().enumerate() {
-        if selected.is_some_and(|category| category != index) {
-            continue;
-        }
-        let row = |source, code, description| DtcRow {
-            category,
-            source,
-            code,
-            description,
-            permanent: matches!(request, ReadRequest::PermanentDtcs),
-        };
-        let replies = read::dtcs(
-            &mut link.adapter,
-            mode,
-            request,
-            link.protocol.ok_or("Standard OBD is unavailable.")?,
-        )
-        .map_err(|err| err.to_string())?;
-        if replies.is_empty() {
-            rows.push(row(
-                None,
-                None,
-                "No reply (not equivalent to zero codes)".into(),
-            ));
-        }
-        for reply in replies {
-            match reply.value {
-                Ok(codes) if codes.is_empty() => {
-                    rows.push(row(reply.source, None, "No codes reported".into()))
-                }
-                Ok(codes) => rows.extend(codes.into_iter().map(|code| {
-                    let description = generic()
-                        .dtc_description(&code)
-                        .unwrap_or("No generic description; consult vehicle documentation.");
-                    row(reply.source, Some(code), description.into())
-                })),
-                Err(err) => rows.push(row(
-                    reply.source,
-                    None,
-                    format!("Could not decode reply: {err}"),
-                )),
-            }
-        }
-    }
-    Ok(rows)
+    let categories = selected.map_or(&DTC_CATEGORIES[..], |index| &DTC_CATEGORIES[index..=index]);
+    read::faults(
+        &mut link.adapter,
+        link.protocol.ok_or("Standard OBD is unavailable.")?,
+        categories,
+    )
+    .map_err(|err| err.to_string())
 }
 
 pub(crate) fn format_pid(pid: u8, value: Result<Vec<u8>, String>) -> String {
@@ -1071,6 +1053,34 @@ mod tests {
         assert!(matches!(run(Job::Dtcs), Data::Dtcs(rows)
             if rows.iter().any(|row| row.permanent && row.code.as_deref() == Some("P0420"))
                 && rows.iter().filter(|row| !row.permanent).all(|row| row.description == "No codes reported")));
+    }
+
+    #[test]
+    fn freeze_frame_requires_a_matching_trigger_and_export_does_not_clear() {
+        let mut session = None;
+        execute(&mut session, Job::Connect(Endpoint::Simulator, None)).unwrap();
+        for (source, code, expected) in [
+            (0x7e8, "P0171", "2200.00 rpm"),
+            (0x7e8, "P0300", "no attributable"),
+            (0x7e9, "P0171", "no attributable"),
+        ] {
+            assert!(matches!(
+                execute(&mut session, Job::FreezeFrame { index: 0, pid: 0x0c, source, code: code.into() }),
+                Ok(Data::FreezeFrame(rows)) if rows.iter().any(|row| row.contains(expected))
+            ));
+        }
+        let Data::Dtcs(rows) = execute(&mut session, Job::Dtcs).unwrap() else {
+            panic!("Expected faults")
+        };
+        let path =
+            std::env::temp_dir().join(format!("car-diag-fault-report-{}.txt", std::process::id()));
+        execute(&mut session, Job::ExportFaults(path.clone(), rows.clone())).unwrap();
+        assert!(execute(&mut session, Job::ExportFaults(path.clone(), rows)).is_err());
+        assert!(std::fs::read_to_string(&path).unwrap().contains("P0171"));
+        std::fs::remove_file(path).unwrap();
+        assert!(
+            matches!(execute(&mut session, Job::Dtcs), Ok(Data::Dtcs(rows)) if rows.iter().any(|row| row.code.as_deref() == Some("P0171")))
+        );
     }
 
     #[test]
