@@ -18,6 +18,8 @@ The screenshots show Car Diag on Ubuntu. Unless noted, they show **Simulator mod
    ![Manual Bluetooth Classic settings with MAC and RFCOMM channel fields](images/journeys/connection-bluetooth.png)
 5. If you have a matching installed vehicle profile, select it in **Vehicle**, then return to **Connection** and click **Run connection test**. Check the adapter identity, supply voltage, protocol, and **Responded** lines. The test is read-only. Below, the simulated PCM (powertrain), TCM (transmission), and ABS all respond. On real hardware, a module that does not appear is not necessarily faulty: the test does not probe MS-CAN, and named probes depend on the profile.
 
+The connection strip stays visible across tabs. **OBD ready** means standard OBD responded. **Adapter ready — OEM only** means the adapter initialized but standard OBD did not respond; use the OEM or connection-help link rather than assuming the adapter is disconnected.
+
 ![Read-only connection test showing simulated PCM, TCM, and ABS responses](images/journeys/connection.png)
 
 For a Linux CAN interface instead of an ELM/STN adapter, choose **SocketCAN** and enter the interface name (for example, `can0`). The expected bitrate is informational: have an administrator configure and bring up the interface in Linux. This path supports read-only 11-bit OBD and physical ISO-TP.
@@ -32,13 +34,13 @@ For an STN adapter, **Manual** also offers a connection-wide HS-CAN/MS-CAN defau
 
 **Who:** An owner checking a warning light after a repair; practice the clear in the simulator first.
 
-1. In **Vehicle**, choose a matching installed profile or use **Generic OBD-II** if none matches. Simulator mode picks its synthetic profile automatically. Run the connection test again after changing the profile. Use **Read VIN** to cross-check the vehicle; a VIN prefix alone does not verify a profile.
+1. In **Vehicle**, choose a matching installed profile or use **Generic OBD-II** if none matches. Simulator mode picks its synthetic profile automatically. Run the connection test again after changing the profile. **Profile modules** groups expected targets by bus and labels observed replies; click a target to prefill its address in OEM without probing it. Use **Read VIN** to cross-check the vehicle; a VIN prefix alone does not verify a profile.
 
    ![Vehicle screen with the automatically selected synthetic profile and a VIN reply](images/journeys/vehicle.png)
 
-2. In **DTCs**, click **Read DTCs**. Note the ECU and whether each result is stored, pending, or permanent. In this run, the simulated ECU at `7E8` reported stored `P0171` and pending `P0133`. A code helps narrow down a symptom; it is not proof that a particular part has failed.
+2. In **DTCs**, click **Read DTCs**. Filter by ECU or select a code for details. In this run, the simulated ECU at `7E8` reported stored `P0171` and pending `P0133`. Select `P0171`, set frame `0` and PID `0C`, then click **Read freeze frame**. The snapshot shows engine speed when that ECU recorded the fault, not current RPM. Not every ECU or code has an attributable snapshot. A code is not proof that a particular part has failed. Enter a new report path and click **Export DTC report** to save the read results without clearing anything. The report does not replace the pre-clear evidence.
 
-   ![Stored, pending, and permanent emissions codes before clearing](images/journeys/dtcs-read.png)
+   ![Emissions fault table with the selected P0171 freeze frame before clearing](images/journeys/dtcs-read.png)
 
 3. If clearing is appropriate, park with the engine off and ensure adequate voltage. Enter a new **Evidence file path** in an existing directory, tick **I confirm I want to erase emissions diagnostic history**, and click **Clear emissions DTCs**. This resets readiness. The evidence is a record, not a way to restore diagnostic history.
 
@@ -54,15 +56,19 @@ For an STN adapter, **Manual** also offers a connection-wide HS-CAN/MS-CAN defau
 
 **Who:** A diesel owner who wants evidence before replacing a sensor.
 
-1. In **Live PIDs**, expand **Select live PIDs** and select several parameters, such as engine speed and fuel rate. Click **Read sample** to read them once, or enable **Poll selected PIDs continuously** to update them in turn. Choose **Value**, **Chart**, **Bar**, or **Gauge** for each PID. The optional combined chart overlays measurements that share a unit. An unsupported PID is not reported as zero.
+1. In **Live PIDs**, expand **Select live PIDs**. Search by name, hexadecimal PID or unit, or start with the **Engine overview** or **Fuel trims** preset. Click **Read sample** to read the selection once, or enable continuous polling to update signals in turn. Read the source, sample age and last measured cadence beside each value. Choose **Value**, **Chart**, **Bar**, or **Gauge** for each PID. The optional combined chart overlays measurements that share a unit. An unsupported PID is not reported as zero.
 
-2. Enter a new **PID log JSONL path** and click **Record to log**. When finished, click **Stop recording** and **Import log** on the same screen. Move the timeline slider to revisit earlier values in the same displays. Turn off **Follow latest chart sample** to pan or zoom along the time axis.
+   ![PID picker with available signals, presets, and selected signals](images/journeys/live-pids-picker.png)
+
+2. Enter a new **PID log JSONL path** and click **Record to log**. When finished, click **Stop recording** and **Import log** on the same screen. Use **Play recording** or move the timeline slider to revisit readings without polling the vehicle. Turn off **Follow latest chart sample** to pan or zoom along the time axis. Click **Return to live PIDs** to exit analysis.
 
    ![An imported PID log showing the timeline slider and engine speed chart](images/journeys/live-pids.png)
 
-   ![The imported PID log after dragging the scrubber from 0.00 to 11.38 seconds](images/journeys/live-pids-scrubbed.png)
+   ![The imported PID log after moving the timeline cursor](images/journeys/live-pids-scrubbed.png)
 
-3. With Simulator mode enabled and connected, open **OEM**, select the `vw-golf-2015` overlay and the `lambda-fuel-use` recipe, then click **Run recipe**. Read the per-signal ranges and hints: lambda can stay outside the **demo** range while fuel rate and RPM both rise. Compare repeat measurements at similar RPM and load and account for regeneration before drawing a conclusion. This unverified recipe uses synthetic mappings and ranges, not Volkswagen service limits.
+3. With Simulator mode enabled and connected, open **OEM** and choose **Compare measured lambda and fuel rate** from the symptom recipes for the 2015 Volkswagen Golf TDI. Review the source and expected signals, then click **Run recipe**. In this demo, lambda stays outside the example range while fuel rate remains within its range. Compare repeat measurements at similar RPM and load and account for regeneration before drawing a conclusion. This unverified recipe uses synthetic mappings and ranges, not Volkswagen service limits.
+
+   ![Selected lambda and fuel use recipe with expected ranges and simulator observations](images/journeys/oem-recipe.png)
 
 ## 4. Identify sensors after fitting new wheels
 
@@ -76,7 +82,7 @@ For an STN adapter, **Manual** also offers a connection-wide HS-CAN/MS-CAN defau
 
    ![Simulated TPMS ranking showing four suggestions, confidence, and frames per drive minute](images/journeys/tpms-ranking.png)
 
-4. To analyze the recording later, enter the saved JSONL path and click **Replay saved capture** on the same screen. Select a **Sensor ID** below the ranking to inspect its pressure over time. Use the timeline slider to scrub; turn off **Follow latest sensor frame** to pan or zoom. Supply the original speed CSV if you want to reproduce the speed-aware ranking.
+4. To analyze the recording later, enter the saved JSONL path and click **Replay saved capture** on the same screen. Select a **Sensor ID** below the ranking to inspect its pressure over time. Use **Play recording**, drag the cursor, or pan and zoom along the time axis. Supply the original speed CSV if you want to reproduce the speed-aware ranking.
 
    ![Replayed TPMS pressure timeline for a selected sensor](images/journeys/tpms-timeline.png)
 
@@ -93,7 +99,7 @@ For an STN adapter, **Manual** also offers a connection-wide HS-CAN/MS-CAN defau
 **Simulator only.** The **Coding** screen uses synthetic settings and cannot write to a real vehicle. Keep backups and traces private.
 
 1. Enable **Simulator mode** and open **Coding**. Select `lexus-lx570-2013/auto-lock`, enter a new simulator state path, click **Initialize new state**, and then **Read current value**.
-2. Enter unused backup and trace paths, choose **20 km/h**, and click **Preview change**. The preview opens no transport and writes no files. Check the target, proposed value, and backup path in the confirmation dialog before choosing **Write and verify**. Check that the result reports the new value and verified readback.
+2. Choose **20 km/h**, enter unused backup and trace paths, and click **Preview change**. The preview opens no transport and writes no files. Check the last read value, proposed value, and backup path in the confirmation dialog before choosing **Write and verify**. Check the verified readback; expand **Last operation evidence and raw bytes** only if you need the byte-level record.
 
    ![Simulator coding confirmation showing the proposed auto-lock value and backup path](images/journeys/coding-preview.png)
 
