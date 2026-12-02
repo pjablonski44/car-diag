@@ -47,6 +47,7 @@ The `cd-db` loader rejects unknown fields, empty names or source lists, invalid 
 | 15 | Škoda | [JSON](../crates/cd-db/catalog/skoda.json) | [Gaps](vehicles/skoda-gaps.md) |
 | 16 | Renault | [JSON](../crates/cd-db/catalog/renault.json) | [Gaps](vehicles/renault-gaps.md) |
 | 17 | GMC | [JSON](../crates/cd-db/catalog/gmc.json) | [Gaps](vehicles/gmc-gaps.md) |
+| 18 | Peugeot | [JSON](../crates/cd-db/catalog/peugeot.json) | [Gaps](vehicles/peugeot-gaps.md) |
 
 ## 3. Add and verify functions model by model
 
