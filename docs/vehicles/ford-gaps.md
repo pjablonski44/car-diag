@@ -22,6 +22,8 @@ Ford is [rank 2](brands.md). The [catalog](../../crates/cd-db/catalog/ford.json)
 
 The backfill records dated EPA US displacement and dated ADAC German combustion displacements where the model, generation, fuel and year match. 242 of 265 catalog entries have at least one sourced variant; this is not a count of all engines sold. Same-displacement variants without separately corroborated codes or outputs, country-specific EU availability, and gaps within populated entries still need dated manufacturer or homologation evidence. Use Ford's model-year lineup to corroborate suspected US carryovers; an EPA listing alone does not establish retail availability. Unresolved examples include EU Grand C-Max, GT and Capri variants and US F-150 Heritage and Lightning variants.
 
+The [2024 US Escape order guide](https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/order-guides/2024_Ford_Escape_Order_Guide.pdf) confirms the 2.5 L engine for the plug-in hybrid, filling a missing EPA-derived model year.
+
 Ford's 2025 Mustang Mach-E technical specifications distinguish RWD motor output and combined eAWD power. EPA component ratings are not used as vehicle outputs. Earlier Mach-E and Focus Electric ratings remain gaps pending Ford model-year specifications.
 
 The [2005 US Freestar owner guide](https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/05winog3e.pdf) lists 3.9 L and 4.2 L V6 engines. The isolated EPA 3.8 L record is not included.

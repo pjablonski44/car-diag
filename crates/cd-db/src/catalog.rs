@@ -366,6 +366,25 @@ mod tests {
     }
 
     #[test]
+    fn ford_escape_phev_has_the_2024_engine() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
+        let catalog = Catalog::load(path).unwrap();
+        let displacements: Vec<_> = catalog
+            .entries
+            .iter()
+            .filter(|entry| {
+                entry.model == "Escape"
+                    && entry.markets == [Market::Us]
+                    && entry.fuel == Fuel::PetrolPlugInHybrid
+            })
+            .flat_map(|entry| entry.engines.iter().flatten())
+            .filter(|engine| (engine.years.start..=engine.years.end).contains(&2024))
+            .filter_map(|engine| engine.displacement_l)
+            .collect();
+        assert_eq!(displacements, [2.5]);
+    }
+
+    #[test]
     fn loads_ford_catalog() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
         let catalog = Catalog::load(path).unwrap();
