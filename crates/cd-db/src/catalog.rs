@@ -377,6 +377,22 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/chevrolet.json");
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "Chevrolet");
+        for (model, expected) in [("Lumina", &[3.1][..]), ("Monte Carlo", &[3.4, 3.8][..])] {
+            let mut displacements: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model
+                        && entry.markets == [Market::Us]
+                        && entry.fuel == Fuel::Petrol
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&2000))
+                .filter_map(|engine| engine.displacement_l)
+                .collect();
+            displacements.sort_by(f64::total_cmp);
+            assert_eq!(displacements, expected, "{model} 2000");
+        }
         for model in ["Avalanche", "Suburban"] {
             let engines: Vec<_> = catalog
                 .entries

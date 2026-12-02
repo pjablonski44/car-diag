@@ -18,4 +18,6 @@ The backfill records dated EPA US displacement and dated ADAC German combustion 
 
 Chevrolet's 2010 US brochures supersede the EPA's 6.2 L listings for the Avalanche and half-ton Suburban. The brochures specify a 5.3 L flex-fuel V8 for these models. GM's 2025 fleet guide confirms 5.3 L E85 availability for the Silverado 1500 Work Truck; this is not an all-trim claim. Suspected carryovers require dated manufacturer confirmation before extending an engine range.
 
+EPA combines the US Lumina and Monte Carlo under one name for 2000. Chevrolet's [2000 Lumina product information guide](https://en.chevroletclub.net/manual_download.php?id=628) specifies the 3.1 L V6. [GM's diagnostic reference](https://service-info.gm.com/gsi/mode6/2000eparms.html) identifies the 3.4 L and 3.8 L as Monte Carlo engines, matching the [period retail lineup](https://www.edmunds.com/chevrolet/monte-carlo/2000/review/); the combined EPA name does not establish their availability in the 2000 Lumina.
+
 Electric output uses Chevrolet's motor rating or combined propulsion-system rating, not an EPA motor component field. The 2023 Bolt EV and Bolt EUV and selected 2025 Silverado EV configurations are corroborated. Earlier Bolt and Silverado EV outputs and the US Blazer EV, Equinox EV, S-10 Electric and Spark EV ratings remain gaps.
