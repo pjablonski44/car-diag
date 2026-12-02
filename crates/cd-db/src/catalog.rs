@@ -377,6 +377,20 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/chevrolet.json");
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "Chevrolet");
+        for (fuel, displacement) in [
+            (Fuel::Petrol, 2.7),
+            (Fuel::Petrol, 6.2),
+            (Fuel::Diesel, 3.0),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == "Silverado 1500"
+                    && entry.markets.contains(&Market::Us)
+                    && entry.fuel == fuel
+                    && entry.engines.iter().flatten().any(|engine| {
+                        engine.displacement_l == Some(displacement) && engine.years.end == 2025
+                    })
+            }));
+        }
         for (market, model, fuel) in [
             (Market::Eu, "Corvette", Fuel::PetrolHybrid),
             (Market::Us, "Equinox EV", Fuel::Electric),
