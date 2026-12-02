@@ -276,6 +276,17 @@
     },
     {
       "model": "Civic",
+      "generation": "8. Generation",
+      "years": {"start": 2006, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.km77.com/coches/honda/civic/2006/4-puertas/hybrid/civic-hybrid/datos", "note": "km77 documents the original 2006–2008 Civic Hybrid sedan in Spain."},
+        {"url": "https://www.km77.com/coches/honda/civic/2009/4-puertas/hybrid/informacion", "note": "km77 dates the facelifted IMA hybrid sedan to January 2009–January 2011 in Spain."}
+      ]
+    },
+    {
+      "model": "Civic",
       "generation": "9. Generation",
       "years": {"start": 2012, "end": 2017},
       "markets": ["eu"],
@@ -325,6 +336,17 @@
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/11generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/11generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "11. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://cdn.pressebox.de/a/ebb662888ac24109/attachments/1353783.attachment/filename/Honda+Civic+Type+R_Preis+und+Marktstart_30.11.2022.pdf", "note": "Honda Germany identifies the petrol Type R and dates European customer deliveries to early 2023."},
+        {"url": "https://hondanews.eu/eu/en/cars/media/pressreleases/535529/new-ultimate-edition-type-r-marks-end-of-sales-for-iconic-model-in-europe", "note": "Honda Europe announces the final Type R edition in 2025."}
       ]
     },
     {

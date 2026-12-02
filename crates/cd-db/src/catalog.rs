@@ -349,6 +349,25 @@ mod tests {
     }
 
     #[test]
+    fn honda_catalog_covers_eu_civic_hybrid_and_type_r() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/honda.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (generation, fuel, first, last) in [
+            ("8. Generation", Fuel::PetrolHybrid, 2006, 2011),
+            ("11. Generation", Fuel::Petrol, 2023, 2025),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == "Civic"
+                    && entry.generation == generation
+                    && entry.markets.contains(&Market::Eu)
+                    && entry.fuel == fuel
+                    && entry.years.start == first
+                    && entry.years.end == last
+            }));
+        }
+    }
+
+    #[test]
     fn loads_honda_catalog() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/honda.json");
         let catalog = Catalog::load(path).unwrap();
