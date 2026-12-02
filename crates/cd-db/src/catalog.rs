@@ -345,6 +345,27 @@ mod tests {
     }
 
     #[test]
+    fn ford_fiesta_vii_excludes_lpg_from_petrol_engines() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
+        let catalog = Catalog::load(path).unwrap();
+        let mut ranges: Vec<_> = catalog
+            .entries
+            .iter()
+            .filter(|entry| {
+                entry.model == "Fiesta"
+                    && entry.generation == "VII"
+                    && entry.markets == [Market::Eu]
+                    && entry.fuel == Fuel::Petrol
+            })
+            .flat_map(|entry| entry.engines.iter().flatten())
+            .filter(|engine| engine.displacement_l == Some(1.4))
+            .map(|engine| (engine.years.start, engine.years.end))
+            .collect();
+        ranges.sort_unstable();
+        assert_eq!(ranges, [(2008, 2012)]);
+    }
+
+    #[test]
     fn loads_ford_catalog() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
         let catalog = Catalog::load(path).unwrap();

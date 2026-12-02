@@ -25,3 +25,5 @@ The backfill records dated EPA US displacement and dated ADAC German combustion 
 Ford's 2025 Mustang Mach-E technical specifications distinguish RWD motor output and combined eAWD power. EPA component ratings are not used as vehicle outputs. Earlier Mach-E and Focus Electric ratings remain gaps pending Ford model-year specifications.
 
 The [2005 US Freestar owner guide](https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/05winog3e.pdf) lists 3.9 L and 4.2 L V6 engines. The isolated EPA 3.8 L record is not included.
+
+The conventional 1.4 L EU Fiesta VII record ends in 2012. The [2013 Ford Germany price list](https://www.wenzel-autoservice.de/data/2013-08-01%20fiesta%20preisliste.pdf) identifies the facelift 1.4 L as a bi-fuel LPG variant. Its ADAC petrol-mode listing is not evidence of a conventional petrol model.
