@@ -1,0 +1,331 @@
+{
+  "version": 1,
+  "make": "Dacia",
+  "entries": [
+    {
+      "model": "Bigster",
+      "generation": "1. Generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/bigster/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Bigster",
+      "generation": "1. Generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/bigster/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Dokker",
+      "generation": "1. Generation",
+      "years": {"start": 2012, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Dokker",
+      "generation": "1. Generation",
+      "years": {"start": 2012, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Duster",
+      "generation": "1. Generation",
+      "years": {"start": 2010, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Duster",
+      "generation": "1. Generation",
+      "years": {"start": 2010, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Duster",
+      "generation": "1. Generation",
+      "years": {"start": 2010, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Duster",
+      "generation": "2. Generation",
+      "years": {"start": 2018, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Duster",
+      "generation": "2. Generation",
+      "years": {"start": 2018, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Duster",
+      "generation": "3. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Duster",
+      "generation": "3. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Jogger",
+      "generation": "1. Generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/jogger/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/jogger/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Jogger",
+      "generation": "1. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/jogger/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/jogger/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Lodgy",
+      "generation": "1. Generation",
+      "years": {"start": 2012, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Lodgy",
+      "generation": "1. Generation",
+      "years": {"start": 2012, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Logan",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://motofakty.pl/dacia-logan-juz-za-29-900-zl/ar/c4-16134225", "note": "Period Polish market report gives launch pricing and petrol engines in 2004."}
+      ]
+    },
+    {
+      "model": "Logan",
+      "generation": "1. Generation",
+      "years": {"start": 2006, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Logan",
+      "generation": "2. Generation",
+      "years": {"start": 2013, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Logan",
+      "generation": "2. Generation",
+      "years": {"start": 2013, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Logan",
+      "generation": "3. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.dacia.ro/noutati/produs/preturi-noile-modele-dacia.html", "note": "Dacia Romania lists the new Logan petrol engines and schedules first deliveries for December 2020."},
+        {"url": "https://amg.ro/wp-content/uploads/2025/08/Fisa-produs-Logan-_1_septembrie_2025.pdf", "note": "Romanian dealer price sheet lists the 2025 Logan TCe."}
+      ]
+    },
+    {
+      "model": "Logan Express",
+      "generation": "1. Generation",
+      "years": {"start": 2009, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://presse.dacia.de/preiswerte-nutzfahrzeuge-mit-viel-ladevolumen/", "note": "Dacia Germany announces the dCi Logan Express for March 2009."},
+        {"url": "https://www.autobild.de/marken-modelle/dacia/logan-express/", "note": "Auto Bild dates the German diesel van offerings through July 2012."}
+      ]
+    },
+    {
+      "model": "Logan Express",
+      "generation": "1. Generation",
+      "years": {"start": 2009, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://presse.dacia.de/preiswerte-nutzfahrzeuge-mit-viel-ladevolumen/", "note": "Dacia Germany confirms the petrol Logan Express for March 2009."},
+        {"url": "https://www.autobild.de/marken-modelle/dacia/logan-express/", "note": "Auto Bild dates German MPI variants through November 2010."}
+      ]
+    },
+    {
+      "model": "Logan Pick-Up",
+      "generation": "1. Generation",
+      "years": {"start": 2009, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://presse.dacia.de/preiswerte-nutzfahrzeuge-mit-viel-ladevolumen/", "note": "Dacia Germany announces the dCi Logan Pick-Up for March 2009."},
+        {"url": "https://www.autobild.de/marken-modelle/dacia/logan-pick-up/", "note": "Auto Bild documents the diesel pickup and dated German-market variants."}
+      ]
+    },
+    {
+      "model": "Logan Pick-Up",
+      "generation": "1. Generation",
+      "years": {"start": 2009, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://presse.dacia.de/preiswerte-nutzfahrzeuge-mit-viel-ladevolumen/", "note": "Dacia Germany confirms the petrol Logan Pick-Up for March 2009."},
+        {"url": "https://www.autobild.de/marken-modelle/dacia/logan-pick-up/", "note": "Auto Bild dates the German 1.6 MPI pickup through March 2012."}
+      ]
+    },
+    {
+      "model": "Sandero",
+      "generation": "1. Generation",
+      "years": {"start": 2008, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sandero",
+      "generation": "1. Generation",
+      "years": {"start": 2008, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sandero",
+      "generation": "2. Generation",
+      "years": {"start": 2013, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sandero",
+      "generation": "2. Generation",
+      "years": {"start": 2013, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sandero",
+      "generation": "3. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.dacia.ro/noutati/produs/preturi-noile-modele-dacia.html", "note": "Dacia Romania announces Sandero and Sandero Stepway petrol pricing and December 2020 deliveries."}
+      ]
+    },
+    {
+      "model": "Spring",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/spring/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/spring/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    }
+  ]
+}
