@@ -3134,11 +3134,13 @@
     {
       "model": "Sprinter",
       "generation": "906",
-      "years": {"start": 2007, "end": 2013},
+      "years": {"start": 2007, "end": 2018},
       "markets": ["eu"],
       "fuel": "diesel",
       "source": [
-        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/sprinter/906/", "note": "ADAC German-market series and dated fuel-variant listings."}
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/sprinter/906/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.verkehrsrundschau.de/nachrichten/nfz-fuhrpark/mercedes-neuvorstellung-der-sprinter-in-euro-6-3003847", "note": "Period German reporting documents the updated Sprinter's diesel range in 2013."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/sprinter/906-facelift/", "note": "ADAC German-market series and dated fuel-variant listings for the facelift."}
       ]
     },
     {
@@ -3153,21 +3155,13 @@
     },
     {
       "model": "Sprinter",
-      "generation": "906",
-      "years": {"start": 2016, "end": 2018},
-      "markets": ["eu"],
-      "fuel": "diesel",
-      "source": [
-        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/sprinter/906-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
-      ]
-    },
-    {
-      "model": "Sprinter",
       "generation": "907/910",
-      "years": {"start": 2019, "end": 2025},
+      "years": {"start": 2018, "end": 2025},
       "markets": ["eu"],
       "fuel": "diesel",
       "source": [
+        {"url": "https://www.autotrade.ie/index.php/new-mercedes-benz-sprinter-arrives/38781", "note": "Period Irish reporting confirms the new diesel Sprinter reached Irish dealers in June 2018."},
+        {"url": "https://media.mercedes-benz.nl/mercedes-benz-presenteert-derde-generatie-sprinter/", "note": "Mercedes-Benz Netherlands dates the third-generation Sprinter's first deliveries to June 2018."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/sprinter/907-910/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
     },
