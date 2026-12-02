@@ -1050,12 +1050,14 @@
     {
       "model": "Pathfinder",
       "generation": "R52",
-      "years": {"start": 2014, "end": 2014},
+      "years": {"start": 2014, "end": 2015},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
       "source": [
         {"url": "https://usa.nissannews.com/en-US/releases/us-2014-nissan-pathfinder-hybrid", "note": "Nissan US documents the 2014 Pathfinder Hybrid."},
-        {"url": "https://usa.nissannews.com/en-US/releases/us-2015-nissan-pathfinder-press-kit", "note": "Nissan US specifies only the 3.5-litre petrol V6 for the 2015 model."}
+        {"url": "https://www.fueleconomy.gov/feg/bymodel/2015_Nissan_Pathfinder.shtml", "note": "US EPA lists 2015 Pathfinder Hybrid 2WD and 4WD models with the 2.5-litre engine."},
+        {"url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V244-7371.PDF", "note": "NHTSA recall 16V244000 lists 2014–2015 Pathfinder Hybrid separately as affected vehicle 15."},
+        {"url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V774-1411.PDF", "note": "NHTSA recall 21V774000 lists 2014–2015 Pathfinder Hybrid as affected vehicle 1 and documents its production dates."}
       ]
     },
     {

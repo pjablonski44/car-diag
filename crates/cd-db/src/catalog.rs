@@ -484,7 +484,7 @@ mod tests {
                 "R52",
                 Fuel::PetrolHybrid,
                 2014,
-                2014,
+                2015,
             ),
             (Market::Eu, "Micra", "K15", Fuel::Electric, 2025, 2025),
             (
@@ -513,20 +513,15 @@ mod tests {
                 "missing {market:?} {model} {generation} {fuel:?} ({start}–{end})"
             );
         }
-        for (model, fuel, year) in [
-            ("370Z", Fuel::Petrol, 2021),
-            ("Pathfinder", Fuel::PetrolHybrid, 2015),
-        ] {
-            assert!(
-                !catalog.entries.iter().any(|entry| {
-                    entry.model == model
-                        && entry.markets.contains(&Market::Us)
-                        && entry.fuel == fuel
-                        && (entry.years.start..=entry.years.end).contains(&year)
-                }),
-                "unexpected US {model} {fuel:?} for {year}"
-            );
-        }
+        assert!(
+            !catalog.entries.iter().any(|entry| {
+                entry.model == "370Z"
+                    && entry.markets.contains(&Market::Us)
+                    && entry.fuel == Fuel::Petrol
+                    && (entry.years.start..=entry.years.end).contains(&2021)
+            }),
+            "unexpected US 370Z for 2021"
+        );
         for (model, generation, fuel, year) in [
             ("NV200", "M20M/M20N", Fuel::Diesel, 2009),
             ("NV200", "M20M/M20N", Fuel::Petrol, 2009),
