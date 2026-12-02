@@ -476,6 +476,19 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/nissan.json");
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "Nissan");
+        for (model, generation, fuel, year) in [
+            ("NV200", "M20M/M20N", Fuel::Diesel, 2009),
+            ("NV200", "M20M/M20N", Fuel::Petrol, 2009),
+            ("NV400", "M*", Fuel::Diesel, 2011),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.generation == generation
+                    && entry.markets.contains(&Market::Eu)
+                    && entry.fuel == fuel
+                    && entry.years.start == year
+            }));
+        }
         for (market, model, fuel) in [
             (Market::Eu, "Qashqai", Fuel::PetrolHybrid),
             (Market::Us, "Ariya", Fuel::Electric),

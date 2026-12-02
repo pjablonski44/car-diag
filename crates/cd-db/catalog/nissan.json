@@ -889,20 +889,22 @@
     {
       "model": "NV200",
       "generation": "M20M/M20N",
-      "years": {"start": 2011, "end": 2018},
+      "years": {"start": 2009, "end": 2018},
       "markets": ["eu"],
       "fuel": "diesel",
       "source": [
+        {"url": "https://www.autoservicepraxis.de/automobile/artikel/kleintransporter-nissan-nv-kostet-ab-13-100-euro-2505714", "note": "Period German reporting confirms the 1.5-litre diesel van and five-seat combi at the 2009 launch."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/nv200/m20m-m20n/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
     },
     {
       "model": "NV200",
       "generation": "M20M/M20N",
-      "years": {"start": 2011, "end": 2018},
+      "years": {"start": 2009, "end": 2018},
       "markets": ["eu"],
       "fuel": "petrol",
       "source": [
+        {"url": "https://www.autoservicepraxis.de/automobile/artikel/kleintransporter-nissan-nv-kostet-ab-13-100-euro-2505714", "note": "Period German reporting confirms the 1.6-litre petrol van and five-seat combi at the 2009 launch."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/nv200/m20m-m20n/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
     },
@@ -941,10 +943,11 @@
     {
       "model": "NV400",
       "generation": "M*",
-      "years": {"start": 2012, "end": 2018},
+      "years": {"start": 2011, "end": 2018},
       "markets": ["eu"],
       "fuel": "diesel",
       "source": [
+        {"url": "https://netherlands.nissannews.com/nl-NL/releases/nieuw-offensief", "note": "Nissan Netherlands records the NV400 van launch in November 2011."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/nissan/nv400/m/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
     },
