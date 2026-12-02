@@ -4,6 +4,8 @@ This list tracks **OEM diagnostic overlays**, not general OBD-II compatibility. 
 
 Platform and year ranges help identify candidates. An overlay applies to an exact model year and engine; sharing a platform does not establish that ECU addresses, DIDs or decoding are shared. The roadmap prioritizes European variants, whose availability can differ by country.
 
+See the [vehicle coverage plan](vehicle-coverage-plan.md) for the broader EU and US catalog and the criteria for hardware support.
+
 ## Toyota and Lexus
 
 | Make | Model / variant | Model year(s) | Platform | Status |
