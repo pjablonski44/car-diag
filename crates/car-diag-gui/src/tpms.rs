@@ -316,6 +316,8 @@ pub(crate) struct Model {
     pub error: bool,
     pub busy: bool,
     pub source: &'static str,
+    pub imported: Option<String>,
+    pub playback: crate::playback::Playback,
     stop: Option<Arc<AtomicBool>>,
 }
 
@@ -342,6 +344,8 @@ impl Default for Model {
             error: false,
             busy: false,
             source: "",
+            imported: None,
+            playback: Default::default(),
             stop: None,
         }
     }
@@ -415,6 +419,9 @@ impl Model {
         if started {
             self.analysis = None;
             self.timeline.clear();
+            self.imported = None;
+            self.playback.stop();
+            self.follow = true;
             self.source = if sim {
                 "Simulator (synthetic OBD speed)"
             } else {
@@ -442,6 +449,10 @@ impl Model {
                 self.analysis = None;
                 self.timeline.clear();
                 self.source = source;
+                self.imported = Some(self.raw_path.trim().into());
+                self.playback.stop();
+                self.follow = false;
+                self.cursor = 0.0;
             }
         }
     }

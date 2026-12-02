@@ -62,6 +62,7 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
                 }
             });
         });
+    connection_status(ui, model);
     egui::CentralPanel::default()
         .frame(
             egui::Frame::new()
@@ -80,17 +81,6 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
             );
             ui.heading(RichText::new(model.screen.title()).size(29.0).color(NAVY));
             ui.horizontal(|ui| {
-                ui.label(
-                    RichText::new(if model.connected {
-                        "Connected"
-                    } else {
-                        "Not connected"
-                    })
-                    .color(if model.connected { TEAL } else { MUTED }),
-                );
-                if model.sim {
-                    ui.label(RichText::new("No real vehicle communication").color(MUTED));
-                }
                 if let Some(message) = model.busy {
                     ui.spinner();
                     ui.label(message);
@@ -114,6 +104,61 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
                     Screen::Coding => crate::coding::show(ui, model),
                     Screen::Oem => crate::oem::show(ui, model),
                 });
+        });
+}
+
+fn connection_status(ui: &mut Ui, model: &mut Model) {
+    egui::Panel::top("connection_status")
+        .frame(
+            egui::Frame::new()
+                .fill(Color32::from_rgb(231, 239, 247))
+                .inner_margin(12),
+        )
+        .show(ui, |ui| {
+            ui.horizontal_wrapped(|ui| {
+                let mode = if model.sim {
+                    "Simulator — no vehicle communication"
+                } else if model.replaying() {
+                    "Replay — recorded exchanges"
+                } else {
+                    "Hardware"
+                };
+                ui.strong(mode);
+                let (status, next) = if model.connected {
+                    ("OBD ready", None)
+                } else if model.adapter_ready {
+                    ("Adapter ready — OEM only", Some(Screen::Oem))
+                } else {
+                    (
+                        "Disconnected — previous readings are not live",
+                        Some(Screen::Connection),
+                    )
+                };
+                ui.colored_label(if model.adapter_ready { TEAL } else { MUTED }, status);
+                if let Some(info) = model
+                    .connection_info
+                    .as_ref()
+                    .filter(|_| model.adapter_ready)
+                {
+                    ui.label(&info.adapter);
+                    if let Some(protocol) = info.protocol.filter(|_| model.connected) {
+                        ui.label(format!("{protocol:?}"));
+                    }
+                }
+                if let Some(profile) = model.selected_profile() {
+                    ui.label(format!("Profile: {}", profile.name));
+                } else {
+                    ui.label("No vehicle profile selected");
+                }
+                if let Some(screen) = next {
+                    if ui.link(screen.tab()).clicked() {
+                        model.navigate(screen);
+                    }
+                    if ui.link("Connection help").clicked() {
+                        model.navigate(Screen::Help);
+                    }
+                }
+            });
         });
 }
 
@@ -366,16 +411,8 @@ fn vehicle(ui: &mut Ui, model: &mut Model) {
                 "unverified / synthetic"
             }
         ));
-        ui.label(format!(
-            "Named ECU targets: {}",
-            profile
-                .ecus
-                .iter()
-                .map(|ecu| ecu.name.as_str())
-                .collect::<Vec<_>>()
-                .join(", ")
-        ));
     }
+    module_list(ui, model);
     if ui
         .add_enabled(model.busy.is_none(), egui::Button::new("Refresh profiles"))
         .clicked()
@@ -417,6 +454,40 @@ fn vehicle(ui: &mut Ui, model: &mut Model) {
     }
 }
 
+fn module_list(ui: &mut Ui, model: &mut Model) {
+    let Some(profile) = model.selected_profile() else {
+        return;
+    };
+    let mut selected = None;
+    ui.group(|ui| {
+        ui.strong("Profile modules");
+        ui.label("Configured targets, not a wiring map. Status is from the connection test; no reply is not proof of a fault.");
+        for bus in [cd_adapter::CanBus::HsCan, cd_adapter::CanBus::MsCan] {
+            let mut targets = profile.ecus.iter().map(|ecu| {
+                let target = cd_diag::read::EcuTarget::from_profile(ecu, model.default_bus());
+                (target.name, target.address())
+            }).filter(|(_, target)| target.bus == bus).peekable();
+            if targets.peek().is_none() {
+                continue;
+            }
+            ui.strong(bus.to_string());
+            for (name, target) in targets {
+                ui.horizontal_wrapped(|ui| {
+                    if ui.link(name).on_hover_text("Open this address in OEM diagnostics").clicked() {
+                        selected = Some(target);
+                    }
+                    ui.monospace(format!("{:X} → {:X}", target.request_id, target.response_id));
+                    ui.label(model.module_status(target));
+                });
+            }
+        }
+    });
+    if let Some(target) = selected {
+        model.oem.select_module(target);
+        model.navigate(Screen::Oem);
+    }
+}
+
 fn dtcs(ui: &mut Ui, model: &mut Model) {
     section(
         ui,
@@ -445,8 +516,30 @@ fn dtcs(ui: &mut Ui, model: &mut Model) {
             "Reading diagnostic trouble codes",
         );
     }
-    for dtc in &model.dtcs {
-        ui.label(&dtc.text);
+    fault_table(ui, model);
+    freeze_frame(ui, model);
+    if !model.dtcs.is_empty() {
+        ui.horizontal_wrapped(|ui| {
+            let label = ui.label("New read-only report path");
+            ui.text_edit_singleline(&mut model.fault_report)
+                .labelled_by(label.id);
+            if ui
+                .add_enabled(
+                    model.busy.is_none() && !model.fault_report.trim().is_empty(),
+                    egui::Button::new("Export DTC report"),
+                )
+                .clicked()
+            {
+                model.fault_report_status.clear();
+                model.send(
+                    Job::ExportFaults(model.fault_report.trim().into(), model.dtcs.clone()),
+                    "Saving read-only fault report",
+                );
+            }
+        });
+        if !model.fault_report_status.is_empty() {
+            ui.label(&model.fault_report_status);
+        }
     }
     ui.add_space(16.0);
     section(
@@ -491,12 +584,136 @@ fn dtcs(ui: &mut Ui, model: &mut Model) {
     }
 }
 
+fn fault_table(ui: &mut Ui, model: &mut Model) {
+    if model.dtcs.is_empty() {
+        return;
+    }
+    let sources: std::collections::BTreeSet<_> =
+        model.dtcs.iter().filter_map(|dtc| dtc.source).collect();
+    let previous_source = model.dtc_source;
+    ui.add_enabled_ui(model.busy.is_none(), |ui| {
+        egui::ComboBox::from_label("Filter results by ECU")
+            .selected_text(
+                model
+                    .dtc_source
+                    .map_or_else(|| "All results".into(), |ecu| format!("{ecu:X}")),
+            )
+            .show_ui(ui, |ui| {
+                ui.selectable_value(&mut model.dtc_source, None, "All results");
+                for ecu in sources {
+                    ui.selectable_value(&mut model.dtc_source, Some(ecu), format!("{ecu:X}"));
+                }
+            })
+    });
+    if previous_source != model.dtc_source {
+        model.selected_dtc = None;
+        model.freeze_rows.clear();
+    }
+    egui::Grid::new("dtc_table").striped(true).show(ui, |ui| {
+        for column in ["ECU", "Category", "Code", "Description / reply"] {
+            ui.strong(column);
+        }
+        ui.end_row();
+        for (index, dtc) in model.dtcs.iter().enumerate() {
+            if model.dtc_source.is_some() && dtc.source != model.dtc_source {
+                continue;
+            }
+            ui.label(
+                dtc.source
+                    .map_or_else(|| "—".into(), |ecu| format!("{ecu:X}")),
+            );
+            ui.label(dtc.category);
+            if let Some(code) = &dtc.code {
+                if ui
+                    .add_enabled(
+                        model.busy.is_none(),
+                        egui::Button::selectable(model.selected_dtc == Some(index), code),
+                    )
+                    .clicked()
+                {
+                    model.selected_dtc = (model.selected_dtc != Some(index)).then_some(index);
+                    model.freeze_rows.clear();
+                }
+            } else {
+                ui.label("—");
+            }
+            ui.label(&dtc.description);
+            ui.end_row();
+        }
+    });
+    if let Some(dtc) = model.selected_dtc.and_then(|index| model.dtcs.get(index)) {
+        ui.group(|ui| {
+            ui.strong(format!(
+                "{} details",
+                dtc.code.as_deref().unwrap_or("Fault")
+            ));
+            ui.label(&dtc.description);
+            ui.label(match dtc.category {
+                "Stored" => "The ECU has stored this emissions fault.",
+                "Pending" => "The ECU has reported a pending emissions fault.",
+                _ => {
+                    "The ECU has retained this emissions fault. It cannot be cleared by this tool."
+                }
+            });
+        });
+    }
+}
+
+fn freeze_frame(ui: &mut Ui, model: &mut Model) {
+    let fault = model.selected_dtc.and_then(|index| model.dtcs.get(index));
+    let filter = fault.and_then(|fault| fault.source.zip(fault.code.clone()));
+    if let Some((source, code)) = &filter {
+        ui.label(format!("Freeze frame for ECU {source:X} · {code}"));
+        ui.label("Select the same fault again to read standalone freeze frames.");
+    } else if fault.is_some() {
+        ui.label("The fault has no ECU address. Reading standalone freeze frames instead.");
+    } else {
+        ui.label("Standalone freeze frame — no DTC read required");
+    }
+    ui.add_enabled_ui(model.connected && model.busy.is_none(), |ui| {
+        ui.horizontal_wrapped(|ui| {
+            let label = ui.label("Frame index");
+            if ui
+                .add(egui::DragValue::new(&mut model.freeze_index))
+                .labelled_by(label.id)
+                .changed()
+            {
+                model.freeze_rows.clear();
+            }
+            let label = ui.label("Snapshot PID (hex)");
+            if ui
+                .add(egui::DragValue::new(&mut model.freeze_pid).hexadecimal(2, false, true))
+                .labelled_by(label.id)
+                .changed()
+            {
+                model.freeze_rows.clear();
+            }
+            if ui.button("Read freeze frame").clicked() {
+                model.freeze_rows.clear();
+                model.send(
+                    Job::FreezeFrame {
+                        index: model.freeze_index,
+                        pid: model.freeze_pid,
+                        filter,
+                    },
+                    "Reading freeze frame",
+                );
+            }
+        });
+    });
+    for row in &model.freeze_rows {
+        ui.label(row);
+    }
+}
+
 fn live(ui: &mut Ui, model: &mut Model) {
     crate::dashboard::show(ui, model);
-    for reading in &model.live {
-        ui.monospace(reading);
+    if !model.dashboard.analyzing() {
+        for reading in &model.live {
+            ui.monospace(reading);
+        }
+        crate::live::show(ui, model);
     }
-    crate::live::show(ui, model);
 }
 
 #[cfg(test)]
@@ -524,5 +741,98 @@ mod tests {
             harness.get_by_label("Simulator mode");
             harness.get_by_label(unique);
         }
+    }
+
+    #[test]
+    fn oem_only_connection_is_not_labeled_disconnected() {
+        let (mut model, _jobs, _results) = crate::state::tests::fixture();
+        model.screen = Screen::Live;
+        model.adapter_ready = true;
+        model.connection_info = Some(crate::worker::ConnectionInfo {
+            adapter: "Test adapter".into(),
+            protocol: None,
+            modules: Vec::new(),
+        });
+        let harness = Harness::builder()
+            .with_size(egui::vec2(1000.0, 720.0))
+            .build_ui_state(show, model);
+        harness.get_by_label("Adapter ready — OEM only");
+        harness.get_by_label("Test adapter");
+    }
+
+    #[test]
+    fn fault_table_selects_details_and_distinguishes_missing_replies() {
+        let (mut model, jobs, _results) = crate::state::tests::fixture();
+        model.screen = Screen::Dtcs;
+        model.connected = true;
+        model.dtcs = vec![
+            crate::worker::DtcRow {
+                category: "Stored",
+                source: Some(0x7e8),
+                code: Some("P0300".into()),
+                description: "Random/multiple cylinder misfire detected".into(),
+                permanent: false,
+            },
+            crate::worker::DtcRow {
+                category: "Pending",
+                source: None,
+                code: None,
+                description: "No reply (not equivalent to zero codes)".into(),
+                permanent: false,
+            },
+        ];
+        let mut harness = Harness::builder()
+            .with_size(egui::vec2(1000.0, 720.0))
+            .build_ui_state(show, model);
+        harness.get_by_label("No reply (not equivalent to zero codes)");
+        harness.get_by_label("P0300").click();
+        harness.run();
+        harness.get_by_label("P0300 details");
+        harness.get_by_label("Freeze frame for ECU 7E8 · P0300");
+        harness.get_by_label("P0300").click();
+        harness.run();
+        harness.get_by_label("Standalone freeze frame — no DTC read required");
+        harness.get_by_label("Read freeze frame").click();
+        harness.run_steps(2);
+        assert!(matches!(
+            jobs.try_recv(),
+            Ok(Job::FreezeFrame { filter: None, .. })
+        ));
+    }
+
+    #[test]
+    fn freeze_frame_can_dispatch_without_a_prior_dtc_read() {
+        let (mut model, jobs, _results) = crate::state::tests::fixture();
+        model.screen = Screen::Dtcs;
+        model.connected = true;
+        let mut harness = Harness::builder()
+            .with_size(egui::vec2(1000.0, 720.0))
+            .build_ui_state(show, model);
+        harness.get_by_label("Read freeze frame").click();
+        harness.run_steps(2);
+        assert!(matches!(
+            jobs.try_recv(),
+            Ok(Job::FreezeFrame {
+                index: 0,
+                pid: 0x0c,
+                filter: None
+            })
+        ));
+        assert!(jobs.try_recv().is_err());
+    }
+
+    #[test]
+    fn configured_module_opens_oem_without_a_probe() {
+        let (mut model, jobs, _results) = crate::state::tests::fixture();
+        model.screen = Screen::Vehicle;
+        model.sim = true;
+        model.profiles = vec![cd_db::vehicle::VehicleProfile::load_named("simulator").unwrap()];
+        let mut harness = Harness::builder()
+            .with_size(egui::vec2(1000.0, 720.0))
+            .build_ui_state(show, model);
+        harness.get_by_label("simulated PCM").click();
+        harness.run();
+        harness.get_by_label("OEM diagnostics");
+        assert!(jobs.try_recv().is_err());
     }
 }

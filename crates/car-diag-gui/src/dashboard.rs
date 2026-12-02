@@ -183,6 +183,9 @@ pub(crate) struct Dashboard {
     imported: Vec<Entry>,
     cursor: usize,
     origin: Option<f64>,
+    search: String,
+    imported_path: String,
+    playback: crate::playback::Playback,
 }
 
 impl Default for Dashboard {
@@ -198,6 +201,9 @@ impl Default for Dashboard {
             imported: Vec::new(),
             cursor: 0,
             origin: None,
+            search: String::new(),
+            imported_path: String::new(),
+            playback: Default::default(),
         }
     }
 }
@@ -205,6 +211,7 @@ impl Default for Dashboard {
 impl Dashboard {
     pub fn reset(&mut self) {
         self.imported.clear();
+        self.playback.stop();
         self.clear_samples();
         self.origin = None;
         self.clock = 0.0;
@@ -228,6 +235,18 @@ impl Dashboard {
 
     pub fn pids(&self) -> Vec<u8> {
         self.selected.keys().copied().collect()
+    }
+
+    pub fn analyzing(&self) -> bool {
+        !self.imported.is_empty()
+    }
+
+    fn select_preset(&mut self, pids: &[u8]) {
+        self.selected.retain(|id, _| pids.contains(id));
+        for &id in pids {
+            self.selected.entry(id).or_default();
+        }
+        self.next = 0;
     }
 
     pub fn apply(&mut self, samples: Vec<Sample>, time: f64) {
@@ -262,6 +281,7 @@ impl Dashboard {
 
     pub fn load(&mut self, entries: Vec<Entry>) {
         self.reset();
+        self.imported_path = self.path.trim().into();
         for entry in &entries {
             self.selected.entry(entry.sample.pid).or_default();
         }
@@ -288,6 +308,28 @@ impl Dashboard {
             self.apply(vec![sample], time);
         }
     }
+
+    fn seek(&mut self, position: f64) {
+        let start = self.imported[0].time;
+        let index = self
+            .imported
+            .partition_point(|entry| entry.time - start <= position)
+            .saturating_sub(1);
+        if index != self.cursor {
+            self.scrub(index);
+        }
+        self.clock = position;
+    }
+}
+
+fn matches_signal(pid: &cd_db::Pid, query: &str) -> bool {
+    let query = query.trim().to_ascii_lowercase();
+    pid.name.to_ascii_lowercase().contains(&query)
+        || format!("{:02x}", pid.id).starts_with(query.strip_prefix("0x").unwrap_or(&query))
+        || pid
+            .fields
+            .iter()
+            .any(|field| field.unit.to_ascii_lowercase().contains(&query))
 }
 
 pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
@@ -344,41 +386,82 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
     }
     let dashboard = &mut model.dashboard;
     if !dashboard.imported.is_empty() {
-        let mut cursor = dashboard.cursor;
-        let label = ui.label(format!("Log timeline · {:.2} s", dashboard.clock));
-        if ui
-            .add(egui::Slider::new(&mut cursor, 0..=dashboard.imported.len() - 1).show_value(false))
-            .labelled_by(label.id)
-            .changed()
-        {
-            dashboard.scrub(cursor);
+        let start = dashboard.imported[0].time;
+        let end = dashboard.imported.last().unwrap().time - start;
+        ui.strong(format!("Imported PID log · {}", dashboard.imported_path));
+        if ui.button("Return to live PIDs").clicked() {
+            dashboard.reset();
+            return;
         }
+        if let Some(position) = dashboard.playback.controls(ui, dashboard.clock, end) {
+            dashboard.seek(position);
+        }
+        let mut position = dashboard.clock;
+        let label = ui.label(format!("Log timeline · {:.2} s", dashboard.clock));
+        let slider = ui
+            .add(egui::Slider::new(&mut position, 0.0..=end).show_value(false))
+            .labelled_by(label.id);
+        if slider.changed() || slider.is_pointer_button_down_on() {
+            dashboard.playback.stop();
+            dashboard.seek(position);
+        }
+    } else if dashboard.recording {
+        ui.strong(format!("Recording PIDs · {:.2} s", dashboard.clock));
+    } else {
+        ui.strong("Live PID workspace");
     }
     ui.checkbox(&mut dashboard.follow, "Follow latest chart sample");
     ui.collapsing("Select live PIDs", |ui| {
         ui.horizontal_wrapped(|ui| {
-            for pid in &cd_db::generic().pids {
-                let mut selected = dashboard.selected.contains_key(&pid.id);
-                if ui
-                    .checkbox(&mut selected, format!("{:02X} · {}", pid.id, pid.name))
-                    .changed()
-                {
-                    if selected {
-                        dashboard.selected.entry(pid.id).or_default();
-                    } else {
-                        dashboard.selected.remove(&pid.id);
-                    }
-                    dashboard.next = 0;
-                }
+            ui.label("Replace selection with:");
+            if ui.button("Engine overview").clicked() {
+                dashboard.select_preset(&[0x05, 0x0c, 0x0d]);
+            }
+            if ui.button("Fuel trims").clicked() {
+                dashboard.select_preset(&[0x06, 0x07]);
             }
         });
+        let label = ui.label("Search by signal, PID hex or unit");
+        ui.text_edit_singleline(&mut dashboard.search)
+            .labelled_by(label.id);
+        egui::ScrollArea::vertical()
+            .id_salt("pid_picker")
+            .max_height(200.0)
+            .show(ui, |ui| {
+                ui.columns(2, |columns| {
+                    columns[0].strong("Available signals");
+                    columns[1].strong("Selected signals");
+                    for pid in &cd_db::generic().pids {
+                        let selected = dashboard.selected.contains_key(&pid.id);
+                        let column = if selected { 1 } else { 0 };
+                        if (selected || matches_signal(pid, &dashboard.search))
+                            && columns[column]
+                                .button(format!(
+                                    "{} {:02X} · {}",
+                                    if selected { "−" } else { "+" },
+                                    pid.id,
+                                    pid.name
+                                ))
+                                .clicked()
+                        {
+                            if selected {
+                                dashboard.selected.remove(&pid.id);
+                            } else {
+                                dashboard.selected.entry(pid.id).or_default();
+                            }
+                            dashboard.next = 0;
+                        }
+                    }
+                })
+            });
     });
     let titles = model
         .selected_profile()
         .map(|profile| (&profile.pid_descriptions, profile.verified));
     let notes = titles.map(|(notes, verified)| (notes.clone(), verified));
+    let now = ui.input(|input| input.time);
     let dashboard = &mut model.dashboard;
-    let ready = model.connected && !dashboard.selected.is_empty();
+    let ready = model.connected && !dashboard.analyzing() && !dashboard.selected.is_empty();
     let mut read_all = false;
     ui.horizontal(|ui| {
         read_all = ui
@@ -431,6 +514,31 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
         }
         for reading in &row.values {
             ui.monospace(reading);
+        }
+        for ((source, label), series) in row.series.iter().filter(|(_, series)| series.current) {
+            if let Some(time) = series.points.back().map(|point| point[0]) {
+                let current = if dashboard.imported.is_empty() {
+                    now - dashboard.origin.unwrap_or(now)
+                } else {
+                    dashboard.clock
+                };
+                let age = (current - time).max(0.0);
+                let cadence = series
+                    .points
+                    .iter()
+                    .rev()
+                    .nth(1)
+                    .map(|previous| time - previous[0])
+                    .filter(|interval| *interval > 0.0)
+                    .map_or_else(
+                        || "cadence not measured".into(),
+                        |interval| format!("{:.2} Hz last interval", 1.0 / interval),
+                    );
+                ui.small(format!(
+                    "{} · {label} · {age:.1} s old · {cadence}",
+                    cd_diag::source(*source)
+                ));
+            }
         }
         match row.display {
             Display::Value => {}
@@ -565,6 +673,22 @@ fn meter(ui: &mut egui::Ui, series: &Series, gauge: bool) {
 
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn signal_picker_matches_name_hex_and_unit_and_presets_reset_polling() {
+        let rpm = cd_db::generic().pid(0x0c).unwrap();
+        for query in ["Engine speed", "0x0C", "rpm"] {
+            assert!(super::matches_signal(rpm, query));
+        }
+        assert!(!super::matches_signal(rpm, "coolant"));
+        let mut dashboard = super::Dashboard::default();
+        dashboard.select_preset(&[0x05, 0x0c, 0x0d]);
+        dashboard.advance();
+        dashboard.advance();
+        assert_eq!(dashboard.next_pid(), Some(0x0d));
+        dashboard.select_preset(&[0x06, 0x07]);
+        assert_eq!(dashboard.pids(), vec![0x06, 0x07]);
+        assert_eq!(dashboard.next_pid(), Some(0x06));
+    }
     use super::*;
 
     #[test]
@@ -631,6 +755,55 @@ mod tests {
         assert_eq!(harness.state().dashboard.selected[&0x0c].values, ["4"]);
         harness.drop_at(end);
         harness.run();
+    }
+
+    #[test]
+    fn pausing_between_samples_preserves_the_playback_time() {
+        use egui_kittest::{kittest::Queryable, Harness};
+        let (mut model, _, _) = crate::state::tests::fixture();
+        model.dashboard.load(
+            [0.0, 4.0]
+                .into_iter()
+                .map(|time| Entry {
+                    time,
+                    sample: Sample {
+                        pid: 0x0c,
+                        rows: vec![time.to_string()],
+                        readings: Vec::new(),
+                    },
+                })
+                .collect(),
+        );
+        let mut harness = Harness::builder()
+            .with_step_dt(0.25)
+            .build_ui_state(show, model);
+        harness.get_by_label("Play recording").click();
+        harness.run_steps(4);
+        harness.get_by_label("Pause playback").click();
+        harness.run_steps(2);
+        let paused = harness.state().dashboard.clock;
+        assert!(paused > 0.0 && paused < 4.0);
+        assert_eq!(harness.state().dashboard.cursor, 0);
+        harness.run_steps(4);
+        assert_eq!(harness.state().dashboard.clock, paused);
+        harness.get_by_label("Play recording").click();
+        harness.run_steps(4);
+        assert!(harness.state().dashboard.clock > paused);
+        assert_eq!(harness.state().dashboard.cursor, 0);
+        harness.get_by_label("Pause playback").click();
+        harness.run_steps(2);
+        let slider = harness.get_by_role(egui::accesskit::Role::Slider).rect();
+        let start = egui::pos2(slider.left() + 5.0, slider.center().y);
+        harness.hover_at(start);
+        harness.drag_at(start);
+        harness.run_steps(2);
+        harness.drop_at(start);
+        harness.run_steps(2);
+        assert_eq!(harness.state().dashboard.clock, 0.0);
+        assert_eq!(harness.state().dashboard.cursor, 0);
+        harness.get_by_label("Play recording").click();
+        harness.run_steps(4);
+        assert!(harness.state().dashboard.clock < paused);
     }
 
     #[test]

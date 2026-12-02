@@ -1,5 +1,5 @@
 use crate::dashboard::PidLog;
-use cd_adapter::{Adapter, CanBus, Protocol, ReadRequest};
+use cd_adapter::{Adapter, CanBus, Protocol, ReadRequest, UdsTarget};
 use cd_db::{generic, vehicle::VehicleProfile};
 use cd_diag::{
     read::{self, EcuTarget, ProbeResult},
@@ -78,7 +78,9 @@ pub(crate) enum Job {
     Disconnect,
     Vin,
     Dtcs,
-    Clear { backup: PathBuf },
+    Clear {
+        backup: PathBuf,
+    },
     Dashboard(Vec<u8>),
     StartPidLog(PathBuf, Arc<AtomicBool>),
     StopPidLog,
@@ -87,6 +89,12 @@ pub(crate) enum Job {
     Oem(crate::oem::Action, bool),
     Validate(PathBuf),
     DtcsFiltered(usize),
+    FreezeFrame {
+        index: u8,
+        pid: u8,
+        filter: Option<(u32, String)>,
+    },
+    ExportFaults(PathBuf, Vec<DtcRow>),
     LiveBatch(crate::live::Request),
 }
 
@@ -94,12 +102,14 @@ pub(crate) enum Job {
 pub(crate) enum Data {
     Ports(Vec<String>, Vec<String>),
     Profiles(Vec<VehicleProfile>),
-    Connected(Vec<String>),
-    AdapterReady(Vec<String>),
+    Connected(Vec<String>, ConnectionInfo),
+    AdapterReady(Vec<String>, ConnectionInfo),
     ConnectionFailed(Vec<String>, String),
     Disconnected,
     Vin(String),
     Dtcs(Vec<DtcRow>),
+    FreezeFrame(Vec<String>),
+    FaultReportSaved(PathBuf),
     Clear(ClearReport),
     Live(Vec<String>),
     Dashboard(Vec<crate::dashboard::Sample>),
@@ -111,8 +121,21 @@ pub(crate) enum Data {
         rows: Vec<String>,
         result: Answer<()>,
         reconnected: bool,
-        standard_obd: bool,
+        protocol: Option<Protocol>,
     },
+}
+
+#[derive(Debug, Clone)]
+pub(crate) struct ConnectionInfo {
+    pub adapter: String,
+    pub protocol: Option<Protocol>,
+    pub modules: Vec<ModuleObservation>,
+}
+
+#[derive(Debug, Clone, Copy)]
+pub(crate) struct ModuleObservation {
+    pub target: UdsTarget,
+    pub status: &'static str,
 }
 
 pub(crate) struct Worker {
@@ -128,11 +151,7 @@ pub(crate) struct ClearReport {
     pub verified: bool,
 }
 
-#[derive(Debug)]
-pub(crate) struct DtcRow {
-    pub text: String,
-    pub permanent: bool,
-}
+pub(crate) use cd_diag::read::Fault as DtcRow;
 
 impl Worker {
     pub fn start(wake: impl Fn() + Send + 'static) -> io::Result<Self> {
@@ -155,6 +174,8 @@ impl Worker {
 
 struct Session {
     adapter: Link,
+    identity: String,
+    modules: Vec<ModuleObservation>,
     protocol: Option<Protocol>,
     replay: bool,
     fixed_protocol: Option<Protocol>,
@@ -163,6 +184,10 @@ struct Session {
 
 fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
     match job {
+        Job::ExportFaults(path, rows) => {
+            read::export_faults(&path, &rows).map_err(|err| err.to_string())?;
+            Ok(Data::FaultReportSaved(path))
+        }
         Job::ImportPidLog(path) => crate::dashboard::import(&path)
             .map(Data::PidLog)
             .map_err(|err| err.to_string()),
@@ -199,7 +224,7 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                     rows.push(format!("Standard OBD unavailable: {err}."));
                 }
             }
-            let standard_obd = link.protocol.is_some();
+            let protocol = link.protocol;
             if !reconnected {
                 *session = None;
             }
@@ -207,7 +232,7 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                 rows,
                 result,
                 reconnected,
-                standard_obd,
+                protocol,
             })
         }
         Job::Scan(kind) => {
@@ -239,11 +264,16 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
             match connect(endpoint, profile.as_ref(), &mut details) {
                 Ok(connected) => {
                     let standard_obd = connected.protocol.is_some();
+                    let info = ConnectionInfo {
+                        adapter: connected.identity.clone(),
+                        protocol: connected.protocol,
+                        modules: connected.modules.clone(),
+                    };
                     *session = Some(connected);
                     Ok(if standard_obd {
-                        Data::Connected(details)
+                        Data::Connected(details, info)
                     } else {
-                        Data::AdapterReady(details)
+                        Data::AdapterReady(details, info)
                     })
                 }
                 Err(error) => Ok(Data::ConnectionFailed(details, error)),
@@ -264,6 +294,16 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                 Job::Vin => vin(link).map(Data::Vin),
                 Job::Dtcs => dtcs(link).map(Data::Dtcs),
                 Job::DtcsFiltered(category) => read_dtcs(link, Some(category)).map(Data::Dtcs),
+                Job::FreezeFrame { index, pid, filter } => {
+                    let mut frames = read::freeze_frames(&mut link.adapter, index, pid)
+                        .map_err(|err| err.to_string())?;
+                    if let Some((source, code)) = filter {
+                        frames.retain(|frame| frame.source == source && frame.code == code);
+                    }
+                    Ok(Data::FreezeFrame(read::freeze_frame_lines(
+                        &frames, index, pid,
+                    )))
+                }
                 Job::StartPidLog(path, stop) => {
                     link.pid_log = Some(PidLog::open(&path, stop).map_err(|err| err.to_string())?);
                     Ok(Data::PidRecording(true))
@@ -424,6 +464,8 @@ fn start_replay(
     };
     Ok(Session {
         adapter,
+        identity: identity.ati,
+        modules: Vec::new(),
         protocol,
         replay: true,
         fixed_protocol,
@@ -559,6 +601,8 @@ fn test_connection(
             adapter.initialize().map_err(|err| err.to_string())?;
             return Ok(Session {
                 adapter,
+                identity: identity.ati,
+                modules: Vec::new(),
                 protocol: None,
                 replay: false,
                 fixed_protocol,
@@ -577,6 +621,7 @@ fn test_connection(
         .flat_map(|profile| &profile.ecus)
         .map(|ecu| EcuTarget::from_profile(ecu, endpoint.bus().unwrap_or(CanBus::HsCan)))
         .collect();
+    let mut modules = Vec::new();
     read::probe(&mut adapter, protocol, &targets, |event| {
         details.push(match event {
             ProbeResult::Functional(id) => format!("Responded: {} (functional OBD)", source(id)),
@@ -587,14 +632,24 @@ fn test_connection(
                 "Not probed: {} (MS-CAN; use an explicit bus probe below)",
                 target.name,
             ),
-            ProbeResult::Physical { target, result } => match result {
-                Ok(true) => format!("Responded: {} ({:03X})", target.name, target.response_id),
-                Ok(false) => format!(
-                    "Not confirmed: {} (no matching reply; not proof of a fault)",
-                    target.name
-                ),
-                Err(err) => format!("Probe failed: {} ({err})", target.name),
-            },
+            ProbeResult::Physical { target, result } => {
+                modules.push(ModuleObservation {
+                    target: target.address(),
+                    status: match &result {
+                        Ok(true) => "Responding",
+                        Ok(false) => "Not confirmed",
+                        Err(_) => "Probe failed",
+                    },
+                });
+                match result {
+                    Ok(true) => format!("Responded: {} ({:03X})", target.name, target.response_id),
+                    Ok(false) => format!(
+                        "Not confirmed: {} (no matching reply; not proof of a fault)",
+                        target.name
+                    ),
+                    Err(err) => format!("Probe failed: {} ({err})", target.name),
+                }
+            }
         })
     })
     .map_err(|err| err.to_string())?;
@@ -606,6 +661,8 @@ fn test_connection(
     }
     Ok(Session {
         adapter,
+        identity: identity.ati,
+        modules,
         protocol: Some(protocol),
         replay: matches!(endpoint.underlying(), Endpoint::Replay(_)),
         fixed_protocol,
@@ -643,44 +700,13 @@ fn dtcs(link: &mut Session) -> Answer<Vec<DtcRow>> {
 }
 
 fn read_dtcs(link: &mut Session, selected: Option<usize>) -> Answer<Vec<DtcRow>> {
-    let mut rows = Vec::new();
-    for (index, (mode, request, category)) in DTC_CATEGORIES.into_iter().enumerate() {
-        if selected.is_some_and(|category| category != index) {
-            continue;
-        }
-        let row = |text| DtcRow {
-            text,
-            permanent: matches!(request, ReadRequest::PermanentDtcs),
-        };
-        let replies = read::dtcs(
-            &mut link.adapter,
-            mode,
-            request,
-            link.protocol.ok_or("Standard OBD is unavailable.")?,
-        )
-        .map_err(|err| err.to_string())?;
-        if replies.is_empty() {
-            rows.push(row(format!(
-                "{category}: no reply (not equivalent to zero codes)"
-            )));
-        }
-        for reply in replies {
-            let location = source(reply.source);
-            match reply.value {
-                Ok(codes) if codes.is_empty() => {
-                    rows.push(row(format!("{category} · {location}: no codes")))
-                }
-                Ok(codes) => rows.extend(codes.into_iter().map(|code| {
-                    let description = generic()
-                        .dtc_description(&code)
-                        .unwrap_or("No generic description; consult vehicle documentation.");
-                    row(format!("{category} · {location}: {code} — {description}"))
-                })),
-                Err(err) => rows.push(row(format!("{category} · {location}: {err}"))),
-            }
-        }
-    }
-    Ok(rows)
+    let categories = selected.map_or(&DTC_CATEGORIES[..], |index| &DTC_CATEGORIES[index..=index]);
+    read::faults(
+        &mut link.adapter,
+        link.protocol.ok_or("Standard OBD is unavailable.")?,
+        categories,
+    )
+    .map_err(|err| err.to_string())
 }
 
 pub(crate) fn format_pid(pid: u8, value: Result<Vec<u8>, String>) -> String {
@@ -955,7 +981,7 @@ mod tests {
             Ok(Data::Oem {
                 result: Ok(()),
                 reconnected: true,
-                standard_obd: false,
+                protocol: None,
                 ..
             })
         ));
@@ -981,7 +1007,7 @@ mod tests {
         };
         assert!(matches!(
             run(Job::Connect(Endpoint::Simulator, None)),
-            Data::Connected(_)
+            Data::Connected(..)
         ));
 
         let stamp = std::time::SystemTime::now()
@@ -1001,7 +1027,7 @@ mod tests {
         assert_eq!(existing, "existing evidence");
         assert!(refused.result.is_err() && !refused.reconnect_required && !refused.verified);
         assert!(
-            matches!(run(Job::Dtcs), Data::Dtcs(rows) if rows.iter().any(|row| row.text.contains("P0300")))
+            matches!(run(Job::Dtcs), Data::Dtcs(rows) if rows.iter().any(|row| row.code.as_deref() == Some("P0300")))
         );
 
         let Data::Clear(cleared) = run(Job::Clear {
@@ -1021,8 +1047,57 @@ mod tests {
             }
         }
         assert!(matches!(run(Job::Dtcs), Data::Dtcs(rows)
-            if rows.iter().any(|row| row.permanent && row.text.contains("P0420"))
-                && rows.iter().filter(|row| !row.permanent).all(|row| row.text.ends_with("no codes"))));
+            if rows.iter().any(|row| row.permanent && row.code.as_deref() == Some("P0420"))
+                && rows.iter().filter(|row| !row.permanent).all(|row| row.description == "No codes reported")));
+    }
+
+    #[test]
+    fn freeze_frame_requires_a_matching_trigger_and_export_does_not_clear() {
+        let mut session = None;
+        execute(&mut session, Job::Connect(Endpoint::Simulator, None)).unwrap();
+        for (source, code, expected) in [
+            (0x7e8, "P0171", "2200.00 rpm"),
+            (0x7e8, "P0300", "no attributable"),
+            (0x7e9, "P0171", "no attributable"),
+        ] {
+            assert!(matches!(
+                execute(&mut session, Job::FreezeFrame { index: 0, pid: 0x0c, filter: Some((source, code.into())) }),
+                Ok(Data::FreezeFrame(rows)) if rows.iter().any(|row| row.contains(expected))
+            ));
+        }
+        let Data::Dtcs(rows) = execute(&mut session, Job::Dtcs).unwrap() else {
+            panic!("Expected faults")
+        };
+        let path =
+            std::env::temp_dir().join(format!("car-diag-fault-report-{}.txt", std::process::id()));
+        execute(&mut session, Job::ExportFaults(path.clone(), rows.clone())).unwrap();
+        assert!(execute(&mut session, Job::ExportFaults(path.clone(), rows)).is_err());
+        assert!(std::fs::read_to_string(&path).unwrap().contains("P0171"));
+        std::fs::remove_file(path).unwrap();
+        assert!(
+            matches!(execute(&mut session, Job::Dtcs), Ok(Data::Dtcs(rows)) if rows.iter().any(|row| row.code.as_deref() == Some("P0171")))
+        );
+    }
+
+    #[test]
+    fn replays_standalone_cli_freeze_frame_without_any_dtc_reads() {
+        let mut trace = Vec::new();
+        let mut recorded = Adapter::new(
+            RecordingTransport::new(cd_sim::Vehicle::default().transport(), &mut trace),
+            COMMAND_TIMEOUT,
+        );
+        recorded.initialize().unwrap();
+        recorded.detect_protocol().unwrap();
+        read::freeze_frames(&mut recorded, 0, 0x0c).unwrap();
+        drop(recorded);
+
+        let (transport, commands) = replay_with_commands(trace.as_slice()).unwrap();
+        let mut session =
+            Some(start_replay(Box::new(transport), &commands, &mut Vec::new()).unwrap());
+        assert!(matches!(
+            execute(&mut session, Job::FreezeFrame { index: 0, pid: 0x0c, filter: None }),
+            Ok(Data::FreezeFrame(rows)) if rows.iter().any(|row| row.contains("P0171 · Engine speed: 2200.00 rpm"))
+        ));
     }
 
     #[test]
@@ -1033,9 +1108,14 @@ mod tests {
             Job::Connect(Endpoint::Simulator, Some("simulator".into())),
         )
         .unwrap();
-        let Data::Connected(rows) = ready else {
+        let Data::Connected(rows, info) = ready else {
             panic!("Expected a connected simulator")
         };
+        assert_eq!(info.modules.len(), 3);
+        assert!(info
+            .modules
+            .iter()
+            .all(|module| module.status == "Responding"));
         for ecu in ["PCM", "TCM", "ABS"] {
             assert!(
                 rows.iter()
@@ -1047,7 +1127,7 @@ mod tests {
             matches!(execute(&mut session, Job::Vin), Ok(Data::Vin(vin)) if vin == "JTJHY7AX0D4100001")
         );
         assert!(
-            matches!(execute(&mut session, Job::Dtcs), Ok(Data::Dtcs(rows)) if rows.iter().any(|row| row.text.contains("P0300")))
+            matches!(execute(&mut session, Job::Dtcs), Ok(Data::Dtcs(rows)) if rows.iter().any(|row| row.code.as_deref() == Some("P0300")))
         );
         assert!(
             matches!(execute(&mut session, Job::Dashboard(vec![0x0c])), Ok(Data::Dashboard(samples)) if samples.iter().any(|sample| sample.rows.iter().any(|row| row.contains("rpm"))))

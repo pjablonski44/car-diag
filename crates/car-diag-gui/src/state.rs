@@ -90,11 +90,19 @@ pub(crate) struct Model {
     pub validation: String,
     pub connected: bool,
     pub adapter_ready: bool,
+    pub connection_info: Option<crate::worker::ConnectionInfo>,
     pub busy: Option<&'static str>,
     pub error: Option<String>,
     pub details: Vec<String>,
     pub vin: Option<String>,
     pub dtcs: Vec<crate::worker::DtcRow>,
+    pub dtc_source: Option<u32>,
+    pub selected_dtc: Option<usize>,
+    pub freeze_index: u8,
+    pub freeze_pid: u8,
+    pub freeze_rows: Vec<String>,
+    pub fault_report: String,
+    pub fault_report_status: String,
     pub dtc_category: Option<usize>,
     pub clear_details: Vec<String>,
     pub backup: String,
@@ -148,11 +156,19 @@ impl Model {
             validation: String::new(),
             connected: false,
             adapter_ready: false,
+            connection_info: None,
             busy: None,
             error: None,
             details: Vec::new(),
             vin: None,
             dtcs: Vec::new(),
+            dtc_source: None,
+            selected_dtc: None,
+            freeze_index: 0,
+            freeze_pid: 0x0c,
+            freeze_rows: Vec::new(),
+            fault_report: String::new(),
+            fault_report_status: String::new(),
             dtc_category: None,
             clear_details: Vec::new(),
             backup: String::new(),
@@ -253,15 +269,17 @@ impl Model {
                     }
                 }
             }
-            Data::Connected(details) => {
+            Data::Connected(details, info) => {
                 self.connected = true;
                 self.adapter_ready = true;
                 self.details = details;
+                self.connection_info = Some(info);
             }
-            Data::AdapterReady(details) => {
+            Data::AdapterReady(details, info) => {
                 self.adapter_ready = true;
                 self.connected = false;
                 self.details = details;
+                self.connection_info = Some(info);
             }
             Data::ConnectionFailed(details, error) => {
                 self.connected = false;
@@ -271,7 +289,16 @@ impl Model {
             Data::Disconnected => (),
             Data::Vin(vin) => self.vin = Some(vin),
             Data::Validated(message) => self.validation = message,
-            Data::Dtcs(codes) => self.dtcs = codes,
+            Data::Dtcs(codes) => {
+                self.dtcs = codes;
+                self.dtc_source = None;
+                self.selected_dtc = None;
+                self.freeze_rows.clear();
+            }
+            Data::FreezeFrame(rows) => self.freeze_rows = rows,
+            Data::FaultReportSaved(path) => {
+                self.fault_report_status = format!("Saved report: {}", path.display())
+            }
             Data::Live(rows) => self.live = rows,
             Data::Dashboard(samples) => self.dashboard.apply(samples, 0.0),
             Data::PidRecording(recording) => {
@@ -292,17 +319,23 @@ impl Model {
                 rows,
                 result,
                 reconnected,
-                standard_obd,
+                protocol,
             } => {
                 self.oem.rows = rows;
                 self.error = result.err();
                 self.adapter_ready = reconnected;
-                self.connected = standard_obd;
+                self.connected = protocol.is_some();
+                if let Some(info) = &mut self.connection_info {
+                    info.protocol = protocol;
+                }
             }
             Data::Clear(report) => {
                 self.clear_details = report.details;
                 if report.verified || report.reconnect_required {
                     self.dtcs.retain(|row| row.permanent);
+                    self.selected_dtc = None;
+                    self.freeze_rows.clear();
+                    self.dtc_source = None;
                 }
                 if let Err(err) = report.result {
                     self.error = Some(if report.reconnect_required {
@@ -343,6 +376,9 @@ impl Model {
             self.details.clear();
             self.vin = None;
             self.dtcs.clear();
+            self.dtc_source = None;
+            self.selected_dtc = None;
+            self.freeze_rows.clear();
             self.live.clear();
             self.dashboard.reset();
             self.dashboard.recording = false;
@@ -393,6 +429,27 @@ impl Model {
             self.profile.as_deref()?
         };
         self.profiles.iter().find(|profile| profile.id == id)
+    }
+
+    pub fn module_status(&self, target: cd_adapter::UdsTarget) -> &'static str {
+        let Some(info) = self.connection_info.as_ref().filter(|_| self.adapter_ready) else {
+            return "Not tested";
+        };
+        if let Some(observation) = info.modules.iter().find(|observation| {
+            observation.target.bus == target.bus
+                && observation.target.request_id == target.request_id
+                && observation.target.response_id == target.response_id
+        }) {
+            return observation.status;
+        }
+        if info
+            .protocol
+            .is_some_and(|protocol| protocol.standard_can_id_width() != Some(3))
+        {
+            "Unsupported by connection test"
+        } else {
+            "Not tested"
+        }
     }
 
     pub fn connect(&mut self) {
@@ -741,11 +798,17 @@ pub(crate) mod tests {
         let (mut model, _jobs, _results) = fixture();
         model.dtcs = vec![
             crate::worker::DtcRow {
-                text: "Stored P0300".into(),
+                category: "Stored",
+                source: Some(0x7e8),
+                code: Some("P0300".into()),
+                description: String::new(),
                 permanent: false,
             },
             crate::worker::DtcRow {
-                text: "Permanent P0420".into(),
+                category: "Permanent",
+                source: Some(0x7e8),
+                code: Some("P0420".into()),
+                description: String::new(),
                 permanent: true,
             },
         ];
@@ -757,7 +820,10 @@ pub(crate) mod tests {
                 verified,
             }));
             assert_eq!(model.dtcs.len(), if verified { 1 } else { 2 });
-            assert!(model.dtcs.iter().any(|row| row.text == "Permanent P0420"));
+            assert!(model
+                .dtcs
+                .iter()
+                .any(|row| row.permanent && row.code.as_deref() == Some("P0420")));
         }
     }
 
