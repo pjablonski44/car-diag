@@ -4,14 +4,15 @@ Each row maps public CLI commands and arguments to the corresponding desktop con
 
 | CLI command or argument | Desktop equivalent |
 | --- | --- |
-| `--sim`, `--serial`, `--tcp`, `--baud`, `--replay`, `--trace` | Simulator mode; Connection → Auto or Manual USB/Bluetooth serial, manual baud and protocol selection, Wi-Fi host and port, adapter JSONL replay and new trace. Coding has a separate write trace field. |
+| `--sim`, `--serial`, `--tcp`, `--baud`, `--replay`, `--trace` | Simulator mode; Connection → Auto or Manual USB serial, Bluetooth RFCOMM (Auto scans paired serial devices; Manual takes MAC and channel), Wi-Fi host and port, manual OBD protocol and STN default bus, adapter JSONL replay and new trace. Coding has a separate write trace field. |
+| Desktop-only SocketCAN | Connection → SocketCAN → Linux interface and informational expected bitrate. Read-only 11-bit OBD and physical ISO-TP; configure bitrate and bring the interface up outside the application. |
 | `scan-ports` | Connection → Scan ports (the simulator is listed as a built-in mode). |
 | `connect-test`, `connect-test --vehicle` | Vehicle → installed profile; Connection → Run connection test or explicit per-bus ECU probes. |
 | `validate-vehicle`, `validate-vehicle path` | Vehicle → Vehicle profile JSON path → Validate profile. |
 | `dtc`, `dtc read`, `dtc read --category` | DTCs → DTC category → Read DTCs. |
 | `dtc clear`, `dtc clear --confirm`, `dtc clear --backup` | DTCs → Evidence file path, confirmation checkbox, Clear emissions DTCs. |
 | `live`, `live pids`, `live --samples`, `live --interval-ms`, `live --speed-log` | Live PIDs → select and poll multiple PIDs, or use Batch sampling and speed CSV for arbitrary hexadecimal PIDs, count, interval and optional speed CSV. Per-PID displays and PID JSONL recording/import are desktop features. |
-| `uds`, `uds read`, `uds read did`, `uds read --overlay`, `uds read --ecu`, `uds read --request-id`, `uds read --response-id`, `uds read --bus` | OEM → Read overlay DID or Read direct DID, with optional explicit CAN bus. |
+| `uds`, `uds read`, `uds read did`, `uds read --overlay`, `uds read --ecu`, `uds read --request-id`, `uds read --response-id`, `uds read --bus` | OEM → Read overlay DID or Read direct DID. An explicit ECU or request bus takes precedence over the connection-wide STN default. |
 | `recipe`, `recipe run`, `recipe run name`, `recipe run --overlay`, `recipe run --samples`, `recipe run --interval-ms` | OEM → choose overlay and recipe, count, interval, Run recipe. |
 | `coding`, `coding list` | Coding → Procedure selector. |
 | `coding init`, `coding init --state` | Coding → Simulator state path → Initialize new state. |

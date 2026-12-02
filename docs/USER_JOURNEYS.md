@@ -13,10 +13,18 @@ The screenshots show Car Diag on Ubuntu. Unless noted, they show **Simulator mod
 
    ![Manual USB connection settings before an adapter is plugged in](images/journeys/connection-manual.png)
 3. If Ubuntu denies access, check the port with `ls -l /dev/ttyUSB0` (substitute your path). If the port belongs to `dialout` and you are not a member, run `sudo usermod -aG dialout "$USER"` and log out and back in. For a busy port, close other diagnostic apps and try `fuser /dev/ttyUSB0`. If ModemManager or brltty is involved, follow the device-specific advice in [Adapter setup](ADAPTER_SETUP.md#troubleshoot). Do not run Car Diag as root or disable a service you rely on.
-4. **Bluetooth alternative:** Pair a Bluetooth Classic SPP adapter in Ubuntu Bluetooth Settings. Use the vendor's Linux instructions to expose an RFCOMM serial device, then choose **Bluetooth RFCOMM** and scan or enter its path, for example `/dev/rfcomm0`. Pairing alone may not create a serial device. The app does not pair adapters or support BLE-only dongles; use USB if an RFCOMM device is unavailable.
+4. **Bluetooth alternative:** Pair a Bluetooth Classic SPP adapter in Ubuntu Bluetooth Settings. Choose **Bluetooth RFCOMM** → **Manual**, and enter the six-pair MAC address and the RFCOMM channel from the adapter manual. For **Auto**, follow the vendor's Linux instructions to expose an RFCOMM serial device such as `/dev/rfcomm0`, then scan. The app does not pair adapters or support BLE-only dongles.
+
+   ![Manual Bluetooth Classic settings with MAC and RFCOMM channel fields](images/journeys/connection-bluetooth.png)
 5. If you have a matching installed vehicle profile, select it in **Vehicle**, then return to **Connection** and click **Run connection test**. Check the adapter identity, supply voltage, protocol, and **Responded** lines. The test is read-only. Below, the simulated PCM (powertrain), TCM (transmission), and ABS all respond. On real hardware, a module that does not appear is not necessarily faulty: the test does not probe MS-CAN, and named probes depend on the profile.
 
 ![Read-only connection test showing simulated PCM, TCM, and ABS responses](images/journeys/connection.png)
+
+For a Linux CAN interface instead of an ELM/STN adapter, choose **SocketCAN** and enter the interface name (for example, `can0`). The expected bitrate is informational: have an administrator configure and bring up the interface in Linux. This path supports read-only 11-bit OBD and physical ISO-TP.
+
+![Manual SocketCAN settings with interface and informational bitrate](images/journeys/connection-socketcan.png)
+
+For an STN adapter, **Manual** also offers a connection-wide HS-CAN/MS-CAN default for physical diagnostics. An ECU profile or explicit request bus overrides it. The generic emissions connection test still uses standard OBD and does not test MS-CAN modules automatically.
 
 ## 2. Investigate a check-engine light
 
@@ -51,6 +59,8 @@ The screenshots show Car Diag on Ubuntu. Unless noted, they show **Simulator mod
 2. Enter a new **PID log JSONL path** and click **Record to log**. When finished, click **Stop recording** and **Import log** on the same screen. Move the timeline slider to revisit earlier values in the same displays. Turn off **Follow latest chart sample** to pan or zoom along the time axis.
 
    ![An imported PID log showing the timeline slider and engine speed chart](images/journeys/live-pids.png)
+
+   ![The imported PID log after dragging the scrubber from 0.00 to 11.38 seconds](images/journeys/live-pids-scrubbed.png)
 
 3. With Simulator mode enabled and connected, open **OEM**, select the `vw-golf-2015` overlay and the `lambda-fuel-use` recipe, then click **Run recipe**. Read the per-signal ranges and hints: lambda can stay outside the **demo** range while fuel rate and RPM both rise. Compare repeat measurements at similar RPM and load and account for regeneration before drawing a conclusion. This unverified recipe uses synthetic mappings and ranges, not Volkswagen service limits.
 
