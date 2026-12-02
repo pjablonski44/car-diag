@@ -308,6 +308,18 @@ impl Dashboard {
             self.apply(vec![sample], time);
         }
     }
+
+    fn seek(&mut self, position: f64) {
+        let start = self.imported[0].time;
+        let index = self
+            .imported
+            .partition_point(|entry| entry.time - start <= position)
+            .saturating_sub(1);
+        if index != self.cursor {
+            self.scrub(index);
+        }
+        self.clock = position;
+    }
 }
 
 fn matches_signal(pid: &cd_db::Pid, query: &str) -> bool {
@@ -382,24 +394,16 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
             return;
         }
         if let Some(position) = dashboard.playback.controls(ui, dashboard.clock, end) {
-            let index = dashboard
-                .imported
-                .partition_point(|entry| entry.time - start <= position)
-                .saturating_sub(1);
-            if index != dashboard.cursor {
-                dashboard.scrub(index);
-            }
-            dashboard.clock = position;
+            dashboard.seek(position);
         }
-        let mut cursor = dashboard.cursor;
+        let mut position = dashboard.clock;
         let label = ui.label(format!("Log timeline · {:.2} s", dashboard.clock));
-        if ui
-            .add(egui::Slider::new(&mut cursor, 0..=dashboard.imported.len() - 1).show_value(false))
-            .labelled_by(label.id)
-            .changed()
-        {
+        let slider = ui
+            .add(egui::Slider::new(&mut position, 0.0..=end).show_value(false))
+            .labelled_by(label.id);
+        if slider.changed() || slider.is_pointer_button_down_on() {
             dashboard.playback.stop();
-            dashboard.scrub(cursor);
+            dashboard.seek(position);
         }
     } else if dashboard.recording {
         ui.strong(format!("Recording PIDs · {:.2} s", dashboard.clock));
@@ -786,6 +790,20 @@ mod tests {
         harness.run_steps(4);
         assert!(harness.state().dashboard.clock > paused);
         assert_eq!(harness.state().dashboard.cursor, 0);
+        harness.get_by_label("Pause playback").click();
+        harness.run_steps(2);
+        let slider = harness.get_by_role(egui::accesskit::Role::Slider).rect();
+        let start = egui::pos2(slider.left() + 5.0, slider.center().y);
+        harness.hover_at(start);
+        harness.drag_at(start);
+        harness.run_steps(2);
+        harness.drop_at(start);
+        harness.run_steps(2);
+        assert_eq!(harness.state().dashboard.clock, 0.0);
+        assert_eq!(harness.state().dashboard.cursor, 0);
+        harness.get_by_label("Play recording").click();
+        harness.run_steps(4);
+        assert!(harness.state().dashboard.clock < paused);
     }
 
     #[test]
