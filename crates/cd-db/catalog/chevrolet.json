@@ -65,8 +65,7 @@
       "markets": ["us"],
       "fuel": "flex-fuel",
       "engines": [
-        {"displacement_l": 5.3, "fuel": "flex-fuel", "years": {"start": 2007, "end": 2013}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23037.shtml", "note": "EPA model year 2007 Avalanche 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/32469.shtml", "note": "EPA model year 2013 Avalanche 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 6.2, "fuel": "flex-fuel", "years": {"start": 2010, "end": 2010}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/29784.shtml", "note": "EPA model year 2010 Avalanche 1500 2WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"displacement_l": 5.3, "fuel": "flex-fuel", "years": {"start": 2007, "end": 2013}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23037.shtml", "note": "EPA model year 2007 Avalanche 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/32469.shtml", "note": "EPA model year 2013 Avalanche 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}, {"url": "https://autocatalogarchive.com/wp-content/uploads/2016/07/Chevrolet-Avalanche-2010.pdf", "note": "Chevrolet's 2010 US brochure identifies the 5.3 L flex-fuel V8 as the powertrain for the Avalanche lineup."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Avalanche 1500 2WD, Avalanche 1500 4WD)."},
@@ -209,10 +208,6 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["us"],
       "fuel": "electric",
-      "engines": [
-        {"power_kw": 180, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/49069.shtml", "note": "EPA model year 2025 Blazer EV FWD lists 180 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"power_kw": 255, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/47813.shtml", "note": "EPA model year 2024 Blazer EV RWD lists 255 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48694.shtml", "note": "EPA model year 2025 Blazer EV RWD lists 255 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Blazer EV AWD, Blazer EV AWD SS, Blazer EV FWD)."},
         {"url": "https://www.cars.com/research/chevrolet-blazer_ev/", "note": "US nameplate and series history."}
@@ -225,7 +220,7 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
-        {"power_kw": 150, "fuel": "electric", "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/43954.shtml", "note": "EPA model year 2022 Bolt EUV lists 150 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/noframes/45750.shtml", "note": "EPA model year 2023 Bolt EUV lists 150 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"power_kw": 150, "fuel": "electric", "years": {"start": 2023, "end": 2023}, "source": [{"url": "https://media.chevrolet.com/content/dam/Media/images/US/Vehicles/Chevrolet/Cars/BoltEUV/2023/2023-Chevrolet-Bolt-EUV-062422.pdf", "note": "Chevrolet's 2023 specifications rate the single drive motor at 150 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Bolt EUV)."},
@@ -239,7 +234,7 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
-        {"power_kw": 150, "fuel": "electric", "years": {"start": 2017, "end": 2023}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/38187.shtml", "note": "EPA model year 2017 Bolt EV lists 150 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/noframes/45751.shtml", "note": "EPA model year 2023 Bolt EV lists 150 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"power_kw": 150, "fuel": "electric", "years": {"start": 2023, "end": 2023}, "source": [{"url": "https://media.chevrolet.com/content/dam/Media/images/US/Vehicles/Chevrolet/Cars/BoltEV/2023/2023-Chevrolet-Bolt-EV-062422.pdf", "note": "Chevrolet's 2023 specifications rate the single drive motor at 150 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Bolt EV)."},
@@ -1013,9 +1008,6 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["us"],
       "fuel": "electric",
-      "engines": [
-        {"power_kw": 180, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/47814.shtml", "note": "EPA model year 2024 Equinox EV FWD lists 180 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48695.shtml", "note": "EPA model year 2025 Equinox EV AWD (11 kW Charger) lists 180 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Equinox EV AWD, Equinox EV AWD (11 kW Charger), Equinox EV AWD (19 kW Charger))."},
         {"url": "https://www.cars.com/research/chevrolet-equinox_ev/", "note": "US nameplate and series history."}
@@ -1731,9 +1723,6 @@
       "years": {"start": 1998, "end": 1998},
       "markets": ["us"],
       "fuel": "electric",
-      "engines": [
-        {"power_kw": 85, "fuel": "electric", "years": {"start": 1998, "end": 1998}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/30976.shtml", "note": "EPA model year 1998 S10 Electric lists 85 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S10 Electric)."},
         {"url": "https://en.wikipedia.org/wiki/Chevrolet_S-10_EV", "note": "US nameplate and series history."}
@@ -2071,8 +2060,9 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
-        {"power_kw": 189, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/49071.shtml", "note": "EPA model year 2025 Silverado EV 2WT lists 189 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"power_kw": 191, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/46946.shtml", "note": "EPA model year 2024 Silverado EV lists 191 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"power_kw": 380, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/oct/1007-silveradoev.html", "note": "GM rates the 2025 Silverado EV WT at 510 hp (approximately 380 kW)."}]},
+        {"power_kw": 481, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/oct/1007-silveradoev.html", "note": "GM rates the 2025 Silverado EV LT and RST 2SP in Wide Open Watts mode at 645 hp (approximately 481 kW)."}]},
+        {"power_kw": 567, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/oct/1007-silveradoev.html", "note": "GM rates the 2025 Silverado EV RST 3SP in Wide Open Watts mode at 760 hp (approximately 567 kW)."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Silverado EV, Silverado EV (11 kW Charger), Silverado EV (19 kW Charger))."},
@@ -2143,10 +2133,6 @@
       "years": {"start": 2014, "end": 2016},
       "markets": ["us"],
       "fuel": "electric",
-      "engines": [
-        {"power_kw": 104, "fuel": "electric", "years": {"start": 2014, "end": 2015}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/33640.shtml", "note": "EPA model year 2014 Spark EV lists 104 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/noframes/35120.shtml", "note": "EPA model year 2015 Spark EV lists 104 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"power_kw": 105, "fuel": "electric", "years": {"start": 2016, "end": 2016}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/36996.shtml", "note": "EPA model year 2016 Spark EV lists 105 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Spark EV)."},
         {"url": "https://www.cars.com/research/chevrolet-spark_ev/", "note": "US nameplate and series history."}
@@ -2232,8 +2218,7 @@
       "markets": ["us"],
       "fuel": "flex-fuel",
       "engines": [
-        {"displacement_l": 5.3, "fuel": "flex-fuel", "years": {"start": 2007, "end": 2014}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23040.shtml", "note": "EPA model year 2007 Suburban 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33737.shtml", "note": "EPA model year 2014 Suburban C10 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 6.2, "fuel": "flex-fuel", "years": {"start": 2010, "end": 2010}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/29786.shtml", "note": "EPA model year 2010 Suburban 1500 2WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"displacement_l": 5.3, "fuel": "flex-fuel", "years": {"start": 2007, "end": 2014}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23040.shtml", "note": "EPA model year 2007 Suburban 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33737.shtml", "note": "EPA model year 2014 Suburban C10 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}, {"url": "https://xr793.com/wp-content/uploads/2020/03/2010-Chevrolet-Suburban-Spec-Sheet.pdf", "note": "Chevrolet's 2010 US brochure specifies the 5.3 L flex-fuel V8 for half-ton models."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Suburban 1500 2WD, Suburban 1500 4WD, Suburban C10 2WD)."},

@@ -377,6 +377,41 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/chevrolet.json");
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "Chevrolet");
+        for model in ["Avalanche", "Suburban"] {
+            let engines: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model
+                        && entry.markets == [Market::Us]
+                        && entry.fuel == Fuel::FlexFuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&2010))
+                .filter_map(|engine| engine.displacement_l)
+                .collect();
+            assert_eq!(engines, [5.3], "{model} 2010");
+        }
+        for (model, year, ratings) in [
+            ("Bolt EV", 2023, &[150.0][..]),
+            ("Bolt EUV", 2023, &[150.0][..]),
+            ("Silverado EV", 2025, &[380.0, 481.0, 567.0][..]),
+        ] {
+            let mut power: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model
+                        && entry.markets == [Market::Us]
+                        && entry.fuel == Fuel::Electric
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .filter_map(|engine| engine.power_kw)
+                .collect();
+            power.sort_by(f64::total_cmp);
+            assert_eq!(power, ratings, "{model} {year}");
+        }
         for (fuel, displacement) in [
             (Fuel::Petrol, 2.7),
             (Fuel::Petrol, 6.2),
