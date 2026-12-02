@@ -271,6 +271,11 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                     Ok(Data::Dashboard(samples))
                 }
                 Job::LiveBatch(request) => {
+                    if link.pid_log.is_some() {
+                        return Err(
+                            "Stop the continuous PID recording before running a batch.".into()
+                        );
+                    }
                     crate::live::run(&mut link.adapter, request, link.replay)
                         .map(Data::Live)
                         .map_err(|err| err.to_string())

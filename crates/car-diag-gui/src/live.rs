@@ -110,9 +110,12 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
             ui.text_edit_singleline(&mut form.speed_path)
                 .labelled_by(label.id);
         });
+        if model.dashboard.recording {
+            ui.label("Stop the continuous PID recording before running a batch.");
+        }
         if ui
             .add_enabled(
-                model.connected && model.busy.is_none(),
+                model.connected && model.busy.is_none() && !model.dashboard.recording,
                 egui::Button::new("Run live batch"),
             )
             .clicked()
