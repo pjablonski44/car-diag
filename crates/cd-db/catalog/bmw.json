@@ -723,10 +723,11 @@
     {
       "model": "5 Series",
       "generation": "F07/F10/F10M/F11",
-      "years": {"start": 2010, "end": 2016},
+      "years": {"start": 2009, "end": 2016},
       "markets": ["eu"],
       "fuel": "diesel",
       "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/f07-f10-f10m-f11/219141/", "note": "ADAC dates the F07 530d Gran Turismo to October 2009."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/f07-f10-f10m-f11-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/f07-f10-f10m-f11/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -734,10 +735,11 @@
     {
       "model": "5 Series",
       "generation": "F07/F10/F10M/F11",
-      "years": {"start": 2010, "end": 2017},
+      "years": {"start": 2009, "end": 2017},
       "markets": ["eu"],
       "fuel": "petrol",
       "source": [
+        {"url": "https://www.autokosten.net/bmw/5er-reihe-gran-turismo/535i-gran-turismo/5er-reihe-f07-gran-turismo-10-09-06-13/technische-daten", "note": "The German variant record dates the petrol F07 535i Gran Turismo to October 2009."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/f07-f10-f10m-f11-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/f07-f10-f10m-f11/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]

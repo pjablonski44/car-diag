@@ -553,6 +553,15 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/bmw.json");
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "BMW");
+        for fuel in [Fuel::Petrol, Fuel::Diesel] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == "5 Series"
+                    && entry.generation == "F07/F10/F10M/F11"
+                    && entry.markets.contains(&Market::Eu)
+                    && entry.fuel == fuel
+                    && entry.years.start == 2009
+            }));
+        }
         for (market, model, fuel) in [
             (Market::Eu, "iX1", Fuel::Electric),
             (Market::Us, "M5", Fuel::PetrolPlugInHybrid),
