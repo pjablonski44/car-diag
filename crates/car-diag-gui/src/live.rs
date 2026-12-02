@@ -76,11 +76,7 @@ pub(crate) fn run(
                 }
                 let value = crate::worker::format_pid(
                     pid,
-                    reply
-                        .value
-                        .as_ref()
-                        .map(Clone::clone)
-                        .map_err(|err| err.to_string()),
+                    reply.value.clone().map_err(|err| err.to_string()),
                 );
                 rows.push(format!(
                     "Sample {sample} · {} · PID {pid:02X}: {value}",
