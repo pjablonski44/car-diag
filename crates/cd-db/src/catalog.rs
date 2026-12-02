@@ -325,6 +325,26 @@ mod tests {
     }
 
     #[test]
+    fn ford_freestar_2005_matches_the_owner_guide() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
+        let catalog = Catalog::load(path).unwrap();
+        let mut displacements: Vec<_> = catalog
+            .entries
+            .iter()
+            .filter(|entry| {
+                entry.model == "Freestar"
+                    && entry.markets == [Market::Us]
+                    && entry.fuel == Fuel::Petrol
+            })
+            .flat_map(|entry| entry.engines.iter().flatten())
+            .filter(|engine| (engine.years.start..=engine.years.end).contains(&2005))
+            .filter_map(|engine| engine.displacement_l)
+            .collect();
+        displacements.sort_by(f64::total_cmp);
+        assert_eq!(displacements, [3.9, 4.2]);
+    }
+
+    #[test]
     fn loads_ford_catalog() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
         let catalog = Catalog::load(path).unwrap();
