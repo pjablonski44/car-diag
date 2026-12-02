@@ -1,0 +1,2612 @@
+{
+  "version": 1,
+  "make": "Toyota",
+  "entries": [
+    {
+      "model": "4Runner",
+      "generation": "Third generation",
+      "years": {"start": 1996, "end": 2002},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: 4Runner 2WD, 4Runner 4WD."},
+        {"url": "https://pressroom.toyota.com/toyota-4runner-icons-third-1996-2002-fourth-2003-2009-generations/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "4Runner",
+      "generation": "Fourth generation",
+      "years": {"start": 2003, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: 4Runner 2WD, 4Runner 4WD."},
+        {"url": "https://pressroom.toyota.com/toyota-4runner-icons-third-1996-2002-fourth-2003-2009-generations/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "4Runner",
+      "generation": "Fifth generation",
+      "years": {"start": 2010, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: 4Runner 2WD, 4Runner 4WD."},
+        {"url": "https://pressroom.toyota.com/toyota-4runner-icons-fifth-2010-2024-sixth-2025-generations/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "4Runner",
+      "generation": "Sixth generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: 4Runner 2WD, 4Runner 4WD."},
+        {"url": "https://pressroom.toyota.com/toyota-4runner-icons-fifth-2010-2024-sixth-2025-generations/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "4Runner",
+      "generation": "Sixth generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: 4Runner 4WD."},
+        {"url": "https://pressroom.toyota.com/toyota-4runner-icons-fifth-2010-2024-sixth-2025-generations/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "86",
+      "generation": "First generation",
+      "years": {"start": 2017, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: 86."},
+        {"url": "https://www.cars.com/research/toyota-86/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Auris",
+      "generation": "E15",
+      "years": {"start": 2007, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/auris/e15-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/auris/e15/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Auris",
+      "generation": "E15",
+      "years": {"start": 2007, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/auris/e15-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/auris/e15/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Auris",
+      "generation": "E15",
+      "years": {"start": 2010, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/auris/e15-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Auris",
+      "generation": "E18",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/auris/e18-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/auris/e18/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Auris",
+      "generation": "E18",
+      "years": {"start": 2013, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/auris/e18-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/auris/e18/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Auris",
+      "generation": "E18",
+      "years": {"start": 2013, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/auris/e18-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/auris/e18/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Avalon",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1999},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Avalon."},
+        {"url": "https://www.cars.com/research/toyota-avalon/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Avalon",
+      "generation": "Second generation",
+      "years": {"start": 2000, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Avalon."},
+        {"url": "https://www.cars.com/research/toyota-avalon/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Avalon",
+      "generation": "Third generation",
+      "years": {"start": 2005, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Avalon."},
+        {"url": "https://www.cars.com/research/toyota-avalon/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Avalon",
+      "generation": "Fourth generation",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Avalon."},
+        {"url": "https://www.cars.com/research/toyota-avalon/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Avalon",
+      "generation": "Fourth generation",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Avalon Hybrid."},
+        {"url": "https://www.cars.com/research/toyota-avalon/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Avalon",
+      "generation": "Fifth generation",
+      "years": {"start": 2019, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Avalon, Avalon AWD, Avalon TRD."},
+        {"url": "https://www.cars.com/research/toyota-avalon/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Avalon",
+      "generation": "Fifth generation",
+      "years": {"start": 2019, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Avalon Hybrid, Avalon Hybrid XLE."},
+        {"url": "https://www.cars.com/research/toyota-avalon/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Avensis",
+      "generation": "T22",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/avensis/t22-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Avensis",
+      "generation": "T25",
+      "years": {"start": 2003, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/avensis/t25-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/avensis/t25/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Avensis",
+      "generation": "T25",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/avensis/t25-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/avensis/t25/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Avensis",
+      "generation": "T27",
+      "years": {"start": 2009, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/avensis/t27-facelift-2/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/avensis/t27-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/avensis/t27/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Avensis",
+      "generation": "T27",
+      "years": {"start": 2009, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/avensis/t27-facelift-2/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/avensis/t27-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/avensis/t27/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Avensis Verso",
+      "generation": "M2",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/avensis-verso/m2-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/avensis-verso/m2/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Avensis Verso",
+      "generation": "M2",
+      "years": {"start": 2004, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/avensis-verso/m2-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Aygo",
+      "generation": "AB1 (first generation)",
+      "years": {"start": 2005, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/aygo/ab1-facelift-2/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/aygo/ab1-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/aygo/ab1/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Aygo",
+      "generation": "AB1 (second generation)",
+      "years": {"start": 2014, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/aygo/ab1-facelift-gen2/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/aygo/ab1-gen2/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Aygo X",
+      "generation": "AB7",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/aygo/ab7/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Aygo X",
+      "generation": "AB7",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/aygo/ab7-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "bZ4X",
+      "generation": "EAM1",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/bz4x/eam1-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/bz4x/eam1/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "bZ4X",
+      "generation": "First generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: bZ4X, bZ4X AWD, bZ4X AWD (18inch Wheels)."},
+        {"url": "https://www.cars.com/research/toyota-bz4x/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "C-HR",
+      "generation": "X10",
+      "years": {"start": 2016, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/c-hr/x10-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/c-hr/x10/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "C-HR",
+      "generation": "X10",
+      "years": {"start": 2016, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/c-hr/x10-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/c-hr/x10/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "C-HR",
+      "generation": "X20",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/c-hr/x20/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "C-HR",
+      "generation": "X20",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/c-hr/x20/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "C-HR",
+      "generation": "First generation",
+      "years": {"start": 2018, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: C-HR."},
+        {"url": "https://www.cars.com/research/toyota-c_hr/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Camry",
+      "generation": "XV20",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/camry/xv20-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Camry",
+      "generation": "XV30",
+      "years": {"start": 2001, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/camry/xv30/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Camry",
+      "generation": "XV70",
+      "years": {"start": 2019, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/camry/xv70-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/camry/xv70/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Camry",
+      "generation": "XV70",
+      "years": {"start": 2022, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://newsroom.toyota.eu/toyota-motor-europes-market-share-increases-to-a-record-73-in-2022-09-points-year-on-year", "note": "Toyota Motor Europe reports 2022 Camry Hybrid sales."},
+        {"url": "https://www.toyotanews.eu/pl/aktualnosci/2970-item-toyota-camry-wraca-do-salonow-specjalna-oferta-dla-wersji-prestige-z-szybkim-odbiorem-atrakcyjne-raty-w-programie-kinto-one-juz-od-1634-zl-netto-miesiecznie", "note": "Toyota Central Europe confirms 2023 Camry hybrid availability in Poland."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/camry/xv70-facelift/", "note": "ADAC identifies the previous Camry hybrid generation as XV70."}
+      ]
+    },
+    {
+      "model": "Camry",
+      "generation": "XV80",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.toyotapl.com/swiat-toyoty/nowosci/ponad-2000-zamowien-nowej-toyoty-camry", "note": "Toyota reports first deliveries of the new hybrid Camry in Poland in 2024."},
+        {"url": "https://www.toyota.pl/swiat-toyoty/nowosci/polacy-kupili-ponad-81-tys-hybryd-toyoty-w-2025-roku", "note": "Toyota Poland reports 2025 Camry hybrid sales."},
+        {"url": "https://carbuzz.com/cars/toyota/camry/generations/", "note": "Identifies the ninth-generation Camry as XV80; US years do not apply to this entry."}
+      ]
+    },
+    {
+      "model": "Camry",
+      "generation": "XV10",
+      "years": {"start": 1996, "end": 1996},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Camry, Camry Wagon."},
+        {"url": "https://carbuzz.com/cars/toyota/camry/generations/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Camry",
+      "generation": "XV20",
+      "years": {"start": 1997, "end": 2001},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Camry."},
+        {"url": "https://carbuzz.com/cars/toyota/camry/generations/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Camry",
+      "generation": "XV20",
+      "years": {"start": 1999, "end": 2001},
+      "markets": ["us"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Camry CNG."},
+        {"url": "https://carbuzz.com/cars/toyota/camry/generations/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Camry",
+      "generation": "XV30",
+      "years": {"start": 2002, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Camry."},
+        {"url": "https://carbuzz.com/cars/toyota/camry/generations/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Camry",
+      "generation": "XV40",
+      "years": {"start": 2007, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Camry."},
+        {"url": "https://carbuzz.com/cars/toyota/camry/generations/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Camry",
+      "generation": "XV40",
+      "years": {"start": 2007, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Camry Hybrid."},
+        {"url": "https://carbuzz.com/cars/toyota/camry/generations/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Camry",
+      "generation": "XV50",
+      "years": {"start": 2012, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Camry."},
+        {"url": "https://carbuzz.com/cars/toyota/camry/generations/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Camry",
+      "generation": "XV50",
+      "years": {"start": 2012, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Camry Hybrid LE, Camry Hybrid XLE, Camry Hybrid XLE/SE."},
+        {"url": "https://carbuzz.com/cars/toyota/camry/generations/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Camry",
+      "generation": "XV70",
+      "years": {"start": 2018, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Camry, Camry AWD LE/SE, Camry AWD XLE/XSE."},
+        {"url": "https://carbuzz.com/cars/toyota/camry/generations/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Camry",
+      "generation": "XV70",
+      "years": {"start": 2018, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Camry Hybrid LE, Camry Hybrid SE/XLE/XSE, Camry Hybrid XLE/SE."},
+        {"url": "https://carbuzz.com/cars/toyota/camry/generations/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Camry",
+      "generation": "XV80",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Camry HEV AWD LE, Camry HEV AWD SE/XLE, Camry HEV AWD XSE."},
+        {"url": "https://carbuzz.com/cars/toyota/camry/generations/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Camry Solara",
+      "generation": "First generation",
+      "years": {"start": 1999, "end": 2003},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Camry Solara, Camry Solara Convertible."},
+        {"url": "https://www.cars.com/research/toyota-camry_solara/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Camry Solara",
+      "generation": "Second generation",
+      "years": {"start": 2004, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Camry Solara, Camry Solara Convertible."},
+        {"url": "https://www.cars.com/research/toyota-camry_solara/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Celica",
+      "generation": "T23",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/celica/t23/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Celica",
+      "generation": "Sixth generation",
+      "years": {"start": 1996, "end": 1999},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Celica, Celica Convertible."},
+        {"url": "https://www.cars.com/research/toyota-celica/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Celica",
+      "generation": "Seventh generation",
+      "years": {"start": 2000, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Celica."},
+        {"url": "https://www.cars.com/research/toyota-celica/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": "E11",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla/e11-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": "E12",
+      "years": {"start": 2002, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla/e12-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla/e12/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": "E12",
+      "years": {"start": 2004, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla/e12-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla/e12/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": "Tenth generation",
+      "years": {"start": 2007, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://newsroom.toyota.eu/all-new-corolla-setting-new-standards-in-its-class/", "note": "Toyota Europe's first-quarter 2007 launch lists petrol and diesel engines for the tenth-generation sedan."},
+        {"url": "https://global.toyota/en/download/25167140/", "note": "Toyota's retrospective identifies the European tenth-generation Corolla."}
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": "Tenth generation",
+      "years": {"start": 2007, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://newsroom.toyota.eu/all-new-corolla-setting-new-standards-in-its-class/", "note": "Toyota Europe's first-quarter 2007 launch lists petrol and diesel engines for the tenth-generation sedan."},
+        {"url": "https://global.toyota/en/download/25167140/", "note": "Toyota's retrospective identifies the European tenth-generation Corolla."}
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": "E17",
+      "years": {"start": 2014, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla/e17/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": "E17",
+      "years": {"start": 2014, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla/e17-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla/e17/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": "E21",
+      "years": {"start": 2019, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla/e21/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": "E21",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla/e21-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla/e21/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": "Seventh generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Corolla, Corolla Wagon."},
+        {"url": "https://pressroom.toyota.com/toyota-marks-50-millionth-corolla-sold/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": "Eighth generation",
+      "years": {"start": 1998, "end": 2002},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Corolla."},
+        {"url": "https://pressroom.toyota.com/toyota-marks-50-millionth-corolla-sold/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": "Ninth generation",
+      "years": {"start": 2003, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Corolla."},
+        {"url": "https://pressroom.toyota.com/toyota-marks-50-millionth-corolla-sold/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": "Tenth generation",
+      "years": {"start": 2009, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Corolla."},
+        {"url": "https://pressroom.toyota.com/toyota-marks-50-millionth-corolla-sold/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": "Eleventh generation",
+      "years": {"start": 2014, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Corolla, Corolla LE Eco."},
+        {"url": "https://pressroom.toyota.com/toyota-marks-50-millionth-corolla-sold/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": "Twelfth generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Corolla, Corolla APEX, Corolla FX."},
+        {"url": "https://pressroom.toyota.com/toyota-marks-50-millionth-corolla-sold/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": "Twelfth generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Corolla Hybrid, Corolla Hybrid (Normal/Eco Modes), Corolla Hybrid (Sport/Normal/Eco Modes)."},
+        {"url": "https://pressroom.toyota.com/toyota-marks-50-millionth-corolla-sold/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Corolla Cross",
+      "generation": "XG1TJ",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla-cross/xg1tj-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla-cross/xg1tj/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Corolla Cross",
+      "generation": "First generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Corolla Cross, Corolla Cross 4WD, Corolla Cross AWD."},
+        {"url": "https://www.cars.com/research/toyota-corolla_cross/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Corolla Cross",
+      "generation": "First generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Corolla Cross Hybrid AWD."},
+        {"url": "https://www.cars.com/research/toyota-corolla_cross/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Corolla Hatchback",
+      "generation": "Twelfth generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Corolla Hatchback, Corolla Hatchback XSE."},
+        {"url": "https://pressroom.toyota.com/toyota-marks-50-millionth-corolla-sold/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Corolla iM",
+      "generation": "E180",
+      "years": {"start": 2017, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Corolla iM."},
+        {"url": "https://www.cars.com/research/toyota-corolla_im/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Corolla Verso",
+      "generation": "E12",
+      "years": {"start": 2002, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla-verso/e12/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Corolla Verso",
+      "generation": "E12",
+      "years": {"start": 2004, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla-verso/e12/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Corolla Verso",
+      "generation": "R1",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla-verso/r1-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla-verso/r1/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Corolla Verso",
+      "generation": "R1",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla-verso/r1-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla-verso/r1/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Crown",
+      "generation": "S230",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Crown AWD."},
+        {"url": "https://www.cars.com/research/toyota-crown/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Crown Signia",
+      "generation": "First generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Crown Signia AWD."},
+        {"url": "https://www.cars.com/research/toyota-crown_signia/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Echo",
+      "generation": "First generation",
+      "years": {"start": 2000, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Echo."},
+        {"url": "https://www.cars.com/research/toyota-echo/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "FJ Cruiser",
+      "generation": "First generation",
+      "years": {"start": 2007, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: FJ Cruiser 2WD, FJ Cruiser 4WD."},
+        {"url": "https://www.cars.com/research/toyota-fj_cruiser/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "GR Corolla",
+      "generation": "First generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: GR Corolla."},
+        {"url": "https://www.cars.com/research/toyota-gr_corolla/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "GR Supra",
+      "generation": "A90",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: GR Supra."},
+        {"url": "https://www.cars.com/research/toyota-gr_supra/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "GR Yaris",
+      "generation": "XP21",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/xp21/", "note": "The GR Yaris submodel is listed separately within the XP21 series, starting in 2020."},
+        {"url": "https://newsroom.toyota.eu/gr-yaris-production-has-started/", "note": "Toyota Europe's original petrol GR Yaris launch."},
+        {"url": "https://newsroom.toyota.eu/world-debut-of-the-new-toyota-gr-yaris-at-the-2024-tokyo-auto-salon/", "note": "Toyota Europe describes the 2024 update."}
+      ]
+    },
+    {
+      "model": "GR86",
+      "generation": "T2",
+      "years": {"start": 2022, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/gt86-gr86/t2/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "GR86",
+      "generation": "Second generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: GR 86."},
+        {"url": "https://www.cars.com/research/toyota-gr86/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Grand Highlander",
+      "generation": "First generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Grand Highlander AWD LE/XLE, Grand Highlander AWD Limited/Platinum, Grand Highlander LE/XLE."},
+        {"url": "https://www.cars.com/research/toyota-grand_highlander/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Grand Highlander",
+      "generation": "First generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Grand Highlander Hybrid, Grand Highlander Hybrid AWD, Grand Highlander Hybrid Limited."},
+        {"url": "https://www.cars.com/research/toyota-grand_highlander/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "GT86",
+      "generation": "ZN",
+      "years": {"start": 2012, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/gt86-gr86/zn-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/gt86-gr86/zn/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Hiace",
+      "generation": "H1",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/hiace/h1-facelift-2/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/hiace/h1-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Hiace",
+      "generation": "H1",
+      "years": {"start": 2007, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/hiace/h1-facelift-3/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Highlander",
+      "generation": "XU70",
+      "years": {"start": 2021, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/highlander/xu70/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Highlander",
+      "generation": "First generation",
+      "years": {"start": 2001, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Highlander 2WD, Highlander 4WD."},
+        {"url": "https://www.cars.com/research/toyota-highlander/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Highlander",
+      "generation": "First generation",
+      "years": {"start": 2006, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Highlander Hybrid 2WD, Highlander Hybrid 4WD."},
+        {"url": "https://www.cars.com/research/toyota-highlander/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Highlander",
+      "generation": "Second generation",
+      "years": {"start": 2008, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Highlander 2WD, Highlander 4WD."},
+        {"url": "https://www.cars.com/research/toyota-highlander/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Highlander",
+      "generation": "Second generation",
+      "years": {"start": 2008, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Highlander Hybrid 4WD."},
+        {"url": "https://www.cars.com/research/toyota-highlander/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Highlander",
+      "generation": "Third generation",
+      "years": {"start": 2014, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Highlander, Highlander 2WD, Highlander AWD."},
+        {"url": "https://www.cars.com/research/toyota-highlander/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Highlander",
+      "generation": "Third generation",
+      "years": {"start": 2014, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Highlander Hybrid AWD, Highlander Hybrid AWD LE Plus."},
+        {"url": "https://www.cars.com/research/toyota-highlander/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Highlander",
+      "generation": "Fourth generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Highlander, Highlander AWD."},
+        {"url": "https://www.cars.com/research/toyota-highlander/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Highlander",
+      "generation": "Fourth generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Highlander Hybrid, Highlander Hybrid AWD, Highlander Hybrid AWD LTD/PLAT."},
+        {"url": "https://www.cars.com/research/toyota-highlander/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Hilux",
+      "generation": "N25",
+      "years": {"start": 2007, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/hilux/n25-facelift-2/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/hilux/n25-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/hilux/n25/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Hilux",
+      "generation": "AN1P",
+      "years": {"start": 2016, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/hilux/an1p-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/hilux/an1p/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Hilux",
+      "generation": "AN1P",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/hilux/an1p-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "iQ",
+      "generation": "AJ1",
+      "years": {"start": 2009, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/iq/aj1/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "iQ",
+      "generation": "AJ1",
+      "years": {"start": 2009, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/iq/aj1/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Land Cruiser",
+      "generation": "J10",
+      "years": {"start": 2001, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/land-cruiser-j8-j10-j20/j10-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/land-cruiser-j8-j10-j20/j10/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Land Cruiser",
+      "generation": "J9",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/land-cruiser-j7-j9-j12-j15-j25/j9-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Land Cruiser",
+      "generation": "J12",
+      "years": {"start": 2003, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/land-cruiser-j7-j9-j12-j15-j25/j12/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Land Cruiser",
+      "generation": "J10",
+      "years": {"start": 2004, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/land-cruiser-j8-j10-j20/j10-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Land Cruiser",
+      "generation": "J12",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/land-cruiser-j7-j9-j12-j15-j25/j12/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Land Cruiser",
+      "generation": "J20",
+      "years": {"start": 2008, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/land-cruiser-j8-j10-j20/j20-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/land-cruiser-j8-j10-j20/j20/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Land Cruiser",
+      "generation": "J20",
+      "years": {"start": 2008, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/land-cruiser-j8-j10-j20/j20/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Land Cruiser",
+      "generation": "J15",
+      "years": {"start": 2009, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/land-cruiser-j7-j9-j12-j15-j25/j15-facelift-2/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/land-cruiser-j7-j9-j12-j15-j25/j15-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/land-cruiser-j7-j9-j12-j15-j25/j15/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Land Cruiser",
+      "generation": "J25",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/land-cruiser-j7-j9-j12-j15-j25/j25/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Land Cruiser",
+      "generation": "J25",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/land-cruiser-j7-j9-j12-j15-j25/j25/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Land Cruiser",
+      "generation": "J80",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Land Cruiser Wagon 4WD."},
+        {"url": "https://www.cars.com/research/toyota-land_cruiser/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Land Cruiser",
+      "generation": "J100",
+      "years": {"start": 1998, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Land Cruiser Wagon 4WD."},
+        {"url": "https://www.cars.com/research/toyota-land_cruiser/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Land Cruiser",
+      "generation": "J200",
+      "years": {"start": 2008, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Land Cruiser Wagon 4WD."},
+        {"url": "https://www.cars.com/research/toyota-land_cruiser/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Land Cruiser",
+      "generation": "J200",
+      "years": {"start": 2013, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Land Cruiser Wagon 4WD."},
+        {"url": "https://www.cars.com/research/toyota-land_cruiser/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Land Cruiser",
+      "generation": "J250",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Land Cruiser."},
+        {"url": "https://pressroom.toyota.com/2024-toyota-land-cruiser-returns-to-its-origin/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Matrix",
+      "generation": "First generation",
+      "years": {"start": 2003, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Matrix, Matrix AWD."},
+        {"url": "https://www.cars.com/research/toyota-matrix/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Matrix",
+      "generation": "Second generation",
+      "years": {"start": 2009, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Matrix, Matrix AWD."},
+        {"url": "https://www.cars.com/research/toyota-matrix/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Mirai",
+      "generation": "AD1",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "hydrogen-fuel-cell",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/mirai/ad1/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Mirai",
+      "generation": "AD2",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "hydrogen-fuel-cell",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/mirai/ad2/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Mirai",
+      "generation": "First generation",
+      "years": {"start": 2016, "end": 2020},
+      "markets": ["us"],
+      "fuel": "hydrogen-fuel-cell",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Mirai."},
+        {"url": "https://www.cars.com/research/toyota-mirai/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Mirai",
+      "generation": "Second generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "hydrogen-fuel-cell",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Mirai LE, Mirai Limited, Mirai XLE."},
+        {"url": "https://www.cars.com/research/toyota-mirai/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "MR2",
+      "generation": "W3",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/mr2/w3-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/mr2/w3/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "MR2",
+      "generation": "Third generation (Spyder)",
+      "years": {"start": 2000, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: MR2."},
+        {"url": "https://www.cars.com/research/toyota-mr2/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Paseo",
+      "generation": "Second generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Paseo, Paseo Convertible."},
+        {"url": "https://pressroom.toyota.com/historic-vehicles/paseo/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Picnic",
+      "generation": "XM1",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/picnic/xm1/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Previa",
+      "generation": "XR30/40",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/previa/xr30-40-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/previa/xr30-40/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Previa",
+      "generation": "XR30/40",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/previa/xr30-40-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Previa",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Previa, Previa All-Trac."},
+        {"url": "https://www.cars.com/research/toyota-previa/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Prius",
+      "generation": "NHW11",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/prius/nhw11/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Prius",
+      "generation": "NHW20",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/prius/nhw20/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Prius",
+      "generation": "ZVW30/ZVW35",
+      "years": {"start": 2009, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/prius/zvw30-zvw35-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/prius/zvw30-zvw35/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Prius",
+      "generation": "ZVW30/ZVW35",
+      "years": {"start": 2012, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/prius/zvw30-zvw35-facelift/233817/", "note": "German plug-in Prius dates and third-generation series."}
+      ]
+    },
+    {
+      "model": "Prius",
+      "generation": "ZVW50/ZVW52",
+      "years": {"start": 2016, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/prius/zvw50-zvw52/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Prius",
+      "generation": "ZVW50/ZVW52",
+      "years": {"start": 2017, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.autobild.de/marken-modelle/toyota/prius/4/", "note": "Fourth-generation Prius trim table dates the German plug-in models to 2017–2022."}
+      ]
+    },
+    {
+      "model": "Prius",
+      "generation": "XW6",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/prius/xw6/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Prius",
+      "generation": "First generation",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Prius."},
+        {"url": "https://pressroom.toyota.com/driving-innovation-celebrating-25-years-of-the-toyota-prius/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Prius",
+      "generation": "Second generation",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Prius."},
+        {"url": "https://pressroom.toyota.com/driving-innovation-celebrating-25-years-of-the-toyota-prius/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Prius",
+      "generation": "Third generation",
+      "years": {"start": 2010, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Prius."},
+        {"url": "https://pressroom.toyota.com/driving-innovation-celebrating-25-years-of-the-toyota-prius/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Prius",
+      "generation": "Fourth generation",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Prius, Prius AWD, Prius Eco."},
+        {"url": "https://pressroom.toyota.com/driving-innovation-celebrating-25-years-of-the-toyota-prius/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Prius",
+      "generation": "Fifth generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Prius, Prius AWD, Prius AWD XLE/LTD."},
+        {"url": "https://pressroom.toyota.com/driving-innovation-celebrating-25-years-of-the-toyota-prius/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Prius c",
+      "generation": "First generation",
+      "years": {"start": 2012, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Prius c."},
+        {"url": "https://www.cars.com/research/toyota-prius_c/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Prius Plug-in Hybrid",
+      "generation": "Third generation",
+      "years": {"start": 2012, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Prius Plug-in Hybrid."},
+        {"url": "https://pressroom.toyota.com/driving-innovation-celebrating-25-years-of-the-toyota-prius/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Prius Plug-in Hybrid",
+      "generation": "Fifth generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Prius PHEV, Prius PHEV SE."},
+        {"url": "https://pressroom.toyota.com/electrify-the-road-in-the-2025-toyota-prius-plug-in-hybrid/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Prius Prime",
+      "generation": "Fourth generation",
+      "years": {"start": 2017, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Prius Prime."},
+        {"url": "https://pressroom.toyota.com/electrify-the-road-in-the-2025-toyota-prius-plug-in-hybrid/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Prius Prime",
+      "generation": "Fifth generation",
+      "years": {"start": 2023, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Prius Prime, Prius Prime SE."},
+        {"url": "https://pressroom.toyota.com/electrify-the-road-in-the-2025-toyota-prius-plug-in-hybrid/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Prius v",
+      "generation": "First generation",
+      "years": {"start": 2012, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Prius v."},
+        {"url": "https://www.cars.com/research/toyota-prius_v/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Prius+",
+      "generation": "XW3/4",
+      "years": {"start": 2012, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/priusplus/xw3-4-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/priusplus/xw3-4/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Proace",
+      "generation": "First generation",
+      "years": {"start": 2013, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://newsroom.toyota.eu/2012-proace-toyota-new-light-commercial-vehicle/", "note": "Original diesel Proace, European sale and delivery starting in 2013."},
+        {"url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/Proace-archive-timeline.pdf", "note": "Toyota's generation transition timeline shows the replacement in 2016."}
+      ]
+    },
+    {
+      "model": "Proace",
+      "generation": "V",
+      "years": {"start": 2016, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://newsroom.toyota.eu/the-new-proace-2016/", "note": "European 2016 launch of the second-generation diesel van."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace/v/", "note": "German-market second-generation van and diesel variants."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace/v-facelift/344946/", "note": "German-market second-generation diesel van listed in 2025."}
+      ]
+    },
+    {
+      "model": "Proace",
+      "generation": "V",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace/v/", "note": "ADAC lists the Electric Kastenwagen from 2021."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace/v-facelift/344968/", "note": "German-market electric van listed in 2025."}
+      ]
+    },
+    {
+      "model": "Proace City",
+      "generation": "E",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-city/e/318603/", "note": "German diesel van in 2020–2024."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-city/e-facelift/", "note": "German facelift generation, including the Kastenwagen submodel."},
+        {"url": "https://www.toyota.de/neuwagen/proace-city", "note": "Toyota Germany shows the facelift van's diesel engine."}
+      ]
+    },
+    {
+      "model": "Proace City",
+      "generation": "E",
+      "years": {"start": 2020, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://newsroom.toyota.eu/the-new-toyota-proace-city/", "note": "Toyota Europe dates the petrol and diesel launch to early 2020."}
+      ]
+    },
+    {
+      "model": "Proace City",
+      "generation": "E",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.autoweek.nl/autonieuws/artikel/elektrische-toyota-proace-city-electric-vanaf-e25-995/", "note": "Netherlands commercial electric van orders and deliveries in 2021."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-city/e-facelift/349038/", "note": "German-market electric van variant in 2025."}
+      ]
+    },
+    {
+      "model": "Proace City Verso",
+      "generation": "E",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-city/e-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-city/e/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Proace City Verso",
+      "generation": "E",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-city/e-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-city/e/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Proace City Verso",
+      "generation": "E",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-city/e/324443/", "note": "German-market electric passenger variant from 2022 to 2024."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-city/e-facelift/333918/", "note": "German-market facelift electric passenger variant through 2025."}
+      ]
+    },
+    {
+      "model": "Proace Max",
+      "generation": "T",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-max/t/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Proace Max",
+      "generation": "T",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://newsroom.toyota.it/toyota-completa-la-gamma-dei-veicoli-commerciali-con-il-nuovo-proace-max/", "note": "Toyota Italy lists the electric Max van and pricing in June 2024."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-max/t/", "note": "ADAC identifies the Proace Max T series."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-max/t/338840/", "note": "German-market electric Max van dated January 2025."}
+      ]
+    },
+    {
+      "model": "Proace Verso",
+      "generation": "V",
+      "years": {"start": 2016, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace/v-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace/v/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Proace Verso",
+      "generation": "V",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace/v/", "note": "ADAC lists the Electric Verso from 2021."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace/v-facelift/334002/", "note": "German-market Electric Verso listed from 2024."}
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": "XA2",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa2-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa2/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": "XA2",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa2-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": "XA3",
+      "years": {"start": 2006, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa3-facelift-2/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa3-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa3/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": "XA3",
+      "years": {"start": 2006, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa3-facelift-2/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa3-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa3/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": "XA4",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa4-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa4/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": "XA4",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa4-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa4/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": "XA4",
+      "years": {"start": 2016, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa4-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": "XA5",
+      "years": {"start": 2019, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa5/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": "XA5",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa5/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": "XA5",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa5/316439/", "note": "German-market first XA5 plug-in variant in 2020."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa5/327140/", "note": "German-market XA5 plug-in listing for 2023–2024."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa5/338119/", "note": "German-market XA5 plug-in listing for 2024–2026."}
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 2000},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: RAV4 2WD, RAV4 4WD, RAV4 Soft Top 2WD."},
+        {"url": "https://pressroom.toyota.com/redefining-a-new-era-a-look-back-at-the-toyota-rav4s-last-25-years/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": "Second generation",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: RAV4 2WD, RAV4 4WD."},
+        {"url": "https://pressroom.toyota.com/redefining-a-new-era-a-look-back-at-the-toyota-rav4s-last-25-years/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": "Third generation",
+      "years": {"start": 2006, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: RAV4 2WD, RAV4 4WD."},
+        {"url": "https://pressroom.toyota.com/redefining-a-new-era-a-look-back-at-the-toyota-rav4s-last-25-years/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": "Fourth generation",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: RAV4, RAV4 2WD, RAV4 AWD."},
+        {"url": "https://pressroom.toyota.com/redefining-a-new-era-a-look-back-at-the-toyota-rav4s-last-25-years/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": "Fourth generation",
+      "years": {"start": 2016, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: RAV4 Hybrid AWD."},
+        {"url": "https://pressroom.toyota.com/redefining-a-new-era-a-look-back-at-the-toyota-rav4s-last-25-years/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": "Fifth generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: RAV4, RAV4 AWD, RAV4 AWD LE."},
+        {"url": "https://pressroom.toyota.com/redefining-a-new-era-a-look-back-at-the-toyota-rav4s-last-25-years/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": "Fifth generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: RAV4 Hybrid  AWD, RAV4 Hybrid AWD, RAV4 Hybrid AWD Woodland Edition."},
+        {"url": "https://pressroom.toyota.com/redefining-a-new-era-a-look-back-at-the-toyota-rav4s-last-25-years/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "RAV4 EV",
+      "generation": "First generation",
+      "years": {"start": 1998, "end": 1999},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://pressroom.toyota.com/2010-los-angeles-auto-show-toyota-rav4-ev-reveal/", "note": "Toyota US history dates the first-generation California market launch to 1997."},
+        {"url": "https://www.theautochannel.com/news/press/date/19970703/press003916.html", "note": "Toyota's 1997 pricing release documents California fleet availability."},
+        {"url": "https://avt.inl.gov/sites/default/files/pdf/fsev/rav499condreport.pdf", "note": "US DOE fleet evaluation identifies a 1999 RAV4 EV."}
+      ]
+    },
+    {
+      "model": "RAV4 EV",
+      "generation": "First generation",
+      "years": {"start": 2000, "end": 2003},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: RAV4 EV."},
+        {"url": "https://www.cars.com/research/toyota-rav4_ev/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "RAV4 EV",
+      "generation": "Second generation",
+      "years": {"start": 2012, "end": 2014},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: RAV4 EV."},
+        {"url": "https://www.cars.com/research/toyota-rav4_ev/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "RAV4 Plug-in Hybrid",
+      "generation": "Fifth generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: RAV4 PHEV AWD."},
+        {"url": "https://pressroom.toyota.com/new-name-same-great-powertrain-for-the-2025-toyota-rav4-plug-in-hybrid/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "RAV4 Prime",
+      "generation": "Fifth generation",
+      "years": {"start": 2021, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: RAV4 Prime 4WD."},
+        {"url": "https://pressroom.toyota.com/new-name-same-great-powertrain-for-the-2025-toyota-rav4-plug-in-hybrid/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Sequoia",
+      "generation": "First generation",
+      "years": {"start": 2001, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Sequoia 2WD, Sequoia 4WD."},
+        {"url": "https://www.cars.com/research/toyota-sequoia/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Sequoia",
+      "generation": "Second generation",
+      "years": {"start": 2008, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Sequoia 2WD, Sequoia 4WD."},
+        {"url": "https://www.cars.com/research/toyota-sequoia/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Sequoia",
+      "generation": "Second generation",
+      "years": {"start": 2009, "end": 2018},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Sequoia 4WD, Sequoia 4WD FFV."},
+        {"url": "https://www.cars.com/research/toyota-sequoia/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Sequoia",
+      "generation": "Third generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Sequoia 2WD, Sequoia 4WD."},
+        {"url": "https://pressroom.toyota.com/standing-tall-all-new-2023-sequoia-full-size-suv-is-ready-to-make-its-mark/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Sienna",
+      "generation": "First generation",
+      "years": {"start": 1998, "end": 2003},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Sienna 2WD."},
+        {"url": "https://www.cars.com/research/toyota-sienna/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Sienna",
+      "generation": "Second generation",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Sienna 2WD, Sienna 4WD."},
+        {"url": "https://www.cars.com/research/toyota-sienna/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Sienna",
+      "generation": "Third generation",
+      "years": {"start": 2011, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Sienna 2WD, Sienna AWD."},
+        {"url": "https://www.cars.com/research/toyota-sienna/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Sienna",
+      "generation": "Fourth generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Sienna 2WD, Sienna AWD, Sienna Hybrid 2WD."},
+        {"url": "https://www.cars.com/research/toyota-sienna/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Supra",
+      "generation": "A90",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/supra/a90/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Supra",
+      "generation": "A80",
+      "years": {"start": 1996, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Supra."},
+        {"url": "https://www.cars.com/research/toyota-supra/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "T100",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: T100 2WD, T100 4WD."},
+        {"url": "https://www.cars.com/research/toyota-t100/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Tacoma",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Tacoma 2WD, Tacoma 4WD."},
+        {"url": "https://carbuzz.com/cars/toyota/tacoma/generations/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Tacoma",
+      "generation": "Second generation",
+      "years": {"start": 2005, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Tacoma 2WD, Tacoma 4WD."},
+        {"url": "https://www.cars.com/research/toyota-tacoma/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Tacoma",
+      "generation": "Third generation",
+      "years": {"start": 2016, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Tacoma 2WD, Tacoma 4WD, Tacoma 4WD D-CAB MT TRD-ORP/PRO."},
+        {"url": "https://www.cars.com/research/toyota-tacoma/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Tacoma",
+      "generation": "Fourth generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Tacoma 2WD, Tacoma 4WD, Tacoma 4WD MT."},
+        {"url": "https://www.cars.com/research/toyota-tacoma/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Tacoma",
+      "generation": "Fourth generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Tacoma Hybrid 4WD."},
+        {"url": "https://www.cars.com/research/toyota-tacoma/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Tercel",
+      "generation": "Fifth generation",
+      "years": {"start": 1996, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Tercel."},
+        {"url": "https://www.cars.com/research/toyota-tercel/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Tundra",
+      "generation": "First generation",
+      "years": {"start": 2000, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Tundra 2WD, Tundra 4WD."},
+        {"url": "https://www.cars.com/research/toyota-tundra/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Tundra",
+      "generation": "Second generation",
+      "years": {"start": 2007, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Tundra 2WD, Tundra 4WD."},
+        {"url": "https://www.cars.com/research/toyota-tundra/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Tundra",
+      "generation": "Second generation",
+      "years": {"start": 2009, "end": 2019},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Tundra 2WD FFV, Tundra 4WD, Tundra 4WD FFV."},
+        {"url": "https://www.cars.com/research/toyota-tundra/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Tundra",
+      "generation": "Third generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Tundra 2WD, Tundra 4WD."},
+        {"url": "https://www.cars.com/research/toyota-tundra/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Tundra",
+      "generation": "Third generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Tundra 2WD, Tundra 4WD, Tundra 4WD PRO."},
+        {"url": "https://www.cars.com/research/toyota-tundra/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Urban Cruiser",
+      "generation": "XP11",
+      "years": {"start": 2009, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/urban-cruiser/xp11/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Urban Cruiser",
+      "generation": "XP11",
+      "years": {"start": 2009, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/urban-cruiser/xp11/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Urban Cruiser",
+      "generation": "2025 electric series",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://newsroom.toyota.eu/the-all-new-toyota-urban-cruiser/", "note": "Toyota Europe introduces the battery-electric model distinct from XP11."},
+        {"url": "https://newsroom.toyota.eu/toyota-motor-europe-posts-all-time-record-sales-of-1229000-vehicles-in-2025/", "note": "Toyota Motor Europe reports 2025 Urban Cruiser BEV sales."},
+        {"url": "https://www.toyota.dk/om-toyota/toyota-opdateringer/toyota-starter-produktion-af-elbilen-urban-cruiser", "note": "Toyota Denmark documents the 2025 start of production for its market."}
+      ]
+    },
+    {
+      "model": "Venza",
+      "generation": "First generation",
+      "years": {"start": 2009, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Venza, Venza 4WD, Venza AWD."},
+        {"url": "https://www.cars.com/research/toyota-venza/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Venza",
+      "generation": "Second generation",
+      "years": {"start": 2021, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Venza AWD."},
+        {"url": "https://www.cars.com/research/toyota-venza/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Verso",
+      "generation": "AR2",
+      "years": {"start": 2009, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/verso/ar2-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/verso/ar2/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Verso",
+      "generation": "AR2",
+      "years": {"start": 2009, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/verso/ar2-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/verso/ar2/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Verso-S",
+      "generation": "XP12",
+      "years": {"start": 2011, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/verso-s/xp12-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/verso-s/xp12/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Verso-S",
+      "generation": "XP12",
+      "years": {"start": 2011, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/verso-s/xp12-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/verso-s/xp12/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Yaris",
+      "generation": "P1",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/p1-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/p1/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Yaris",
+      "generation": "P1",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/p1-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Yaris",
+      "generation": "XP9",
+      "years": {"start": 2006, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/xp9-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/xp9/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Yaris",
+      "generation": "XP9",
+      "years": {"start": 2006, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/xp9-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/xp9/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Yaris",
+      "generation": "XP13",
+      "years": {"start": 2011, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/xp13-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/xp13/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Yaris",
+      "generation": "XP13",
+      "years": {"start": 2011, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/xp13-facelift-2/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/xp13-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/xp13/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Yaris",
+      "generation": "XP13",
+      "years": {"start": 2012, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/xp13-facelift-2/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/xp13-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/xp13/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Yaris",
+      "generation": "XP21",
+      "years": {"start": 2020, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/xp21/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Yaris",
+      "generation": "XP21",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/xp21/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Yaris",
+      "generation": "XP90",
+      "years": {"start": 2007, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Yaris."},
+        {"url": "https://www.cars.com/research/toyota-yaris/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Yaris",
+      "generation": "XP130",
+      "years": {"start": 2012, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Yaris."},
+        {"url": "https://www.cars.com/research/toyota-yaris/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Yaris",
+      "generation": "Mazda2-based",
+      "years": {"start": 2019, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Yaris."},
+        {"url": "https://www.caranddriver.com/news/a26062013/toyota-yaris-hatchback-mazda-2-confirmed-2020/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Yaris Cross",
+      "generation": "XPB1F",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris-cross/xpb1f/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Yaris iA",
+      "generation": "Mazda2-based",
+      "years": {"start": 2017, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Yaris iA."},
+        {"url": "https://www.cars.com/research/toyota-yaris/", "note": "US generation or nameplate history."}
+      ]
+    },
+    {
+      "model": "Yaris Verso",
+      "generation": "P2",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris-verso/p2-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris-verso/p2/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    },
+    {
+      "model": "Yaris Verso",
+      "generation": "P2",
+      "years": {"start": 2004, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris-verso/p2-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."}
+      ]
+    }
+  ]
+}

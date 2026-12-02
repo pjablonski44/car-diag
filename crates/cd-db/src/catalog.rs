@@ -1,0 +1,307 @@
+use serde::Deserialize;
+use std::{collections::HashMap, fs, io, path::Path};
+
+const LAST_YEAR: u16 = 2025;
+
+#[derive(Debug, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Catalog {
+    pub version: u32,
+    pub make: String,
+    pub entries: Vec<Entry>,
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Entry {
+    pub model: String,
+    pub generation: String,
+    pub years: Years,
+    pub markets: Vec<Market>,
+    pub fuel: Fuel,
+    pub obd2_from: Option<u16>,
+    pub source: Vec<Source>,
+}
+
+#[derive(Clone, Copy, Debug, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Years {
+    pub start: u16,
+    pub end: u16,
+}
+
+#[derive(Clone, Copy, Debug, Deserialize, Eq, Hash, PartialEq)]
+#[serde(rename_all = "lowercase")]
+pub enum Market {
+    Eu,
+    Us,
+}
+
+#[derive(Clone, Copy, Debug, Deserialize, Eq, Hash, PartialEq)]
+#[serde(rename_all = "kebab-case")]
+pub enum Fuel {
+    Petrol,
+    PetrolHybrid,
+    PetrolPlugInHybrid,
+    Diesel,
+    DieselHybrid,
+    DieselPlugInHybrid,
+    FlexFuel,
+    Cng,
+    Electric,
+    HydrogenFuelCell,
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Source {
+    pub url: String,
+    pub note: String,
+}
+
+impl Fuel {
+    pub fn is_emissions_obd2_applicable(self) -> bool {
+        !matches!(self, Self::Electric | Self::HydrogenFuelCell)
+    }
+
+    fn inventory_start(self, market: Market) -> u16 {
+        let diesel = matches!(
+            self,
+            Self::Diesel | Self::DieselHybrid | Self::DieselPlugInHybrid
+        );
+        match (market, diesel) {
+            (Market::Us, false) => 1996,
+            (Market::Us, true) => 1997,
+            (Market::Eu, false) => 2001,
+            (Market::Eu, true) => 2004,
+        }
+    }
+}
+
+impl Catalog {
+    pub fn load(path: impl AsRef<Path>) -> io::Result<Self> {
+        Self::parse(&fs::read_to_string(path)?)
+    }
+
+    pub fn parse(json: &str) -> io::Result<Self> {
+        let catalog: Self = serde_json::from_str(json)?;
+        if catalog.version != 1 || catalog.make.trim().is_empty() || catalog.entries.is_empty() {
+            return Err(invalid("invalid catalog version, make or empty entries"));
+        }
+
+        let mut ranges = HashMap::<_, Vec<Years>>::new();
+        for (index, entry) in catalog.entries.iter().enumerate() {
+            let error = |reason| invalid(format!("catalog entry {}: {reason}", index + 1));
+            let model = normalized(&entry.model);
+            let generation = normalized(&entry.generation);
+            let years = entry.years;
+            if model.is_empty() || generation.is_empty() || entry.markets.is_empty() {
+                return Err(error("model, generation and markets must not be empty"));
+            }
+            if years.start > years.end || years.end > LAST_YEAR {
+                return Err(error("invalid year range or end after 2025"));
+            }
+            if entry.source.is_empty()
+                || entry
+                    .source
+                    .iter()
+                    .any(|s| !public_url(&s.url) || s.note.trim().is_empty())
+            {
+                return Err(error(
+                    "at least one HTTP(S) source with a nonempty note is required",
+                ));
+            }
+            for &market in &entry.markets {
+                let lower = entry.fuel.inventory_start(market);
+                if years.start < lower {
+                    return Err(error("year range starts before the market and fuel cutoff"));
+                }
+                if entry.obd2_from.is_some_and(|year| {
+                    !entry.fuel.is_emissions_obd2_applicable()
+                        || year <= lower
+                        || year > years.start
+                }) {
+                    return Err(error("invalid later emissions OBD-II phase-in year"));
+                }
+                let existing = ranges
+                    .entry((model.clone(), generation.clone(), market, entry.fuel))
+                    .or_default();
+                if existing
+                    .iter()
+                    .any(|y| y.start <= years.end && years.start <= y.end)
+                {
+                    return Err(error("duplicate market or overlapping year range"));
+                }
+                existing.push(years);
+            }
+        }
+        Ok(catalog)
+    }
+}
+
+fn normalized(name: &str) -> String {
+    name.split_whitespace()
+        .collect::<Vec<_>>()
+        .join(" ")
+        .to_lowercase()
+}
+
+fn public_url(url: &str) -> bool {
+    url.strip_prefix("https://")
+        .or_else(|| url.strip_prefix("http://"))
+        .is_some_and(|rest| {
+            let host = rest.split(['/', '?', '#']).next().unwrap_or_default();
+            host.split_once('.')
+                .is_some_and(|(a, b)| !a.is_empty() && !b.is_empty())
+                && !host.contains('@')
+                && !rest.chars().any(char::is_whitespace)
+        })
+}
+
+fn invalid(reason: impl Into<String>) -> io::Error {
+    io::Error::new(io::ErrorKind::InvalidData, reason.into())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use serde_json::{json, Value};
+
+    fn example() -> Value {
+        json!({
+            "version": 1, "make": "Example",
+            "entries": [{
+                "model": "Model One", "generation": "First",
+                "years": {"start": 2004, "end": 2007},
+                "markets": ["eu"], "fuel": "petrol-hybrid",
+                "source": [{"url": "https://example.com/model", "note": "Market and model years"}]
+            }]
+        })
+    }
+
+    fn parse(value: &Value) -> io::Result<Catalog> {
+        Catalog::parse(&value.to_string())
+    }
+
+    #[test]
+    fn loads_toyota_catalog() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/toyota.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert_eq!(catalog.make, "Toyota");
+        for market in [Market::Eu, Market::Us] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == "Corolla Cross"
+                    && entry.markets.contains(&market)
+                    && entry.fuel == Fuel::PetrolHybrid
+                    && entry.years.end == 2025
+            }));
+        }
+    }
+
+    #[test]
+    fn rejects_unknown_fields_at_every_level() {
+        for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
+            let mut catalog = example();
+            catalog.pointer_mut(path).unwrap()["unexpected"] = json!("unsupported");
+            assert!(parse(&catalog).is_err(), "{path}");
+        }
+    }
+
+    #[test]
+    fn rejects_invalid_metadata_and_sources() {
+        for (path, bad) in [
+            ("/version", json!(2)),
+            ("/make", json!("  ")),
+            ("/entries", json!([])),
+            ("/entries/0/model", json!("")),
+            ("/entries/0/generation", json!("\t")),
+            ("/entries/0/markets", json!([])),
+            ("/entries/0/markets/0", json!("uk")),
+            ("/entries/0/fuel", json!("unknown")),
+            ("/entries/0/source", json!([])),
+            ("/entries/0/source/0/url", json!("https:///no-host")),
+            ("/entries/0/source/0/url", json!("file:///path")),
+            ("/entries/0/source/0/note", json!(" ")),
+        ] {
+            let mut catalog = example();
+            *catalog.pointer_mut(path).unwrap() = bad;
+            assert!(parse(&catalog).is_err(), "{path}");
+        }
+    }
+
+    #[test]
+    fn validates_market_and_fuel_cutoffs_and_upper_bound() {
+        for (market, fuel, first_year) in [
+            ("us", "petrol", 1996),
+            ("us", "diesel", 1997),
+            ("eu", "petrol-plug-in-hybrid", 2001),
+            ("eu", "diesel-hybrid", 2004),
+            ("eu", "diesel-plug-in-hybrid", 2004),
+            ("eu", "electric", 2001),
+            ("us", "hydrogen-fuel-cell", 1996),
+        ] {
+            let mut catalog = example();
+            let entry = &mut catalog["entries"][0];
+            entry["fuel"] = json!(fuel);
+            entry["markets"] = json!([market]);
+            entry["years"] = json!({"start": first_year, "end": 2025});
+            assert!(parse(&catalog).is_ok(), "{market} {fuel}");
+            catalog["entries"][0]["years"]["start"] = json!(first_year - 1);
+            assert!(parse(&catalog).is_err(), "{market} {fuel}");
+        }
+        let mut catalog = example();
+        let years = &mut catalog["entries"][0]["years"];
+        years["end"] = json!(2026);
+        assert!(parse(&catalog).is_err());
+        catalog["entries"][0]["years"]["end"] = json!(2003);
+        assert!(parse(&catalog).is_err());
+        catalog["entries"][0]["years"] = json!({"start": 2000, "end": 2025});
+        catalog["entries"][0]["markets"] = json!(["us", "eu"]);
+        assert!(parse(&catalog).is_err());
+    }
+
+    #[test]
+    fn later_phase_in_must_apply_to_the_entry() {
+        let mut catalog = example();
+        catalog["entries"][0]["obd2_from"] = json!(2003);
+        assert!(parse(&catalog).is_ok());
+        catalog["entries"][0]["obd2_from"] = json!(2005);
+        assert!(parse(&catalog).is_err());
+        catalog["entries"][0]["obd2_from"] = json!(2003);
+        catalog["entries"][0]["fuel"] = json!("electric");
+        assert!(parse(&catalog).is_err());
+        catalog["entries"][0]["obd2_from"] = Value::Null;
+        let parsed = parse(&catalog).unwrap();
+        assert!(!parsed.entries[0].fuel.is_emissions_obd2_applicable());
+    }
+
+    #[test]
+    fn rejects_duplicates_and_inclusive_overlaps_with_normalized_names() {
+        let mut catalog = example();
+        let mut second = catalog["entries"][0].clone();
+        catalog["entries"]
+            .as_array_mut()
+            .unwrap()
+            .push(second.clone());
+        assert!(parse(&catalog).is_err());
+
+        second["model"] = json!(" MODEL   ONE ");
+        second["generation"] = json!(" FIRST ");
+        second["years"] = json!({"start": 2007, "end": 2010});
+        catalog["entries"][1] = second;
+        assert!(parse(&catalog).is_err());
+        catalog["entries"][1]["years"]["start"] = json!(2008);
+        assert!(parse(&catalog).is_ok());
+
+        catalog["entries"][1]["years"]["start"] = json!(2007);
+        catalog["entries"][1]["markets"] = json!(["us"]);
+        assert!(parse(&catalog).is_ok());
+        catalog["entries"][1]["markets"] = json!(["us", "eu"]);
+        assert!(parse(&catalog).is_err());
+        catalog["entries"][1]["fuel"] = json!("petrol");
+        assert!(parse(&catalog).is_ok());
+
+        catalog["entries"][0]["markets"] = json!(["eu", "eu"]);
+        assert!(parse(&catalog).is_err());
+    }
+}
