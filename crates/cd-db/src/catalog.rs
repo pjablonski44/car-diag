@@ -2650,6 +2650,29 @@ mod tests {
     }
 
     #[test]
+    fn loads_skoda_catalog() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/skoda.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert_eq!(catalog.make, "Škoda");
+        assert!(catalog
+            .entries
+            .iter()
+            .all(|entry| entry.markets == [Market::Eu]));
+        for (model, fuel, year) in [
+            ("Citigo", Fuel::Electric, 2020),
+            ("Octavia", Fuel::FlexFuel, 2007),
+            ("Superb", Fuel::PetrolPlugInHybrid, 2024),
+            ("Elroq", Fuel::Electric, 2025),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.fuel == fuel
+                    && (entry.years.start..=entry.years.end).contains(&year)
+            }));
+        }
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
