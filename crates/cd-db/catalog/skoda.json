@@ -420,10 +420,12 @@
     {
       "model": "Rapid",
       "generation": "2. Generation",
-      "years": {"start": 2013, "end": 2018},
+      "years": {"start": 2012, "end": 2018},
       "markets": ["eu"],
       "fuel": "diesel",
       "source": [
+        {"url": "https://de.motor1.com/reviews/156805/skoda-rapid-mehrfach-clever/", "note": "Period German reporting identifies the 1.6 TDI in the liftback's 2012 launch range."},
+        {"url": "https://www.presseportal.de/pm/28249/2333400", "note": "Škoda dates German Rapid liftback sales to October 2012."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/rapid/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/rapid/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -431,10 +433,11 @@
     {
       "model": "Rapid",
       "generation": "2. Generation",
-      "years": {"start": 2013, "end": 2018},
+      "years": {"start": 2012, "end": 2018},
       "markets": ["eu"],
       "fuel": "petrol",
       "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/rapid/2generation/233897/", "note": "ADAC dates the original 1.2 TSI liftback to October 2012."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/rapid/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/rapid/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
