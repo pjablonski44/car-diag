@@ -94,7 +94,7 @@
       "fuel": "diesel",
       "engines": [
         {"code": "N47D20C", "displacement_l": 2.0, "power_kw": 85.0, "fuel": "diesel", "years": {"start": 2011, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f20-f21/228510/", "note": "ADAC technical data for BMW 116d (5-Türer) (09/11 - 02/15); displacement 1995 cc; motor code N47D20C; 85 kW system output."}]},
-        {"code": "B37D15A", "displacement_l": 1.5, "power_kw": 85.0, "fuel": "diesel", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f20-f21-facelift-2/286903/", "note": "ADAC technical data for BMW 116d (3-Türer) (03/18 - 06/19); displacement 1496 cc; motor code B37D15A; 85 kW system output."}]}
+        {"code": "B37D15A", "displacement_l": 1.5, "power_kw": 85.0, "fuel": "diesel", "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f20-f21-facelift-2/286903/", "note": "ADAC technical data for BMW 116d (3-Türer) (03/18 - 06/19); displacement 1496 cc; motor code B37D15A; 85 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f20-f21-facelift/244703/", "note": "ADAC technical data for BMW 116d (3-Türer) (03/15 - 06/17): 1496 cc, 85 kW system output, motor code B37D15A."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f20-f21-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -110,7 +110,8 @@
       "fuel": "petrol",
       "engines": [
         {"code": "N13B16A", "displacement_l": 1.6, "power_kw": 100.0, "fuel": "petrol", "years": {"start": 2011, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f20-f21/228498/", "note": "ADAC technical data for BMW 116i (5-Türer) (09/11 - 03/13); displacement 1598 cc; motor code N13B16A; 100 kW system output."}]},
-        {"code": "B38B15A", "displacement_l": 1.5, "power_kw": 80.0, "fuel": "petrol", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f20-f21-facelift-2/290903/", "note": "ADAC technical data for BMW 116i (3-Türer) (07/18 - 06/19); displacement 1499 cc; motor code B38B15A; 80 kW system output."}]}
+        {"code": "B38B15A", "displacement_l": 1.5, "power_kw": 80.0, "fuel": "petrol", "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f20-f21-facelift-2/290903/", "note": "ADAC technical data for BMW 116i (3-Türer) (07/18 - 06/19); displacement 1499 cc; motor code B38B15A; 80 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f20-f21-facelift/244629/", "note": "ADAC technical data for BMW 116i (3-Türer) (03/15 - 06/17): 1499 cc, 80 kW system output, motor code B38B15A."}]},
+        {"code": "N20B20A", "displacement_l": 2.0, "power_kw": 160.0, "fuel": "petrol", "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f20-f21/233905/", "note": "ADAC technical data for BMW 125i (3-Türer) (10/12 - 02/15): 1997 cc, 160 kW system output, motor code N20B20A."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f20-f21-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -209,7 +210,7 @@
       "fuel": "diesel",
       "engines": [
         {"code": "B47D20A", "displacement_l": 2.0, "power_kw": 140.0, "fuel": "diesel", "years": {"start": 2014, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/f22-f23-f87/243282/", "note": "ADAC technical data for BMW 220d Coupé (11/14 - 06/17); displacement 1995 cc; motor code B47D20A; 140 kW system output."}]},
-        {"code": "B47D20A", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/f22-f23-f87-facelift/300650/", "note": "ADAC technical data for BMW 218d Coupé (07/19 - 01/20); displacement 1995 cc; motor code B47D20A; 110 kW system output."}]}
+        {"code": "B47D20A", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/f22-f23-f87-facelift/300650/", "note": "ADAC technical data for BMW 218d Coupé (07/19 - 01/20); displacement 1995 cc; motor code B47D20A; 110 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/f22-f23-f87-facelift/277010/", "note": "ADAC technical data for BMW 218d Coupé (07/17 - 02/18): 1995 cc, 110 kW system output, motor code B47D20A."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/f22-f23-f87-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -224,7 +225,7 @@
       "fuel": "petrol",
       "engines": [
         {"code": "N20B20B", "displacement_l": 2.0, "power_kw": 135.0, "fuel": "petrol", "years": {"start": 2014, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/f22-f23-f87/238882/", "note": "ADAC technical data for BMW 220i Coupé (03/14 - 05/16); displacement 1997 cc; motor code N20B20B; 135 kW system output."}]},
-        {"code": "B38B15A", "displacement_l": 1.5, "power_kw": 100.0, "fuel": "petrol", "years": {"start": 2020, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/f22-f23-f87-facelift/315745/", "note": "ADAC technical data for BMW 218i Coupé M Sport (09/20 - 07/21); displacement 1499 cc; motor code B38B15A; 100 kW system output."}]}
+        {"code": "B38B15A", "displacement_l": 1.5, "power_kw": 100.0, "fuel": "petrol", "years": {"start": 2017, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/f22-f23-f87-facelift/315745/", "note": "ADAC technical data for BMW 218i Coupé M Sport (09/20 - 07/21); displacement 1499 cc; motor code B38B15A; 100 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/f22-f23-f87-facelift/290999/", "note": "ADAC technical data for BMW 218i Coupé (07/18 - 06/19): 1499 cc, 100 kW system output, motor code B38B15A."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/f22-f23-f87-facelift/276990/", "note": "ADAC technical data for BMW 218i Coupé (07/17 - 02/18): 1499 cc, 100 kW system output, motor code B38B15A."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/f22-f23-f87-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -297,7 +298,7 @@
       "fuel": "diesel",
       "engines": [
         {"code": "B47C20B", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/f45-f46/240391/", "note": "ADAC technical data for BMW 218d Active Tourer (09/14 - 02/18); displacement 1995 cc; motor code B47C20B; 110 kW system output."}]},
-        {"code": "B37C15A", "displacement_l": 1.5, "power_kw": 85.0, "fuel": "diesel", "years": {"start": 2020, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/f45-f46-facelift/310105/", "note": "ADAC technical data for BMW 216d Active Tourer (03/20 - 09/21); displacement 1496 cc; motor code B37C15A; 85 kW system output."}]}
+        {"code": "B37C15A", "displacement_l": 1.5, "power_kw": 85.0, "fuel": "diesel", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/f45-f46-facelift/310105/", "note": "ADAC technical data for BMW 216d Active Tourer (03/20 - 09/21); displacement 1496 cc; motor code B37C15A; 85 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/f45-f46-facelift/287121/", "note": "ADAC technical data for BMW 216d Active Tourer (03/18 - 06/19): 1496 cc, 85 kW system output, motor code B37C15A."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/f45-f46-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -312,7 +313,7 @@
       "fuel": "petrol",
       "engines": [
         {"code": "B38A15A", "displacement_l": 1.5, "power_kw": 100.0, "fuel": "petrol", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/f45-f46/240388/", "note": "ADAC technical data for BMW 218i Active Tourer (09/14 - 02/18); displacement 1499 cc; motor code B38A15A; 100 kW system output."}]},
-        {"code": "B38A15A", "displacement_l": 1.5, "power_kw": 80.0, "fuel": "petrol", "years": {"start": 2020, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/f45-f46-facelift/315790/", "note": "ADAC technical data for BMW 216i Active Tourer (11/20 - 09/21); displacement 1499 cc; motor code B38A15A; 80 kW system output."}]}
+        {"code": "B38A15A", "displacement_l": 1.5, "power_kw": 80.0, "fuel": "petrol", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/f45-f46-facelift/315790/", "note": "ADAC technical data for BMW 216i Active Tourer (11/20 - 09/21); displacement 1499 cc; motor code B38A15A; 80 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/f45-f46-facelift/287091/", "note": "ADAC technical data for BMW 216i Active Tourer (03/18 - 06/19): 1499 cc, 80 kW system output, motor code B38A15A."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/f45-f46-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -326,7 +327,7 @@
       "markets": ["eu"],
       "fuel": "petrol-plug-in-hybrid",
       "engines": [
-        {"code": "B38A15A", "displacement_l": 1.5, "power_kw": 165.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/f45-f46/250568/", "note": "ADAC technical data for BMW 225xe iPerformance Active Tourer M Sport Steptronic (03/16 - 02/18); displacement 1499 cc; motor code B38A15A; 165 kW system output."}]},
+        {"code": "B38A15A", "displacement_l": 1.5, "power_kw": 165.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/f45-f46/250568/", "note": "ADAC technical data for BMW 225xe iPerformance Active Tourer M Sport Steptronic (03/16 - 02/18); displacement 1499 cc; motor code B38A15A; 165 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/f45-f46-facelift/300522/", "note": "ADAC technical data for BMW 225xe Active Tourer Steptronic (07/19 - 05/20): 1499 cc, 165 kW system output, motor code B38A15A."}]},
         {"code": "B38A15A", "displacement_l": 1.5, "power_kw": 162.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2020, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/f45-f46-facelift/315812/", "note": "ADAC technical data for BMW 225xe Active Tourer M Sport Steptronic (11/20 - 09/21); displacement 1499 cc; motor code B38A15A; 162 kW system output."}]}
       ],
       "source": [
@@ -508,7 +509,8 @@
       "fuel": "petrol",
       "engines": [
         {"code": "N46B20B", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2005, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e90-e91-e92-e93/200419/", "note": "ADAC technical data for BMW 320i (03/05 - 10/07); displacement 1995 cc; motor code N46B20B; 110 kW system output."}]},
-        {"code": "N43B20A", "displacement_l": 2.0, "power_kw": 105.0, "fuel": "petrol", "years": {"start": 2009, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e90-e91-e92-e93-facelift/217344/", "note": "ADAC technical data for BMW 318i (04/09 - 11/11); displacement 1995 cc; motor code N43B20A; 105 kW system output."}]}
+        {"code": "N43B20A", "displacement_l": 2.0, "power_kw": 105.0, "fuel": "petrol", "years": {"start": 2009, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e90-e91-e92-e93-facelift/217344/", "note": "ADAC technical data for BMW 318i (04/09 - 11/11); displacement 1995 cc; motor code N43B20A; 105 kW system output."}]},
+        {"code": "N54B30A", "displacement_l": 3.0, "power_kw": 225.0, "fuel": "petrol", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e90-e91-e92-e93-facelift/214814/", "note": "ADAC technical data for BMW 335i (09/08 - 02/10): 2979 cc, 225 kW system output, motor code N54B30A."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e90-e91-e92-e93-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -827,7 +829,7 @@
       "fuel": "diesel",
       "engines": [
         {"code": "N57D30A", "displacement_l": 3.0, "power_kw": 190.0, "fuel": "diesel", "years": {"start": 2013, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/4er-reihe/f32-f33-f36-f82-f83/237825/", "note": "ADAC technical data for BMW 430d Coupé Sport Line Steptronic (11/13 - 02/17); displacement 2993 cc; motor code N57D30A; 190 kW system output."}]},
-        {"code": "B47D20A", "displacement_l": 2.0, "power_kw": 140.0, "fuel": "diesel", "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/4er-reihe/f32-f33-f36-f82-f83-facelift/300876/", "note": "ADAC technical data for BMW 420d Coupé M Sport Steptronic (07/19 - 05/20); displacement 1995 cc; motor code B47D20A; 140 kW system output."}]}
+        {"code": "B47D20A", "displacement_l": 2.0, "power_kw": 140.0, "fuel": "diesel", "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/4er-reihe/f32-f33-f36-f82-f83-facelift/300876/", "note": "ADAC technical data for BMW 420d Coupé M Sport Steptronic (07/19 - 05/20); displacement 1995 cc; motor code B47D20A; 140 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/4er-reihe/f32-f33-f36-f82-f83-facelift/286532/", "note": "ADAC technical data for BMW 420d Coupé M Sport (10/17 - 02/18): 1995 cc, 140 kW system output, motor code B47D20A."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/4er-reihe/f32-f33-f36-f82-f83-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -842,7 +844,8 @@
       "fuel": "petrol",
       "engines": [
         {"code": "N20B20B", "displacement_l": 2.0, "power_kw": 135.0, "fuel": "petrol", "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/4er-reihe/f32-f33-f36-f82-f83/237746/", "note": "ADAC technical data for BMW 420i Coupé (11/13 - 03/16); displacement 1997 cc; motor code N20B20B; 135 kW system output."}]},
-        {"code": "N20B20B", "displacement_l": 2.0, "power_kw": 135.0, "fuel": "petrol", "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/4er-reihe/f32-f33-f36-f82-f83-facelift/300852/", "note": "ADAC technical data for BMW 420i Coupé M Sport (07/19 - 05/20); displacement 1998 cc; motor code N20B20B; 135 kW system output."}]}
+        {"code": "N20B20B", "displacement_l": 2.0, "power_kw": 135.0, "fuel": "petrol", "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/4er-reihe/f32-f33-f36-f82-f83-facelift/300852/", "note": "ADAC technical data for BMW 420i Coupé M Sport (07/19 - 05/20); displacement 1998 cc; motor code N20B20B; 135 kW system output."}]},
+        {"code": "B48B20B", "displacement_l": 2.0, "power_kw": 185.0, "fuel": "petrol", "years": {"start": 2017, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/4er-reihe/f32-f33-f36-f82-f83-facelift/267158/", "note": "ADAC technical data for BMW 430i Coupé M Sport (03/17 - 02/18): 1998 cc, 185 kW system output, motor code B48B20B."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/4er-reihe/f32-f33-f36-f82-f83-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -943,7 +946,8 @@
       "fuel": "petrol",
       "engines": [
         {"code": "M54B22", "displacement_l": 2.2, "power_kw": 125.0, "fuel": "petrol", "years": {"start": 2003, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/e60-e61/995633/", "note": "ADAC technical data for BMW 520i (07/03 - 04/05); displacement 2171 cc; motor code M54B22; 125 kW system output."}]},
-        {"code": "N53B25A", "displacement_l": 2.5, "power_kw": 140.0, "fuel": "petrol", "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/e60-e61-facelift/209069/", "note": "ADAC technical data for BMW 523i (03/07 - 01/10); displacement 2497 cc; motor code N53B25A; 140 kW system output."}]}
+        {"code": "N53B25A", "displacement_l": 2.5, "power_kw": 140.0, "fuel": "petrol", "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/e60-e61-facelift/209069/", "note": "ADAC technical data for BMW 523i (03/07 - 01/10); displacement 2497 cc; motor code N53B25A; 140 kW system output."}]},
+        {"code": "N52B25A", "displacement_l": 2.5, "power_kw": 130.0, "fuel": "petrol", "years": {"start": 2005, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/e60-e61/201526/", "note": "ADAC technical data for BMW 523i (04/05 - 03/07): 2497 cc, 130 kW system output, motor code N52B25A."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/e60-e61-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -989,7 +993,8 @@
       "fuel": "petrol",
       "engines": [
         {"code": "N63B44A", "displacement_l": 4.4, "power_kw": 300.0, "fuel": "petrol", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/f07-f10-f10m-f11/221244/", "note": "ADAC technical data for BMW 550i Automatic (03/10 - 06/13); displacement 4395 cc; motor code N63B44A; 300 kW system output."}]},
-        {"code": "N20B20B", "displacement_l": 2.0, "power_kw": 135.0, "fuel": "petrol", "years": {"start": 2013, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/f07-f10-f10m-f11-facelift/237153/", "note": "ADAC technical data for BMW 520i Steptronic (07/13 - 03/17); displacement 1997 cc; motor code N20B20B; 135 kW system output."}]}
+        {"code": "N20B20B", "displacement_l": 2.0, "power_kw": 135.0, "fuel": "petrol", "years": {"start": 2013, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/f07-f10-f10m-f11-facelift/237153/", "note": "ADAC technical data for BMW 520i Steptronic (07/13 - 03/17); displacement 1997 cc; motor code N20B20B; 135 kW system output."}]},
+        {"displacement_l": 3.0, "power_kw": 225, "fuel": "petrol", "years": {"start": 2009, "end": 2012}, "source": [{"url": "https://www.autokosten.net/bmw/5er-reihe-gran-turismo/535i-gran-turismo/5er-reihe-f07-gran-turismo-10-09-06-13/technische-daten", "note": "German technical data dates the 2979 cc, 225 kW 535i Gran Turismo from October 2009 to May 2012."}]}
       ],
       "source": [
         {"url": "https://www.autokosten.net/bmw/5er-reihe-gran-turismo/535i-gran-turismo/5er-reihe-f07-gran-turismo-10-09-06-13/technische-daten", "note": "The German variant record dates the petrol F07 535i Gran Turismo to October 2009."},
@@ -1019,7 +1024,8 @@
       "fuel": "diesel",
       "engines": [
         {"code": "B47D20B", "displacement_l": 2.0, "power_kw": 140.0, "fuel": "diesel", "years": {"start": 2017, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90/262124/", "note": "ADAC technical data for BMW 520d (02/17 - 03/18); displacement 1995 cc; motor code B47D20B; 140 kW system output."}]},
-        {"code": "B47D20B", "displacement_l": 2.0, "power_kw": 140.0, "fuel": "diesel", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90-facelift/312434/", "note": "ADAC technical data for BMW 520d Steptronic (07/20 - 05/23); displacement 1995 cc; motor code B47D20B; 140 kW system output."}]}
+        {"code": "B47D20B", "displacement_l": 2.0, "power_kw": 140.0, "fuel": "diesel", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90-facelift/312434/", "note": "ADAC technical data for BMW 520d Steptronic (07/20 - 05/23); displacement 1995 cc; motor code B47D20B; 140 kW system output."}]},
+        {"code": "B47D20B", "displacement_l": 2.0, "power_kw": 170.0, "fuel": "diesel", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90/287795/", "note": "ADAC technical data for BMW 525d Steptronic (03/18 - 06/19): 1995 cc, 170 kW system output, motor code B47D20B."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1034,7 +1040,8 @@
       "fuel": "petrol",
       "engines": [
         {"code": "B48B20B", "displacement_l": 2.0, "power_kw": 185.0, "fuel": "petrol", "years": {"start": 2017, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90/262119/", "note": "ADAC technical data for BMW 530i Steptronic (02/17 - 06/18); displacement 1998 cc; motor code B48B20B; 185 kW system output."}]},
-        {"code": "B48B20A", "displacement_l": 2.0, "power_kw": 135.0, "fuel": "petrol", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90-facelift/312413/", "note": "ADAC technical data for BMW 520i Steptronic (07/20 - 05/23); displacement 1998 cc; motor code B48B20A; 135 kW system output."}]}
+        {"code": "B48B20A", "displacement_l": 2.0, "power_kw": 135.0, "fuel": "petrol", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90-facelift/312413/", "note": "ADAC technical data for BMW 520i Steptronic (07/20 - 05/23); displacement 1998 cc; motor code B48B20A; 135 kW system output."}]},
+        {"code": "B48B20B", "displacement_l": 2.0, "power_kw": 135.0, "fuel": "petrol", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90/291398/", "note": "ADAC technical data for BMW 520i Steptronic (07/18 - 06/19): 1998 cc, 135 kW system output, motor code B48B20B."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1285,7 +1292,8 @@
       "fuel": "petrol",
       "engines": [
         {"code": "N62B44", "displacement_l": 4.4, "power_kw": 245.0, "fuel": "petrol", "years": {"start": 2003, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/e63-e64/996201/", "note": "ADAC technical data for BMW 645Ci Coupé (12/03 - 07/05); displacement 4398 cc; motor code N62B44; 245 kW system output."}]},
-        {"code": "N53B30", "displacement_l": 3.0, "power_kw": 200.0, "fuel": "petrol", "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/e63-e64-facelift/210761/", "note": "ADAC technical data for BMW 630i Coupé (10/07 - 11/10); displacement 2996 cc; motor code N53B30; 200 kW system output."}]}
+        {"code": "N53B30", "displacement_l": 3.0, "power_kw": 200.0, "fuel": "petrol", "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/e63-e64-facelift/210761/", "note": "ADAC technical data for BMW 630i Coupé (10/07 - 11/10); displacement 2996 cc; motor code N53B30; 200 kW system output."}]},
+        {"code": "N52B30", "displacement_l": 3.0, "power_kw": 190.0, "fuel": "petrol", "years": {"start": 2004, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/e63-e64/999334/", "note": "ADAC technical data for BMW 630Ci Coupé (09/04 - 10/07): 2996 cc, 190 kW system output, motor code N52B30."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/e63-e64-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1326,8 +1334,7 @@
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
-        {"code": "N55B30", "displacement_l": 3.0, "power_kw": 235.0, "fuel": "petrol", "years": {"start": 2011, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/f06-f12-f13/227612/", "note": "ADAC technical data for BMW 640i Coupé Automatic (10/11 - 07/13); displacement 2979 cc; motor code N55B30; 235 kW system output."}]},
-        {"code": "N55B30", "displacement_l": 3.0, "power_kw": 235.0, "fuel": "petrol", "years": {"start": 2015, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/f06-f12-f13-facelift/244248/", "note": "ADAC technical data for BMW 640i Coupé Steptronic (03/15 - 10/17); displacement 2979 cc; motor code N55B30; 235 kW system output."}]}
+        {"code": "N55B30", "displacement_l": 3.0, "power_kw": 235.0, "fuel": "petrol", "years": {"start": 2011, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/f06-f12-f13/227612/", "note": "ADAC technical data for BMW 640i Coupé Automatic (10/11 - 07/13); displacement 2979 cc; motor code N55B30; 235 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/f06-f12-f13/237086/", "note": "ADAC technical data for BMW 640i Coupé Steptronic (07/13 - 12/14): 2979 cc, 235 kW system output, motor code N55B30."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/f06-f12-f13-facelift/244248/", "note": "ADAC technical data for BMW 640i Coupé Steptronic (03/15 - 10/17); displacement 2979 cc; motor code N55B30; 235 kW system output."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/f06-f12-f13-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1386,7 +1393,7 @@
       "fuel": "diesel",
       "engines": [
         {"code": "B57D30A", "displacement_l": 3.0, "power_kw": 195.0, "fuel": "diesel", "years": {"start": 2017, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe-gt/g32/280056/", "note": "ADAC technical data for BMW 630d Gran Turismo Steptronic (11/17 - 03/18); displacement 2993 cc; motor code B57D30A; 195 kW system output."}]},
-        {"code": "B47D20B", "displacement_l": 2.0, "power_kw": 140.0, "fuel": "diesel", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe-gt/g32-facelift/312552/", "note": "ADAC technical data for BMW 620d Gran Turismo Steptronic (07/20 - 11/23); displacement 1995 cc; motor code B47D20B; 140 kW system output."}]}
+        {"code": "B47D20B", "displacement_l": 2.0, "power_kw": 140.0, "fuel": "diesel", "years": {"start": 2018, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe-gt/g32-facelift/312552/", "note": "ADAC technical data for BMW 620d Gran Turismo Steptronic (07/20 - 11/23); displacement 1995 cc; motor code B47D20B; 140 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe-gt/g32/289580/", "note": "ADAC technical data for BMW 620d Gran Turismo Steptronic (07/18 - 06/19): 1995 cc, 140 kW system output, motor code B47D20B."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe-gt/g32-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1400,7 +1407,7 @@
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
-        {"code": "B48B20B", "displacement_l": 2.0, "power_kw": 190.0, "fuel": "petrol", "years": {"start": 2017, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe-gt/g32/280053/", "note": "ADAC technical data for BMW 630i Gran Turismo Steptronic (11/17 - 06/18); displacement 1998 cc; motor code B48B20B; 190 kW system output."}]},
+        {"code": "B48B20B", "displacement_l": 2.0, "power_kw": 190.0, "fuel": "petrol", "years": {"start": 2017, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe-gt/g32/280053/", "note": "ADAC technical data for BMW 630i Gran Turismo Steptronic (11/17 - 06/18); displacement 1998 cc; motor code B48B20B; 190 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe-gt/g32/291434/", "note": "ADAC technical data for BMW 630i Gran Turismo Steptronic (07/18 - 06/19): 1998 cc, 190 kW system output, motor code B48B20B."}]},
         {"code": "B58B30C", "displacement_l": 3.0, "power_kw": 245.0, "fuel": "petrol", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe-gt/g32-facelift/312546/", "note": "ADAC technical data for BMW 640i Gran Turismo Steptronic (07/20 - 11/23); displacement 2998 cc; motor code B58B30C; 245 kW system output."}]}
       ],
       "source": [
@@ -1444,7 +1451,7 @@
       "fuel": "diesel",
       "engines": [
         {"code": "M57D30TÜ", "displacement_l": 3.0, "power_kw": 160.0, "fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/e65-e66/995285/", "note": "ADAC technical data for BMW 730d Automatic (07/02 - 04/05); displacement 2993 cc; 160 kW system output; motor code M57D30TÜ."}]},
-        {"code": "M57D30TÜ2", "displacement_l": 3.0, "power_kw": 170.0, "fuel": "diesel", "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/e65-e66-facelift/211051/", "note": "ADAC technical data for BMW 730d DPF Automatic (10/07 - 11/08); displacement 2993 cc; 170 kW system output; motor code M57D30TÜ2."}]}
+        {"code": "M57D30TÜ2", "displacement_l": 3.0, "power_kw": 170.0, "fuel": "diesel", "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/e65-e66-facelift/211051/", "note": "ADAC technical data for BMW 730d DPF Automatic (10/07 - 11/08); displacement 2993 cc; 170 kW system output; motor code M57D30TÜ2."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/e65-e66-facelift/201691/", "note": "ADAC technical data for BMW 730d DPF Automatic (04/05 - 10/07): 2993 cc, 170 kW system output, motor code M57D30TÜ2."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/e65-e66-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1459,7 +1466,8 @@
       "fuel": "diesel",
       "engines": [
         {"code": "N57D30A", "displacement_l": 3.0, "power_kw": 180.0, "fuel": "diesel", "years": {"start": 2008, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/f01-f02/214793/", "note": "ADAC technical data for BMW 730d Automatic (11/08 - 08/09); displacement 2993 cc; motor code N57D30A; 180 kW system output."}]},
-        {"code": "N57D30A", "displacement_l": 3.0, "power_kw": 190.0, "fuel": "diesel", "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/f01-f02-facelift/232437/", "note": "ADAC technical data for BMW 730d Steptronic (07/12 - 06/15); displacement 2993 cc; motor code N57D30A; 190 kW system output."}]}
+        {"code": "N57D30A", "displacement_l": 3.0, "power_kw": 190.0, "fuel": "diesel", "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/f01-f02-facelift/232437/", "note": "ADAC technical data for BMW 730d Steptronic (07/12 - 06/15); displacement 2993 cc; motor code N57D30A; 190 kW system output."}]},
+        {"code": "N57D30B", "displacement_l": 3.0, "power_kw": 225.0, "fuel": "diesel", "years": {"start": 2009, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/f01-f02/219829/", "note": "ADAC technical data for BMW 740d Automatic (09/09 - 07/12): 2993 cc, 225 kW system output, motor code N57D30B."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/f01-f02-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1503,7 +1511,7 @@
       "markets": ["eu"],
       "fuel": "diesel",
       "engines": [
-        {"code": "B57D30A", "displacement_l": 3.0, "power_kw": 195.0, "fuel": "diesel", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12/248300/", "note": "ADAC technical data for BMW 730d Steptronic (10/15 - 02/18); displacement 2993 cc; motor code B57D30A; 195 kW system output."}]},
+        {"code": "B57D30A", "displacement_l": 3.0, "power_kw": 195.0, "fuel": "diesel", "years": {"start": 2015, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12/248300/", "note": "ADAC technical data for BMW 730d Steptronic (10/15 - 02/18); displacement 2993 cc; motor code B57D30A; 195 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12-facelift/296959/", "note": "ADAC technical data for BMW 730d Steptronic (03/19 - 05/20): 2993 cc, 195 kW system output, motor code B57D30A."}]},
         {"code": "B57D30A", "displacement_l": 3.0, "power_kw": 210.0, "fuel": "diesel", "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12-facelift/312564/", "note": "ADAC technical data for BMW 730d Steptronic (07/20 - 06/22); displacement 2993 cc; motor code B57D30A; 210 kW system output."}]}
       ],
       "source": [
@@ -1519,7 +1527,7 @@
       "fuel": "petrol",
       "engines": [
         {"code": "B58B30A", "displacement_l": 3.0, "power_kw": 240.0, "fuel": "petrol", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12/248291/", "note": "ADAC technical data for BMW 740i Steptronic (10/15 - 05/18); displacement 2998 cc; motor code B58B30A; 240 kW system output."}]},
-        {"code": "N63B44D", "displacement_l": 4.4, "power_kw": 390.0, "fuel": "petrol", "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12-facelift/315948/", "note": "ADAC technical data for BMW 750i xDrive Steptronic (11/20 - 06/22); displacement 4395 cc; motor code N63B44D; 390 kW system output."}]}
+        {"code": "N63B44D", "displacement_l": 4.4, "power_kw": 390.0, "fuel": "petrol", "years": {"start": 2019, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12-facelift/315948/", "note": "ADAC technical data for BMW 750i xDrive Steptronic (11/20 - 06/22); displacement 4395 cc; motor code N63B44D; 390 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12-facelift/296956/", "note": "ADAC technical data for BMW 750i xDrive Steptronic (03/19 - 09/20): 4395 cc, 390 kW system output, motor code N63B44D."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1534,7 +1542,7 @@
       "fuel": "petrol-plug-in-hybrid",
       "engines": [
         {"code": "B48B20B", "displacement_l": 2.0, "power_kw": 240.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12/248297/", "note": "ADAC technical data for BMW 740e iPerformance Steptronic (06/16 - 06/18); displacement 1998 cc; motor code B48B20B; 240 kW system output."}]},
-        {"code": "B58B30C", "displacement_l": 3.0, "power_kw": 290.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12-facelift/315945/", "note": "ADAC technical data for BMW 745e Steptronic (11/20 - 06/22); displacement 2998 cc; motor code B58B30C; 290 kW system output."}]}
+        {"code": "B58B30C", "displacement_l": 3.0, "power_kw": 290.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2019, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12-facelift/315945/", "note": "ADAC technical data for BMW 745e Steptronic (11/20 - 06/22); displacement 2998 cc; motor code B58B30C; 290 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12-facelift/296947/", "note": "ADAC technical data for BMW 745e Steptronic (03/19 - 09/20): 2998 cc, 290 kW system output, motor code B58B30C."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1711,7 +1719,7 @@
       "fuel": "diesel",
       "engines": [
         {"code": "B57D30B", "displacement_l": 3.0, "power_kw": 235.0, "fuel": "diesel", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/8er-reihe/g14-g15-g16-f91-f92-f93/291840/", "note": "ADAC technical data for BMW 840d Coupé xDrive Steptronic (11/18 - 06/19); displacement 2993 cc; motor code B57D30B; 235 kW system output."}]},
-        {"code": "B57D30B", "displacement_l": 3.0, "power_kw": 250.0, "fuel": "diesel", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/8er-reihe/g14-g15-g16-f91-f92-f93-facelift/333328/", "note": "ADAC technical data for BMW 840d Coupé xDrive Steptronic (03/24 - 09/25); displacement 2993 cc; motor code B57D30B; 250 kW system output."}]}
+        {"code": "B57D30B", "displacement_l": 3.0, "power_kw": 250.0, "fuel": "diesel", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/8er-reihe/g14-g15-g16-f91-f92-f93-facelift/333328/", "note": "ADAC technical data for BMW 840d Coupé xDrive Steptronic (03/24 - 09/25); displacement 2993 cc; motor code B57D30B; 250 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/8er-reihe/g14-g15-g16-f91-f92-f93-facelift/323027/", "note": "ADAC technical data for BMW 840d Coupé xDrive Steptronic (03/22 - 03/24): 2993 cc, 250 kW system output, motor code B57D30B."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/8er-reihe/g14-g15-g16-f91-f92-f93/315975/", "note": "ADAC technical data for BMW 840d Coupé xDrive Steptronic (11/20 - 01/22): 2993 cc, 250 kW system output, motor code B57D30B."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/8er-reihe/g14-g15-g16-f91-f92-f93-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1726,7 +1734,7 @@
       "fuel": "petrol",
       "engines": [
         {"code": "B58B30C", "displacement_l": 3.0, "power_kw": 250.0, "fuel": "petrol", "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/8er-reihe/g14-g15-g16-f91-f92-f93/300122/", "note": "ADAC technical data for BMW 840i Coupé Steptronic (07/19 - 09/20); displacement 2998 cc; motor code B58B30C; 250 kW system output."}]},
-        {"code": "B58B30C", "displacement_l": 3.0, "power_kw": 245.0, "fuel": "petrol", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/8er-reihe/g14-g15-g16-f91-f92-f93-facelift/333324/", "note": "ADAC technical data for BMW 840i Coupé Steptronic (03/24 - 09/25); displacement 2998 cc; motor code B58B30C; 245 kW system output."}]}
+        {"code": "B58B30C", "displacement_l": 3.0, "power_kw": 245.0, "fuel": "petrol", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/8er-reihe/g14-g15-g16-f91-f92-f93-facelift/333324/", "note": "ADAC technical data for BMW 840i Coupé Steptronic (03/24 - 09/25); displacement 2998 cc; motor code B58B30C; 245 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/8er-reihe/g14-g15-g16-f91-f92-f93-facelift/323025/", "note": "ADAC technical data for BMW 840i Coupé Steptronic (03/22 - 03/24): 2998 cc, 245 kW system output, motor code B58B30C."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/8er-reihe/g14-g15-g16-f91-f92-f93/315981/", "note": "ADAC technical data for BMW 840i Coupé Steptronic (11/20 - 01/22): 2998 cc, 245 kW system output, motor code B58B30C."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/8er-reihe/g14-g15-g16-f91-f92-f93-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1882,9 +1890,8 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
-        {"power_kw": 125, "fuel": "electric", "years": {"start": 2014, "end": 2014}, "source": [{"url": "https://newsroom.bmwgroup.com/americas/the-bmw-i3/", "note": "BMW North America rates the original i3 motor at 125 kW."}]},
-        {"power_kw": 125, "fuel": "electric", "years": {"start": 2019, "end": 2019}, "source": [{"url": "https://newsroom.bmwgroup.com/americas/the-new-2019-bmw-i3-120ah-and-i3s-120ah/", "note": "BMW North America rates the 2019 i3 at 170 hp (125 kW)."}]},
-        {"power_kw": 135, "fuel": "electric", "years": {"start": 2019, "end": 2019}, "source": [{"url": "https://newsroom.bmwgroup.com/americas/the-new-2019-bmw-i3-120ah-and-i3s-120ah/", "note": "BMW North America rates the 2019 i3s at 181 hp (135 kW)."}]}
+        {"power_kw": 125, "fuel": "electric", "years": {"start": 2014, "end": 2021}, "source": [{"url": "https://newsroom.bmwgroup.com/americas/the-bmw-i3/", "note": "BMW North America rates the original i3 motor at 125 kW."}, {"url": "https://newsroom.bmwgroup.com/americas/the-new-2017-bmw-i3-94-ah-more-range-paired-to-high-level-dynamic-performance/", "note": "BMW US confirms the 2017 battery update retained the 170 hp electric motor."}, {"url": "https://newsroom.bmwgroup.com/americas/the-new-2019-bmw-i3-120ah-and-i3s-120ah/", "note": "BMW North America rates the 2019 i3 at 170 hp (125 kW)."}, {"url": "https://www.caranddriver.com/features/a44386254/what-to-buy-2013-2021-bmw-i3/", "note": "US model history confirms the regular 170 hp i3 through 2021 and the 181 hp i3s from 2018."}]},
+        {"power_kw": 135, "fuel": "electric", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://newsroom.bmwgroup.com/americas/the-new-bmw-i3-and-first-ever-bmw-i3s/", "note": "BMW US introduces the 181 hp i3s for 2018."}, {"url": "https://newsroom.bmwgroup.com/americas/the-new-2019-bmw-i3-120ah-and-i3s-120ah/", "note": "BMW North America rates the 2019 i3s at 181 hp (135 kW)."}, {"url": "https://www.caranddriver.com/features/a44386254/what-to-buy-2013-2021-bmw-i3/", "note": "US model history confirms the regular 170 hp i3 through 2021 and the 181 hp i3s from 2018."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. i3, i3 (94Ah), i3 BEV)."},
@@ -1927,8 +1934,10 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
-        {"power_kw": 250, "fuel": "electric", "years": {"start": 2022, "end": 2022}, "source": [{"url": "https://newsroom.bmwgroup.com/americas/the-new-2022-bmw-i4-edrive40-and-i4-m50/", "note": "BMW North America rates the 2022 i4 eDrive40 at 335 hp (250 kW)."}]},
-        {"power_kw": 400, "fuel": "electric", "years": {"start": 2022, "end": 2022}, "source": [{"url": "https://newsroom.bmwgroup.com/americas/the-new-2022-bmw-i4-edrive40-and-i4-m50/", "note": "BMW North America rates the 2022 i4 M50 at 536 hp (400 kW) combined."}]}
+        {"power_kw": 250, "fuel": "electric", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://newsroom.bmwgroup.com/americas/the-new-2022-bmw-i4-edrive40-and-i4-m50/", "note": "BMW North America rates the 2022 i4 eDrive40 at 335 hp (250 kW)."}, {"url": "https://www.caranddriver.com/bmw/i4-2023", "note": "US 2023 i4 model-year specifications corroborate the powertrain lineup and ratings."}, {"url": "https://www.caranddriver.com/bmw/i4-2024", "note": "US 2024 i4 model-year specifications corroborate the powertrain lineup and ratings."}, {"url": "https://www.caranddriver.com/bmw/i4-2025", "note": "US 2025 i4 model-year specifications corroborate the powertrain lineup and ratings."}, {"url": "https://newsroom.bmwgroup.com/americas/the-new-2025-bmw-i4-and-4-series-gran-coupe/", "note": "BMW US describes the refreshed 2025 i4 lineup."}]},
+        {"power_kw": 400, "fuel": "electric", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://newsroom.bmwgroup.com/americas/the-new-2022-bmw-i4-edrive40-and-i4-m50/", "note": "BMW North America rates the 2022 i4 M50 at 536 hp (400 kW) combined."}, {"url": "https://www.caranddriver.com/bmw/i4-2023", "note": "US 2023 i4 model-year specifications corroborate the powertrain lineup and ratings."}, {"url": "https://www.caranddriver.com/bmw/i4-2024", "note": "US 2024 i4 model-year specifications corroborate the powertrain lineup and ratings."}, {"url": "https://www.caranddriver.com/bmw/i4-2025", "note": "US 2025 i4 model-year specifications corroborate the powertrain lineup and ratings."}, {"url": "https://newsroom.bmwgroup.com/americas/the-new-2025-bmw-i4-and-4-series-gran-coupe/", "note": "BMW US describes the refreshed 2025 i4 lineup."}]},
+        {"power_kw": 210, "fuel": "electric", "years": {"start": 2023, "end": 2024}, "source": [{"url": "https://newsroom.bmwgroup.com/americas/the-2023-bmw-i4-edrive35/", "note": "BMW US introduces the 281 hp single-motor eDrive35."}, {"url": "https://www.caranddriver.com/bmw/i4-2023", "note": "US 2023 i4 model-year specifications corroborate the powertrain lineup and ratings."}, {"url": "https://www.caranddriver.com/bmw/i4-2024", "note": "US 2024 i4 model-year specifications corroborate the powertrain lineup and ratings."}]},
+        {"power_kw": 295, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.webwire.com/ViewPressRel.asp?aId=305445", "note": "BMW's summer 2023 announcement introduces the US 2024 i4 xDrive40 at 396 hp combined."}, {"url": "https://www.caranddriver.com/bmw/i4-2024", "note": "US 2024 i4 model-year specifications corroborate the powertrain lineup and ratings."}, {"url": "https://www.caranddriver.com/bmw/i4-2025", "note": "US 2025 i4 model-year specifications corroborate the powertrain lineup and ratings."}, {"url": "https://newsroom.bmwgroup.com/americas/the-new-2025-bmw-i4-and-4-series-gran-coupe/", "note": "BMW US describes the refreshed 2025 i4 lineup."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. i4 M50 Gran Coupe (19 inch wheels), i4 M50 Gran Coupe (20 inch wheels), i4 eDrive35 Gran Coupe (18 inch Wheels))."},
@@ -2060,7 +2069,8 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
-        {"power_kw": 385, "fuel": "electric", "years": {"start": 2022, "end": 2022}, "source": [{"url": "https://newsroom.bmwgroup.com/americas/the-new-2022-bmw-ix-xdrive50/", "note": "BMW North America rates the 2022 iX xDrive50 at 516 hp (385 kW) combined."}]}
+        {"power_kw": 385, "fuel": "electric", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://newsroom.bmwgroup.com/americas/the-new-2022-bmw-ix-xdrive50/", "note": "BMW North America rates the 2022 iX xDrive50 at 516 hp (385 kW) combined."}, {"url": "https://www.caranddriver.com/bmw/ix-2023", "note": "US 2023 iX specifications corroborate the 516 hp xDrive50 and 610 hp M60 combined ratings."}, {"url": "https://www.caranddriver.com/bmw/ix-2024", "note": "US 2024 iX specifications corroborate the 516 hp xDrive50 and 610 hp M60 combined ratings."}, {"url": "https://www.caranddriver.com/bmw/ix-2025", "note": "US 2025 iX specifications corroborate the 516 hp xDrive50 and 610 hp M60 combined ratings."}]},
+        {"power_kw": 455, "fuel": "electric", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://newsroom.bmwgroup.com/americas/the-2023-bmw-ix-m60---the-best-of-three-worlds-i-x-and-m/", "note": "BMW US introduces the 610 hp combined iX M60 for 2023."}, {"url": "https://www.caranddriver.com/bmw/ix-2023", "note": "US 2023 iX specifications corroborate the 516 hp xDrive50 and 610 hp M60 combined ratings."}, {"url": "https://www.caranddriver.com/bmw/ix-2024", "note": "US 2024 iX specifications corroborate the 516 hp xDrive50 and 610 hp M60 combined ratings."}, {"url": "https://www.caranddriver.com/bmw/ix-2025", "note": "US 2025 iX specifications corroborate the 516 hp xDrive50 and 610 hp M60 combined ratings."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. iX M60 (21 inch Wheels), iX M60 (21 inch wheels), iX M60 (22 inch Wheels))."},
@@ -2387,7 +2397,8 @@
       "fuel": "diesel",
       "engines": [
         {"code": "B47C20B", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/f48/248144/", "note": "ADAC technical data for BMW X1 sDrive18d (10/15 - 02/18); displacement 1995 cc; motor code B47C20B; 110 kW system output."}]},
-        {"code": "B47C20B", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/f48-facelift/310239/", "note": "ADAC technical data for BMW X1 sDrive18d (03/20 - 08/22); displacement 1995 cc; motor code B47C20B; 110 kW system output."}]}
+        {"code": "B47C20B", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/f48-facelift/310239/", "note": "ADAC technical data for BMW X1 sDrive18d (03/20 - 08/22); displacement 1995 cc; motor code B47C20B; 110 kW system output."}]},
+        {"code": "B47C20B", "displacement_l": 2.0, "power_kw": 170.0, "fuel": "diesel", "years": {"start": 2019, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/f48-facelift/300120/", "note": "ADAC technical data for BMW X1 xDrive25d xLine Steptronic (07/19 - 08/22): 1995 cc, 170 kW system output, motor code B47C20B."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/f48-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -2402,7 +2413,8 @@
       "fuel": "petrol",
       "engines": [
         {"code": "B48A20A", "displacement_l": 2.0, "power_kw": 141.0, "fuel": "petrol", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/f48/248136/", "note": "ADAC technical data for BMW X1 xDrive20i Steptronic (10/15 - 02/18); displacement 1998 cc; motor code B48A20A; 141 kW system output."}]},
-        {"code": "B38A15F", "displacement_l": 1.5, "power_kw": 100.0, "fuel": "petrol", "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/f48-facelift/315982/", "note": "ADAC technical data for BMW X1 sDrive18i (11/20 - 08/22); displacement 1499 cc; motor code B38A15F; 100 kW system output."}]}
+        {"code": "B38A15F", "displacement_l": 1.5, "power_kw": 100.0, "fuel": "petrol", "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/f48-facelift/315982/", "note": "ADAC technical data for BMW X1 sDrive18i (11/20 - 08/22); displacement 1499 cc; motor code B38A15F; 100 kW system output."}]},
+        {"code": "B38A15A", "displacement_l": 1.5, "power_kw": 103.0, "fuel": "petrol", "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/f48-facelift/300064/", "note": "ADAC technical data for BMW X1 sDrive18i (07/19 - 09/20): 1499 cc, 103 kW system output, motor code B38A15A."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/f48-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -2457,8 +2469,7 @@
       "markets": ["eu"],
       "fuel": "petrol-plug-in-hybrid",
       "engines": [
-        {"code": "B38A15P", "displacement_l": 1.5, "power_kw": 180.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/u11/324967/", "note": "ADAC technical data for BMW X1 xDrive25e Steptronic (DKG) (11/22 - 11/23); displacement 1499 cc; motor code B38A15P; 180 kW system output."}]},
-        {"code": "B38A15P", "displacement_l": 1.5, "power_kw": 180.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/u11/345269/", "note": "ADAC technical data for BMW X1 xDrive25e Steptronic (DKG) (ab 10/25); displacement 1499 cc; motor code B38A15P; 180 kW system output."}]}
+        {"code": "B38A15P", "displacement_l": 1.5, "power_kw": 180.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/u11/324967/", "note": "ADAC technical data for BMW X1 xDrive25e Steptronic (DKG) (11/22 - 11/23); displacement 1499 cc; motor code B38A15P; 180 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/u11/330731/", "note": "ADAC technical data for BMW X1 xDrive25e Steptronic (DKG) (11/23 - 10/25): 1499 cc, 180 kW system output, motor code B38A15P."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/u11/345269/", "note": "ADAC technical data for BMW X1 xDrive25e Steptronic (DKG) (ab 10/25); displacement 1499 cc; motor code B38A15P; 180 kW system output."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/u11/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -2609,7 +2620,8 @@
       "fuel": "diesel",
       "engines": [
         {"displacement_l": 3.0, "power_kw": 150.0, "fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/e83/996033/", "note": "ADAC technical data for BMW X3 3.0d (01/04 - 07/05); displacement 2993 cc; 150 kW system output."}]},
-        {"code": "306D3", "displacement_l": 3.0, "power_kw": 160.0, "fuel": "diesel", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/e83-facelift/215273/", "note": "ADAC technical data for BMW X3 xDrive30d (09/08 - 08/10); displacement 2993 cc; motor code 306D3; 160 kW system output."}]}
+        {"code": "306D3", "displacement_l": 3.0, "power_kw": 160.0, "fuel": "diesel", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/e83-facelift/215273/", "note": "ADAC technical data for BMW X3 xDrive30d (09/08 - 08/10); displacement 2993 cc; motor code 306D3; 160 kW system output."}]},
+        {"code": "204D4", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2006, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/e83-facelift/207105/", "note": "ADAC technical data for BMW X3 2.0d DPF (09/06 - 10/07): 1995 cc, 110 kW system output, motor code 204D4."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/e83-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -2624,7 +2636,7 @@
       "fuel": "petrol",
       "engines": [
         {"displacement_l": 3.0, "power_kw": 170.0, "fuel": "petrol", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/e83/996032/", "note": "ADAC technical data for BMW X3 3.0i (01/04 - 09/06); displacement 2979 cc; 170 kW system output."}]},
-        {"code": "N46B20B", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/e83-facelift/215251/", "note": "ADAC technical data for BMW X3 xDrive20i (09/08 - 08/10); displacement 1995 cc; motor code N46B20B; 110 kW system output."}]}
+        {"code": "N46B20B", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2006, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/e83-facelift/215251/", "note": "ADAC technical data for BMW X3 xDrive20i (09/08 - 08/10); displacement 1995 cc; motor code N46B20B; 110 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/e83-facelift/207100/", "note": "ADAC technical data for BMW X3 2.0i (09/06 - 10/07): 1995 cc, 110 kW system output, motor code N46B20B."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/e83-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -2668,8 +2680,7 @@
       "markets": ["eu"],
       "fuel": "diesel",
       "engines": [
-        {"code": "B47D20B", "displacement_l": 2.0, "power_kw": 140.0, "fuel": "diesel", "years": {"start": 2017, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97/280100/", "note": "ADAC technical data for BMW X3 xDrive20d Steptronic (10/17 - 04/18); displacement 1995 cc; motor code B47D20B; 140 kW system output."}]},
-        {"code": "B47D20B", "displacement_l": 2.0, "power_kw": 140.0, "fuel": "diesel", "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97-facelift/320939/", "note": "ADAC technical data for BMW X3 xDrive20d Steptronic (08/21 - 03/24); displacement 1995 cc; motor code B47D20B; 140 kW system output."}]}
+        {"code": "B47D20B", "displacement_l": 2.0, "power_kw": 140.0, "fuel": "diesel", "years": {"start": 2017, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97/280100/", "note": "ADAC technical data for BMW X3 xDrive20d Steptronic (10/17 - 04/18); displacement 1995 cc; motor code B47D20B; 140 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97/300467/", "note": "ADAC technical data for BMW X3 xDrive20d Steptronic (08/19 - 01/20): 1995 cc, 140 kW system output, motor code B47D20B."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97-facelift/320939/", "note": "ADAC technical data for BMW X3 xDrive20d Steptronic (08/21 - 03/24); displacement 1995 cc; motor code B47D20B; 140 kW system output."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -2683,8 +2694,7 @@
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
-        {"code": "B48B20A", "displacement_l": 2.0, "power_kw": 135.0, "fuel": "petrol", "years": {"start": 2017, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97/280092/", "note": "ADAC technical data for BMW X3 xDrive20i Steptronic (12/17 - 06/19); displacement 1998 cc; motor code B48B20A; 135 kW system output."}]},
-        {"code": "B48B20A", "displacement_l": 2.0, "power_kw": 135.0, "fuel": "petrol", "years": {"start": 2023, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97-facelift/330743/", "note": "ADAC technical data for BMW X3 xDrive20i Steptronic (12/23 - 10/24); displacement 1998 cc; motor code B48B20A; 135 kW system output."}]}
+        {"code": "B48B20A", "displacement_l": 2.0, "power_kw": 135.0, "fuel": "petrol", "years": {"start": 2017, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97/280092/", "note": "ADAC technical data for BMW X3 xDrive20i Steptronic (12/17 - 06/19); displacement 1998 cc; motor code B48B20A; 135 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97/312614/", "note": "ADAC technical data for BMW X3 xDrive20i Steptronic (08/20 - 02/21): 1998 cc, 135 kW system output, motor code B48B20A."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97-facelift/330743/", "note": "ADAC technical data for BMW X3 xDrive20i Steptronic (12/23 - 10/24); displacement 1998 cc; motor code B48B20A; 135 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97-facelift/320927/", "note": "ADAC technical data for BMW X3 xDrive20i Steptronic (08/21 - 11/23): 1998 cc, 135 kW system output, motor code B48B20A."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -2868,8 +2878,7 @@
       "markets": ["eu"],
       "fuel": "diesel",
       "engines": [
-        {"code": "B47D20B", "displacement_l": 2.0, "power_kw": 140.0, "fuel": "diesel", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/g02-f98/287915/", "note": "ADAC technical data for BMW X4 xDrive20d xLine Steptronic (04/18 - 03/19); displacement 1995 cc; motor code B47D20B; 140 kW system output."}]},
-        {"code": "B47D20B", "displacement_l": 2.0, "power_kw": 140.0, "fuel": "diesel", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/g02-f98-facelift/333414/", "note": "ADAC technical data for BMW X4 xDrive20d Steptronic (03/24 - 11/25); displacement 1995 cc; motor code B47D20B; 140 kW system output."}]}
+        {"code": "B47D20B", "displacement_l": 2.0, "power_kw": 140.0, "fuel": "diesel", "years": {"start": 2018, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/g02-f98/287915/", "note": "ADAC technical data for BMW X4 xDrive20d xLine Steptronic (04/18 - 03/19); displacement 1995 cc; motor code B47D20B; 140 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/g02-f98/310307/", "note": "ADAC technical data for BMW X4 xDrive20d xLine Steptronic (04/20 - 06/21): 1995 cc, 140 kW system output, motor code B47D20B."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/g02-f98-facelift/333414/", "note": "ADAC technical data for BMW X4 xDrive20d Steptronic (03/24 - 11/25); displacement 1995 cc; motor code B47D20B; 140 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/g02-f98-facelift/320958/", "note": "ADAC technical data for BMW X4 xDrive20d Steptronic (08/21 - 03/24): 1995 cc, 140 kW system output, motor code B47D20B."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/g02-f98-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -2883,8 +2892,7 @@
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
-        {"code": "B48B20A", "displacement_l": 2.0, "power_kw": 135.0, "fuel": "petrol", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/g02-f98/287906/", "note": "ADAC technical data for BMW X4 xDrive20i xLine Steptronic (04/18 - 06/19); displacement 1998 cc; motor code B48B20A; 135 kW system output."}]},
-        {"code": "B48B20A", "displacement_l": 2.0, "power_kw": 135.0, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/g02-f98-facelift/330747/", "note": "ADAC technical data for BMW X4 xDrive20i Steptronic (11/23 - 09/25); displacement 1998 cc; motor code B48B20A; 135 kW system output."}]}
+        {"code": "B48B20A", "displacement_l": 2.0, "power_kw": 135.0, "fuel": "petrol", "years": {"start": 2018, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/g02-f98/287906/", "note": "ADAC technical data for BMW X4 xDrive20i xLine Steptronic (04/18 - 06/19); displacement 1998 cc; motor code B48B20A; 135 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/g02-f98/312630/", "note": "ADAC technical data for BMW X4 xDrive20i xLine Steptronic (08/20 - 06/21): 1998 cc, 135 kW system output, motor code B48B20A."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/g02-f98-facelift/330747/", "note": "ADAC technical data for BMW X4 xDrive20i Steptronic (11/23 - 09/25); displacement 1998 cc; motor code B48B20A; 135 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/g02-f98-facelift/320954/", "note": "ADAC technical data for BMW X4 xDrive20i Steptronic (08/21 - 11/23): 1998 cc, 135 kW system output, motor code B48B20A."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/g02-f98-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -2969,7 +2977,7 @@
       "markets": ["eu"],
       "fuel": "diesel",
       "engines": [
-        {"code": "M57D30TÜ2", "displacement_l": 3.0, "power_kw": 173.0, "fuel": "diesel", "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e70/211066/", "note": "ADAC technical data for BMW X5 3.0d DPF Automatic (10/07 - 09/08); displacement 2993 cc; 173 kW system output; motor code M57D30TÜ2."}]},
+        {"code": "M57D30TÜ2", "displacement_l": 3.0, "power_kw": 173.0, "fuel": "diesel", "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e70/211066/", "note": "ADAC technical data for BMW X5 3.0d DPF Automatic (10/07 - 09/08); displacement 2993 cc; 173 kW system output; motor code M57D30TÜ2."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e70/215283/", "note": "ADAC technical data for BMW X5 xDrive30d Automatic (09/08 - 04/10): 2993 cc, 173 kW system output, motor code M57D30TÜ2."}]},
         {"code": "N57D30A", "displacement_l": 3.0, "power_kw": 180.0, "fuel": "diesel", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e70-facelift/222354/", "note": "ADAC technical data for BMW X5 xDrive30d Automatic (06/10 - 09/13); displacement 2993 cc; motor code N57D30A; 180 kW system output."}]}
       ],
       "source": [
@@ -2985,7 +2993,8 @@
       "fuel": "petrol",
       "engines": [
         {"code": "N62B48B", "displacement_l": 4.8, "power_kw": 261.0, "fuel": "petrol", "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e70/211065/", "note": "ADAC technical data for BMW X5 4.8i Automatic (10/07 - 09/08); displacement 4799 cc; motor code N62B48B; 261 kW system output."}]},
-        {"code": "N55B30A", "displacement_l": 3.0, "power_kw": 225.0, "fuel": "petrol", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e70-facelift/222351/", "note": "ADAC technical data for BMW X5 xDrive35i Automatic (06/10 - 09/13); displacement 2979 cc; motor code N55B30A; 225 kW system output."}]}
+        {"code": "N55B30A", "displacement_l": 3.0, "power_kw": 225.0, "fuel": "petrol", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e70-facelift/222351/", "note": "ADAC technical data for BMW X5 xDrive35i Automatic (06/10 - 09/13); displacement 2979 cc; motor code N55B30A; 225 kW system output."}]},
+        {"code": "N52B30A", "displacement_l": 3.0, "power_kw": 200.0, "fuel": "petrol", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e70/215281/", "note": "ADAC technical data for BMW X5 xDrive30i Automatic (09/08 - 04/10): 2996 cc, 200 kW system output, motor code N52B30A."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e70-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -3041,7 +3050,8 @@
       "fuel": "diesel",
       "engines": [
         {"code": "B57D30A", "displacement_l": 3.0, "power_kw": 195.0, "fuel": "diesel", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/g05-f95/291551/", "note": "ADAC technical data for BMW X5 xDrive30d Steptronic (11/18 - 06/19); displacement 2993 cc; motor code B57D30A; 195 kW system output."}]},
-        {"code": "B57D30B", "displacement_l": 3.0, "power_kw": 219.0, "fuel": "diesel", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/g05-f95-facelift/329540/", "note": "ADAC technical data for BMW X5 xDrive30d Steptronic Sport (09/23 - 06/25); displacement 2993 cc; motor code B57D30B; 219 kW system output."}]}
+        {"code": "B57D30B", "displacement_l": 3.0, "power_kw": 219.0, "fuel": "diesel", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/g05-f95-facelift/329540/", "note": "ADAC technical data for BMW X5 xDrive30d Steptronic Sport (09/23 - 06/25); displacement 2993 cc; motor code B57D30B; 219 kW system output."}]},
+        {"code": "B47D20B", "displacement_l": 2.0, "power_kw": 170.0, "fuel": "diesel", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/g05-f95/310310/", "note": "ADAC technical data for BMW X5 xDrive25d Steptronic (04/20 - 02/23): 1995 cc, 170 kW system output, motor code B47D20B."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/g05-f95-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -3056,7 +3066,8 @@
       "fuel": "petrol",
       "engines": [
         {"code": "B58B30C", "displacement_l": 3.0, "power_kw": 250.0, "fuel": "petrol", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/g05-f95/291550/", "note": "ADAC technical data for BMW X5 xDrive40i Steptronic (11/18 - 06/19); displacement 2998 cc; motor code B58B30C; 250 kW system output."}]},
-        {"code": "B58B30P", "displacement_l": 3.0, "power_kw": 280.0, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/g05-f95-facelift/329537/", "note": "ADAC technical data for BMW X5 xDrive40i Steptronic Sport (09/23 - 06/25); displacement 2998 cc; motor code B58B30P; 280 kW system output."}]}
+        {"code": "B58B30P", "displacement_l": 3.0, "power_kw": 280.0, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/g05-f95-facelift/329537/", "note": "ADAC technical data for BMW X5 xDrive40i Steptronic Sport (09/23 - 06/25); displacement 2998 cc; motor code B58B30P; 280 kW system output."}]},
+        {"code": "B58B30C", "displacement_l": 3.0, "power_kw": 245.0, "fuel": "petrol", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/g05-f95/316008/", "note": "ADAC technical data for BMW X5 xDrive40i Steptronic (12/20 - 02/23): 2998 cc, 245 kW system output, motor code B58B30C."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/g05-f95-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -3070,7 +3081,7 @@
       "markets": ["eu"],
       "fuel": "petrol-plug-in-hybrid",
       "engines": [
-        {"code": "B58B30C", "displacement_l": 3.0, "power_kw": 290.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/g05-f95/300231/", "note": "ADAC technical data for BMW X5 xDrive45e Steptronic (08/19 - 05/20); displacement 2998 cc; motor code B58B30C; 290 kW system output."}]},
+        {"code": "B58B30C", "displacement_l": 3.0, "power_kw": 290.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2019, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/g05-f95/300231/", "note": "ADAC technical data for BMW X5 xDrive45e Steptronic (08/19 - 05/20); displacement 2998 cc; motor code B58B30C; 290 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/g05-f95/312601/", "note": "ADAC technical data for BMW X5 xDrive45e Steptronic (08/20 - 02/23): 2998 cc, 290 kW system output, motor code B58B30C."}]},
         {"code": "B58B30S", "displacement_l": 3.0, "power_kw": 360.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/g05-f95-facelift/333421/", "note": "ADAC technical data for BMW X5 xDrive50e Steptronic Sport (03/24 - 10/25); displacement 2998 cc; motor code B58B30S; 360 kW system output."}]}
       ],
       "source": [
@@ -3222,7 +3233,7 @@
       "fuel": "diesel",
       "engines": [
         {"code": "306D3", "displacement_l": 3.0, "power_kw": 173.0, "fuel": "diesel", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/e71/212537/", "note": "ADAC technical data for BMW X6 xDrive30d Sport-Automatic (05/08 - 02/10); displacement 2993 cc; motor code 306D3; 173 kW system output."}]},
-        {"code": "N57D30A", "displacement_l": 3.0, "power_kw": 180.0, "fuel": "diesel", "years": {"start": 2012, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/e71-facelift/231229/", "note": "ADAC technical data for BMW X6 xDrive30d Steptronic (04/12 - 06/14); displacement 2993 cc; motor code N57D30A; 180 kW system output."}]}
+        {"code": "N57D30A", "displacement_l": 3.0, "power_kw": 180.0, "fuel": "diesel", "years": {"start": 2010, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/e71-facelift/231229/", "note": "ADAC technical data for BMW X6 xDrive30d Steptronic (04/12 - 06/14); displacement 2993 cc; motor code N57D30A; 180 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/e71/221932/", "note": "ADAC technical data for BMW X6 xDrive30d Sport-Automatic (03/10 - 01/12): 2993 cc, 180 kW system output, motor code N57D30A."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/e71-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -3236,8 +3247,7 @@
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
-        {"code": "N55B30A", "displacement_l": 3.0, "power_kw": 225.0, "fuel": "petrol", "years": {"start": 2008, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/e71/212535/", "note": "ADAC technical data for BMW X6 xDrive35i Sport-Automatic (05/08 - 03/09); displacement 2979 cc; motor code N55B30A; 225 kW system output."}]},
-        {"code": "N55B30A", "displacement_l": 3.0, "power_kw": 225.0, "fuel": "petrol", "years": {"start": 2012, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/e71-facelift/231226/", "note": "ADAC technical data for BMW X6 xDrive35i Steptronic (04/12 - 06/14); displacement 2979 cc; motor code N55B30A; 225 kW system output."}]}
+        {"code": "N55B30A", "displacement_l": 3.0, "power_kw": 225.0, "fuel": "petrol", "years": {"start": 2008, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/e71/212535/", "note": "ADAC technical data for BMW X6 xDrive35i Sport-Automatic (05/08 - 03/09); displacement 2979 cc; motor code N55B30A; 225 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/e71/221934/", "note": "ADAC technical data for BMW X6 xDrive35i Sport-Automatic (03/10 - 01/12): 2979 cc, 225 kW system output, motor code N55B30A."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/e71-facelift/231226/", "note": "ADAC technical data for BMW X6 xDrive35i Steptronic (04/12 - 06/14); displacement 2979 cc; motor code N55B30A; 225 kW system output."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/e71-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -3292,7 +3302,8 @@
       "fuel": "diesel",
       "engines": [
         {"code": "B57D30A", "displacement_l": 3.0, "power_kw": 195.0, "fuel": "diesel", "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/g06-f96/301804/", "note": "ADAC technical data for BMW X6 xDrive30d Steptronic (11/19 - 05/20); displacement 2993 cc; motor code B57D30A; 195 kW system output."}]},
-        {"code": "B57D30B", "displacement_l": 3.0, "power_kw": 219.0, "fuel": "diesel", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/g06-f96-facelift/340940/", "note": "ADAC technical data for BMW X6 xDrive30d M Sportpaket Steptronic Sport (ab 08/25); displacement 2993 cc; motor code B57D30B; 219 kW system output."}]}
+        {"code": "B57D30B", "displacement_l": 3.0, "power_kw": 219.0, "fuel": "diesel", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/g06-f96-facelift/340940/", "note": "ADAC technical data for BMW X6 xDrive30d M Sportpaket Steptronic Sport (ab 08/25); displacement 2993 cc; motor code B57D30B; 219 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/g06-f96-facelift/327263/", "note": "ADAC technical data for BMW X6 xDrive30d M Sportpaket Steptronic Sport (04/23 - 06/25): 2993 cc, 219 kW system output, motor code B57D30B."}]},
+        {"code": "B57D30B", "displacement_l": 3.0, "power_kw": 210.0, "fuel": "diesel", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/g06-f96/312604/", "note": "ADAC technical data for BMW X6 xDrive30d Steptronic (08/20 - 02/23): 2993 cc, 210 kW system output, motor code B57D30B."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/g06-f96-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -3307,7 +3318,8 @@
       "fuel": "petrol",
       "engines": [
         {"code": "B58B30C", "displacement_l": 3.0, "power_kw": 250.0, "fuel": "petrol", "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/g06-f96/301803/", "note": "ADAC technical data for BMW X6 xDrive40i Steptronic (11/19 - 09/20); displacement 2998 cc; motor code B58B30C; 250 kW system output."}]},
-        {"code": "B58B30P", "displacement_l": 3.0, "power_kw": 280.0, "fuel": "petrol", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/g06-f96-facelift/340938/", "note": "ADAC technical data for BMW X6 xDrive40i M Sportpaket Steptronic Sport (ab 08/25); displacement 2998 cc; motor code B58B30P; 280 kW system output."}]}
+        {"code": "B58B30P", "displacement_l": 3.0, "power_kw": 280.0, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/g06-f96-facelift/340938/", "note": "ADAC technical data for BMW X6 xDrive40i M Sportpaket Steptronic Sport (ab 08/25); displacement 2998 cc; motor code B58B30P; 280 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/g06-f96-facelift/329548/", "note": "ADAC technical data for BMW X6 xDrive40i M Sportpaket Steptronic Sport (09/23 - 06/25): 2998 cc, 280 kW system output, motor code B58B30P."}]},
+        {"code": "B58B30C", "displacement_l": 3.0, "power_kw": 245.0, "fuel": "petrol", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/g06-f96/316014/", "note": "ADAC technical data for BMW X6 xDrive40i Steptronic (12/20 - 02/23): 2998 cc, 245 kW system output, motor code B58B30C."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/g06-f96-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -3396,7 +3408,8 @@
       "fuel": "diesel",
       "engines": [
         {"code": "B57D30A", "displacement_l": 3.0, "power_kw": 195.0, "fuel": "diesel", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x7/g07/295468/", "note": "ADAC technical data for BMW X7 xDrive30d Steptronic (12/18 - 06/19); displacement 2993 cc; motor code B57D30A; 195 kW system output."}]},
-        {"code": "B57D30B", "displacement_l": 3.0, "power_kw": 259.0, "fuel": "diesel", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x7/g07-facelift/345610/", "note": "ADAC technical data for BMW X7 xDrive40d Steptronic Sport (ab 10/25); displacement 2993 cc; motor code B57D30B; 259 kW system output."}]}
+        {"code": "B57D30B", "displacement_l": 3.0, "power_kw": 259.0, "fuel": "diesel", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x7/g07-facelift/345610/", "note": "ADAC technical data for BMW X7 xDrive40d Steptronic Sport (ab 10/25); displacement 2993 cc; motor code B57D30B; 259 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x7/g07-facelift/329558/", "note": "ADAC technical data corroborate the same displacement, code and output for BMW X7 xDrive40d Steptronic Sport (09/23 - 10/25)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x7/g07-facelift/324429/", "note": "ADAC technical data for BMW X7 xDrive40d Steptronic Sport (08/22 - 09/23): 2993 cc, 259 kW system output, motor code B57D30B."}]},
+        {"code": "B57D30B", "displacement_l": 3.0, "power_kw": 250.0, "fuel": "diesel", "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x7/g07/312592/", "note": "ADAC technical data for BMW X7 xDrive40d Steptronic (08/20 - 06/22): 2993 cc, 250 kW system output, motor code B57D30B."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x7/g07-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -3411,7 +3424,8 @@
       "fuel": "petrol",
       "engines": [
         {"code": "B58B30C", "displacement_l": 3.0, "power_kw": 250.0, "fuel": "petrol", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x7/g07/295467/", "note": "ADAC technical data for BMW X7 xDrive40i Steptronic (12/18 - 06/19); displacement 2998 cc; motor code B58B30C; 250 kW system output."}]},
-        {"code": "B58B30P", "displacement_l": 3.0, "power_kw": 280.0, "fuel": "petrol", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x7/g07-facelift/345607/", "note": "ADAC technical data for BMW X7 xDrive40i Steptronic Sport (ab 10/25); displacement 2998 cc; motor code B58B30P; 280 kW system output."}]}
+        {"code": "B58B30P", "displacement_l": 3.0, "power_kw": 280.0, "fuel": "petrol", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x7/g07-facelift/345607/", "note": "ADAC technical data for BMW X7 xDrive40i Steptronic Sport (ab 10/25); displacement 2998 cc; motor code B58B30P; 280 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x7/g07-facelift/329556/", "note": "ADAC technical data corroborate the same displacement, code and output for BMW X7 xDrive40i Steptronic Sport (09/23 - 10/25)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x7/g07-facelift/324428/", "note": "ADAC technical data for BMW X7 xDrive40i Steptronic Sport (08/22 - 09/23): 2998 cc, 280 kW system output, motor code B58B30P."}]},
+        {"code": "B58B30C", "displacement_l": 3.0, "power_kw": 245.0, "fuel": "petrol", "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x7/g07/316030/", "note": "ADAC technical data for BMW X7 xDrive40i Steptronic (12/20 - 06/22): 2998 cc, 245 kW system output, motor code B58B30C."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x7/g07-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -3556,8 +3570,7 @@
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
-        {"code": "B48B20B", "displacement_l": 2.0, "power_kw": 145.0, "fuel": "petrol", "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z4/g29/300221/", "note": "ADAC technical data for BMW Z4 Roadster sDrive20i M Sport (07/19 - 06/20); displacement 1998 cc; motor code B48B20B; 145 kW system output."}]},
-        {"code": "B48B20B", "displacement_l": 2.0, "power_kw": 145.0, "fuel": "petrol", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z4/g29-facelift/332363/", "note": "ADAC technical data for BMW Z4 Roadster sDrive20i (03/24 - 11/25); displacement 1998 cc; motor code B48B20B; 145 kW system output."}]}
+        {"code": "B48B20B", "displacement_l": 2.0, "power_kw": 145.0, "fuel": "petrol", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z4/g29/300221/", "note": "ADAC technical data for BMW Z4 Roadster sDrive20i M Sport (07/19 - 06/20); displacement 1998 cc; motor code B48B20B; 145 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z4/g29/312683/", "note": "ADAC technical data for BMW Z4 Roadster sDrive20i M Sport (07/20 - 09/22): 1998 cc, 145 kW system output, motor code B48B20B."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z4/g29-facelift/332363/", "note": "ADAC technical data for BMW Z4 Roadster sDrive20i (03/24 - 11/25); displacement 1998 cc; motor code B48B20B; 145 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z4/g29-facelift/326274/", "note": "ADAC technical data for BMW Z4 Roadster sDrive20i (11/22 - 01/24): 1998 cc, 145 kW system output, motor code B48B20B."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z4/g29-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},

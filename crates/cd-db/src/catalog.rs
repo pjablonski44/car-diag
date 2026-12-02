@@ -942,6 +942,53 @@ mod tests {
     }
 
     #[test]
+    fn bmw_has_sourced_engines_for_every_catalog_year() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/bmw.json");
+        let catalog = Catalog::load(path).unwrap();
+        for entry in &catalog.entries {
+            for year in entry.years.start..=entry.years.end {
+                assert!(
+                    entry
+                        .engines
+                        .iter()
+                        .flatten()
+                        .any(|engine| { (engine.years.start..=engine.years.end).contains(&year) }),
+                    "{} {} {:?} {:?}: no engine for {year}",
+                    entry.model,
+                    entry.generation,
+                    entry.markets,
+                    entry.fuel
+                );
+            }
+        }
+        for (model, year, expected) in [
+            ("i3", 2017, &[125.0][..]),
+            ("i3", 2018, &[125.0, 135.0][..]),
+            ("i3", 2021, &[125.0, 135.0][..]),
+            ("i4", 2023, &[210.0, 250.0, 400.0][..]),
+            ("i4", 2024, &[210.0, 250.0, 295.0, 400.0][..]),
+            ("i4", 2025, &[250.0, 295.0, 400.0][..]),
+            ("iX", 2023, &[385.0, 455.0][..]),
+            ("iX", 2025, &[385.0, 455.0][..]),
+        ] {
+            let mut ratings: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model
+                        && entry.markets == [Market::Us]
+                        && entry.fuel == Fuel::Electric
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .map(|engine| engine.power_kw.unwrap())
+                .collect();
+            ratings.sort_by(f64::total_cmp);
+            assert_eq!(ratings, expected, "{model} {year}");
+        }
+    }
+
+    #[test]
     fn bmw_engine_specifications_distinguish_outputs_and_years() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/bmw.json");
         let catalog = Catalog::load(path).unwrap();
