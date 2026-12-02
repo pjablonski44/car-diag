@@ -4708,6 +4708,34 @@ mod tests {
     }
 
     #[test]
+    #[test]
+    fn loads_suzuki_catalog() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/suzuki.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert_eq!(catalog.make, "Suzuki");
+        for power in [106.0, 128.0, 135.0] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == "e Vitara"
+                    && entry.markets == [Market::Eu]
+                    && entry.fuel == Fuel::Electric
+                    && entry
+                        .engines
+                        .iter()
+                        .flatten()
+                        .any(|engine| engine.power_kw == Some(power) && engine.years.start == 2025)
+            }));
+        }
+        assert!(catalog.entries.iter().any(|entry| {
+            entry.model == "Swift"
+                && entry.markets == [Market::Us]
+                && entry.engines.iter().flatten().any(|engine| {
+                    engine.displacement_l == Some(1.3)
+                        && (engine.years.start..=engine.years.end).contains(&1999)
+                })
+        }));
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();

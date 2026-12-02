@@ -63,6 +63,7 @@ Keep distinct sourced power or displacement variants separate. Overlapping year 
 | 27 | SEAT | [JSON](../crates/cd-db/catalog/seat.json) | [Gaps](vehicles/seat-gaps.md) |
 | 28 | Cupra | [JSON](../crates/cd-db/catalog/cupra.json) | [Gaps](vehicles/cupra-gaps.md) |
 | 29 | Buick | [JSON](../crates/cd-db/catalog/buick.json) | [Gaps](vehicles/buick-gaps.md) |
+| 30 | Suzuki | [JSON](../crates/cd-db/catalog/suzuki.json) | [Gaps](vehicles/suzuki-gaps.md) |
 
 ## 3. Add and verify functions model by model
 
