@@ -15,7 +15,8 @@ Platform and year ranges help identify candidates. An overlay applies to an exac
 | Toyota | Yaris 1.5 L Hybrid (M15A-FXE) | 2025 | TNGA GA-B | Added · `toyota-yaris-2025` |
 | Toyota | Corolla 1.8 L Hybrid (2ZR-FXE) | 2025 | TNGA GA-C | Added · `toyota-corolla-2025` |
 | Toyota | Corolla 2.0 L Hybrid | 2019–2025 | TNGA GA-C | Planned |
-| Toyota | C-HR Hybrid / Plug-in Hybrid (second generation) | 2024–2025 | TNGA GA-C | Planned |
+| Toyota | C-HR 1.8 L Hybrid (2ZR-FXE, second generation) | 2025 | TNGA GA-C | Added · `toyota-c-hr-2025` |
+| Toyota | C-HR 2.0 L Hybrid / Plug-in Hybrid (second generation) | 2024–2025 | TNGA GA-C | Planned |
 | Toyota | RAV4 Hybrid / Plug-in Hybrid (XA50) | 2019–2025 | TNGA GA-K | Planned |
 | Toyota | Camry Hybrid (XV70) | 2019–2024 | TNGA GA-K | Planned |
 | Toyota | bZ4X | 2022–2025 | e-TNGA | Planned |
