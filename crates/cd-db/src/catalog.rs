@@ -2661,6 +2661,8 @@ mod tests {
         for (model, fuel, year) in [
             ("Citigo", Fuel::Electric, 2020),
             ("Octavia", Fuel::FlexFuel, 2007),
+            ("Rapid", Fuel::Diesel, 2012),
+            ("Rapid", Fuel::Petrol, 2012),
             ("Superb", Fuel::PetrolPlugInHybrid, 2024),
             ("Elroq", Fuel::Electric, 2025),
         ] {
