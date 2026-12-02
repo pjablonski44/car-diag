@@ -68,6 +68,8 @@ pub(crate) struct Model {
     pub manual: bool,
     pub bluetooth_mac: String,
     pub bluetooth_channel: u8,
+    pub can_interface: String,
+    pub can_bitrate: u32,
     pub protocol: Option<cd_adapter::Protocol>,
     pub tcp_port: String,
     pub tcp: String,
@@ -120,6 +122,8 @@ impl Model {
             manual: false,
             bluetooth_mac: String::new(),
             bluetooth_channel: 1,
+            can_interface: "can0".into(),
+            can_bitrate: 500_000,
             protocol: None,
             tcp_port: String::new(),
             tcp: String::new(),
@@ -290,7 +294,7 @@ impl Model {
                     || port.starts_with("/dev/ttyUSB")
                     || port.starts_with("/dev/ttyACM")
             }
-            Kind::Tcp => false,
+            Kind::Tcp | Kind::SocketCan => false,
         })
     }
 
@@ -337,9 +341,12 @@ impl Model {
     pub fn select_kind(&mut self, kind: Kind) {
         if !self.connected && self.busy.is_none() && self.kind != kind {
             self.kind = kind;
+            if kind == Kind::SocketCan {
+                self.manual = true;
+            }
             self.serial.clear();
             self.hints.clear();
-            if kind != Kind::Tcp {
+            if matches!(kind, Kind::Usb | Kind::Bluetooth) {
                 self.scan();
             }
         }
@@ -384,6 +391,23 @@ impl Model {
             Endpoint::Replay(PathBuf::from(self.replay.trim()))
         } else {
             match self.kind {
+                Kind::SocketCan => {
+                    let interface = self.can_interface.trim();
+                    if interface.is_empty()
+                        || interface.len() > 15
+                        || interface == "."
+                        || interface == ".."
+                        || !interface
+                            .bytes()
+                            .all(|byte| byte.is_ascii_alphanumeric() || b"_.-".contains(&byte))
+                    {
+                        return Err("Enter a valid Linux SocketCAN interface name, such as can0.");
+                    }
+                    if !(1..=1_000_000).contains(&self.can_bitrate) {
+                        return Err("Enter a classic CAN bitrate between 1 and 1000000 bit/s.");
+                    }
+                    Endpoint::SocketCan(interface.into(), self.can_bitrate)
+                }
                 Kind::Bluetooth if self.manual => {
                     let mut parts = self.bluetooth_mac.trim().split(':');
                     let mut mac = [0; 6];
@@ -451,13 +475,12 @@ impl Model {
                 }
             }
         };
-        if let Some(protocol) = self
-            .protocol
-            .filter(|_| !self.sim && !self.replaying() && self.manual)
-        {
+        if let Some(protocol) = self.protocol.filter(|_| {
+            !self.sim && !self.replaying() && self.manual && self.kind != Kind::SocketCan
+        }) {
             endpoint = Endpoint::FixedProtocol(Box::new(endpoint), protocol);
         }
-        if !self.replaying() && !self.trace.trim().is_empty() {
+        if !self.replaying() && !self.socket_can() && !self.trace.trim().is_empty() {
             endpoint = Endpoint::Record(Box::new(endpoint), PathBuf::from(self.trace.trim()));
         }
         Ok(endpoint)
@@ -465,7 +488,7 @@ impl Model {
 
     pub fn confirm_and_clear(&mut self) {
         if self.connected
-            && !self.replaying()
+            && self.can_clear_dtcs()
             && self.confirm_clear
             && !self.backup.trim().is_empty()
         {
@@ -496,6 +519,14 @@ impl Model {
 
     pub fn replaying(&self) -> bool {
         !self.sim && !self.replay.trim().is_empty()
+    }
+
+    pub fn socket_can(&self) -> bool {
+        !self.sim && !self.replaying() && self.kind == Kind::SocketCan
+    }
+
+    pub fn can_clear_dtcs(&self) -> bool {
+        !self.replaying() && !self.socket_can()
     }
 
     pub fn navigate(&mut self, screen: Screen) {
@@ -561,6 +592,25 @@ pub(crate) mod tests {
                 None
             ))
         ));
+    }
+
+    #[test]
+    fn socketcan_validates_manual_settings_and_disables_clear() {
+        let (mut model, jobs, _) = fixture();
+        model.select_kind(Kind::SocketCan);
+        assert!(model.manual);
+        model.can_interface = "vcan0".into();
+        model.can_bitrate = 0;
+        assert!(model.endpoint().is_err());
+        model.can_bitrate = 500_000;
+        model.can_interface = "invalid/name".into();
+        assert!(model.endpoint().is_err());
+        model.can_interface = "vcan0".into();
+        model.connect();
+        assert!(
+            matches!(jobs.try_recv(), Ok(Job::Connect(Endpoint::SocketCan(name, 500_000), None)) if name == "vcan0")
+        );
+        assert!(!model.can_clear_dtcs());
     }
 
     pub(crate) fn fixture() -> (

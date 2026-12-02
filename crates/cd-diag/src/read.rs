@@ -81,6 +81,9 @@ pub fn probe(
                 continue;
             }
             adapter.set_header(target.request_id)?;
+            if protocol == Protocol::SocketCan11Bit {
+                adapter.set_rx_filter(Some(target.response_id))?;
+            }
             let result = match adapter.read_only().query(ReadRequest::Live(0)) {
                 Ok(replies) => Ok(replies
                     .iter()

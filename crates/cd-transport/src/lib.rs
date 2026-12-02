@@ -10,9 +10,15 @@ use std::{
 #[cfg(target_os = "linux")]
 pub mod can;
 #[cfg(target_os = "linux")]
+pub mod isotp;
+#[cfg(target_os = "linux")]
 pub mod rfcomm;
 
 pub trait Transport: Read + Write + Send {
+    fn can_diagnostics(&mut self) -> Option<&mut dyn CanDiagnostics> {
+        None
+    }
+
     fn record_command_timeout(&mut self) -> io::Result<()> {
         Ok(())
     }
@@ -22,7 +28,20 @@ pub trait Transport: Read + Write + Send {
     }
 }
 
+pub struct CanReply {
+    pub id: u32,
+    pub data: Vec<u8>,
+}
+
+pub trait CanDiagnostics: Send {
+    fn query(&mut self, tx: u32, rx: Option<u32>, payload: &[u8]) -> io::Result<Vec<CanReply>>;
+}
+
 impl Transport for Box<dyn Transport> {
+    fn can_diagnostics(&mut self) -> Option<&mut dyn CanDiagnostics> {
+        (**self).can_diagnostics()
+    }
+
     fn record_command_timeout(&mut self) -> io::Result<()> {
         (**self).record_command_timeout()
     }

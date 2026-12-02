@@ -51,6 +51,15 @@ impl<T: Transport> Adapter<T> {
         if target.bus == CanBus::MsCan && !self.capabilities.reports_stn {
             return Err(Error::BusUnavailable(CanBus::MsCan));
         }
+        if self.native_can {
+            self.set_header(target.request_id)?;
+            self.set_rx_filter(Some(target.response_id))?;
+            self.protocol = None;
+            return Ok(UdsSession {
+                adapter: self,
+                target,
+            });
+        }
         if self.uds_bus != Some(target.bus) {
             // A fixed bus, filter and physical header cannot be reused by the
             // functional OBD clear service.

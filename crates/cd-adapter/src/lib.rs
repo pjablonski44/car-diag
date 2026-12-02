@@ -68,6 +68,7 @@ pub enum Protocol {
     Can29Bit500,
     Can11Bit250,
     Can29Bit250,
+    SocketCan11Bit,
     J1939,
     UserCan(u8),
 }
@@ -75,7 +76,7 @@ pub enum Protocol {
 impl Protocol {
     pub fn standard_can_id_width(self) -> Option<usize> {
         match self {
-            Self::Can11Bit500 | Self::Can11Bit250 => Some(3),
+            Self::Can11Bit500 | Self::Can11Bit250 | Self::SocketCan11Bit => Some(3),
             Self::Can29Bit500 | Self::Can29Bit250 => Some(8),
             _ => None,
         }
@@ -141,6 +142,9 @@ pub struct Adapter<T> {
     protocol: Option<DetectedProtocol>,
     header_width: Option<usize>,
     uds_bus: Option<CanBus>,
+    native_can: bool,
+    native_tx: u32,
+    native_rx: Option<u32>,
 }
 
 struct ElmLink<T> {
@@ -150,7 +154,8 @@ struct ElmLink<T> {
 }
 
 impl<T: Transport> Adapter<T> {
-    pub fn new(transport: T, timeout: Duration) -> Self {
+    pub fn new(mut transport: T, timeout: Duration) -> Self {
+        let native_can = transport.can_diagnostics().is_some();
         Self {
             link: ElmLink {
                 transport,
@@ -162,6 +167,9 @@ impl<T: Transport> Adapter<T> {
             protocol: None,
             header_width: None,
             uds_bus: None,
+            native_can,
+            native_tx: 0x7df,
+            native_rx: None,
         }
     }
 
@@ -171,6 +179,19 @@ impl<T: Transport> Adapter<T> {
         self.protocol = None;
         self.capabilities = Capabilities::default();
         self.identity = None;
+        if self.native_can {
+            self.native_tx = 0x7df;
+            self.native_rx = None;
+            self.header_width = Some(3);
+            self.capabilities.can_rx_filter = true;
+            self.capabilities.can_flow_control = true;
+            let identity = Identity {
+                ati: "Linux SocketCAN ISO-TP".into(),
+                sti: None,
+            };
+            self.identity = Some(identity.clone());
+            return Ok(identity);
+        }
         self.command("ATZ")?;
         for command in ["ATE0", "ATL0", "ATS1", "ATH0", "ATSP0"] {
             self.expect_ok(command)?;
@@ -225,6 +246,11 @@ impl<T: Transport> Adapter<T> {
     }
 
     pub fn voltage(&mut self) -> Result<f32, Error> {
+        if self.native_can {
+            return Err(Error::Rejected(
+                "SocketCAN does not measure adapter supply voltage".into(),
+            ));
+        }
         let reply = self.command("ATRV")?;
         reply
             .strip_suffix('V')
@@ -235,7 +261,14 @@ impl<T: Transport> Adapter<T> {
 
     pub fn detect_protocol(&mut self) -> Result<DetectedProtocol, Error> {
         let replies = self.request(&[1, 0])?;
-        let protocol = protocol_number(&self.command("ATDPN")?)?;
+        let protocol = if self.native_can {
+            Some(DetectedProtocol {
+                protocol: Protocol::SocketCan11Bit,
+                automatic: false,
+            })
+        } else {
+            protocol_number(&self.command("ATDPN")?)?
+        };
         if !replies
             .iter()
             .any(|reply| matches!(reply.data.as_slice(), [0x41, 0, _, _, _, _]))
@@ -244,7 +277,11 @@ impl<T: Transport> Adapter<T> {
         }
         let detected =
             protocol.ok_or_else(|| Error::Malformed("adapter reported protocol 0".into()))?;
-        if let Some(width) = detected.protocol.standard_can_id_width() {
+        if let Some(width) = detected
+            .protocol
+            .standard_can_id_width()
+            .filter(|_| !self.native_can)
+        {
             self.expect_ok("ATCAF1")?;
             self.expect_ok("ATH1")?;
             self.header_width = Some(width);
@@ -273,12 +310,26 @@ impl<T: Transport> Adapter<T> {
 
     pub fn set_header(&mut self, id: u32) -> Result<(), Error> {
         let width = self.validate_can_id(id)?;
+        if self.native_can {
+            self.native_tx = id;
+            if id == 0x7df {
+                self.native_rx = None;
+            }
+            return Ok(());
+        }
         self.expect_ok(&format!("ATSH{id:0width$X}"))
     }
 
     pub fn set_rx_filter(&mut self, id: Option<u32>) -> Result<(), Error> {
         if !self.capabilities.can_rx_filter {
             return Err(Error::Rejected("CAN receive filter unavailable".into()));
+        }
+        if self.native_can {
+            if let Some(id) = id {
+                self.validate_can_id(id)?;
+            }
+            self.native_rx = id;
+            return Ok(());
         }
         match id {
             Some(id) => {
@@ -294,11 +345,24 @@ impl<T: Transport> Adapter<T> {
     }
 
     pub fn expect_dtc_clear(&mut self, confirmed: bool) -> Option<ConfirmedDtcClear<'_, T>> {
-        confirmed.then_some(ConfirmedDtcClear(self))
+        (confirmed && !self.native_can).then_some(ConfirmedDtcClear(self))
     }
 
     fn request(&mut self, data: &[u8]) -> Result<Vec<Response>, Error> {
         use std::fmt::Write;
+        if let Some(can) = self.link.transport.can_diagnostics() {
+            let replies = can.query(self.native_tx, self.native_rx, data)?;
+            if replies.is_empty() {
+                return Err(Error::NoData);
+            }
+            return Ok(replies
+                .into_iter()
+                .map(|reply| Response {
+                    source: Some(reply.id),
+                    data: reply.data,
+                })
+                .collect());
+        }
         if !(1..=7).contains(&data.len()) {
             return Err(Error::Malformed(
                 "request must contain 1–7 bytes; adapter handles CAN framing".into(),
@@ -617,6 +681,66 @@ impl<T: Transport + 'static> Worker<T> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn native_can_routes_obd_and_physical_uds_without_elm_commands() {
+        struct Native;
+        impl io::Read for Native {
+            fn read(&mut self, _: &mut [u8]) -> io::Result<usize> {
+                panic!("ELM read")
+            }
+        }
+        impl io::Write for Native {
+            fn write(&mut self, _: &[u8]) -> io::Result<usize> {
+                panic!("ELM write")
+            }
+            fn flush(&mut self) -> io::Result<()> {
+                panic!("ELM flush")
+            }
+        }
+        impl Transport for Native {
+            fn can_diagnostics(&mut self) -> Option<&mut dyn cd_transport::CanDiagnostics> {
+                Some(self)
+            }
+        }
+        impl cd_transport::CanDiagnostics for Native {
+            fn query(
+                &mut self,
+                tx: u32,
+                rx: Option<u32>,
+                request: &[u8],
+            ) -> io::Result<Vec<cd_transport::CanReply>> {
+                let (id, data) = match (tx, rx, request) {
+                    (0x7df, None, [1, 0]) => (0x7e8, vec![0x41, 0, 0, 0, 0, 0]),
+                    (0x720, Some(0x735), [0x22, 0xf1, 0x90]) => {
+                        (0x735, b"\x62\xf1\x90MULTIFRAME".to_vec())
+                    }
+                    _ => panic!("Unexpected native CAN request {tx:X} {rx:?} {request:?}"),
+                };
+                Ok(vec![cd_transport::CanReply { id, data }])
+            }
+        }
+        let mut adapter = Adapter::new(Native, Duration::ZERO);
+        adapter.initialize().unwrap();
+        assert_eq!(
+            adapter.detect_protocol().unwrap().protocol,
+            Protocol::SocketCan11Bit
+        );
+        assert!(adapter.expect_dtc_clear(true).is_none());
+        let mut session = adapter
+            .uds(UdsTarget {
+                bus: CanBus::HsCan,
+                request_id: 0x720,
+                response_id: 0x735,
+            })
+            .unwrap();
+        assert_eq!(session.read_did(0xf190).unwrap(), b"MULTIFRAME");
+        adapter.initialize().unwrap();
+        assert_eq!(
+            adapter.detect_protocol().unwrap().protocol,
+            Protocol::SocketCan11Bit
+        );
+    }
 
     #[test]
     fn timed_out_probe_is_not_replayed_as_a_successful_late_reply() {

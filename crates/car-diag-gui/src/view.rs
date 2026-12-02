@@ -134,7 +134,7 @@ fn connection(ui: &mut Ui, model: &mut Model) {
     let editable = model.busy.is_none() && !model.connected && !model.tpms.busy;
     ui.add_enabled_ui(editable, |ui| {
         ui.horizontal_wrapped(|ui| {
-            for (kind, label) in [(Kind::Usb, "USB serial"), (Kind::Bluetooth, "Bluetooth RFCOMM"), (Kind::Tcp, "Wi-Fi TCP")] {
+            for (kind, label) in [(Kind::Usb, "USB serial"), (Kind::Bluetooth, "Bluetooth RFCOMM"), (Kind::Tcp, "Wi-Fi TCP"), (Kind::SocketCan, "SocketCAN")] {
                 if ui.selectable_label(!model.sim && model.kind == kind, label).clicked() {
                     model.set_mode(false);
                     model.select_kind(kind);
@@ -147,6 +147,15 @@ fn connection(ui: &mut Ui, model: &mut Model) {
             ui.label("Uses built-in synthetic PCM, TCM and ABS. No adapter is required.");
         } else if model.replaying() {
             ui.label("Offline adapter transcript replay. Vehicle writes are disabled.");
+        } else if model.kind == Kind::SocketCan {
+            ui.label("Manual Linux SocketCAN · read-only 11-bit OBD-II and ISO-TP");
+            ui.horizontal_wrapped(|ui| {
+                let label = ui.label("CAN interface");
+                ui.text_edit_singleline(&mut model.can_interface).labelled_by(label.id);
+                let label = ui.label("Expected bitrate (bit/s)");
+                ui.add(egui::DragValue::new(&mut model.can_bitrate).range(1..=1_000_000)).labelled_by(label.id);
+            });
+            ui.label("Bitrate is informational. An administrator must configure and bring up the CAN interface in Linux; the app does not change it.");
         } else if model.kind == Kind::Tcp {
             ui.label("Wi-Fi adapters do not provide a standard discovery service; enter the endpoint from the manual.");
             ui.horizontal(|ui| {
@@ -187,7 +196,7 @@ fn connection(ui: &mut Ui, model: &mut Model) {
                 });
             }
         }
-        if !model.sim && !model.replaying() {
+        if !model.sim && !model.replaying() && !model.socket_can() {
             ui.horizontal(|ui| {
                 ui.label("Connection settings");
                 ui.selectable_value(&mut model.manual, false, "Auto");
@@ -216,7 +225,7 @@ fn connection(ui: &mut Ui, model: &mut Model) {
                 ui.text_edit_singleline(&mut model.replay).labelled_by(label.id);
             });
         }
-        if !model.replaying() {
+        if !model.replaying() && !model.socket_can() {
             ui.horizontal(|ui| {
                 let label = ui.label("New adapter trace JSONL path (optional)");
                 ui.text_edit_singleline(&mut model.trace).labelled_by(label.id);
@@ -224,7 +233,7 @@ fn connection(ui: &mut Ui, model: &mut Model) {
         }
     });
     for hint in &model.hints {
-        if !model.sim && model.kind != Kind::Tcp {
+        if !model.sim && matches!(model.kind, Kind::Usb | Kind::Bluetooth) {
             ui.label(hint);
         }
     }
@@ -450,7 +459,10 @@ fn dtcs(ui: &mut Ui, model: &mut Model) {
         "This erases diagnostic history and resets readiness. The evidence file cannot restore it.",
     );
     ui.label("Requires a new evidence file, adequate voltage, speed zero and engine off. Permanent codes are not cleared.");
-    ui.add_enabled_ui(ready && !model.replaying(), |ui| {
+    if model.socket_can() {
+        ui.label("SocketCAN is read-only; clearing DTCs requires an adapter with supply voltage measurement.");
+    }
+    ui.add_enabled_ui(ready && model.can_clear_dtcs(), |ui| {
         ui.horizontal(|ui| {
             let label = ui.label("Evidence file path");
             if ui

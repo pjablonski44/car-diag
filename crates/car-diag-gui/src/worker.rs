@@ -26,12 +26,14 @@ pub(crate) enum Kind {
     Usb,
     Bluetooth,
     Tcp,
+    SocketCan,
 }
 
 #[derive(Debug)]
 pub(crate) enum Endpoint {
     Serial(PathBuf, u32, Kind, bool),
     Bluetooth([u8; 6], u8),
+    SocketCan(String, u32),
     Tcp(String),
     Simulator,
     Replay(PathBuf),
@@ -263,8 +265,10 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                         .map_err(|err| err.to_string())
                 }
                 Job::Clear { backup } => {
-                    if link.replay {
-                        return Err("DTC clearing is unavailable in replay mode.".into());
+                    if link.replay || link.protocol == Protocol::SocketCan11Bit {
+                        return Err(
+                            "DTC clearing is unavailable in replay and SocketCAN modes.".into()
+                        );
                     }
                     let mut details = Vec::new();
                     let mut session_uncertain = false;
@@ -325,6 +329,11 @@ fn open_transport(endpoint: &Endpoint) -> Answer<Box<dyn Transport>> {
             .map_err(|err| format!("Could not open Bluetooth RFCOMM channel {channel}: {err}. Pair the adapter first and confirm its SPP channel."))?),
         #[cfg(not(target_os = "linux"))]
         Endpoint::Bluetooth(_, _) => return Err("Direct Bluetooth RFCOMM is supported on Linux only.".into()),
+        #[cfg(target_os = "linux")]
+        Endpoint::SocketCan(interface, _) => Box::new(cd_transport::isotp::IsoTp::open(interface, Duration::from_secs(1))
+            .map_err(|err| format!("Could not open SocketCAN interface {interface}: {err}. Configure the Linux CAN interface and bring it up first."))?),
+        #[cfg(not(target_os = "linux"))]
+        Endpoint::SocketCan(_, _) => return Err("SocketCAN is supported on Linux only.".into()),
         Endpoint::Simulator => Box::new(cd_sim::Vehicle::default().stationary(true).transport()),
         Endpoint::Replay(path) => Box::new(replay(BufReader::new(File::open(path).map_err(|err| err.to_string())?)).map_err(|err| err.to_string())?),
         Endpoint::Record(inner, path) => Box::new(RecordingTransport::new(open_transport(inner)?, cd_diag::new_private_file(path).map_err(|err| err.to_string())?)),
@@ -340,6 +349,11 @@ fn test_connection(
     details: &mut Vec<String>,
 ) -> Answer<Session> {
     let mut adapter = Adapter::new(transport, COMMAND_TIMEOUT);
+    if let Endpoint::SocketCan(interface, bitrate) = endpoint.underlying() {
+        details.push(format!(
+            "SocketCAN {interface} · expected {bitrate} bit/s (configured by Linux)."
+        ));
+    }
     let identity = match endpoint.underlying() {
         Endpoint::Serial(path, baud, kind, auto) => {
             let initialization = if *auto {
