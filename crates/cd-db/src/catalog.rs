@@ -703,6 +703,50 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/hyundai.json");
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "Hyundai");
+        assert!(catalog.entries.iter().any(|entry| {
+            entry.model == "i30"
+                && entry.generation == "3. Generation"
+                && entry.markets == [Market::Eu]
+                && entry.fuel == Fuel::Petrol
+                && entry.engines.iter().flatten().any(|engine| {
+                    engine.displacement_l == Some(1.0)
+                        && (engine.years.start..=engine.years.end).contains(&2021)
+                })
+        }));
+        for (model, fuel, year, ratings) in [
+            ("IONIQ", Fuel::Electric, 2019, &[88.0][..]),
+            ("IONIQ", Fuel::Electric, 2020, &[100.0][..]),
+            ("IONIQ 5", Fuel::Electric, 2023, &[125.0, 168.0, 239.0][..]),
+            (
+                "IONIQ 5",
+                Fuel::Electric,
+                2025,
+                &[125.0, 168.0, 239.0, 448.0][..],
+            ),
+            ("IONIQ 6", Fuel::Electric, 2025, &[111.0, 168.0, 239.0][..]),
+            ("Kona", Fuel::Electric, 2023, &[150.0][..]),
+            ("Kona", Fuel::Electric, 2025, &[99.0, 150.0][..]),
+            ("Nexo", Fuel::HydrogenFuelCell, 2025, &[120.0][..]),
+            (
+                "Tucson Fuel Cell",
+                Fuel::HydrogenFuelCell,
+                2017,
+                &[100.0][..],
+            ),
+        ] {
+            let mut power: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model && entry.markets == [Market::Us] && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .filter_map(|engine| engine.power_kw)
+                .collect();
+            power.sort_by(f64::total_cmp);
+            assert_eq!(power, ratings, "{model} {year}");
+        }
         for (displacement, start) in [(1.6, 2019), (2.0, 2018)] {
             assert!(catalog.entries.iter().any(|entry| {
                 entry.model == "Tucson"
