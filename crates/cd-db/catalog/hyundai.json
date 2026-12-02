@@ -457,10 +457,12 @@
     {
       "model": "H350",
       "generation": "1. Generation",
-      "years": {"start": 2016, "end": 2019},
+      "years": {"start": 2015, "end": 2019},
       "markets": ["eu"],
       "fuel": "diesel",
       "source": [
+        {"url": "https://www.auto-medienportal.net/artikel/detail/31062", "note": "Period German reporting lists the original panel van and chassis cab in June 2015."},
+        {"url": "https://www.hyundai.news/newsroom/dam/de/Pressemappen/H350_Cargo/h350_cargo_2015_3_technische_daten_d.pdf", "note": "Hyundai Germany's July 2015 specifications identify the Euro 5 diesel Cargo model."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/h350/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
     },
@@ -532,20 +534,22 @@
     {
       "model": "i20",
       "generation": "2. Generation",
-      "years": {"start": 2015, "end": 2018},
+      "years": {"start": 2014, "end": 2018},
       "markets": ["eu"],
       "fuel": "diesel",
       "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/2generation/243934/", "note": "ADAC dates the five-door 1.1 CRDi to December 2014."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
     },
     {
       "model": "i20",
       "generation": "2. Generation",
-      "years": {"start": 2015, "end": 2020},
+      "years": {"start": 2014, "end": 2020},
       "markets": ["eu"],
       "fuel": "petrol",
       "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/2generation/243925/", "note": "ADAC dates the five-door 1.2 petrol to December 2014."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i20/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -597,10 +601,11 @@
     {
       "model": "i30",
       "generation": "2. Generation",
-      "years": {"start": 2013, "end": 2017},
+      "years": {"start": 2012, "end": 2017},
       "markets": ["eu"],
       "fuel": "diesel",
       "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/2generation/233511/", "note": "ADAC dates the 1.6 CRDi estate to August 2012."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -608,10 +613,11 @@
     {
       "model": "i30",
       "generation": "2. Generation",
-      "years": {"start": 2013, "end": 2017},
+      "years": {"start": 2012, "end": 2017},
       "markets": ["eu"],
       "fuel": "petrol",
       "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/2generation/231850/", "note": "ADAC dates the 1.6 GDI hatchback to March 2012."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i30/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -665,10 +671,11 @@
     {
       "model": "i40",
       "generation": "1. Generation",
-      "years": {"start": 2012, "end": 2019},
+      "years": {"start": 2011, "end": 2019},
       "markets": ["eu"],
       "fuel": "diesel",
       "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i40/1generation/228657/", "note": "ADAC dates the 1.7 CRDi estate to September 2011."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i40/1generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i40/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i40/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -677,10 +684,11 @@
     {
       "model": "i40",
       "generation": "1. Generation",
-      "years": {"start": 2012, "end": 2019},
+      "years": {"start": 2011, "end": 2019},
       "markets": ["eu"],
       "fuel": "petrol",
       "source": [
+        {"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0344-hyundai-i40-2011-2019-benziner-bericht.pdf", "note": "ADAC's petrol guide dates the estate to September 2011 and the sedan to March 2012."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i40/1generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i40/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/i40/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}

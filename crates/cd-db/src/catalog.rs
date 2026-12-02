@@ -390,6 +390,28 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/hyundai.json");
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "Hyundai");
+        assert!(catalog.entries.iter().any(|entry| {
+            entry.model == "H350"
+                && entry.generation == "1. Generation"
+                && entry.markets.contains(&Market::Eu)
+                && entry.fuel == Fuel::Diesel
+                && entry.years.start == 2015
+        }));
+        for (model, generation, year) in [
+            ("i20", "2. Generation", 2014),
+            ("i30", "2. Generation", 2012),
+            ("i40", "1. Generation", 2011),
+        ] {
+            for fuel in [Fuel::Petrol, Fuel::Diesel] {
+                assert!(catalog.entries.iter().any(|entry| {
+                    entry.model == model
+                        && entry.generation == generation
+                        && entry.markets.contains(&Market::Eu)
+                        && entry.fuel == fuel
+                        && (entry.years.start..=entry.years.end).contains(&year)
+                }));
+            }
+        }
         for (market, model, fuel) in [
             (Market::Eu, "IONIQ 9", Fuel::Electric),
             (Market::Us, "Nexo", Fuel::HydrogenFuelCell),
