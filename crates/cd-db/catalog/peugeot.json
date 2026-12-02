@@ -799,20 +799,22 @@
     {
       "model": "Bipper",
       "generation": "1. Generation",
-      "years": {"start": 2009, "end": 2015},
+      "years": {"start": 2008, "end": 2015},
       "markets": ["eu"],
       "fuel": "diesel",
       "source": [
+        {"url": "https://www.autoflotte.de/nachrichten/autohersteller/peugeot-veroeffentlicht-bipper-preise-3096173", "note": "Period German reporting prices the 1.4 HDi panel van for February 2008."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/bipper/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
     },
     {
       "model": "Bipper",
       "generation": "1. Generation",
-      "years": {"start": 2009, "end": 2010},
+      "years": {"start": 2008, "end": 2010},
       "markets": ["eu"],
       "fuel": "petrol",
       "source": [
+        {"url": "https://www.autoflotte.de/nachrichten/autohersteller/peugeot-veroeffentlicht-bipper-preise-3096173", "note": "Period German reporting prices the 1.4 petrol panel van for February 2008."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/bipper/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
     },

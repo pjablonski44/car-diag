@@ -763,6 +763,8 @@ mod tests {
             ("3008", Fuel::DieselHybrid, 2012),
             ("3008", Fuel::PetrolPlugInHybrid, 2022),
             ("408", Fuel::Electric, 2025),
+            ("Bipper", Fuel::Diesel, 2008),
+            ("Bipper", Fuel::Petrol, 2008),
             ("Expert", Fuel::Electric, 2020),
         ] {
             assert!(catalog.entries.iter().any(|entry| {
