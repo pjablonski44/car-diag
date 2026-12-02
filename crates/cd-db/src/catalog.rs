@@ -662,6 +662,25 @@ mod tests {
     }
 
     #[test]
+    fn loads_subaru_catalog() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/subaru.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert_eq!(catalog.make, "Subaru");
+        for (market, model, fuel, year) in [
+            (Market::Eu, "Crosstrek", Fuel::PetrolHybrid, 2025),
+            (Market::Us, "Crosstrek", Fuel::PetrolPlugInHybrid, 2022),
+            (Market::Us, "Outback", Fuel::Petrol, 2004),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.markets.contains(&market)
+                    && entry.fuel == fuel
+                    && (entry.years.start..=entry.years.end).contains(&year)
+            }));
+        }
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
