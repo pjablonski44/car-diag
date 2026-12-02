@@ -1,0 +1,1856 @@
+{
+  "version": 1,
+  "make": "Kia",
+  "entries": [
+    {
+      "model": "Amanti",
+      "generation": "First generation",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Amanti)."},
+        {"url": "https://www.cars.com/research/kia-amanti/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Borrego",
+      "generation": "First generation",
+      "years": {"start": 2009, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Borrego 2WD, Borrego 4WD)."},
+        {"url": "https://www.kiamedia.com/us/en/media/pressreleases/3572/2009-all-new-kia-borrego", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Cadenza",
+      "generation": "First generation",
+      "years": {"start": 2014, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Cadenza)."},
+        {"url": "https://www.cars.com/research/kia-cadenza/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Cadenza",
+      "generation": "Second generation",
+      "years": {"start": 2017, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Cadenza)."},
+        {"url": "https://www.cars.com/research/kia-cadenza/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Carens",
+      "generation": "FC",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/carens/fc/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Carens",
+      "generation": "FJ",
+      "years": {"start": 2002, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/carens/fj/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Carens",
+      "generation": "FJ",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/carens/fj/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Carens",
+      "generation": "UN",
+      "years": {"start": 2006, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/carens/un/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Carens",
+      "generation": "UN",
+      "years": {"start": 2006, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/carens/un/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Carens",
+      "generation": "RP",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/carens/rp-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/carens/rp/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Carens",
+      "generation": "RP",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/carens/rp-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/carens/rp/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Carnival",
+      "generation": "UP",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/carnival/up-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/carnival/up/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Carnival",
+      "generation": "UP",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/carnival/up-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Carnival",
+      "generation": "VQ",
+      "years": {"start": 2006, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/carnival/vq/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Carnival",
+      "generation": "VQ",
+      "years": {"start": 2006, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/carnival/vq/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Carnival",
+      "generation": "KA4",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Carnival)."},
+        {"url": "https://www.cars.com/research/kia-carnival/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Carnival",
+      "generation": "KA4",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Carnival Hybrid)."},
+        {"url": "https://www.cars.com/research/kia-carnival/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Ceed",
+      "generation": "ED",
+      "years": {"start": 2007, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0306-kia-ceed-2007-2013-diesel-bericht.pdf", "note": "ADAC documents the first-generation cee'd diesel hatchback and wagon."}
+      ]
+    },
+    {
+      "model": "Ceed",
+      "generation": "ED",
+      "years": {"start": 2007, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0305-kia-ceed-2007-2013-benziner-bericht.pdf", "note": "ADAC documents the first-generation cee'd petrol hatchback and wagon."}
+      ]
+    },
+    {
+      "model": "Ceed",
+      "generation": "JD",
+      "years": {"start": 2012, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.n-tv.de/auto/Angriff-auf-die-Kompaktklasse-article6364806.html", "note": "Period German reporting lists diesel engines in the 2012 five-door launch range."},
+        {"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0335-kia-ceed-2012-2018-bericht.pdf", "note": "ADAC covers the second-generation cee'd hatchback and wagon through 2018."}
+      ]
+    },
+    {
+      "model": "Ceed",
+      "generation": "JD",
+      "years": {"start": 2012, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.n-tv.de/auto/Angriff-auf-die-Kompaktklasse-article6364806.html", "note": "Period German reporting lists petrol engines in the 2012 five-door launch range."},
+        {"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0335-kia-ceed-2012-2018-bericht.pdf", "note": "ADAC covers the second-generation cee'd hatchback and wagon through 2018."}
+      ]
+    },
+    {
+      "model": "Ceed",
+      "generation": "CD",
+      "years": {"start": 2018, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ceed/cd/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ceed",
+      "generation": "CD",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ceed/cd-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ceed/cd/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ceed",
+      "generation": "CD",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://press.kia.com/fr/fr/home/press-releases/2020/kia-motors-france-lance-la-commercialisation-des-versions-hybrides-rechargeables-des-modeles-ceed-sw-et-x-ceed.html", "note": "Kia France confirms 2020 Ceed Sportswagon PHEV sales."},
+        {"url": "https://press.kia.com/sk/sk/home/media-resouces/press-releases/2021/inovovany-rad-kia-ceed.html", "note": "Kia Slovakia identifies the plug-in hybrid Sportswagon in the 2021 facelift range."},
+        {"url": "https://www.auto-preisliste.de/download-preislisten-aller-marken/38-kia/1805-kia-ceed-cd-2018/46610-2024-04-preisliste-kia-ceed-sw-plug-in-hybrid?tmpl=component", "note": "The archive lists Kia's April 2024 German Ceed Sportswagon plug-in hybrid price list."}
+      ]
+    },
+    {
+      "model": "Ceed",
+      "generation": "CD",
+      "years": {"start": 2020, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://press.kia.com/es/es/home/notas-de-prensa/press-releases/2020/kia-motors-lanza-al-mercado-versiones-hibridas-de-48v-para-la-ga.html", "note": "Kia Spain confirms the 48 V 1.6 diesel was on sale in the Ceed family in September 2020."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ceed/cd-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ceed/cd/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ceed",
+      "generation": "CD",
+      "years": {"start": 2021, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ceed/cd/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ceed",
+      "generation": "CD",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ceed/cd-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Cerato",
+      "generation": "FE",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/cerato/fe/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Cerato",
+      "generation": "FE",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/cerato/fe/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Clarus",
+      "generation": "GC",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/clarus/gc-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "e-Soul",
+      "generation": "SK3",
+      "years": {"start": 2019, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/soul/sk3/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "EV3",
+      "generation": "SV1",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ev3/sv1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "EV4",
+      "generation": "SZ1E/CT1",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ev4/sz1e-ct1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "EV5",
+      "generation": "OV1",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ev5/ov1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "EV6",
+      "generation": "CV",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ev6/cv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ev6/cv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "EV6",
+      "generation": "CV",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. EV6 AWD (Long Range), EV6 AWD GT, EV6 Long Range AWD (19 inch Wheels))."},
+        {"url": "https://www.cars.com/research/kia-ev6/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "EV9",
+      "generation": "MV1",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ev9/mv1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "EV9",
+      "generation": "MV1",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. EV9 Long Range AWD, EV9 Long Range AWD GT-Line, EV9 Long Range RWD)."},
+        {"url": "https://www.cars.com/research/kia-ev9/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Forte",
+      "generation": "TD",
+      "years": {"start": 2010, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Forte, Forte Eco, Forte Koup)."},
+        {"url": "https://www.cars.com/research/kia-forte/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Forte",
+      "generation": "YD",
+      "years": {"start": 2014, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Forte, Forte 5, Forte Eco)."},
+        {"url": "https://www.cars.com/research/kia-forte/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Forte",
+      "generation": "BD",
+      "years": {"start": 2019, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Forte, Forte FE)."},
+        {"url": "https://www.cars.com/research/kia-forte/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Joice",
+      "generation": "M300",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/joice/m300/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "K4",
+      "generation": "CL4M",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/k4/cl4m/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "K4",
+      "generation": "CL4M",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/k4/cl4m/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "K4",
+      "generation": "CL4",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. K4)."},
+        {"url": "https://www.cars.com/research/kia-k4/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "K5",
+      "generation": "DL3",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. K5, K5 AWD)."},
+        {"url": "https://www.cars.com/research/kia-k5/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "K900",
+      "generation": "KH",
+      "years": {"start": 2015, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. K900)."},
+        {"url": "https://www.cars.com/research/kia-k900/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "K900",
+      "generation": "RJ",
+      "years": {"start": 2019, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. K900)."},
+        {"url": "https://www.cars.com/research/kia-k900/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Magentis",
+      "generation": "GD",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/magentis/gd-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/magentis/gd/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Magentis",
+      "generation": "MG",
+      "years": {"start": 2006, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/magentis/mg-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/magentis/mg/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Magentis",
+      "generation": "MG",
+      "years": {"start": 2006, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/magentis/mg-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/magentis/mg/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Niro",
+      "generation": "DE",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/niro/de-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/niro/de/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Niro",
+      "generation": "DE",
+      "years": {"start": 2017, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/niro/de-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/niro/de/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Niro",
+      "generation": "DE",
+      "years": {"start": 2019, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.presseportal.de/pm/33685/4064160", "note": "Kia Germany announces the first e-Niro for early 2019."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/niro/de-facelift/296381/", "note": "ADAC lists the first-generation facelift e-Niro."}
+      ]
+    },
+    {
+      "model": "Niro",
+      "generation": "SG2",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/niro/sg2/325591/", "note": "German SG2 Niro EV listing from 2022."},
+        {"url": "https://www.kia.com/de/modelle/niro/entdecken/", "note": "Kia's German Niro EV model listing."}
+      ]
+    },
+    {
+      "model": "Niro",
+      "generation": "SG2",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/niro/sg2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Niro",
+      "generation": "SG2",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/niro/sg2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Niro",
+      "generation": "DE",
+      "years": {"start": 2017, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Niro, Niro FE, Niro Touring)."},
+        {"url": "https://www.cars.com/research/kia-niro/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Niro",
+      "generation": "DE",
+      "years": {"start": 2018, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Niro Plug-in Hybrid)."},
+        {"url": "https://www.cars.com/research/kia-niro/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Niro",
+      "generation": "DE",
+      "years": {"start": 2019, "end": 2022},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Niro Electric)."},
+        {"url": "https://www.cars.com/research/kia-niro/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Niro",
+      "generation": "SG2",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Niro Electric)."},
+        {"url": "https://www.cars.com/research/kia-niro/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Niro",
+      "generation": "SG2",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Niro, Niro FE)."},
+        {"url": "https://www.cars.com/research/kia-niro/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Niro",
+      "generation": "SG2",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Niro Plug-in Hybrid)."},
+        {"url": "https://www.cars.com/research/kia-niro/", "note": "US nameplate and series history."},
+        {"url": "https://www.kiamedia.com/us/en/media/pressreleases/21118/kia-announces-2024-niro-plug-in-hybrid-pricing", "note": "Kia America directly confirms MY2024 Niro plug-in hybrid retail pricing."}
+      ]
+    },
+    {
+      "model": "Opirus",
+      "generation": "LD",
+      "years": {"start": 2003, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/opirus/ld-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/opirus/ld/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Optima",
+      "generation": "TF",
+      "years": {"start": 2012, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/optima/tf-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/optima/tf/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Optima",
+      "generation": "TF",
+      "years": {"start": 2013, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/optima/tf-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/optima/tf/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Optima",
+      "generation": "TF",
+      "years": {"start": 2013, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/optima/tf-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/optima/tf/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Optima",
+      "generation": "JF",
+      "years": {"start": 2016, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/optima/jf/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Optima",
+      "generation": "JF",
+      "years": {"start": 2016, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/optima/jf/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Optima",
+      "generation": "JF",
+      "years": {"start": 2016, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.presseportal.de/en/pm/33685/3437002", "note": "Kia Germany dates the Optima plug-in hybrid sedan's market launch to September 2016."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/optima/jf/280052/", "note": "ADAC dates the pre-facelift plug-in hybrid Sportswagon from July 2017 through August 2018."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/optima/jf-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Optima",
+      "generation": "MS",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Optima)."},
+        {"url": "https://www.cars.com/research/kia-optima/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Optima",
+      "generation": "MG",
+      "years": {"start": 2006, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Optima)."},
+        {"url": "https://www.cars.com/research/kia-optima-2006/", "note": "US nameplate and series history."},
+        {"url": "https://www.cars.com/research/kia-optima/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Optima",
+      "generation": "TF",
+      "years": {"start": 2011, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Optima)."},
+        {"url": "https://www.cars.com/research/kia-optima/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Optima",
+      "generation": "TF",
+      "years": {"start": 2011, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Optima Hybrid, Optima Hybrid EX)."},
+        {"url": "https://www.cars.com/research/kia-optima/", "note": "US nameplate and series history."},
+        {"url": "https://www.kiamedia.com/us/en/media/pressreleases/10899/2016-optima-hybrid-overview", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Optima",
+      "generation": "JF",
+      "years": {"start": 2016, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Optima, Optima FE, Optima S)."},
+        {"url": "https://www.cars.com/research/kia-optima/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Optima",
+      "generation": "JF",
+      "years": {"start": 2017, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Optima Hybrid)."},
+        {"url": "https://www.cars.com/research/kia-optima/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Optima",
+      "generation": "JF",
+      "years": {"start": 2017, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Optima Plug-in Hybrid)."},
+        {"url": "https://www.cars.com/research/kia-optima/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Picanto",
+      "generation": "BA",
+      "years": {"start": 2004, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/picanto/ba-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/picanto/ba-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/picanto/ba/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Picanto",
+      "generation": "BA",
+      "years": {"start": 2005, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/picanto/ba/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Picanto",
+      "generation": "TA",
+      "years": {"start": 2011, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/picanto/ta-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/picanto/ta/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Picanto",
+      "generation": "JA",
+      "years": {"start": 2017, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/picanto/ja-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/picanto/ja-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/picanto/ja/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "ProCeed",
+      "generation": "ED",
+      "years": {"start": 2008, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ceed/ed-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ceed/ed/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "ProCeed",
+      "generation": "ED",
+      "years": {"start": 2008, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ceed/ed-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ceed/ed/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "ProCeed",
+      "generation": "JD",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ceed/jd-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ceed/jd/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "ProCeed",
+      "generation": "JD",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ceed/jd-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ceed/jd/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "ProCeed",
+      "generation": "CD",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ceed/cd-facelift/335187/", "note": "ADAC dates this German-market CD ProCeed petrol variant from 2024 to 2025."}
+      ]
+    },
+    {
+      "model": "PV5 Cargo",
+      "generation": "First generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.presseportal.de/pm/33685/6039477", "note": "Kia Germany's 2025 order opening for the electric PV5 Cargo."},
+        {"url": "https://press.kia.com/content/dam/kiapress/DE/Germany/pressemitteilungen/produkt/2025/25_10_09_kia_pv5_setzt_massstaebe_bei_leichten_nutzfahrzeugen/PM_Kia_PV5_setzt_Massstaebe_bei_leichten_Nutzfahrzeugen.pdf", "note": "Kia Germany's 2025 commercial launch press release."}
+      ]
+    },
+    {
+      "model": "PV5 Passenger",
+      "generation": "1. Generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/pv5/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Retona",
+      "generation": "CE",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/retona/ce/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Rio",
+      "generation": "DC",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/rio/dc-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/rio/dc/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Rio",
+      "generation": "JB",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/rio/jb-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/rio/jb/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Rio",
+      "generation": "JB",
+      "years": {"start": 2005, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/rio/jb-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/rio/jb/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Rio",
+      "generation": "UB",
+      "years": {"start": 2011, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/rio/ub-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/rio/ub/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Rio",
+      "generation": "UB",
+      "years": {"start": 2011, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/rio/ub-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/rio/ub/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Rio",
+      "generation": "YB",
+      "years": {"start": 2017, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/rio/yb/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Rio",
+      "generation": "YB",
+      "years": {"start": 2017, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/rio/yb-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/rio/yb/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Rio",
+      "generation": "YB",
+      "years": {"start": 2020, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/rio/yb-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Rio",
+      "generation": "DC",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Rio)."},
+        {"url": "https://carbuzz.com/cars/kia/rio/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Rio",
+      "generation": "JB",
+      "years": {"start": 2006, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Rio)."},
+        {"url": "https://carbuzz.com/cars/kia/rio/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Rio",
+      "generation": "UB",
+      "years": {"start": 2012, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Rio, Rio Eco)."},
+        {"url": "https://carbuzz.com/cars/kia/rio/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Rio",
+      "generation": "YB",
+      "years": {"start": 2018, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Rio)."},
+        {"url": "https://carbuzz.com/cars/kia/rio/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Rondo",
+      "generation": "UN",
+      "years": {"start": 2007, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Rondo)."},
+        {"url": "https://www.cars.com/research/kia-rondo/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sedona",
+      "generation": "GQ",
+      "years": {"start": 2002, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sedona)."},
+        {"url": "https://www.cars.com/research/kia-sedona/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sedona",
+      "generation": "VQ",
+      "years": {"start": 2006, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sedona)."},
+        {"url": "https://www.cars.com/research/kia-sedona/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sedona",
+      "generation": "VQ",
+      "years": {"start": 2014, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sedona)."},
+        {"url": "https://www.cars.com/research/kia-sedona/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sedona",
+      "generation": "YP",
+      "years": {"start": 2015, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sedona, Sedona SX, Sedona SXL)."},
+        {"url": "https://www.cars.com/research/kia-sedona/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Seltos",
+      "generation": "SP2",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Seltos AWD, Seltos FWD)."},
+        {"url": "https://www.cars.com/research/kia-seltos/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sephia",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sephia)."},
+        {"url": "https://en.wikipedia.org/wiki/Kia_Sephia", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sephia",
+      "generation": "Second generation",
+      "years": {"start": 1998, "end": 2001},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sephia, Sephia/Spectra)."},
+        {"url": "https://en.wikipedia.org/wiki/Kia_Sephia", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Shuma",
+      "generation": "I",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/shuma/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Shuma",
+      "generation": "II",
+      "years": {"start": 2001, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/shuma/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": "JC",
+      "years": {"start": 2002, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sorento/jc-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sorento/jc/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": "JC",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sorento/jc-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sorento/jc/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": "XM",
+      "years": {"start": 2009, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sorento/xm-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sorento/xm/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": "XM",
+      "years": {"start": 2009, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sorento/xm-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sorento/xm/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": "UM",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sorento/um-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sorento/um/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": "UM",
+      "years": {"start": 2017, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sorento/um-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": "MQ4",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sorento/mq4-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sorento/mq4/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": "MQ4",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sorento/mq4-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sorento/mq4/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": "MQ4",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sorento/mq4-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sorento/mq4/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": "BL",
+      "years": {"start": 2003, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sorento 2WD, Sorento 4WD)."},
+        {"url": "https://carbuzz.com/cars/kia/sorento/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": "XM",
+      "years": {"start": 2011, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sorento 2WD, Sorento 4WD, Sorento AWD)."},
+        {"url": "https://carbuzz.com/cars/kia/sorento/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": "UM",
+      "years": {"start": 2016, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sorento AWD, Sorento FE AWD, Sorento FWD)."},
+        {"url": "https://carbuzz.com/cars/kia/sorento/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": "MQ4",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sorento AWD, Sorento FWD)."},
+        {"url": "https://carbuzz.com/cars/kia/sorento/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": "MQ4",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sorento Hybrid, Sorento Hybrid AWD, Sorento Hybrid FWD)."},
+        {"url": "https://carbuzz.com/cars/kia/sorento/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": "MQ4",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sorento Plug-in Hybrid)."},
+        {"url": "https://carbuzz.com/cars/kia/sorento/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Soul",
+      "generation": "AM",
+      "years": {"start": 2009, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/soul/am-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/soul/am/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Soul",
+      "generation": "AM",
+      "years": {"start": 2009, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/soul/am-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/soul/am/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Soul",
+      "generation": "PS",
+      "years": {"start": 2014, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/soul/ps-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/soul/ps/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Soul",
+      "generation": "PS",
+      "years": {"start": 2014, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/soul/ps-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/soul/ps/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Soul",
+      "generation": "AM",
+      "years": {"start": 2010, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Soul, Soul Eco)."},
+        {"url": "https://www.cars.com/research/kia-soul/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Soul",
+      "generation": "PS",
+      "years": {"start": 2014, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Soul, Soul ECO dynamics)."},
+        {"url": "https://www.cars.com/research/kia-soul/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Soul",
+      "generation": "SK3",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Soul, Soul Eco dynamics)."},
+        {"url": "https://www.cars.com/research/kia-soul/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Soul EV",
+      "generation": "PS derivative",
+      "years": {"start": 2014, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.motor-talk.de/news/elektrischer-kia-soul-kommt-nach-deutschland-t5055813.html", "note": "German Soul EV market launch in 2014."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/soul/ps/243121/", "note": "ADAC dates the German-market original Soul EV 27 kWh through July 2016."}
+      ]
+    },
+    {
+      "model": "Soul EV",
+      "generation": "PS derivative",
+      "years": {"start": 2015, "end": 2019},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Soul Electric)."},
+        {"url": "https://www.cars.com/research/kia-soul_ev/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Spectra",
+      "generation": "FB",
+      "years": {"start": 2000, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA lists the gasoline Sephia/Spectra together for these model years."},
+        {"url": "https://en.wikipedia.org/wiki/Kia_Sephia", "note": "Early US Spectra hatchback was introduced alongside the Sephia sedan."}
+      ]
+    },
+    {
+      "model": "Spectra",
+      "generation": "LD",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Spectra)."},
+        {"url": "https://en.wikipedia.org/wiki/Kia_Cerato", "note": "US nameplate and series history."},
+        {"url": "https://en.wikipedia.org/wiki/Kia_Sephia", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": "JA",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/ja-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": "JE",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/je-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/je-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/je/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": "JE",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/je-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/je-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/je/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": "SL",
+      "years": {"start": 2010, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/sl-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/sl/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": "SL",
+      "years": {"start": 2010, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/sl-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/sl/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": "QL",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/ql-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/ql/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": "QL",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/ql-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/ql/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": "QL",
+      "years": {"start": 2018, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/ql-facelift/292502/", "note": "ADAC dates the 2.0 CRDi Eco-Dynamics+ diesel mild hybrid from July 2018."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/ql-facelift/303222/", "note": "ADAC dates a later 2.0 CRDi Eco-Dynamics+ variant through January 2022."}
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": "NQ5",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/nq5/322644/", "note": "ADAC identifies the launch-era 48 V CRDi on the NQ5 Sportage."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/nq5-facelift/341144/", "note": "ADAC identifies a 2025 facelift 48 V diesel variant."}
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": "NQ5",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://press.kia.com/es/es/home/notas-de-prensa/press-releases/2022/el-nuevo-kia-sportage--un-atractivo-suv-hecho-a-medida-para-euro.html", "note": "Kia Spain distinguishes the 115 CV conventional diesel from the 136 CV mild hybrid."},
+        {"url": "https://www.km77.com/coches/kia/sportage/2022/estandar/estandar/sportage-16-crdi-drive-85-kw-115-cv-4x2/datos", "note": "KM77 dates Spain's conventional 1.6 CRDi 115 CV to 2022–2025."}
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": "NQ5",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/nq5-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/nq5/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": "NQ5",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/nq5-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/nq5/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": "NQ5",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/nq5/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": "JA",
+      "years": {"start": 1996, "end": 2002},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sportage 2WD, Sportage 4WD)."},
+        {"url": "https://carbuzz.com/cars/kia/sportage/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": "KM",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sportage 2WD, Sportage 4WD)."},
+        {"url": "https://carbuzz.com/cars/kia/sportage/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": "SL",
+      "years": {"start": 2011, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sportage 2WD, Sportage 4WD, Sportage AWD)."},
+        {"url": "https://carbuzz.com/cars/kia/sportage/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": "QL",
+      "years": {"start": 2017, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sportage AWD, Sportage FE AWD, Sportage FE FWD)."},
+        {"url": "https://carbuzz.com/cars/kia/sportage/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": "NQ5",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sportage AWD, Sportage FWD, Sportage X-pro)."},
+        {"url": "https://carbuzz.com/cars/kia/sportage/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": "NQ5",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sportage Hybrid AWD, Sportage Hybrid FWD)."},
+        {"url": "https://carbuzz.com/cars/kia/sportage/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": "NQ5",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sportage Plug-in Hybrid)."},
+        {"url": "https://carbuzz.com/cars/kia/sportage/generations/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Stinger",
+      "generation": "CK",
+      "years": {"start": 2017, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/stinger/ck/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Stinger",
+      "generation": "CK",
+      "years": {"start": 2017, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/stinger/ck/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Stinger",
+      "generation": "CK",
+      "years": {"start": 2018, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Stinger AWD, Stinger RWD)."},
+        {"url": "https://www.cars.com/research/kia-stinger/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Stonic",
+      "generation": "YB",
+      "years": {"start": 2017, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/stonic/yb/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Stonic",
+      "generation": "YB",
+      "years": {"start": 2017, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/stonic/yb-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/stonic/yb/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Stonic",
+      "generation": "YB",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/stonic/yb-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/stonic/yb/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Telluride",
+      "generation": "ON",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Telluride AWD, Telluride FWD)."},
+        {"url": "https://www.cars.com/research/kia-telluride/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Venga",
+      "generation": "YN",
+      "years": {"start": 2010, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/venga/yn-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/venga/yn/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Venga",
+      "generation": "YN",
+      "years": {"start": 2010, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/venga/yn-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/venga/yn/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XCeed",
+      "generation": "CD",
+      "years": {"start": 2019, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/xceed/cd/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XCeed",
+      "generation": "CD",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/xceed/cd-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/xceed/cd/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XCeed",
+      "generation": "CD",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/xceed/cd-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/xceed/cd/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://press.kia.com/fr/fr/home/press-releases/2020/kia-motors-france-lance-la-commercialisation-des-versions-hybrides-rechargeables-des-modeles-ceed-sw-et-x-ceed.html", "note": "Kia France confirms 2020 XCeed PHEV sales."}
+      ]
+    },
+    {
+      "model": "XCeed",
+      "generation": "CD",
+      "years": {"start": 2020, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://press.kia.com/es/es/home/notas-de-prensa/press-releases/2020/kia-motors-lanza-al-mercado-versiones-hibridas-de-48v-para-la-ga.html", "note": "Kia Spain confirms the 48 V XCeed diesel was on sale in September 2020."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/xceed/cd-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/xceed/cd/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XCeed",
+      "generation": "CD",
+      "years": {"start": 2021, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/xceed/cd/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    }
+  ]
+}
