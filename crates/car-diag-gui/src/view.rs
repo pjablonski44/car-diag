@@ -517,6 +517,7 @@ fn dtcs(ui: &mut Ui, model: &mut Model) {
         );
     }
     fault_table(ui, model);
+    freeze_frame(ui, model);
     if !model.dtcs.is_empty() {
         ui.horizontal_wrapped(|ui| {
             let label = ui.label("New read-only report path");
@@ -641,7 +642,6 @@ fn fault_table(ui: &mut Ui, model: &mut Model) {
         }
     });
     if let Some(dtc) = model.selected_dtc.and_then(|index| model.dtcs.get(index)) {
-        let mut snapshot = None;
         ui.group(|ui| {
             ui.strong(format!(
                 "{} details",
@@ -655,52 +655,53 @@ fn fault_table(ui: &mut Ui, model: &mut Model) {
                     "The ECU has retained this emissions fault. It cannot be cleared by this tool."
                 }
             });
-            ui.label("Freeze frame (when reported by this ECU for this code)");
-            if let (Some(source), Some(code)) = (dtc.source, dtc.code.as_ref()) {
-                ui.add_enabled_ui(model.connected && model.busy.is_none(), |ui| {
-                    ui.horizontal_wrapped(|ui| {
-                        let label = ui.label("Frame index");
-                        if ui
-                            .add(egui::DragValue::new(&mut model.freeze_index))
-                            .labelled_by(label.id)
-                            .changed()
-                        {
-                            model.freeze_rows.clear();
-                        }
-                        let label = ui.label("Snapshot PID (hex)");
-                        if ui
-                            .add(
-                                egui::DragValue::new(&mut model.freeze_pid)
-                                    .hexadecimal(2, false, true),
-                            )
-                            .labelled_by(label.id)
-                            .changed()
-                        {
-                            model.freeze_rows.clear();
-                        }
-                        if ui.button("Read freeze frame").clicked() {
-                            snapshot = Some(Job::FreezeFrame {
-                                index: model.freeze_index,
-                                pid: model.freeze_pid,
-                                source,
-                                code: code.clone(),
-                            });
-                        }
-                    });
-                });
-            } else {
-                ui.label("A reply without an ECU address cannot be attributed to this fault.");
+        });
+    }
+}
+
+fn freeze_frame(ui: &mut Ui, model: &mut Model) {
+    let fault = model.selected_dtc.and_then(|index| model.dtcs.get(index));
+    let filter = fault.and_then(|fault| fault.source.zip(fault.code.clone()));
+    if let Some((source, code)) = &filter {
+        ui.label(format!("Freeze frame for ECU {source:X} · {code}"));
+    } else if fault.is_some() {
+        ui.label("The fault has no ECU address. Reading standalone freeze frames instead.");
+    } else {
+        ui.label("Standalone freeze frame — no DTC read required");
+    }
+    ui.add_enabled_ui(model.connected && model.busy.is_none(), |ui| {
+        ui.horizontal_wrapped(|ui| {
+            let label = ui.label("Frame index");
+            if ui
+                .add(egui::DragValue::new(&mut model.freeze_index))
+                .labelled_by(label.id)
+                .changed()
+            {
+                model.freeze_rows.clear();
             }
-            if model.selected_dtc.is_some() {
-                for row in &model.freeze_rows {
-                    ui.label(row);
-                }
+            let label = ui.label("Snapshot PID (hex)");
+            if ui
+                .add(egui::DragValue::new(&mut model.freeze_pid).hexadecimal(2, false, true))
+                .labelled_by(label.id)
+                .changed()
+            {
+                model.freeze_rows.clear();
+            }
+            if ui.button("Read freeze frame").clicked() {
+                model.freeze_rows.clear();
+                model.send(
+                    Job::FreezeFrame {
+                        index: model.freeze_index,
+                        pid: model.freeze_pid,
+                        filter,
+                    },
+                    "Reading freeze frame",
+                );
             }
         });
-        if let Some(snapshot) = snapshot {
-            model.freeze_rows.clear();
-            model.send(snapshot, "Reading freeze frame");
-        }
+    });
+    for row in &model.freeze_rows {
+        ui.label(row);
     }
 }
 
@@ -785,6 +786,27 @@ mod tests {
         harness.get_by_label("P0300").click();
         harness.run();
         harness.get_by_label("P0300 details");
+    }
+
+    #[test]
+    fn freeze_frame_can_dispatch_without_a_prior_dtc_read() {
+        let (mut model, jobs, _results) = crate::state::tests::fixture();
+        model.screen = Screen::Dtcs;
+        model.connected = true;
+        let mut harness = Harness::builder()
+            .with_size(egui::vec2(1000.0, 720.0))
+            .build_ui_state(show, model);
+        harness.get_by_label("Read freeze frame").click();
+        harness.run_steps(2);
+        assert!(matches!(
+            jobs.try_recv(),
+            Ok(Job::FreezeFrame {
+                index: 0,
+                pid: 0x0c,
+                filter: None
+            })
+        ));
+        assert!(jobs.try_recv().is_err());
     }
 
     #[test]

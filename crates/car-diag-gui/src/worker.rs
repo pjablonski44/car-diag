@@ -92,8 +92,7 @@ pub(crate) enum Job {
     FreezeFrame {
         index: u8,
         pid: u8,
-        source: u32,
-        code: String,
+        filter: Option<(u32, String)>,
     },
     ExportFaults(PathBuf, Vec<DtcRow>),
     LiveBatch(crate::live::Request),
@@ -295,15 +294,12 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                 Job::Vin => vin(link).map(Data::Vin),
                 Job::Dtcs => dtcs(link).map(Data::Dtcs),
                 Job::DtcsFiltered(category) => read_dtcs(link, Some(category)).map(Data::Dtcs),
-                Job::FreezeFrame {
-                    index,
-                    pid,
-                    source,
-                    code,
-                } => {
+                Job::FreezeFrame { index, pid, filter } => {
                     let mut frames = read::freeze_frames(&mut link.adapter, index, pid)
                         .map_err(|err| err.to_string())?;
-                    frames.retain(|frame| frame.source == source && frame.code == code);
+                    if let Some((source, code)) = filter {
+                        frames.retain(|frame| frame.source == source && frame.code == code);
+                    }
                     Ok(Data::FreezeFrame(read::freeze_frame_lines(
                         &frames, index, pid,
                     )))
@@ -1065,7 +1061,7 @@ mod tests {
             (0x7e9, "P0171", "no attributable"),
         ] {
             assert!(matches!(
-                execute(&mut session, Job::FreezeFrame { index: 0, pid: 0x0c, source, code: code.into() }),
+                execute(&mut session, Job::FreezeFrame { index: 0, pid: 0x0c, filter: Some((source, code.into())) }),
                 Ok(Data::FreezeFrame(rows)) if rows.iter().any(|row| row.contains(expected))
             ));
         }
@@ -1081,6 +1077,27 @@ mod tests {
         assert!(
             matches!(execute(&mut session, Job::Dtcs), Ok(Data::Dtcs(rows)) if rows.iter().any(|row| row.code.as_deref() == Some("P0171")))
         );
+    }
+
+    #[test]
+    fn replays_standalone_cli_freeze_frame_without_any_dtc_reads() {
+        let mut trace = Vec::new();
+        let mut recorded = Adapter::new(
+            RecordingTransport::new(cd_sim::Vehicle::default().transport(), &mut trace),
+            COMMAND_TIMEOUT,
+        );
+        recorded.initialize().unwrap();
+        recorded.detect_protocol().unwrap();
+        read::freeze_frames(&mut recorded, 0, 0x0c).unwrap();
+        drop(recorded);
+
+        let (transport, commands) = replay_with_commands(trace.as_slice()).unwrap();
+        let mut session =
+            Some(start_replay(Box::new(transport), &commands, &mut Vec::new()).unwrap());
+        assert!(matches!(
+            execute(&mut session, Job::FreezeFrame { index: 0, pid: 0x0c, filter: None }),
+            Ok(Data::FreezeFrame(rows)) if rows.iter().any(|row| row.contains("P0171 · Engine speed: 2200.00 rpm"))
+        ));
     }
 
     #[test]
