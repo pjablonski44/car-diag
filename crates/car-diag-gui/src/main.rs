@@ -1,3 +1,4 @@
+mod coding;
 mod help;
 mod state;
 mod tpms;
@@ -42,6 +43,12 @@ impl eframe::App for App {
             if self.model.clearing {
                 self.model.error =
                     Some("Wait for the DTC clear and readback to finish before closing.".into());
+                ctx.send_viewport_cmd(egui::ViewportCommand::CancelClose);
+                ctx.request_repaint();
+            }
+            if self.model.coding.applying {
+                self.model.error =
+                    Some("Wait for coding and readback to finish before closing.".into());
                 ctx.send_viewport_cmd(egui::ViewportCommand::CancelClose);
                 ctx.request_repaint();
             }

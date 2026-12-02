@@ -42,6 +42,7 @@ pub(crate) enum Job {
     Dtcs,
     Clear { backup: PathBuf },
     Live(u8),
+    Coding(crate::coding::Action),
 }
 
 #[derive(Debug)]
@@ -55,6 +56,7 @@ pub(crate) enum Data {
     Dtcs(Vec<DtcRow>),
     Clear(ClearReport),
     Live(Vec<String>),
+    Coding(crate::coding::Output),
 }
 
 pub(crate) struct Worker {
@@ -102,6 +104,9 @@ struct Session {
 
 fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
     match job {
+        Job::Coding(action) => crate::coding::execute(action)
+            .map(Data::Coding)
+            .map_err(|err| err.to_string()),
         Job::Scan(kind) => {
             let ports = scan_ports().map_err(|err| err.to_string())?;
             let hints =

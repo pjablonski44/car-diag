@@ -11,16 +11,18 @@ pub(crate) enum Screen {
     Live,
     Help,
     Tpms,
+    Coding,
 }
 
 impl Screen {
-    pub const ALL: [Self; 6] = [
+    pub const ALL: [Self; 7] = [
         Self::Connection,
         Self::Vehicle,
         Self::Dtcs,
         Self::Live,
         Self::Help,
         Self::Tpms,
+        Self::Coding,
     ];
 
     pub fn title(self) -> &'static str {
@@ -31,6 +33,7 @@ impl Screen {
             Self::Live => "Live PIDs",
             Self::Help => "Help & user guide",
             Self::Tpms => "TPMS radio",
+            Self::Coding => "Simulator coding",
         }
     }
 
@@ -42,6 +45,7 @@ impl Screen {
             Self::Live => "Live PIDs",
             Self::Help => "Help",
             Self::Tpms => "TPMS",
+            Self::Coding => "Coding",
         }
     }
 }
@@ -49,6 +53,7 @@ impl Screen {
 pub(crate) struct Model {
     worker: Worker,
     pub tpms: crate::tpms::Model,
+    pub coding: crate::coding::Form,
     startup_scan: bool,
     pub screen: Screen,
     pub sim: bool,
@@ -88,6 +93,7 @@ impl Model {
         Self {
             worker,
             tpms: crate::tpms::Model::default(),
+            coding: crate::coding::Form::default(),
             startup_scan: false,
             screen: Screen::default(),
             sim: false,
@@ -136,6 +142,7 @@ impl Model {
                 Ok(result) => {
                     self.busy = None;
                     self.clearing = false;
+                    self.coding.applying = false;
                     match result {
                         Ok(data) => self.apply(data),
                         Err(err) => {
@@ -148,6 +155,7 @@ impl Model {
                 Err(mpsc::TryRecvError::Disconnected) => {
                     self.busy = None;
                     self.clearing = false;
+                    self.coding.applying = false;
                     self.connected = false;
                     self.error =
                         Some("The connection worker stopped. Restart the application.".into());
@@ -201,6 +209,7 @@ impl Model {
             Data::Vin(vin) => self.vin = Some(vin),
             Data::Dtcs(codes) => self.dtcs = codes,
             Data::Live(rows) => self.live = rows,
+            Data::Coding(output) => self.coding.apply(output),
             Data::Clear(report) => {
                 self.clear_details = report.details;
                 if report.verified || report.reconnect_required {
@@ -256,6 +265,7 @@ impl Model {
         if self.sim != sim && self.busy.is_none() && !self.tpms.busy {
             self.disconnect();
             self.sim = sim;
+            self.coding.pending = None;
         }
     }
 

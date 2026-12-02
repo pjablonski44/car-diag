@@ -111,6 +111,7 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
                     Screen::Live => live(ui, model),
                     Screen::Help => help::show(ui),
                     Screen::Tpms => crate::tpms_view::show(ui, model),
+                    Screen::Coding => crate::coding::show(ui, model),
                 });
         });
 }
@@ -444,6 +445,7 @@ mod tests {
             (Screen::Live, "Read sample"),
             (Screen::Help, "Choose and connect an adapter on Ubuntu"),
             (Screen::Tpms, "See SDR and antenna guidance"),
+            (Screen::Coding, "Procedure"),
         ] {
             let (mut model, _jobs, _results) = crate::state::tests::fixture();
             model.screen = screen;
