@@ -183,6 +183,48 @@
     },
     {
       "model": "Ceed",
+      "generation": "ED",
+      "years": {"start": 2007, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0306-kia-ceed-2007-2013-diesel-bericht.pdf", "note": "ADAC documents the first-generation cee'd diesel hatchback and wagon."}
+      ]
+    },
+    {
+      "model": "Ceed",
+      "generation": "ED",
+      "years": {"start": 2007, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0305-kia-ceed-2007-2013-benziner-bericht.pdf", "note": "ADAC documents the first-generation cee'd petrol hatchback and wagon."}
+      ]
+    },
+    {
+      "model": "Ceed",
+      "generation": "JD",
+      "years": {"start": 2012, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.n-tv.de/auto/Angriff-auf-die-Kompaktklasse-article6364806.html", "note": "Period German reporting lists diesel engines in the 2012 five-door launch range."},
+        {"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0335-kia-ceed-2012-2018-bericht.pdf", "note": "ADAC covers the second-generation cee'd hatchback and wagon through 2018."}
+      ]
+    },
+    {
+      "model": "Ceed",
+      "generation": "JD",
+      "years": {"start": 2012, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.n-tv.de/auto/Angriff-auf-die-Kompaktklasse-article6364806.html", "note": "Period German reporting lists petrol engines in the 2012 five-door launch range."},
+        {"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0335-kia-ceed-2012-2018-bericht.pdf", "note": "ADAC covers the second-generation cee'd hatchback and wagon through 2018."}
+      ]
+    },
+    {
+      "model": "Ceed",
       "generation": "CD",
       "years": {"start": 2018, "end": 2021},
       "markets": ["eu"],

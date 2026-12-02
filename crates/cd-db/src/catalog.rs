@@ -430,6 +430,17 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/kia.json");
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "Kia");
+        for (generation, year) in [("ED", 2007), ("JD", 2012)] {
+            for fuel in [Fuel::Petrol, Fuel::Diesel] {
+                assert!(catalog.entries.iter().any(|entry| {
+                    entry.model == "Ceed"
+                        && entry.generation == generation
+                        && entry.markets.contains(&Market::Eu)
+                        && entry.fuel == fuel
+                        && entry.years.start == year
+                }));
+            }
+        }
         for (market, model, fuel) in [
             (Market::Eu, "EV4", Fuel::Electric),
             (Market::Us, "Carnival", Fuel::PetrolHybrid),
