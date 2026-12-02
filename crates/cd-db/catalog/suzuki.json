@@ -1,0 +1,898 @@
+{
+  "version": 1,
+  "make": "Suzuki",
+  "entries": [
+    {
+      "model": "Across",
+      "generation": "1. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"displacement_l": 2.5, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/across/1generation/315418/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Across 2.5 Plug-in-Hybrid Comfort+ E-FOUR CVT (11/20 - 04/24)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/across/1generation/334303/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Across 2.5 Plug-in-Hybrid Comfort+ E-FOUR CVT (04/24 - 08/26)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/across/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Aerio",
+      "generation": "First generation",
+      "years": {"start": 2002, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2002, "end": 2003}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/17623.shtml", "note": "EPA model year 2002 Aerio lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/18598.shtml", "note": "EPA model year 2003 Aerio lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.3, "fuel": "petrol", "years": {"start": 2004, "end": 2007}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/19665.shtml", "note": "EPA model year 2004 Aerio lists 2.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23545.shtml", "note": "EPA model year 2007 Aerio lists 2.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Aerio, Aerio 4WD, Aerio AWD)."},
+        {"url": "https://www.cars.com/research/suzuki-aerio/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Alto",
+      "generation": "4. Generation",
+      "years": {"start": 2002, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.1, "fuel": "petrol", "years": {"start": 2002, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/alto/4generation/112049/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Alto 1.1 Club (04/03 - 12/05)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/alto/4generation/110221/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Alto 1.1 GL Automatik (06/02 - 04/03)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/alto/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Alto",
+      "generation": "5. Generation",
+      "years": {"start": 2009, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.0, "fuel": "petrol", "years": {"start": 2009, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/alto/5generation/215478/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Alto 1.0 (04/09 - 03/15)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/alto/5generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Baleno",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "petrol", "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/1generation-facelift/102920/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Baleno 1.3 GS Special (02/01 - 08/02)."}]},
+        {"displacement_l": 1.6, "fuel": "petrol", "years": {"start": 2001, "end": 2001}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/1generation-facelift/983685/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Baleno 1.6 GS (03/99 - 01/01)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Baleno",
+      "generation": "2. Generation",
+      "years": {"start": 2016, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.0, "fuel": "petrol", "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/2generation/254790/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Baleno 1.0 Boosterjet Comfort (06/16 - 08/18)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/2generation/294062/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Baleno 1.0 Boosterjet Comfort (09/18 - 07/19)."}]},
+        {"displacement_l": 1.2, "fuel": "petrol", "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/2generation/254789/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Baleno 1.2 Dualjet (06/16 - 08/18)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/2generation/294059/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Baleno 1.2 Dualjet (09/18 - 07/19)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Baleno",
+      "generation": "2. Generation",
+      "years": {"start": 2016, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "petrol-hybrid", "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/2generation/254792/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Baleno 1.2 Dualjet SHVS Comfort (06/16 - 08/18)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/2generation/294061/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Baleno 1.2 Dualjet SHVS Comfort (09/18 - 07/19)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Carry",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "petrol", "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/carry/1generation/989638/", "note": "ADAC dates the German Carry through January 2002 and lists 1298 cc displacement."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/carry/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Celerio",
+      "generation": "1. Generation",
+      "years": {"start": 2014, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.0, "fuel": "petrol", "years": {"start": 2014, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/celerio/1generation/243509/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Celerio 1.0 (11/14 - 08/18)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/celerio/1generation/297341/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Celerio 1.0 Dualjet (01/19 - 07/19)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/celerio/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "e Vitara",
+      "generation": "1. Generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "engines": [
+        {"power_kw": 106, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.prd.suzuki.nl/media/documents/Suzuki_e_VITARA_Prijs-specificatielijst_jan2026_bijgewerkt_per_15dec2025.pdf", "note": "Suzuki Netherlands' December 2025 price list offers the 49 kWh front-wheel-drive variant with 106 kW maximum power."}]},
+        {"power_kw": 128, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.prd.suzuki.nl/media/documents/Suzuki_e_VITARA_Prijs-specificatielijst_jan2026_bijgewerkt_per_15dec2025.pdf", "note": "Suzuki Netherlands' December 2025 price list offers the 61 kWh front-wheel-drive variant with 128 kW maximum power."}]},
+        {"power_kw": 135, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.prd.suzuki.nl/media/documents/Suzuki_e_VITARA_Prijs-specificatielijst_jan2026_bijgewerkt_per_15dec2025.pdf", "note": "Suzuki Netherlands' December 2025 price list offers the 61 kWh AllGrip-e variant with 135 kW combined output."}, {"url": "https://www.globalsuzuki.com/globalnews/2024/1104.html", "note": "Suzuki identifies 135 kW as total drivetrain output, not the rating of either individual motor."}]}
+      ],
+      "source": [
+        {"url": "https://www.globalsuzuki.com/globalnews/2024/1104.html", "note": "Suzuki introduces the European e Vitara and publishes the three drivetrain outputs."},
+        {"url": "https://www.autoblog.nl/nieuws/in-november-verschenen-13-gloednieuwe-modellen-op-nederlands-kenteken-7192946", "note": "Dutch period reporting documents the first e Vitara registered in November 2025."}
+      ]
+    },
+    {
+      "model": "Equator",
+      "generation": "First generation",
+      "years": {"start": 2009, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.5, "fuel": "petrol", "years": {"start": 2009, "end": 2012}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/26275.shtml", "note": "EPA model year 2009 Equator 2WD lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/31841.shtml", "note": "EPA model year 2012 Equator 2WD lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 4.0, "fuel": "petrol", "years": {"start": 2009, "end": 2012}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/26277.shtml", "note": "EPA model year 2009 Equator 2WD lists 4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/31843.shtml", "note": "EPA model year 2012 Equator 2WD lists 4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Equator 2WD, Equator 4WD)."},
+        {"url": "https://www.cars.com/research/suzuki-equator/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Esteem",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 2002},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "petrol", "years": {"start": 1996, "end": 2002}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12659.shtml", "note": "EPA model year 1996 Esteem lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17468.shtml", "note": "EPA model year 2002 Esteem lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 1.8, "fuel": "petrol", "years": {"start": 1999, "end": 2002}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/29173.shtml", "note": "EPA model year 1999 Esteem lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17469.shtml", "note": "EPA model year 2002 Esteem lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 1999, "end": 1999}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/14927.shtml", "note": "EPA model year 1999 Esteem lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Esteem, Esteem Wagon)."},
+        {"url": "https://www.cars.com/research/suzuki-esteem/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Forenza",
+      "generation": "First generation",
+      "years": {"start": 2004, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/19668.shtml", "note": "EPA model year 2004 Forenza lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24312.shtml", "note": "EPA model year 2008 Forenza lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Forenza, Forenza Wagon)."},
+        {"url": "https://www.cars.com/research/suzuki-forenza/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Grand Vitara",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/1generation-facelift/108112/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Grand Vitara 1.6 (3-Türer) (10/01 - 03/03)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/1generation-facelift/112531/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Grand Vitara 1.6 Club (3-Türer) (04/03 - 07/05)."}]},
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/1generation-facelift/112538/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Grand Vitara 2.0 Comfort (5-Türer) (07/02 - 07/05)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/1generation/988023/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Grand Vitara 2.0 (3-Türer) (02/99 - 10/01)."}]},
+        {"displacement_l": 2.5, "fuel": "petrol", "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/1generation-facelift/102715/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Grand Vitara 2.5 V6 Comfort (5-Türer) (09/01 - 08/02)."}]},
+        {"displacement_l": 2.5, "fuel": "petrol", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/1generation-facelift/200236/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Grand Vitara 2.5 V6 Comfort Automatik (5-Türer) (08/04 - 07/05)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grand Vitara",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/1generation-facelift/112534/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Grand Vitara 2.0 TD Club (5-Türer) (08/03 - 07/05)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grand Vitara",
+      "generation": "2. Generation",
+      "years": {"start": 2005, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.9, "fuel": "diesel", "years": {"start": 2005, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation/205192/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Grand Vitara 1.9 DDiS DPF Comfort (3-Türer) (12/05 - 09/08)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift-2/235373/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Grand Vitara 1.9 DDiS Comfort (3-Türer) (01/13 - 08/15)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift/223882/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Grand Vitara 1.9 DDiS Comfort (3-Türer) (05/10 - 12/12)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift/215740/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Grand Vitara 1.9 DDiS Club (3-Türer) (09/08 - 05/10)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grand Vitara",
+      "generation": "2. Generation",
+      "years": {"start": 2005, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "petrol", "years": {"start": 2005, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation/203772/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Grand Vitara 1.6 Club (3-Türer) (10/05 - 09/08)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift/215750/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Grand Vitara 1.6 Club (3-Türer) (09/08 - 05/10)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift/223879/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Grand Vitara 1.6 Club (3-Türer) (05/10 - 09/11)."}]},
+        {"displacement_l": 1.6, "fuel": "petrol", "years": {"start": 2013, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift-2/235371/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Grand Vitara 1.6 Club (3-Türer) (01/13 - 08/15)."}]},
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation/203774/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Grand Vitara 2.0 Club (5-Türer) (10/05 - 09/08)."}]},
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2008, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift-2/235372/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Grand Vitara 2.4 Comfort (3-Türer) (01/13 - 08/15)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift/215739/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Grand Vitara 2.4 Club (3-Türer) (09/08 - 05/10)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift/223880/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Grand Vitara 2.4 Comfort (3-Türer) (05/10 - 12/12)."}]},
+        {"displacement_l": 3.2, "fuel": "petrol", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift/215753/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Grand Vitara 3.2 V6 \"20 Jahre\" Automatik (5-Türer) (09/08 - 05/10)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grand Vitara",
+      "generation": "First generation",
+      "years": {"start": 1999, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.5, "fuel": "petrol", "years": {"start": 1999, "end": 2005}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/15490.shtml", "note": "EPA model year 1999 Grand Vitara 4Door 2WD lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/21340.shtml", "note": "EPA model year 2005 Grand Vitara lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Vitara, Grand Vitara 4Door 2WD, Grand Vitara 4Door 4WD)."},
+        {"url": "https://www.cars.com/research/suzuki-grand_vitara/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Grand Vitara",
+      "generation": "Second generation",
+      "years": {"start": 2006, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/26154.shtml", "note": "EPA model year 2009 Grand Vitara lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33127.shtml", "note": "EPA model year 2013 Grand Vitara lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.7, "fuel": "petrol", "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22451.shtml", "note": "EPA model year 2006 Grand Vitara lists 2.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24734.shtml", "note": "EPA model year 2008 Grand Vitara lists 2.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.2, "fuel": "petrol", "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/26156.shtml", "note": "EPA model year 2009 Grand Vitara lists 3.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/28781.shtml", "note": "EPA model year 2010 Grand Vitara lists 3.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Vitara, Grand Vitara 4WD, Grand Vitara AWD)."},
+        {"url": "https://www.cars.com/research/suzuki-grand_vitara/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Ignis",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/1generation/993224/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Ignis 1.3 (3-Türer) (08/00 - 04/03)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ignis",
+      "generation": "2. Generation",
+      "years": {"start": 2003, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "petrol", "years": {"start": 2003, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/2generation/997042/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Ignis 1.3 Comfort (10/03 - 08/06)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/2generation/207691/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Ignis 1.3 X-45 Comfort (08/06 - 01/08)."}]},
+        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2003, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/2generation/996420/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Ignis 1.5 Comfort (10/03 - 10/06)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ignis",
+      "generation": "2. Generation",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "diesel", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/2generation/996417/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Ignis 1.3 DDiS Comfort (10/03 - 10/06)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ignis",
+      "generation": "3. Generation",
+      "years": {"start": 2017, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "petrol", "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/3generation/268051/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Ignis 1.2 Dualjet (01/17 - 08/18)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/3generation/301863/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Ignis 1.2 Dualjet (07/19 - 04/20)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ignis",
+      "generation": "3. Generation",
+      "years": {"start": 2017, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "petrol-hybrid", "years": {"start": 2017, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/3generation-facelift/312328/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Ignis 1.2 Dualjet Hybrid Club (04/20 - 08/24)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/3generation/268059/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Ignis 1.2 Dualjet SHVS Comfort+ (01/17 - 08/18)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/3generation/292766/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Ignis 1.2 Dualjet SHVS Comfort+ (08/18 - 07/19)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Jimny",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "petrol", "years": {"start": 2001, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation-facelift/205254/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Jimny 1.3 Club (12/05 - 05/11)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation-facelift-2/233829/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Jimny 1.3 Club ALLGRIP PRO (10/12 - 08/15)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation-facelift-2/250187/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Jimny 1.3 Club ALLGRIP PRO (08/15 - 06/18)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation/103688/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Jimny 1.3 (02/01 - 04/03)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation/112063/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Jimny 1.3 Classic (04/03 - 02/04)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Jimny",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "diesel", "years": {"start": 2004, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation-facelift/205172/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Jimny 1.5 DDiS Club (12/05 - 06/09)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation/996426/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Jimny 1.5 DDiS Club (06/04 - 12/05)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Jimny",
+      "generation": "2. Generation",
+      "years": {"start": 2018, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/2generation/294320/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Jimny 1.5 Comfort ALLGRIP (10/18 - 08/19)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/2generation/302952/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Jimny 1.5 Comfort+ ALLGRIP (08/19 - 09/20)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Jimny (light commercial)",
+      "generation": "2. Generation",
+      "years": {"start": 2021, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.5, "power_kw": 75, "fuel": "petrol", "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://explorer-magazin.com/fahrzeuge/markstart-suzuki-jimny-2021/", "note": "German launch reporting identifies the 2021 commercial Jimny's 1.5 L petrol engine rated at 75 kW."}, {"url": "https://presse.suzuki.de/collection/news/2022/2022-04-27-suzuki-jimny-zum-allradauto-des-jahres-gewhlt", "note": "Suzuki Germany identifies the 1462 cc 75 kW commercial configuration."}, {"url": "https://presse.suzuki.de/collection/news/2024/07-08-Limitiertes-Sondermodell-zum-Ende-einer-Aera-der-Suzuki-Jimny-Horizon", "note": "Suzuki Germany announces the final 1.5 L 75 kW Horizon edition in 2024."}]}
+      ],
+      "source": [
+        {"url": "https://explorer-magazin.com/fahrzeuge/markstart-suzuki-jimny-2021/", "note": "German period reporting dates light-commercial orders and deliveries to 2021."},
+        {"url": "https://presse.suzuki.de/collection/news/2024/07-08-Limitiertes-Sondermodell-zum-Ende-einer-Aera-der-Suzuki-Jimny-Horizon", "note": "Suzuki Germany documents the final local light-commercial edition in 2024."}
+      ]
+    },
+    {
+      "model": "Kizashi",
+      "generation": "1. Generation",
+      "years": {"start": 2010, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/kizashi/1generation/224376/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Kizashi 2.4 Sport (10/10 - 08/15)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/kizashi/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kizashi",
+      "generation": "First generation",
+      "years": {"start": 2010, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/29912.shtml", "note": "EPA model year 2010 Kizashi S lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33066.shtml", "note": "EPA model year 2013 Kizashi lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Kizashi, Kizashi AWD, Kizashi S)."},
+        {"url": "https://www.cars.com/research/suzuki-kizashi/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Liana",
+      "generation": "1. Generation",
+      "years": {"start": 2002, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "petrol", "years": {"start": 2002, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/liana/1generation-facelift/998228/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Liana Limousine 1.3 Club (02/04 - 12/05)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/liana/1generation/109513/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Liana Limousine 1.3 (03/02 - 04/03)."}]},
+        {"displacement_l": 1.6, "fuel": "petrol", "years": {"start": 2002, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/liana/1generation-facelift/998229/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Liana Limousine 1.6 Comfort (02/04 - 12/05)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/liana/1generation/109514/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Liana Limousine 1.6 (03/02 - 04/03)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/liana/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/liana/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Liana",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.4, "fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/liana/1generation-facelift/996427/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Liana Limousine 1.4 DDiS Comfort (06/04 - 12/05)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/liana/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Reno",
+      "generation": "First generation",
+      "years": {"start": 2005, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/20786.shtml", "note": "EPA model year 2005 Reno lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24314.shtml", "note": "EPA model year 2008 Reno lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Reno)."},
+        {"url": "https://www.cars.com/research/suzuki-reno/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "S-Cross",
+      "generation": "1. Generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.4, "fuel": "petrol-hybrid", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/s-cross/1generation/322577/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki S-Cross 1.4 Boosterjet Hybrid Comfort (01/22 - 10/24)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/s-cross/1generation/337351/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki S-Cross 1.4 Boosterjet Hybrid Comfort (10/24 - 08/25)."}]},
+        {"displacement_l": 1.5, "fuel": "petrol-hybrid", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/s-cross/1generation/325970/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki S-Cross 1.5 Dualjet Hybrid Comfort AGS (10/22 - 10/24)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/s-cross/1generation/337349/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki S-Cross 1.5 Dualjet Hybrid Comfort AGS (10/24 - 08/25)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/s-cross/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sidekick",
+      "generation": "ET/TA",
+      "years": {"start": 1996, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "petrol", "years": {"start": 1996, "end": 1998}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13180.shtml", "note": "EPA model year 1996 Sidekick 2Door 2WD lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14691.shtml", "note": "EPA model year 1998 Sidekick 2Door RWD lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 1.8, "fuel": "petrol", "years": {"start": 1996, "end": 1998}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13242.shtml", "note": "EPA model year 1996 Sidekick Sport 4WD lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14695.shtml", "note": "EPA model year 1998 Sidekick Sport RWD lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sidekick 2Door 2WD, Sidekick 2Door 4WD, Sidekick 2Door RWD)."},
+        {"url": "https://www.cars.com/research/suzuki-sidekick/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Splash",
+      "generation": "1. Generation",
+      "years": {"start": 2008, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "diesel", "years": {"start": 2008, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/splash/1generation/211393/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Splash 1.3 DDIS Club (04/08 - 02/11)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/splash/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Splash",
+      "generation": "1. Generation",
+      "years": {"start": 2008, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.0, "fuel": "petrol", "years": {"start": 2008, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/splash/1generation/211391/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Splash 1.0 (04/08 - 02/11)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/splash/1generation-facelift/233531/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Splash 1.0 (08/12 - 12/14)."}]},
+        {"displacement_l": 1.2, "fuel": "petrol", "years": {"start": 2008, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/splash/1generation/211392/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Splash 1.2 Club (04/08 - 02/11)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/splash/1generation-facelift/233533/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Splash 1.2 Club (08/12 - 12/14)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/splash/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/splash/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Swace",
+      "generation": "1. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.8, "fuel": "petrol-hybrid", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swace/1generation/315417/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Swace 1.8 Hybrid Comfort+ CVT (12/20 - 02/23)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swace/1generation/334302/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Swace 1.8 Hybrid Comfort+ CVT (ab 04/24)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swace/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": "3. Generation",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/3generation/102926/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Swift 1.0 GL Start (3-Türer) (02/01 - 04/03)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": "4. Generation",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "M13A", "displacement_l": 1.3, "fuel": "petrol", "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/4generation/202137/", "note": "ADAC identifies the 1328 cc M13A from May 2005 through January 2008."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/4generation-facelift/213133/", "note": "ADAC identifies the facelift M13A through September 2010."}]},
+        {"code": "M15A", "displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/4generation/200626/", "note": "ADAC identifies the 1490 cc M15A from August 2005 through January 2008."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/4generation-facelift/213136/", "note": "ADAC identifies the facelift M15A through September 2010."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/4generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": "4. Generation",
+      "years": {"start": 2008, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "Z13DTJ", "displacement_l": 1.3, "fuel": "diesel", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/4generation-facelift/213948/", "note": "ADAC identifies the 1248 cc Z13DTJ diesel from April 2008 through September 2010."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/4generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": "5. Generation",
+      "years": {"start": 2010, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "diesel", "years": {"start": 2010, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/5generation/225242/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Swift 1.3 DDiS Club (5-Türer) (09/10 - 10/13)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/5generation-facelift/238633/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Swift 1.3 DDiS Club (5-Türer) (10/13 - 05/14)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/5generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/5generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": "5. Generation",
+      "years": {"start": 2010, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "petrol", "years": {"start": 2010, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/5generation/225236/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Swift 1.2 Club (3-Türer) (09/10 - 10/13)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/5generation-facelift/250177/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Swift 1.2 (3-Türer) (08/15 - 04/17)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/5generation-facelift/238623/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Swift 1.2 (3-Türer) (10/13 - 08/15)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/5generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/5generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": "6. Generation",
+      "years": {"start": 2017, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.0, "fuel": "petrol", "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation/273544/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Swift 1.0 Boosterjet Comfort (04/17 - 08/18)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation/301874/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Swift 1.0 Boosterjet Comfort (07/19 - 07/20)."}]},
+        {"displacement_l": 1.2, "fuel": "petrol", "years": {"start": 2017, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation/273543/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Swift 1.2 Dualjet (04/17 - 08/18)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation/294313/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Swift 1.2 Dualjet (09/18 - 07/19)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": "6. Generation",
+      "years": {"start": 2017, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.0, "fuel": "petrol-hybrid", "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation/273549/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Swift 1.0 Boosterjet SHVS Comfort+ (04/17 - 08/18)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation/301876/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Swift 1.0 Boosterjet Hybrid Comfort+ (07/19 - 07/20)."}]},
+        {"displacement_l": 1.2, "fuel": "petrol-hybrid", "years": {"start": 2019, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation-facelift/313692/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Swift 1.2 Dualjet Hybrid Club (07/20 - 03/24)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation/307971/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Swift 1.2 Dualjet Hybrid Club (11/19 - 07/20)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": "7. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/7generation/333671/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Swift 1.2 Dualjet Hybrid Club (04/24 - 08/25)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/7generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": "1995–2001 US series",
+      "years": {"start": 1996, "end": 2001},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "petrol", "years": {"start": 1996, "end": 2001}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12661.shtml", "note": "EPA model year 1996 Swift lists 1.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/16554.shtml", "note": "EPA model year 2001 Swift lists 1.3 L displacement."}, {"url": "https://www.edmunds.com/suzuki/swift/1999/features-specs/", "note": "Edmunds confirms the US 1999 Swift's 1.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies the intervening US Swift records."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Swift)."},
+        {"url": "https://www.cars.com/research/suzuki-swift/", "note": "US nameplate and series history."},
+        {"url": "https://www.edmunds.com/suzuki/swift/1999/features-specs/", "note": "Edmunds independently confirms the 1999 US Swift."}
+      ]
+    },
+    {
+      "model": "SX4",
+      "generation": "1. Generation",
+      "years": {"start": 2006, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.9, "fuel": "diesel", "years": {"start": 2006, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/1generation/205036/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki SX4 Streetline 1.9 DDiS Club (06/06 - 09/09)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "SX4",
+      "generation": "1. Generation",
+      "years": {"start": 2006, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/1generation/205034/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki SX4 Streetline 1.5 Classic (06/06 - 04/08)."}]},
+        {"displacement_l": 1.6, "fuel": "petrol", "years": {"start": 2006, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/1generation-facelift/220129/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki SX4 Streetline 1.6 Club (10/09 - 02/13)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/1generation/205035/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki SX4 Streetline 1.6 Club (06/06 - 09/09)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "SX4",
+      "generation": "2. Generation",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "diesel", "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation-facelift/261906/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki SX4 S-Cross 1.6 DDiS Comfort ALLGRIP (10/16 - 08/18)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation/238135/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki SX4 S-Cross 1.6 DDiS Club 4x2 (10/13 - 10/15)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "SX4",
+      "generation": "2. Generation",
+      "years": {"start": 2013, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.0, "fuel": "petrol", "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation-facelift/261899/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki SX4 S-Cross 1.0 Boosterjet Club (10/16 - 08/18)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation-facelift/295723/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki SX4 S-Cross 1.0 Boosterjet Club (10/18 - 08/19)."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation-facelift/261903/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki SX4 S-Cross 1.4 Boosterjet Comfort (10/16 - 08/18)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation-facelift/307962/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki SX4 S-Cross 1.4 Boosterjet Comfort (09/19 - 03/20)."}]},
+        {"displacement_l": 1.6, "fuel": "petrol", "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation/238133/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki SX4 S-Cross 1.6 Club 4x2 (10/13 - 08/15)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation/250168/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki SX4 S-Cross 1.6 Club 4x2 (08/15 - 10/16)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "SX4",
+      "generation": "2. Generation",
+      "years": {"start": 2020, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.4, "fuel": "petrol-hybrid", "years": {"start": 2020, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation-facelift/312159/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki SX4 S-Cross 1.4 Boosterjet Hybrid Club (03/20 - 12/21)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "SX4",
+      "generation": "First generation",
+      "years": {"start": 2007, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2007, "end": 2013}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23318.shtml", "note": "EPA model year 2007 SX4 lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33048.shtml", "note": "EPA model year 2013 SX4 AWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. SX4, SX4 AWD, SX4 Sedan)."},
+        {"url": "https://www.cars.com/research/suzuki-sx4/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Verona",
+      "generation": "First generation",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.5, "fuel": "petrol", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/19808.shtml", "note": "EPA model year 2004 Verona lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22011.shtml", "note": "EPA model year 2006 Verona lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Verona)."},
+        {"url": "https://www.cars.com/research/suzuki-verona/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Vitara",
+      "generation": "2. Generation",
+      "years": {"start": 2015, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "diesel", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation/245360/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Vitara 1.6 DDiS Comfort ALLGRIP (04/15 - 08/18)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Vitara",
+      "generation": "2. Generation",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.0, "fuel": "petrol", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation-facelift/295587/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Vitara 1.0 Boosterjet Club (10/18 - 08/19)."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "years": {"start": 2015, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation/250881/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Vitara 1.4 Boosterjet S ALLGRIP (10/15 - 08/18)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation-facelift/307966/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Vitara 1.4 Boosterjet Comfort (09/19 - 02/20)."}]},
+        {"displacement_l": 1.6, "fuel": "petrol", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation/245353/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Vitara 1.6 Club (04/15 - 08/18)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Vitara",
+      "generation": "2. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.4, "fuel": "petrol-hybrid", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation-facelift/312154/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Vitara 1.4 Boosterjet Hybrid Club (02/20 - 07/24)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation-facelift-2/336251/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Vitara 1.4 Boosterjet Hybrid Club (07/24 - 08/25)."}]},
+        {"displacement_l": 1.5, "fuel": "petrol-hybrid", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation-facelift/322580/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Vitara 1.5 Dualjet Hybrid Comfort AGS (03/22 - 07/24)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation-facelift-2/336247/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Vitara 1.5 Dualjet Hybrid Comfort AGS (07/24 - 08/25)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Vitara",
+      "generation": "FT/GT",
+      "years": {"start": 1999, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "petrol", "years": {"start": 1999, "end": 2001}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/15492.shtml", "note": "EPA model year 1999 Vitara 2Door 2WD lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17179.shtml", "note": "EPA model year 2001 Vitara 2Door lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 1999, "end": 2003}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/15494.shtml", "note": "EPA model year 1999 Vitara 2Door 2WD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/19106.shtml", "note": "EPA model year 2003 Vitara 2 Door lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.5, "fuel": "petrol", "years": {"start": 2004, "end": 2004}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/20233.shtml", "note": "EPA model year 2004 Vitara 4 Door lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Vitara 2 Door, Vitara 2 Door 4WD, Vitara 2Door)."},
+        {"url": "https://www.cars.com/research/suzuki-vitara/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Wagon R+",
+      "generation": "2. Generation",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "petrol", "years": {"start": 2001, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/wagon-rplus/2generation-facelift/206737/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Wagon R+ 1.3 Club (09/03 - 03/06)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/wagon-rplus/2generation/108241/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Wagon R+ 1.3 Intro Four Grip (11/01 - 04/02)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/wagon-rplus/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/wagon-rplus/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Wagon R+",
+      "generation": "2. Generation",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "diesel", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/wagon-rplus/2generation-facelift/996424/", "note": "ADAC dates the German variant and identifies its nominal displacement: Suzuki Wagon R+ 1.3 DDiS Comfort (09/03 - 03/06)."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/wagon-rplus/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X-90",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "petrol", "years": {"start": 1996, "end": 1998}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12530.shtml", "note": "EPA model year 1996 X-90 2WD lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14008.shtml", "note": "EPA model year 1998 X-90 4WD lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X-90 2WD, X-90 4WD, X-90 RWD)."},
+        {"url": "https://en.wikipedia.org/wiki/Suzuki_X-90", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "XL7",
+      "generation": "First generation",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.7, "fuel": "petrol", "years": {"start": 2001, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/17177.shtml", "note": "EPA model year 2001 Grand Vitara XL7 lists 2.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22453.shtml", "note": "EPA model year 2006 Grand Vitara XL7 lists 2.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Vitara XL7, Grand Vitara XL7 4WD)."},
+        {"url": "https://www.cars.com/research/suzuki-xl7/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "XL7",
+      "generation": "Second generation",
+      "years": {"start": 2007, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.6, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23762.shtml", "note": "EPA model year 2007 XL7 FWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/25655.shtml", "note": "EPA model year 2009 XL7 FWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. XL7 AWD, XL7 FWD)."},
+        {"url": "https://www.cars.com/research/suzuki-xl7/", "note": "US nameplate and series history."}
+      ]
+    }
+  ]
+}
