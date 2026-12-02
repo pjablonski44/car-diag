@@ -1,0 +1,1404 @@
+{
+  "version": 1,
+  "make": "Honda",
+  "entries": [
+    {
+      "model": "Accord",
+      "generation": "6. Generation",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/6generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": "7. Generation",
+      "years": {"start": 2003, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": "7. Generation",
+      "years": {"start": 2004, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": "8. Generation",
+      "years": {"start": 2008, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/8generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/8generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": "8. Generation",
+      "years": {"start": 2008, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/8generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/8generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": "Fifth generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord, Accord Wagon)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": "Sixth generation",
+      "years": {"start": 1998, "end": 2002},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": "Seventh generation",
+      "years": {"start": 2003, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": "Seventh generation",
+      "years": {"start": 2005, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord Hybrid)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": "Eighth generation",
+      "years": {"start": 2008, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord, Accord Coupe)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": "Ninth generation",
+      "years": {"start": 2013, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": "Ninth generation",
+      "years": {"start": 2014, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord Hybrid)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": "Ninth generation",
+      "years": {"start": 2014, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord Plug-in Hybrid)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": "Ninth generation",
+      "years": {"start": 2017, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord Hybrid)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": "Tenth generation",
+      "years": {"start": 2018, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord, Accord 2.0T Sport/Touring, Accord Sport/Touring)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": "Tenth generation",
+      "years": {"start": 2018, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord Hybrid, Accord Hybrid Sport/Touring)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": "Eleventh generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": "Eleventh generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord Hybrid, Accord Hybrid Sport/Touring)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Accord Crosstour",
+      "generation": "First Crosstour generation",
+      "years": {"start": 2010, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Accord Crosstour 2WD, Accord Crosstour 4WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Honda_Crosstour", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "6. Generation",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/6generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "7. Generation",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/7generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/7generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "7. Generation",
+      "years": {"start": 2003, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://hondanews.eu/eu/en/cars/media/pressreleases/34290/civic-ima-03", "note": "Honda Europe's 2003 Civic IMA launch identifies the seventh-generation hybrid."},
+        {"url": "https://hondanews.eu/eu/en/cars/media/pressreleases/481251/press-kit-25-years-of-honda-hybrids", "note": "Honda's European hybrid history describes the Civic IMA and its successor."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "7. Generation",
+      "years": {"start": 2004, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/7generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "8. Generation",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/8generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/8generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "8. Generation",
+      "years": {"start": 2005, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/8generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/8generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "8. Generation",
+      "years": {"start": 2006, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.km77.com/coches/honda/civic/2006/4-puertas/hybrid/civic-hybrid/datos", "note": "km77 documents the original 2006–2008 Civic Hybrid sedan in Spain."},
+        {"url": "https://www.km77.com/coches/honda/civic/2009/4-puertas/hybrid/informacion", "note": "km77 dates the facelifted IMA hybrid sedan to January 2009–January 2011 in Spain."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "9. Generation",
+      "years": {"start": 2012, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/9generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/9generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "9. Generation",
+      "years": {"start": 2012, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/9generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/9generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "10. Generation",
+      "years": {"start": 2017, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/10generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "10. Generation",
+      "years": {"start": 2018, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/10generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "11. Generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/11generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/11generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "11. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://cdn.pressebox.de/a/ebb662888ac24109/attachments/1353783.attachment/filename/Honda+Civic+Type+R_Preis+und+Marktstart_30.11.2022.pdf", "note": "Honda Germany identifies the petrol Type R and dates European customer deliveries to early 2023."},
+        {"url": "https://hondanews.eu/eu/en/cars/media/pressreleases/535529/new-ultimate-edition-type-r-marks-end-of-sales-for-iconic-model-in-europe", "note": "Honda Europe announces the final Type R edition in 2025."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "Sixth generation",
+      "years": {"start": 1996, "end": 2000},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic, Civic HX)."},
+        {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "Sixth generation",
+      "years": {"start": 1998, "end": 2000},
+      "markets": ["us"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic, Civic CNG)."},
+        {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "Seventh generation",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["us"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic CNG)."},
+        {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "Seventh generation",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic, Civic HX)."},
+        {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "Seventh generation",
+      "years": {"start": 2003, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic Hybrid)."},
+        {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "Eighth generation",
+      "years": {"start": 2006, "end": 2011},
+      "markets": ["us"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic CNG)."},
+        {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "Eighth generation",
+      "years": {"start": 2006, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic)."},
+        {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "Eighth generation",
+      "years": {"start": 2006, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic Hybrid)."},
+        {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "Ninth generation",
+      "years": {"start": 2012, "end": 2015},
+      "markets": ["us"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic Natural Gas)."},
+        {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "Ninth generation",
+      "years": {"start": 2012, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic, Civic HF)."},
+        {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "Ninth generation",
+      "years": {"start": 2012, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic Hybrid)."},
+        {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "Tenth generation",
+      "years": {"start": 2016, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic 2Dr, Civic 4Dr, Civic 5Dr)."},
+        {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "Eleventh generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic 4Dr, Civic 5Dr)."},
+        {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": "Eleventh generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Civic 4Dr, Civic 5Dr)."},
+        {"url": "https://www.cars.com/research/honda-civic/", "note": "US nameplate and series history."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/new-2025-honda-civic-gains-powerful-hybrid-trims-sportier-styling-and-improved-tech", "note": "Honda announces the US 2025 Civic sedan and hatchback hybrid trims."}
+      ]
+    },
+    {
+      "model": "Clarity",
+      "generation": "Second generation",
+      "years": {"start": 2017, "end": 2019},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Clarity EV)."},
+        {"url": "https://en.wikipedia.org/wiki/Honda_Clarity", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Clarity",
+      "generation": "Second generation",
+      "years": {"start": 2017, "end": 2021},
+      "markets": ["us"],
+      "fuel": "hydrogen-fuel-cell",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Clarity FCV)."},
+        {"url": "https://en.wikipedia.org/wiki/Honda_Clarity", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Clarity",
+      "generation": "Second generation",
+      "years": {"start": 2018, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Clarity Plug-in Hybrid)."},
+        {"url": "https://en.wikipedia.org/wiki/Honda_Clarity", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": "2. Generation",
+      "years": {"start": 2002, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": "2. Generation",
+      "years": {"start": 2005, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": "3. Generation",
+      "years": {"start": 2007, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": "3. Generation",
+      "years": {"start": 2007, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": "4. Generation",
+      "years": {"start": 2012, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/4generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": "4. Generation",
+      "years": {"start": 2012, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/4generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": "5. Generation",
+      "years": {"start": 2018, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/5generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": "5. Generation",
+      "years": {"start": 2019, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/5generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": "6. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/6generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": "6. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/6generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": "First generation",
+      "years": {"start": 1997, "end": 2001},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CR-V 2WD, CR-V 4WD)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/honda-cr-v-timeline-and-milestones", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": "Second generation",
+      "years": {"start": 2002, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CR-V 2WD, CR-V 4WD)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/honda-cr-v-timeline-and-milestones", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": "Third generation",
+      "years": {"start": 2007, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CR-V 2WD, CR-V 4WD)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/honda-cr-v-timeline-and-milestones", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": "Fourth generation",
+      "years": {"start": 2012, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CR-V 2WD, CR-V 4WD)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/honda-cr-v-timeline-and-milestones", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": "Fifth generation",
+      "years": {"start": 2017, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CR-V AWD, CR-V FWD)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/honda-cr-v-timeline-and-milestones", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": "Fifth generation",
+      "years": {"start": 2020, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CR-V Hybrid AWD)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/honda-cr-v-timeline-and-milestones", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": "Sixth generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CR-V AWD, CR-V FWD)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/honda-cr-v-timeline-and-milestones", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": "Sixth generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CR-V AWD, CR-V FWD, CR-V Hybrid AWD)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/honda-cr-v-timeline-and-milestones", "note": "US nameplate and series history."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-a7f6e80eb97eda86d5973d3850127757-2025-honda-cr-v-pricing-and-epa-ratings-2", "note": "Honda's US rates and pricing cover the 2025 hybrid and describe changes from 2024."}
+      ]
+    },
+    {
+      "model": "CR-V e:FCEV",
+      "generation": "Sixth CR-V generation derivative",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "hydrogen-fuel-cell",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CR-V e-FCEV)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/honda-reveals-2025-honda-cr-v-efcev-americas-first-production-plug-in-hydrogen-fuel-cell-electric-vehicle", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CR-Z",
+      "generation": "1. Generation",
+      "years": {"start": 2010, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-z/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-z/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CR-Z",
+      "generation": "First generation",
+      "years": {"start": 2011, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CR-Z)."},
+        {"url": "https://www.cars.com/research/honda-cr_z/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Crosstour",
+      "generation": "First Crosstour generation",
+      "years": {"start": 2012, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Crosstour 2WD, Crosstour 4WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Honda_Crosstour", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Del Sol",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Del Sol)."},
+        {"url": "https://en.wikipedia.org/wiki/Honda_CR-X_del_Sol", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "e",
+      "generation": "1. Generation",
+      "years": {"start": 2020, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/e/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "e:Ny1",
+      "generation": "1. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/eny1/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Element",
+      "generation": "First generation",
+      "years": {"start": 2003, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Element 2WD, Element 4WD)."},
+        {"url": "https://www.cars.com/research/honda-element/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "EV Plus",
+      "generation": "First generation",
+      "years": {"start": 1997, "end": 1999},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. EV Plus)."},
+        {"url": "https://global.honda/en/tech/Honda_electric_veichle_EV/", "note": "Honda's EV history identifies the 1997 US EV Plus lease launch."}
+      ]
+    },
+    {
+      "model": "FCX",
+      "generation": "First FCX generation",
+      "years": {"start": 2002, "end": 2002},
+      "markets": ["us"],
+      "fuel": "hydrogen-fuel-cell",
+      "source": [
+        {"url": "https://global.honda/en/newsroom/news/2002/4021203-fcx-eng.html", "note": "Honda documents first fuel-cell FCX fleet delivery to the City of Los Angeles in 2002."}
+      ]
+    },
+    {
+      "model": "FCX Clarity",
+      "generation": "First Clarity generation",
+      "years": {"start": 2014, "end": 2014},
+      "markets": ["us"],
+      "fuel": "hydrogen-fuel-cell",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. FCX Clarity)."},
+        {"url": "https://en.wikipedia.org/wiki/Honda_Clarity", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Fit",
+      "generation": "First generation",
+      "years": {"start": 2007, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Fit)."},
+        {"url": "https://www.cars.com/research/honda-fit/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Fit",
+      "generation": "Second generation",
+      "years": {"start": 2009, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Fit)."},
+        {"url": "https://www.cars.com/research/honda-fit/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Fit",
+      "generation": "Third generation",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Fit)."},
+        {"url": "https://www.cars.com/research/honda-fit/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Fit EV",
+      "generation": "Second Fit generation derivative",
+      "years": {"start": 2013, "end": 2014},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Fit EV)."},
+        {"url": "https://hondanews.com/en-US/honda-automobiles/releases/release-e400f29f82ff4078ab783af32769c640-2013-honda-fit-ev-powertrain", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "FR-V",
+      "generation": "1. Generation",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/fr-v/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/fr-v/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "FR-V",
+      "generation": "1. Generation",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/fr-v/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/fr-v/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "HR-V",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/hr-v/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "HR-V",
+      "generation": "2. Generation",
+      "years": {"start": 2015, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/hr-v/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "HR-V",
+      "generation": "2. Generation",
+      "years": {"start": 2015, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/hr-v/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/hr-v/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "HR-V",
+      "generation": "3. Generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/hr-v/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/hr-v/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "HR-V",
+      "generation": "Second generation",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. HR-V 2WD, HR-V 4WD, HR-V AWD)."},
+        {"url": "https://www.cars.com/research/honda-hr_v/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "HR-V",
+      "generation": "Third generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. HR-V AWD, HR-V FWD)."},
+        {"url": "https://www.cars.com/research/honda-hr_v/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Insight",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/insight/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Insight",
+      "generation": "2. Generation",
+      "years": {"start": 2009, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/insight/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/insight/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Insight",
+      "generation": "First generation",
+      "years": {"start": 2000, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Insight)."},
+        {"url": "https://en.wikipedia.org/wiki/Honda_Insight", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Insight",
+      "generation": "Second generation",
+      "years": {"start": 2010, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Insight)."},
+        {"url": "https://en.wikipedia.org/wiki/Honda_Insight", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Insight",
+      "generation": "Third generation",
+      "years": {"start": 2019, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Insight, Insight Touring)."},
+        {"url": "https://en.wikipedia.org/wiki/Honda_Insight", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Integra",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/integra/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Jazz",
+      "generation": "2. Generation",
+      "years": {"start": 2002, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Jazz",
+      "generation": "3. Generation",
+      "years": {"start": 2008, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Jazz",
+      "generation": "3. Generation",
+      "years": {"start": 2011, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Jazz",
+      "generation": "4. Generation",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/4generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Jazz",
+      "generation": "5. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/5generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/5generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Legend",
+      "generation": "3. Generation",
+      "years": {"start": 2001, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/legend/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Legend",
+      "generation": "4. Generation",
+      "years": {"start": 2006, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/legend/4generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/legend/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Logo",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/logo/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "NSX",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/nsx/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/nsx/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "NSX",
+      "generation": "2. Generation",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/nsx/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Odyssey",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Odyssey)."},
+        {"url": "https://www.cars.com/research/honda-odyssey/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Odyssey",
+      "generation": "Second generation",
+      "years": {"start": 1999, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Odyssey)."},
+        {"url": "https://www.cars.com/research/honda-odyssey/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Odyssey",
+      "generation": "Third generation",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Odyssey)."},
+        {"url": "https://www.cars.com/research/honda-odyssey/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Odyssey",
+      "generation": "Fourth generation",
+      "years": {"start": 2011, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Odyssey)."},
+        {"url": "https://www.cars.com/research/honda-odyssey/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Odyssey",
+      "generation": "Fifth generation",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Odyssey)."},
+        {"url": "https://www.cars.com/research/honda-odyssey/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Passport",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Passport 2WD, Passport 4WD)."},
+        {"url": "https://www.cars.com/research/honda-passport/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Passport",
+      "generation": "Second generation",
+      "years": {"start": 1998, "end": 2002},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Passport 2WD, Passport 4WD)."},
+        {"url": "https://www.cars.com/research/honda-passport/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Passport",
+      "generation": "Third generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Passport AWD, Passport FWD)."},
+        {"url": "https://www.cars.com/research/honda-passport/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Pilot",
+      "generation": "First generation",
+      "years": {"start": 2003, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Pilot 2WD, Pilot 4WD)."},
+        {"url": "https://www.cars.com/research/honda-pilot/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Pilot",
+      "generation": "Second generation",
+      "years": {"start": 2009, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Pilot 2WD, Pilot 4WD)."},
+        {"url": "https://www.cars.com/research/honda-pilot/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Pilot",
+      "generation": "Third generation",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Pilot 2WD, Pilot 4WD, Pilot AWD)."},
+        {"url": "https://www.cars.com/research/honda-pilot/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Pilot",
+      "generation": "Fourth generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Pilot AWD, Pilot AWD Touring/Elite/Black, Pilot AWD TrailSport)."},
+        {"url": "https://www.cars.com/research/honda-pilot/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Prelude",
+      "generation": "Fourth generation",
+      "years": {"start": 1996, "end": 1996},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Prelude)."},
+        {"url": "https://en.wikipedia.org/wiki/Honda_Prelude", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Prelude",
+      "generation": "Fifth generation",
+      "years": {"start": 1997, "end": 2001},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Prelude)."},
+        {"url": "https://hondanews.com/en-US/releases/release-a8da26bb45b75ab1893bfe50c1001831-fifth-generation-honda-prelude-1997-2001", "note": "Honda US identifies 1997 as the first model year of the fifth-generation Prelude."}
+      ]
+    },
+    {
+      "model": "Prologue",
+      "generation": "First generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Prologue AWD Elite, Prologue AWD Touring, Prologue FWD)."},
+        {"url": "https://www.cars.com/research/honda-prologue/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Ridgeline",
+      "generation": "First generation",
+      "years": {"start": 2006, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Ridgeline Truck 4WD)."},
+        {"url": "https://www.cars.com/research/honda-ridgeline/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Ridgeline",
+      "generation": "Second generation",
+      "years": {"start": 2017, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Ridgeline AWD, Ridgeline AWD TrailSport, Ridgeline FWD)."},
+        {"url": "https://www.cars.com/research/honda-ridgeline/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "S2000",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/s2000/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/s2000/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S2000",
+      "generation": "AP1",
+      "years": {"start": 2000, "end": 2003},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S2000)."},
+        {"url": "https://www.cars.com/research/honda-s2000/", "note": "US nameplate and model-year history."}
+      ]
+    },
+    {
+      "model": "S2000",
+      "generation": "AP2",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S2000)."},
+        {"url": "https://hondanews.com/en-US/releases/release-94b06ebeefdab837e7efec004c34bbae-2009-will-be-final-model-year-of-production-for-honda-s2000", "note": "Honda confirms the final US model year was 2009."}
+      ]
+    },
+    {
+      "model": "Stream",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/stream/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/stream/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "ZR-V",
+      "generation": "1. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/zr-v/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    }
+  ]
+}

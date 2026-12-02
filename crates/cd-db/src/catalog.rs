@@ -154,6 +154,8 @@ fn public_url(url: &str) -> bool {
             host.split_once('.')
                 .is_some_and(|(a, b)| !a.is_empty() && !b.is_empty())
                 && !host.contains('@')
+                && !rest.to_ascii_lowercase().contains("http://")
+                && !rest.to_ascii_lowercase().contains("https://")
                 && !rest.chars().any(char::is_whitespace)
         })
 }
@@ -334,6 +336,56 @@ mod tests {
     }
 
     #[test]
+    fn honda_catalog_covers_1997_us_prelude() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/honda.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert!(catalog.entries.iter().any(|entry| {
+            entry.model == "Prelude"
+                && entry.generation == "Fifth generation"
+                && entry.markets.contains(&Market::Us)
+                && entry.fuel == Fuel::Petrol
+                && entry.years.start == 1997
+        }));
+    }
+
+    #[test]
+    fn honda_catalog_covers_eu_civic_hybrid_and_type_r() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/honda.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (generation, fuel, first, last) in [
+            ("8. Generation", Fuel::PetrolHybrid, 2006, 2011),
+            ("11. Generation", Fuel::Petrol, 2023, 2025),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == "Civic"
+                    && entry.generation == generation
+                    && entry.markets.contains(&Market::Eu)
+                    && entry.fuel == fuel
+                    && entry.years.start == first
+                    && entry.years.end == last
+            }));
+        }
+    }
+
+    #[test]
+    fn loads_honda_catalog() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/honda.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert_eq!(catalog.make, "Honda");
+        for (market, model, fuel) in [
+            (Market::Eu, "CR-V", Fuel::PetrolPlugInHybrid),
+            (Market::Us, "CR-V e:FCEV", Fuel::HydrogenFuelCell),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.markets.contains(&market)
+                    && entry.fuel == fuel
+                    && entry.years.end == 2025
+            }));
+        }
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
@@ -356,6 +408,10 @@ mod tests {
             ("/entries/0/source", json!([])),
             ("/entries/0/source/0/url", json!("https:///no-host")),
             ("/entries/0/source/0/url", json!("file:///path")),
+            (
+                "/entries/0/source/0/url",
+                json!("https://www.cars.com/research/honda-https://en.wikipedia.org/wiki/Honda_S2000/"),
+            ),
             ("/entries/0/source/0/note", json!(" ")),
         ] {
             let mut catalog = example();
