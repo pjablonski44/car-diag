@@ -5,7 +5,7 @@ use cd_diag::{
     source, ClearEvent, DTC_CATEGORIES,
 };
 use cd_transport::{
-    connect_tcp, replay, scan_ports, RecordingTransport, SerialTransport, Transport,
+    connect_tcp, replay_with_commands, scan_ports, RecordingTransport, SerialTransport, Transport,
 };
 use std::{
     fs::File,
@@ -343,8 +343,134 @@ fn connect(
     profile: Option<&VehicleProfile>,
     details: &mut Vec<String>,
 ) -> Answer<Session> {
+    if let Endpoint::Replay(path) = endpoint.underlying() {
+        let file = File::open(path).map_err(|err| err.to_string())?;
+        let (transport, commands) =
+            replay_with_commands(BufReader::new(file)).map_err(|err| err.to_string())?;
+        return start_replay(Box::new(transport), &commands, details);
+    }
     let transport = open_transport(&endpoint)?;
     test_connection(transport, &endpoint, profile, details)
+}
+
+fn start_replay(
+    transport: Box<dyn Transport>,
+    commands: &[Vec<u8>],
+    details: &mut Vec<String>,
+) -> Answer<Session> {
+    let mut adapter = Adapter::new(transport, COMMAND_TIMEOUT);
+    let identity = adapter
+        .initialize()
+        .map_err(|err| format!("Could not replay adapter initialization: {err}"))?;
+    details.push(format!("Replayed adapter: {}", identity.ati));
+    let mut next = commands
+        .iter()
+        .map(Vec::as_slice)
+        .skip_while(|command| *command != b"STI")
+        .skip(1)
+        .peekable();
+    if next.peek() == Some(&b"STP33".as_slice()) || next.peek() == Some(&b"STP53".as_slice()) {
+        let bus = if next.next() == Some(b"STP53") {
+            CanBus::MsCan
+        } else {
+            CanBus::HsCan
+        };
+        if next.next() != Some(b"STPR") {
+            return Err("Expected STN protocol readback in connection setup trace.".into());
+        }
+        adapter.select_stn_bus(bus).map_err(|err| err.to_string())?;
+        adapter.initialize().map_err(|err| err.to_string())?;
+        while next.next().is_some_and(|command| command != b"STI") {}
+    }
+    let connection_test = next.peek() == Some(&b"ATRV".as_slice());
+    if connection_test {
+        next.next();
+        let _ = adapter.voltage();
+    }
+    let fixed_protocol = match next.peek().copied() {
+        Some(b"ATSP6") => Some(Protocol::Can11Bit500),
+        Some(b"ATSP7") => Some(Protocol::Can29Bit500),
+        Some(b"ATSP8") => Some(Protocol::Can11Bit250),
+        Some(b"ATSP9") => Some(Protocol::Can29Bit250),
+        Some(b"ATSP1") => Some(Protocol::J1850Pwm),
+        Some(b"ATSP2") => Some(Protocol::J1850Vpw),
+        Some(b"ATSP3") => Some(Protocol::Iso9141),
+        Some(b"ATSP4") => Some(Protocol::KwpSlow),
+        Some(b"ATSP5") => Some(Protocol::KwpFast),
+        _ => None,
+    }
+    .filter(|_| connection_test);
+    if let Some(protocol) = fixed_protocol {
+        next.next();
+        adapter
+            .select_standard_protocol(protocol)
+            .map_err(|err| err.to_string())?;
+    }
+    let protocol = if next.peek() == Some(&b"0100".as_slice()) {
+        let protocol = adapter
+            .detect_protocol()
+            .map_err(|err| format!("Could not replay protocol detection: {err}"))?
+            .protocol;
+        details.push(format!("Replayed vehicle protocol: {protocol:?}"));
+        if connection_test {
+            let remaining = next.skip(2).skip_while(|command| {
+                matches!(*command, b"ATCAF1" | b"ATH1" | b"ATCRA" | b"ATCFC1")
+            });
+            replay_probes(&mut adapter, remaining, details)?;
+        }
+        Some(protocol)
+    } else {
+        None
+    };
+    Ok(Session {
+        adapter,
+        protocol,
+        replay: true,
+        fixed_protocol,
+        pid_log: None,
+    })
+}
+
+fn replay_probes(
+    adapter: &mut Link,
+    mut commands: impl Iterator<Item = impl AsRef<[u8]>>,
+    details: &mut Vec<String>,
+) -> Answer<()> {
+    if commands
+        .next()
+        .is_none_or(|command| command.as_ref() != b"0100")
+    {
+        return Ok(());
+    }
+    let _ = adapter.read_only().query(ReadRequest::Live(0));
+    while let Some(command) = commands.next() {
+        let Some(id) = command
+            .as_ref()
+            .strip_prefix(b"ATSH")
+            .and_then(|id| std::str::from_utf8(id).ok())
+            .and_then(|id| u32::from_str_radix(id, 16).ok())
+        else {
+            break;
+        };
+        adapter.set_header(id).map_err(|err| err.to_string())?;
+        if id == 0x7df {
+            break;
+        }
+        if commands
+            .next()
+            .is_none_or(|command| command.as_ref() != b"0100")
+        {
+            return Err("Expected a read-only PID 00 probe in the connection trace.".into());
+        }
+        if let Ok(replies) = adapter.read_only().query(ReadRequest::Live(0)) {
+            details.extend(
+                replies
+                    .into_iter()
+                    .map(|reply| format!("Replayed probe reply: {}", source(reply.source))),
+            );
+        }
+    }
+    Ok(())
 }
 
 fn open_transport(endpoint: &Endpoint) -> Answer<Box<dyn Transport>> {
@@ -364,7 +490,7 @@ fn open_transport(endpoint: &Endpoint) -> Answer<Box<dyn Transport>> {
         #[cfg(not(target_os = "linux"))]
         Endpoint::SocketCan(_, _) => return Err("SocketCAN is supported on Linux only.".into()),
         Endpoint::Simulator => Box::new(cd_sim::Vehicle::default().stationary(true).transport()),
-        Endpoint::Replay(path) => Box::new(replay(BufReader::new(File::open(path).map_err(|err| err.to_string())?)).map_err(|err| err.to_string())?),
+        Endpoint::Replay(_) => unreachable!("Replay uses its own startup"),
         Endpoint::Record(inner, path) => Box::new(RecordingTransport::new(open_transport(inner)?, cd_diag::new_private_file(path).map_err(|err| err.to_string())?)),
         Endpoint::FixedProtocol(inner, _) | Endpoint::DefaultBus(inner, _) => return open_transport(inner),
     };
@@ -646,6 +772,42 @@ fn bluetooth_hint() -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn replay_consumes_the_recorded_startup_and_leaves_the_live_request() {
+        for option in [None, Some(None), Some(Some(Protocol::Can11Bit500))] {
+            let mut trace = Vec::new();
+            let mut recorded = Adapter::new(
+                RecordingTransport::new(cd_sim::Vehicle::default().transport(), &mut trace),
+                COMMAND_TIMEOUT,
+            );
+            recorded.initialize().unwrap();
+            if let Some(protocol) = option {
+                recorded.voltage().unwrap();
+                if let Some(protocol) = protocol {
+                    recorded.select_standard_protocol(protocol).unwrap();
+                }
+            }
+            let protocol = recorded.detect_protocol().unwrap().protocol;
+            if option.is_some() {
+                let profile = VehicleProfile::load_named("simulator").unwrap();
+                let targets: Vec<_> = profile
+                    .ecus
+                    .iter()
+                    .map(|ecu| EcuTarget::from_profile(ecu, CanBus::HsCan))
+                    .collect();
+                read::probe(&mut recorded, protocol, &targets, |_| {}).unwrap();
+            }
+            assert!(!read::pid(&mut recorded, 0x0c).unwrap().is_empty());
+            drop(recorded);
+            let (transport, commands) = replay_with_commands(trace.as_slice()).unwrap();
+            let mut session =
+                Some(start_replay(Box::new(transport), &commands, &mut Vec::new()).unwrap());
+            assert!(
+                matches!(execute(&mut session, Job::Dashboard(vec![0x0c])), Ok(Data::Dashboard(samples)) if samples[0].rows.iter().any(|row| row.contains("rpm")))
+            );
+        }
+    }
 
     #[test]
     fn simulator_oem_recipe_keeps_standard_obd_usable() {
