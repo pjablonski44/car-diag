@@ -325,10 +325,94 @@ mod tests {
     }
 
     #[test]
+    fn ford_freestar_2005_matches_the_owner_guide() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
+        let catalog = Catalog::load(path).unwrap();
+        let mut displacements: Vec<_> = catalog
+            .entries
+            .iter()
+            .filter(|entry| {
+                entry.model == "Freestar"
+                    && entry.markets == [Market::Us]
+                    && entry.fuel == Fuel::Petrol
+            })
+            .flat_map(|entry| entry.engines.iter().flatten())
+            .filter(|engine| (engine.years.start..=engine.years.end).contains(&2005))
+            .filter_map(|engine| engine.displacement_l)
+            .collect();
+        displacements.sort_by(f64::total_cmp);
+        assert_eq!(displacements, [3.9, 4.2]);
+    }
+
+    #[test]
+    fn ford_fiesta_vii_excludes_lpg_from_petrol_engines() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
+        let catalog = Catalog::load(path).unwrap();
+        let mut ranges: Vec<_> = catalog
+            .entries
+            .iter()
+            .filter(|entry| {
+                entry.model == "Fiesta"
+                    && entry.generation == "VII"
+                    && entry.markets == [Market::Eu]
+                    && entry.fuel == Fuel::Petrol
+            })
+            .flat_map(|entry| entry.engines.iter().flatten())
+            .filter(|engine| engine.displacement_l == Some(1.4))
+            .map(|engine| (engine.years.start, engine.years.end))
+            .collect();
+        ranges.sort_unstable();
+        assert_eq!(ranges, [(2008, 2012)]);
+    }
+
+    #[test]
+    fn ford_escape_phev_has_the_2024_engine() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
+        let catalog = Catalog::load(path).unwrap();
+        let displacements: Vec<_> = catalog
+            .entries
+            .iter()
+            .filter(|entry| {
+                entry.model == "Escape"
+                    && entry.markets == [Market::Us]
+                    && entry.fuel == Fuel::PetrolPlugInHybrid
+            })
+            .flat_map(|entry| entry.engines.iter().flatten())
+            .filter(|engine| (engine.years.start..=engine.years.end).contains(&2024))
+            .filter_map(|engine| engine.displacement_l)
+            .collect();
+        assert_eq!(displacements, [2.5]);
+    }
+
+    #[test]
     fn loads_ford_catalog() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "Ford");
+        let mut mach_e: Vec<_> = catalog
+            .entries
+            .iter()
+            .filter(|entry| {
+                entry.model == "Mustang Mach-E"
+                    && entry.markets == [Market::Us]
+                    && entry.fuel == Fuel::Electric
+            })
+            .flat_map(|entry| entry.engines.iter().flatten())
+            .filter(|engine| (engine.years.start..=engine.years.end).contains(&2025))
+            .filter_map(|engine| engine.power_kw)
+            .collect();
+        mach_e.sort_by(f64::total_cmp);
+        assert_eq!(mach_e, [197.0, 203.0, 242.0, 276.0, 358.0]);
+        for displacement in [2.3, 2.7, 3.0] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == "Ranger"
+                    && entry.markets.contains(&Market::Us)
+                    && entry.fuel == Fuel::Petrol
+                    && entry.engines.iter().flatten().any(|engine| {
+                        engine.displacement_l == Some(displacement) && engine.years.end == 2025
+                    })
+            }));
+        }
         for (market, model) in [(Market::Eu, "Puma Gen-E"), (Market::Us, "F-150 Lightning")] {
             assert!(catalog.entries.iter().any(|entry| {
                 entry.model == model
