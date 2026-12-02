@@ -12,7 +12,7 @@ Platform and year ranges help identify candidates. An overlay applies to an exac
 | Lexus | LBX 1.5 L Hybrid (M15A-FXE) | 2025 | TNGA GA-B | Added · `lexus-lbx-2025` |
 | Toyota | Corolla Cross 1.8 L Hybrid (2ZR-FXE) | 2025 | TNGA GA-C | Added · `toyota-corolla-cross-2025-2zr-fxe` |
 | Toyota | Yaris Cross 1.5 L Hybrid (M15A-FXE) | 2025 | TNGA GA-B | Added · `toyota-yaris-cross-2025` |
-| Toyota | Yaris Hybrid | 2020–2025 | TNGA GA-B | Planned |
+| Toyota | Yaris 1.5 L Hybrid (M15A-FXE) | 2025 | TNGA GA-B | Added · `toyota-yaris-2025` |
 | Toyota | Corolla Hybrid | 2019–2025 | TNGA GA-C | Planned |
 | Toyota | C-HR Hybrid / Plug-in Hybrid (second generation) | 2024–2025 | TNGA GA-C | Planned |
 | Toyota | RAV4 Hybrid / Plug-in Hybrid (XA50) | 2019–2025 | TNGA GA-K | Planned |
