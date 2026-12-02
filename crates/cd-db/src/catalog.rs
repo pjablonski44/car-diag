@@ -555,6 +555,46 @@ mod tests {
             }));
         }
         assert_eq!(catalog.make, "Volkswagen");
+        let us_engines = |model, fuel, year| {
+            catalog
+                .entries
+                .iter()
+                .filter(move |entry| {
+                    entry.model == model && entry.markets == [Market::Us] && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(move |engine| (engine.years.start..=engine.years.end).contains(&year))
+        };
+        assert!(
+            us_engines("CC", Fuel::Petrol, 2016).any(|engine| engine.displacement_l == Some(3.6))
+        );
+        assert_eq!(
+            us_engines("CC", Fuel::Petrol, 2017)
+                .filter_map(|engine| engine.displacement_l)
+                .collect::<Vec<_>>(),
+            [2.0]
+        );
+        for (model, year, ratings) in [
+            ("e-Golf", 2016, &[85.0][..]),
+            ("e-Golf", 2017, &[100.0][..]),
+            ("ID.4", 2023, &[150.0, 220.0][..]),
+            ("ID.4", 2025, &[150.0, 210.0, 250.0][..]),
+            ("ID. Buzz", 2025, &[210.0, 250.0][..]),
+        ] {
+            let mut power: Vec<_> = us_engines(model, Fuel::Electric, year)
+                .filter_map(|engine| engine.power_kw)
+                .collect();
+            power.sort_by(f64::total_cmp);
+            assert_eq!(power, ratings, "{model} {year}");
+        }
+        assert!(catalog.entries.iter().any(|entry| {
+            entry.model == "Jetta GLI"
+                && entry.markets.contains(&Market::Us)
+                && entry.engines.iter().flatten().any(|engine| {
+                    engine.displacement_l == Some(2.0)
+                        && (engine.years.start..=engine.years.end).contains(&2020)
+                })
+        }));
     }
 
     #[test]
