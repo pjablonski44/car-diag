@@ -313,6 +313,27 @@ mod tests {
     }
 
     #[test]
+    fn volkswagen_catalog_uses_period_eu_cc_names() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/volkswagen.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (model, first, last) in [("Passat CC", 2008, 2011), ("CC", 2012, 2016)] {
+            for fuel in [Fuel::Petrol, Fuel::Diesel] {
+                let ranges: Vec<_> = catalog
+                    .entries
+                    .iter()
+                    .filter(|entry| {
+                        entry.model == model
+                            && entry.markets.contains(&Market::Eu)
+                            && entry.fuel == fuel
+                    })
+                    .map(|entry| (entry.years.start, entry.years.end))
+                    .collect();
+                assert_eq!(ranges, [(first, last)]);
+            }
+        }
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();

@@ -379,23 +379,21 @@
     {
       "model": "CC",
       "generation": "1. Generation",
-      "years": {"start": 2008, "end": 2016},
+      "years": {"start": 2012, "end": 2016},
       "markets": ["eu"],
       "fuel": "diesel",
       "source": [
-        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
-        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation-facelift/", "note": "ADAC documents the facelift sold as CC and its dated diesel variants."}
       ]
     },
     {
       "model": "CC",
       "generation": "1. Generation",
-      "years": {"start": 2008, "end": 2016},
+      "years": {"start": 2012, "end": 2016},
       "markets": ["eu"],
       "fuel": "petrol",
       "source": [
-        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
-        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation-facelift/", "note": "ADAC documents the facelift sold as CC and its dated petrol variants."}
       ]
     },
     {
@@ -1701,6 +1699,26 @@
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Passat)."},
         {"url": "https://media.vw.com/releases/1337", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Passat CC",
+      "generation": "1. Generation",
+      "years": {"start": 2008, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation/", "note": "ADAC dates the original Passat CC and its diesel variants before the CC facelift."}
+      ]
+    },
+    {
+      "model": "Passat CC",
+      "generation": "1. Generation",
+      "years": {"start": 2008, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation/", "note": "ADAC dates the original Passat CC and its petrol variants before the CC facelift."}
       ]
     },
     {
