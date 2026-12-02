@@ -7,6 +7,8 @@ This project is an experiment in coding with AI bots: Devin sessions collaborate
 
 For a prebuilt Debian package, AppImage, or tarball, see the [Linux installation guide](docs/INSTALL.md).
 
+Follow the [illustrated user journeys](docs/USER_JOURNEYS.md) for adapter setup, fault diagnosis, TPMS capture, and simulator-only coding.
+
 ```sh
 cargo build --release
 target/release/car-diag-gui
