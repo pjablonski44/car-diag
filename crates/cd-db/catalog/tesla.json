@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "make": "Tesla",
+  "entries": [
+    {
+      "model": "Cybertruck",
+      "generation": "First generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Cybertruck AWD, Cybertruck Long Range, Cybertruck Long Range (20in Cyber wheels))."},
+        {"url": "https://www.cars.com/research/tesla-cybertruck/", "note": "US nameplate and series history."},
+        {"url": "https://www.nhtsa.gov/vehicle/2024/Tesla/Cybertruck", "note": "NHTSA documents the 2024 US model."},
+        {"url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm", "note": "Tesla's filing confirms US deliveries began in late 2023, distinct from model year."}
+      ]
+    },
+    {
+      "model": "Model 3",
+      "generation": "First generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/tesla/model-3/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/tesla/model-3/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Model 3",
+      "generation": "First generation",
+      "years": {"start": 2017, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Model 3 Long Range, Model 3 Long Range  AWD, Model 3 Long Range  AWD Performance)."},
+        {"url": "https://www.cars.com/research/tesla-model_3/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Model S",
+      "generation": "First generation",
+      "years": {"start": 2013, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/tesla/model-s/1generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/tesla/model-s/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/tesla/model-s/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Model S",
+      "generation": "First generation",
+      "years": {"start": 2012, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Model S, Model S (40 kW-hr battery pack), Model S (60 kW-hr battery pack))."},
+        {"url": "https://www.cars.com/research/tesla-model_s/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Model X",
+      "generation": "First generation",
+      "years": {"start": 2016, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/tesla/model-x/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/tesla/model-x/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Model X",
+      "generation": "First generation",
+      "years": {"start": 2016, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Model X, Model X 100D, Model X 75D)."},
+        {"url": "https://www.cars.com/research/tesla-model_x/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Model Y",
+      "generation": "First generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/tesla/model-y/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/tesla/model-y/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Model Y",
+      "generation": "First generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Model Y AWD, Model Y Long Range AWD, Model Y Long Range AWD-I)."},
+        {"url": "https://www.cars.com/research/tesla-model_y/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Roadster",
+      "generation": "First generation",
+      "years": {"start": 2009, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/tesla/roadster/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Roadster",
+      "generation": "First generation",
+      "years": {"start": 2008, "end": 2012},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://ir.tesla.com/press-release/tesla-motors-begins-regular-production-2008-tesla-roadster", "note": "Tesla announced regular production of the US 2008 Roadster."},
+        {"url": "https://www.cars.com/research/tesla-roadster/", "note": "US model-year archive lists first-generation Roadster from 2008 to 2012."}
+      ]
+    }
+  ]
+}
