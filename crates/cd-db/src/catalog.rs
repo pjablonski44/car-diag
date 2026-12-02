@@ -703,6 +703,17 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/hyundai.json");
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "Hyundai");
+        for displacement in [1.6, 2.0] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == "Tucson"
+                    && entry.generation == "TL"
+                    && entry.markets.contains(&Market::Eu)
+                    && entry.fuel == Fuel::DieselHybrid
+                    && entry.engines.iter().flatten().any(|engine| {
+                        engine.displacement_l == Some(displacement) && engine.years.end == 2020
+                    })
+            }));
+        }
         assert!(catalog.entries.iter().any(|entry| {
             entry.model == "Tucson"
                 && entry.generation == "TL"
