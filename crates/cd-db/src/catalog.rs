@@ -154,6 +154,8 @@ fn public_url(url: &str) -> bool {
             host.split_once('.')
                 .is_some_and(|(a, b)| !a.is_empty() && !b.is_empty())
                 && !host.contains('@')
+                && !rest.to_ascii_lowercase().contains("http://")
+                && !rest.to_ascii_lowercase().contains("https://")
                 && !rest.chars().any(char::is_whitespace)
         })
 }
@@ -374,6 +376,10 @@ mod tests {
             ("/entries/0/source", json!([])),
             ("/entries/0/source/0/url", json!("https:///no-host")),
             ("/entries/0/source/0/url", json!("file:///path")),
+            (
+                "/entries/0/source/0/url",
+                json!("https://www.cars.com/research/honda-https://en.wikipedia.org/wiki/Honda_S2000/"),
+            ),
             ("/entries/0/source/0/note", json!(" ")),
         ] {
             let mut catalog = example();

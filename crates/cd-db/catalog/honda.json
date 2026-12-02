@@ -1343,7 +1343,7 @@
       "fuel": "petrol",
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S2000)."},
-        {"url": "https://www.cars.com/research/honda-https://en.wikipedia.org/wiki/Honda_S2000/", "note": "US nameplate and series history."}
+        {"url": "https://www.cars.com/research/honda-s2000/", "note": "US nameplate and model-year history."}
       ]
     },
     {
@@ -1354,7 +1354,7 @@
       "fuel": "petrol",
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S2000)."},
-        {"url": "https://www.cars.com/research/honda-https://en.wikipedia.org/wiki/Honda_S2000/", "note": "US nameplate and series history."}
+        {"url": "https://hondanews.com/en-US/releases/release-94b06ebeefdab837e7efec004c34bbae-2009-will-be-final-model-year-of-production-for-honda-s2000", "note": "Honda confirms the final US model year was 2009."}
       ]
     },
     {
