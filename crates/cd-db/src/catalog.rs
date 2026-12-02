@@ -946,6 +946,51 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/bmw.json");
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "BMW");
+        let mut i4: Vec<_> = catalog
+            .entries
+            .iter()
+            .filter(|entry| entry.model == "i4" && entry.markets == [Market::Us])
+            .flat_map(|entry| entry.engines.iter().flatten())
+            .filter(|engine| (engine.years.start..=engine.years.end).contains(&2022))
+            .filter_map(|engine| engine.power_kw)
+            .collect();
+        i4.sort_by(f64::total_cmp);
+        assert_eq!(i4, [250.0, 400.0]);
+        for (model, generation, fuel, code, kw, start) in [
+            (
+                "5 Series",
+                "F07/F10/F10M/F11",
+                Fuel::Diesel,
+                "N57D30A",
+                180.0,
+                2009,
+            ),
+            ("iX1", "U11", Fuel::Electric, "HB0002N0", 230.0, 2022),
+            ("iX1", "U11", Fuel::Electric, "HB0003N0", 150.0, 2023),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.generation == generation
+                    && entry.markets == [Market::Eu]
+                    && entry.fuel == fuel
+                    && entry.engines.iter().flatten().any(|engine| {
+                        engine.code.as_deref() == Some(code)
+                            && engine.power_kw == Some(kw)
+                            && engine.years.start == start
+                    })
+            }));
+        }
+        assert!(catalog.entries.iter().any(|entry| {
+            entry.model == "M5"
+                && entry.generation == "G90/G99"
+                && entry.markets == [Market::Us]
+                && entry.fuel == Fuel::PetrolPlugInHybrid
+                && entry.engines.iter().flatten().any(|engine| {
+                    engine.code.as_deref() == Some("S68B44T0")
+                        && engine.displacement_l == Some(4.4)
+                        && engine.years.start == 2025
+                })
+        }));
         for fuel in [Fuel::Petrol, Fuel::Diesel] {
             assert!(catalog.entries.iter().any(|entry| {
                 entry.model == "5 Series"
