@@ -1,0 +1,2715 @@
+{
+  "version": 1,
+  "make": "BMW",
+  "entries": [
+    {
+      "model": "1 Series",
+      "generation": "E87",
+      "years": {"start": 2004, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/e87/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "1 Series",
+      "generation": "E87",
+      "years": {"start": 2004, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/e87/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "1 Series",
+      "generation": "E81/E87/E82/E88",
+      "years": {"start": 2007, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/e81-e87-e82-e88-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "1 Series",
+      "generation": "E81/E87/E82/E88",
+      "years": {"start": 2007, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/e81-e87-e82-e88-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "1 Series",
+      "generation": "E82/E88",
+      "years": {"start": 2011, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/e82-e88-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "1 Series",
+      "generation": "E82/E88",
+      "years": {"start": 2011, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/e82-e88-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "1 Series",
+      "generation": "F20/F21",
+      "years": {"start": 2011, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f20-f21-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f20-f21-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f20-f21/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "1 Series",
+      "generation": "F20/F21",
+      "years": {"start": 2011, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f20-f21-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f20-f21-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f20-f21/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "1 Series",
+      "generation": "F40",
+      "years": {"start": 2019, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f40/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "1 Series",
+      "generation": "F40",
+      "years": {"start": 2019, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f40/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "1 Series",
+      "generation": "F70",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f70/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "1 Series",
+      "generation": "F70",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/1er-reihe/f70/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "1 Series",
+      "generation": "E82/E88",
+      "years": {"start": 2008, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 128ci Convertible, 128i, 128i Convertible)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_1_Series_(E87)", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "1 Series M Coupe",
+      "generation": "E82",
+      "years": {"start": 2011, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. M1 Coupe)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_1_Series_(E87)", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "2 Series",
+      "generation": "F22/F23/F87",
+      "years": {"start": 2014, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/f22-f23-f87-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/f22-f23-f87/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "2 Series",
+      "generation": "F22/F23/F87",
+      "years": {"start": 2014, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/f22-f23-f87-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/f22-f23-f87/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "2 Series",
+      "generation": "G42/G87",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/g42-g87-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/g42-g87/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "2 Series",
+      "generation": "G42/G87",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/g42-g87-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe/g42-g87/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "2 Series",
+      "generation": "F22/F23",
+      "years": {"start": 2014, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 228i, 228i Convertible, 228i xDrive)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_2_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "2 Series",
+      "generation": "G42",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 230i Coupe, 230i xDrive Coupe, M240i Coupe)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_2_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "2 Series Active/Gran Tourer",
+      "generation": "F45/F46",
+      "years": {"start": 2014, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/f45-f46-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/f45-f46/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "2 Series Active/Gran Tourer",
+      "generation": "F45/F46",
+      "years": {"start": 2014, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/f45-f46-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/f45-f46/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "2 Series Active/Gran Tourer",
+      "generation": "F45/F46",
+      "years": {"start": 2016, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/f45-f46-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/f45-f46/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "2 Series Active/Gran Tourer",
+      "generation": "U06",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/u06/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "2 Series Active/Gran Tourer",
+      "generation": "U06",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/u06/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "2 Series Active/Gran Tourer",
+      "generation": "U06",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-active-gran-tourer/u06/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "2 Series Gran Coupe",
+      "generation": "F44",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-gran-coupe/f44/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "2 Series Gran Coupe",
+      "generation": "F44",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-gran-coupe/f44/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "2 Series Gran Coupe",
+      "generation": "F74",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-gran-coupe/f74/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "2 Series Gran Coupe",
+      "generation": "F74",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/2er-reihe-gran-coupe/f74/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "2 Series Gran Coupe",
+      "generation": "F44",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 228i Gran Coupe, 228i xDrive Gran Coupe, M235i xDrive)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_2_Series_Gran_Coupé", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "2 Series Gran Coupe",
+      "generation": "F74",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 228 xDrive Gran Coupe, M235 xDrive Gran Coupe)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_2_Series_Gran_Coupé", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "E46",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e46-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e46/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "E46",
+      "years": {"start": 2004, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e46-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "E90/E91/E92/E93",
+      "years": {"start": 2005, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e90-e91-e92-e93-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e90-e91-e92-e93/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "E90/E91/E92/E93",
+      "years": {"start": 2005, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e90-e91-e92-e93-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e90-e91-e92-e93/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "F30/F31/F34/F80",
+      "years": {"start": 2012, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/f30-f31-f34-f80-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/f30-f31-f34-f80/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "F30/F31/F34/F80",
+      "years": {"start": 2012, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/f30-f31-f34-f80-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/f30-f31-f34-f80/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "F30/F31/F34/F80",
+      "years": {"start": 2012, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/f30-f31-f34-f80/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "F30/F31/F34/F80",
+      "years": {"start": 2016, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/f30-f31-f34-f80-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "G20/G21/G80",
+      "years": {"start": 2019, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/g20-g21-g80/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "G20/G21/G80",
+      "years": {"start": 2019, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/g20-g21-g80/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "G20/G21/G80",
+      "years": {"start": 2019, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/g20-g21-g80/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "G20/G21/G80/G81",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/g20-g21-g80-g81-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/g20-g21-g80-g81-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "G20/G21/G80/G81",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/g20-g21-g80-g81-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/g20-g21-g80-g81-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "G20/G21/G80/G81",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/g20-g21-g80-g81-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/g20-g21-g80-g81-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "E36",
+      "years": {"start": 1996, "end": 1999},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 318i Convertible, 318i/318is, 318ti)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_3_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "E46",
+      "years": {"start": 2000, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 325ci, 325ci Convertible, 330ci)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_3_Series", "note": "US nameplate and series history."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E46)", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "E9x",
+      "years": {"start": 2006, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 328ci Convertible, 328i Convertible, 328i Coupe)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_3_Series", "note": "US nameplate and series history."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_3_Series_(E90)", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "E9x",
+      "years": {"start": 2009, "end": 2011},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 335d)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_3_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "F3x",
+      "years": {"start": 2012, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 330i xDrive Gran Turismo, 330i xDrive Sports Wagon, 340i xDrive Gran Turismo)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_3_Series", "note": "US nameplate and series history."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_3_Series_(F30)", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "F3x",
+      "years": {"start": 2013, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ActiveHybrid 3)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_3_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "F3x",
+      "years": {"start": 2014, "end": 2018},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 328d, 328d xDrive, 328d xDrive Sports Wagon)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_3_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "F3x",
+      "years": {"start": 2016, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 330e)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_3_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "G20",
+      "years": {"start": 2019, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 330i, 330i Sedan, 330i xDrive)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_3_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "G20",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 330i Sedan, 330i xDrive Sedan, M340i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_3_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "3 Series",
+      "generation": "G20",
+      "years": {"start": 2021, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 330e, 330e Sedan, 330e xDrive)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_3_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "4 Series",
+      "generation": "F32/F33/F36/F82/F83",
+      "years": {"start": 2013, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/4er-reihe/f32-f33-f36-f82-f83-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/4er-reihe/f32-f33-f36-f82-f83/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "4 Series",
+      "generation": "F32/F33/F36/F82/F83",
+      "years": {"start": 2013, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/4er-reihe/f32-f33-f36-f82-f83-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/4er-reihe/f32-f33-f36-f82-f83/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "4 Series",
+      "generation": "G22/G23/G26/G82/G83",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/4er-reihe/g22-g23-g26-g82-g83-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/4er-reihe/g22-g23-g26-g82-g83/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "4 Series",
+      "generation": "G22/G23/G26/G82/G83",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/4er-reihe/g22-g23-g26-g82-g83-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/4er-reihe/g22-g23-g26-g82-g83/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "4 Series",
+      "generation": "F32/F33/F36",
+      "years": {"start": 2014, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 428i Convertible, 428i Coupe, 428i Gran Coupe)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_4_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "4 Series",
+      "generation": "G22/G23/G26",
+      "years": {"start": 2021, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 430i Convertible, 430i Coupe, 430i Gran Coupe)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_4_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "4 Series",
+      "generation": "G22/G23/G26",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 430i Convertible, 430i Coupe, 430i Gran Coupe)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_4_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "E39/E39S",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/e39-e39s-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "E60/E61",
+      "years": {"start": 2003, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/e60-e61-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/e60-e61/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "E60/E61",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/e60-e61-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/e60-e61/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "F07/F10/F10M/F11",
+      "years": {"start": 2010, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/f07-f10-f10m-f11-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/f07-f10-f10m-f11/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "F07/F10/F10M/F11",
+      "years": {"start": 2010, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/f07-f10-f10m-f11-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/f07-f10-f10m-f11/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "F07/F10/F10M/F11",
+      "years": {"start": 2011, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/f07-f10-f10m-f11-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/f07-f10-f10m-f11/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "G30/G31/F90",
+      "years": {"start": 2017, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "G30/G31/F90",
+      "years": {"start": 2017, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "G30/G31/F90",
+      "years": {"start": 2017, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "G60/G61/G90/G99",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g60-g61-g90-g99/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "G60/G61/G90/G99",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g60-g61-g90-g99/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "G60/G61/G90/G99",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g60-g61-g90-g99/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "E39",
+      "years": {"start": 1997, "end": 2003},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 525i, 525i Sport Wagon, 528i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_5_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "E60/E61",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 525i, 525xi, 528i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_5_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "F10",
+      "years": {"start": 2011, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 528i, 528i xDrive, 535i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_5_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "F10",
+      "years": {"start": 2012, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ActiveHybrid 5)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_5_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "F10",
+      "years": {"start": 2014, "end": 2016},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 535d, 535d xDrive)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_5_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "G30",
+      "years": {"start": 2017, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 530i, 530i Sedan, 530i xDrive)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_5_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "G30",
+      "years": {"start": 2018, "end": 2018},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 540d xDrive)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_5_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "G30",
+      "years": {"start": 2018, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 530e, 530e Sedan, 530e xDrive)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_5_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "G30",
+      "years": {"start": 2021, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 530i xDrive, 540i, 540i Sedan)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_5_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "G60",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 530i Sedan, 530i xDrive Sedan, 540i xDrive Sedan)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_5_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "5 Series",
+      "generation": "G60",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 550e xDrive Sedan)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_5_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "5 Series Gran Turismo",
+      "generation": "F07",
+      "years": {"start": 2010, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 535i Gran Turismo, 535i xDrive Gran Turismo, 550i Gran Turismo)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_5_Series_Gran_Turismo", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "6 Series",
+      "generation": "E63/E64",
+      "years": {"start": 2003, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/e63-e64-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/e63-e64/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "6 Series",
+      "generation": "E63/E64",
+      "years": {"start": 2007, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/e63-e64-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "6 Series",
+      "generation": "F06/F12/F13",
+      "years": {"start": 2011, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/f06-f12-f13-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/f06-f12-f13/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "6 Series",
+      "generation": "F06/F12/F13",
+      "years": {"start": 2011, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/f06-f12-f13-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/f06-f12-f13/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "6 Series",
+      "generation": "E63/E64",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 645ci, 645ci Convertible, 650ci)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_6_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "6 Series",
+      "generation": "F06/F12/F13",
+      "years": {"start": 2012, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 640i Convertible, 640i Coupe, 640i Gran Coupe)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_6_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "6 Series Gran Turismo",
+      "generation": "G32",
+      "years": {"start": 2018, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 640i xDrive Gran Turismo)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_6_Series_(G32)", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "6 Series GT",
+      "generation": "G32",
+      "years": {"start": 2017, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe-gt/g32-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe-gt/g32/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "6 Series GT",
+      "generation": "G32",
+      "years": {"start": 2017, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe-gt/g32-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe-gt/g32/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "7 Series",
+      "generation": "E38",
+      "years": {"start": 2001, "end": 2001},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/e38-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "7 Series",
+      "generation": "E65/E66",
+      "years": {"start": 2001, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/e65-e66-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/e65-e66/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "7 Series",
+      "generation": "E65/E66",
+      "years": {"start": 2004, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/e65-e66-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/e65-e66/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "7 Series",
+      "generation": "F01/F02",
+      "years": {"start": 2008, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/f01-f02-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/f01-f02/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "7 Series",
+      "generation": "F01/F02",
+      "years": {"start": 2008, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/f01-f02-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/f01-f02/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "7 Series",
+      "generation": "F01/F02",
+      "years": {"start": 2010, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/f01-f02-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/f01-f02/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "7 Series",
+      "generation": "G11/G12",
+      "years": {"start": 2015, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "7 Series",
+      "generation": "G11/G12",
+      "years": {"start": 2015, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "7 Series",
+      "generation": "G11/G12",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g11-g12/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "7 Series",
+      "generation": "G70",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g70/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "7 Series",
+      "generation": "G70",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/g70/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "7 Series",
+      "generation": "E38",
+      "years": {"start": 1996, "end": 2001},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 740i, 740i/740i Sport, 740il)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_7_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "7 Series",
+      "generation": "E65/E66",
+      "years": {"start": 2002, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 745i, 745li, 750i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_7_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "7 Series",
+      "generation": "F01/F02",
+      "years": {"start": 2009, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 740Li, 740Li xDrive, 740i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_7_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "7 Series",
+      "generation": "F01/F02",
+      "years": {"start": 2011, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ActiveHybrid 7, ActiveHybrid 7L, ActiveHybrid 7Li)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_7_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "7 Series",
+      "generation": "F01/F02",
+      "years": {"start": 2015, "end": 2015},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 740Ld xDrive)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_7_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "7 Series",
+      "generation": "G11/G12",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 740i, 740i Sedan, 740i xDrive)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_7_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "7 Series",
+      "generation": "G11/G12",
+      "years": {"start": 2017, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 740e xDrive, 745e xDrive)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_7_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "7 Series",
+      "generation": "G70",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 740i Sedan, 740i xDrive Sedan, 760i xDrive Sedan)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_7_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "7 Series",
+      "generation": "G70",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 750e xDrive Sedan)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_7_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "8 Series",
+      "generation": "G14/G15/G16/F91/F92/F93",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/8er-reihe/g14-g15-g16-f91-f92-f93-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/8er-reihe/g14-g15-g16-f91-f92-f93/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "8 Series",
+      "generation": "G14/G15/G16/F91/F92/F93",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/8er-reihe/g14-g15-g16-f91-f92-f93-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/8er-reihe/g14-g15-g16-f91-f92-f93/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "8 Series",
+      "generation": "E31",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 840ci, 850ci)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_8_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "8 Series",
+      "generation": "G14/G15/G16",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 840i Convertible, 840i Coupe, 840i Gran Coupe)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_8_Series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Alpina B6",
+      "generation": "F06",
+      "years": {"start": 2015, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Alpina B6 Gran Coupe xDrive, Alpina B6 xDrive Gran Coupe)."},
+        {"url": "https://en.wikipedia.org/wiki/Alpina_B6", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Alpina B7",
+      "generation": "F01/F02",
+      "years": {"start": 2011, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Alpina B7 LWB, Alpina B7 LWB xDrive, Alpina B7 SWB)."},
+        {"url": "https://en.wikipedia.org/wiki/Alpina_B7", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Alpina B7",
+      "generation": "G12",
+      "years": {"start": 2017, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Alpina B7, Alpina B7 xDrive)."},
+        {"url": "https://en.wikipedia.org/wiki/Alpina_B7", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Alpina B8",
+      "generation": "G16",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Alpina B8 Gran Coupe)."},
+        {"url": "https://en.wikipedia.org/wiki/Alpina_B8", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Alpina XB7",
+      "generation": "G07",
+      "years": {"start": 2021, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Alpina XB7)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X7", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Alpina XB7",
+      "generation": "G07",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Alpina XB7)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X7", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "i3",
+      "generation": "I01",
+      "years": {"start": 2013, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/i3/i01-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/i3/i01/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i3",
+      "generation": "I01",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/i3/i01-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/i3/i01/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i3",
+      "generation": "I01",
+      "years": {"start": 2014, "end": 2021},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. i3, i3 (94Ah), i3 BEV)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_i3", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "i3",
+      "generation": "I01",
+      "years": {"start": 2014, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. i3 (94Ah) with Range Extender, i3 REX, i3 REX  (94 Amp-hour battery))."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_i3", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "i4",
+      "generation": "I04",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/i4/i04-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/i4/i04/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i4",
+      "generation": "G26",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. i4 M50 Gran Coupe (19 inch wheels), i4 M50 Gran Coupe (20 inch wheels), i4 eDrive35 Gran Coupe (18 inch Wheels))."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_i4", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "i5",
+      "generation": "G60/G61",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/i5/g60-g61/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i5",
+      "generation": "G60",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. i5 M60 xDrive Sedan (19 inch Wheels), i5 M60 xDrive Sedan (20 inch Wheels), i5 M60 xDrive Sedan (21 inch Wheels))."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_5_Series_(G60)", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "i7",
+      "generation": "G70",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/i7/g70/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i7",
+      "generation": "G70",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. i7 M70 xDrive Sedan (20 inch Wheels), i7 M70 xDrive Sedan (21 inch Wheels), i7 eDrive50 Sedan (19 inch Wheels))."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_7_Series_(G70)", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "i8",
+      "generation": "I08",
+      "years": {"start": 2014, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/i8/i08-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/i8/i08/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "i8",
+      "generation": "I12/I15",
+      "years": {"start": 2014, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. i8)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_i8", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "i8",
+      "generation": "I12/I15",
+      "years": {"start": 2019, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. I8 Coupe, I8 Roadster)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_i8", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "iX",
+      "generation": "I20",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix/i20-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix/i20/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "iX",
+      "generation": "I20",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. iX M60 (21 inch Wheels), iX M60 (21 inch wheels), iX M60 (22 inch Wheels))."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_iX", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "iX1",
+      "generation": "U11",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix1/u11/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "iX2",
+      "generation": "U10",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix2/u10/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "iX3",
+      "generation": "G08",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix3/g08-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix3/g08/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "M2",
+      "generation": "F87",
+      "years": {"start": 2016, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. M2, M2 CS Coupe, M2 Competition)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_M2", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "M2",
+      "generation": "G87",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. M2 Coupe)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_M2", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "M3",
+      "generation": "E36",
+      "years": {"start": 1996, "end": 1999},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. M3, M3 Convertible)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_M3", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "M3",
+      "generation": "E46",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. M3, M3 Convertible)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_M3", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "M3",
+      "generation": "E9x",
+      "years": {"start": 2008, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. M3, M3 Convertible, M3 Coupe)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_M3", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "M3",
+      "generation": "F80",
+      "years": {"start": 2015, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. M3, M3 CS)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_M3", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "M3",
+      "generation": "G80",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. M3, M3 CS Sedan, M3 Competition)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_M3", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "M4",
+      "generation": "F82/F83",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. M4 CS, M4 Convertible, M4 Convertible Competition)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_M4", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "M4",
+      "generation": "G82/G83",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. M4 CS Coupe, M4 CSL Coupe, M4 Competition Coupe)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_M4", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "M5",
+      "generation": "E39",
+      "years": {"start": 2000, "end": 2003},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. M5)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_M5", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "M5",
+      "generation": "E60",
+      "years": {"start": 2006, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. M5)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_M5", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "M5",
+      "generation": "F10",
+      "years": {"start": 2013, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. M5)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_M5", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "M5",
+      "generation": "F90",
+      "years": {"start": 2018, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. M5, M5 CS Sedan, M5 Competition)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_M5", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "M5",
+      "generation": "G90/G99",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. M5 Sedan, M5 Touring)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_M5", "note": "US nameplate and series history."},
+        {"url": "https://newsroom.bmwgroup.com/americas/the-all-new-2025-bmw-m5-touring/", "note": "BMW confirms the 2025 G99 Touring as a US plug-in hybrid."},
+        {"url": "https://newsroom.bmwgroup.com/americas/the-all-new-2025-bmw-m5/", "note": "BMW confirms the 2025 G90 sedan and its plug-in powertrain."}
+      ]
+    },
+    {
+      "model": "M6",
+      "generation": "E63/E64",
+      "years": {"start": 2006, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. M6, M6 Convertible)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_M6", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "M6",
+      "generation": "F06/F12/F13",
+      "years": {"start": 2012, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. M6 Convertible, M6 Coupe, M6 Gran Coupe)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_M6", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "M8",
+      "generation": "F91/F92/F93",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. M8 Competition Convertible, M8 Competition Coupe, M8 Competition Gran Coupe)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_M8", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X1",
+      "generation": "E84",
+      "years": {"start": 2009, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/e84-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/e84/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X1",
+      "generation": "E84",
+      "years": {"start": 2009, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/e84-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/e84/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X1",
+      "generation": "F48",
+      "years": {"start": 2015, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/f48-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/f48/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X1",
+      "generation": "F48",
+      "years": {"start": 2015, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/f48-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/f48/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X1",
+      "generation": "F48",
+      "years": {"start": 2020, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/f48-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X1",
+      "generation": "U11",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/u11/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X1",
+      "generation": "U11",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/u11/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X1",
+      "generation": "U11",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x1/u11/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X1",
+      "generation": "E84",
+      "years": {"start": 2013, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X1 sDrive28i, X1 xDrive28i, X1 xDrive35i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X1", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X1",
+      "generation": "F48",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X1 sDrive28i, X1 xDrive28i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X1", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X1",
+      "generation": "U11",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X1 M35i, X1 xDrive28i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X1", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X2",
+      "generation": "F39",
+      "years": {"start": 2018, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x2/f39/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X2",
+      "generation": "F39",
+      "years": {"start": 2018, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x2/f39/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X2",
+      "generation": "F39",
+      "years": {"start": 2020, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x2/f39/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X2",
+      "generation": "U10",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x2/u10/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X2",
+      "generation": "U10",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x2/u10/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X2",
+      "generation": "F39",
+      "years": {"start": 2018, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X2 M35i, X2 sDrive28i, X2 xDrive28i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X2", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X2",
+      "generation": "U10",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X2 M35i, X2 xDrive28i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X2", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X3",
+      "generation": "E83",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/e83-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/e83/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X3",
+      "generation": "E83",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/e83-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/e83/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X3",
+      "generation": "F25",
+      "years": {"start": 2010, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/f25-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/f25/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X3",
+      "generation": "F25",
+      "years": {"start": 2010, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/f25-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/f25/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X3",
+      "generation": "G01/F97",
+      "years": {"start": 2017, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X3",
+      "generation": "G01/F97",
+      "years": {"start": 2017, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X3",
+      "generation": "G01/F97",
+      "years": {"start": 2019, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g01-f97/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X3",
+      "generation": "G45",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g45/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X3",
+      "generation": "G45",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x3/g45/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X3",
+      "generation": "E83",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X3, X3 3.0i, X3 3.0si)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X3", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X3",
+      "generation": "F25",
+      "years": {"start": 2011, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X3 sDrive 28i, X3 sDrive28i, X3 xDrive28i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X3", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X3",
+      "generation": "F25",
+      "years": {"start": 2015, "end": 2016},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X3 xDrive28d)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X3", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X3",
+      "generation": "G01/F97",
+      "years": {"start": 2018, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X3 M, X3 M Competition, X3 M40i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X3", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X3",
+      "generation": "G01/F97",
+      "years": {"start": 2020, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X3 xDrive30e)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X3", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X3",
+      "generation": "G01/F97",
+      "years": {"start": 2022, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X3 M40i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X3", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X3",
+      "generation": "G45",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X3 M50i xDrive, X3 xDrive30i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X3", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X4",
+      "generation": "F26",
+      "years": {"start": 2014, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/f26/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X4",
+      "generation": "F26",
+      "years": {"start": 2014, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/f26/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X4",
+      "generation": "G02/F98",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/g02-f98-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/g02-f98/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X4",
+      "generation": "G02/F98",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/g02-f98-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x4/g02-f98/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X4",
+      "generation": "F26",
+      "years": {"start": 2015, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X4 M40i, X4 xDrive28i, X4 xDrive35i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X4", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X4",
+      "generation": "G02/F98",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X4 M, X4 M Competition, X4 M40i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X4", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X4",
+      "generation": "G02/F98",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X4 M40i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X4", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X5",
+      "generation": "E53",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e53-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e53/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X5",
+      "generation": "E53",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e53-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X5",
+      "generation": "E70",
+      "years": {"start": 2007, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e70-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e70/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X5",
+      "generation": "E70",
+      "years": {"start": 2007, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e70-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e70/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X5",
+      "generation": "F15/F85",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/f15-f85/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X5",
+      "generation": "F15/F85",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/f15-f85/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X5",
+      "generation": "F15/F85",
+      "years": {"start": 2015, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/f15-f85/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X5",
+      "generation": "G05/F95",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/g05-f95-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/g05-f95/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X5",
+      "generation": "G05/F95",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/g05-f95-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/g05-f95/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X5",
+      "generation": "G05/F95",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/g05-f95-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/g05-f95/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X5",
+      "generation": "E53",
+      "years": {"start": 2000, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X5, X5 4.6is, X5 4.8IS)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X5", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X5",
+      "generation": "E70",
+      "years": {"start": 2007, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X5 3.0si, X5 4.8i, X5 M)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X5", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X5",
+      "generation": "E70",
+      "years": {"start": 2009, "end": 2013},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X5 xDrive35d)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X5", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X5",
+      "generation": "F15/F85",
+      "years": {"start": 2014, "end": 2018},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X5 xDrive 35d, X5 xDrive35d)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X5", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X5",
+      "generation": "F15/F85",
+      "years": {"start": 2014, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X5 M, X5 sDrive35i, X5 xDrive35i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X5", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X5",
+      "generation": "F15/F85",
+      "years": {"start": 2016, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X5 xDrive40e)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X5", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X5",
+      "generation": "G05/F95",
+      "years": {"start": 2019, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X5 M, X5 M Competition, X5 M50i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X5", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X5",
+      "generation": "G05/F95",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X5 M Competition, X5 M60i xDrive, X5 sDrive40i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X5", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X5",
+      "generation": "G05/F95",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X5 xDrive50e)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X5", "note": "US nameplate and series history."},
+        {"url": "https://bmwusanews.com/newsrelease.do?id=4104&mid=", "note": "BMW USA confirms the 2024 X5 xDrive50e plug-in hybrid."}
+      ]
+    },
+    {
+      "model": "X6",
+      "generation": "E71",
+      "years": {"start": 2008, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/e71-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/e71/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X6",
+      "generation": "E71",
+      "years": {"start": 2008, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/e71-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/e71/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X6",
+      "generation": "E71",
+      "years": {"start": 2010, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/e71/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X6",
+      "generation": "F16/F86",
+      "years": {"start": 2014, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/f16-f86/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X6",
+      "generation": "F16/F86",
+      "years": {"start": 2014, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/f16-f86/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X6",
+      "generation": "G06/F96",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/g06-f96-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/g06-f96/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X6",
+      "generation": "G06/F96",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/g06-f96-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x6/g06-f96/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X6",
+      "generation": "E71/E72",
+      "years": {"start": 2008, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X6 M, X6 xDrive35i, X6 xDrive50i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X6", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X6",
+      "generation": "E71/E72",
+      "years": {"start": 2010, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ActiveHybrid X6)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X6", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X6",
+      "generation": "F16/F86",
+      "years": {"start": 2015, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X6 M, X6 sDrive35i, X6 xDrive35i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X6", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X6",
+      "generation": "G06/F96",
+      "years": {"start": 2020, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X6 M, X6 M Competition, X6 M50i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X6", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X6",
+      "generation": "G06/F96",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X6 M Competition, X6 M60i xDrive, X6 sDrive40i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X6", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X7",
+      "generation": "G07",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x7/g07-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x7/g07/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X7",
+      "generation": "G07",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x7/g07-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x7/g07/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X7",
+      "generation": "G07",
+      "years": {"start": 2019, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X7 M50i, X7 xDrive40i, X7 xDrive50i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X7", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "X7",
+      "generation": "G07",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X7 M60i xDrive, X7 xDrive40i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_X7", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "XM",
+      "generation": "G09",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/xm/g09/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XM",
+      "generation": "G09",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. XM, XM Label)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_XM", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Z3",
+      "generation": "E36/7/E36/7C",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z3/e36-7-e36-7c-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Z3",
+      "generation": "E36/7/E36/8",
+      "years": {"start": 1996, "end": 2002},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. M Coupe, M Roadster, Z3 Coupe)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_Z3", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Z4",
+      "generation": "E85",
+      "years": {"start": 2002, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z4/e85/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Z4",
+      "generation": "E85/E86",
+      "years": {"start": 2006, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z4/e85-e86-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Z4",
+      "generation": "E89",
+      "years": {"start": 2009, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z4/e89-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z4/e89/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Z4",
+      "generation": "G29",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z4/g29-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z4/g29/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Z4",
+      "generation": "E85/E86",
+      "years": {"start": 2003, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Z4 3.0i, Z4 3.0si, Z4 3.0si Coupe)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_Z4", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Z4",
+      "generation": "E89",
+      "years": {"start": 2009, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Z4 sDrive28i, Z4 sDrive30i, Z4 sDrive35i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_Z4", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Z4",
+      "generation": "G29",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Z4 M40i, Z4 sDrive30i)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_Z4", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Z8",
+      "generation": "E52",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z8/e52/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Z8",
+      "generation": "E52",
+      "years": {"start": 2000, "end": 2003},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Z8)."},
+        {"url": "https://en.wikipedia.org/wiki/BMW_Z8", "note": "US nameplate and series history."}
+      ]
+    }
+  ]
+}
