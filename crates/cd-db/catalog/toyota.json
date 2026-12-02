@@ -39,7 +39,7 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"displacement_l": 2.7, "fuel": "petrol", "years": {"start": 2010, "end": 2011}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/29942.shtml", "note": "EPA model year 2010 4Runner 2WD lists 2.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30768.shtml", "note": "EPA model year 2011 4Runner 2WD lists 2.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.7, "fuel": "petrol", "years": {"start": 2010, "end": 2010}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/29942.shtml", "note": "EPA model year 2010 4Runner 2WD lists 2.7 L displacement."}, {"url": "https://pressroom.toyota.com/2010-toyota-4runner-add-to-rich-heritage-with-more-power-better-mpg/", "note": "Toyota's US model-year 2010 specifications list the 2.7 L 4x2 SR5."}]},
         {"displacement_l": 4.0, "fuel": "petrol", "years": {"start": 2010, "end": 2024}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/29745.shtml", "note": "EPA model year 2010 4Runner 2WD lists 4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/47411.shtml", "note": "EPA model year 2024 4Runner 2WD lists 4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
       ],
       "source": [
@@ -457,8 +457,8 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
-        {"power_kw": 80, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/48997.shtml", "note": "EPA model year 2025 bZ4X LIMITED lists 80 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"power_kw": 150, "fuel": "electric", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/45756.shtml", "note": "EPA model year 2023 bZ4X lists 150 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/noframes/49126.shtml", "note": "EPA model year 2025 bZ4X lists 150 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"power_kw": 160, "fuel": "electric", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://pressroom.toyota.com/the-future-is-now-toyota-launches-all-new-bz4x-suv-battery-electric-vehicle/", "note": "Toyota's US launch describes the 2023 FWD and AWD powertrains."}, {"url": "https://pressroom.toyota.com/2024-toyota-bz4x-engineered-for-electrifying-exhilaration/", "note": "Toyota rates the 2024 FWD at 201 hp and AWD at 214 hp."}, {"url": "https://pressroom.toyota.com/toyota-bz-all-electric-suv-adds-range-charging-and-exterior-updates-for-2026/", "note": "Toyota confirms the outgoing 2025 model's FWD 201 hp and AWD 214 combined system net hp, approximately 150 and 160 kW, respectively."}]},
+        {"power_kw": 150, "fuel": "electric", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://pressroom.toyota.com/the-future-is-now-toyota-launches-all-new-bz4x-suv-battery-electric-vehicle/", "note": "Toyota's US launch describes the 2023 FWD and AWD powertrains."}, {"url": "https://pressroom.toyota.com/2024-toyota-bz4x-engineered-for-electrifying-exhilaration/", "note": "Toyota rates the 2024 FWD at 201 hp and AWD at 214 hp."}, {"url": "https://pressroom.toyota.com/toyota-bz-all-electric-suv-adds-range-charging-and-exterior-updates-for-2026/", "note": "Toyota confirms the outgoing 2025 model's FWD 201 hp and AWD 214 combined system net hp, approximately 150 and 160 kW, respectively."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: bZ4X, bZ4X AWD, bZ4X AWD (18inch Wheels)."},
@@ -1006,7 +1006,7 @@
       "fuel": "petrol",
       "engines": [
         {"displacement_l": 1.8, "fuel": "petrol", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/25254.shtml", "note": "EPA model year 2009 Corolla lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/32950.shtml", "note": "EPA model year 2013 Corolla lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2009, "end": 2011}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/25252.shtml", "note": "EPA model year 2009 Corolla lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30848.shtml", "note": "EPA model year 2011 Corolla lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/25252.shtml", "note": "EPA model year 2009 Corolla lists 2.4 L displacement."}, {"url": "https://pressroom.toyota.com/toyota-corolla-gains-star-safety-system-for-2010/", "note": "Toyota confirms the 2010 US Corolla XRS exclusively used the 2.4 L engine."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Corolla."},
@@ -1263,7 +1263,7 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/42989.shtml", "note": "EPA model year 2021 GR Supra lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/47966.shtml", "note": "EPA model year 2025 GR Supra lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2, "fuel": "petrol", "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/42989.shtml", "note": "EPA model year 2021 GR Supra lists 2 L displacement."}, {"url": "https://pressroom.toyota.com/powerful-performance-striking-style-the-2024-toyota-gr-supra/", "note": "Toyota confirms the 2.0 L turbocharged engine in the 2024 US GR Supra."}]},
         {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/41309.shtml", "note": "EPA model year 2020 GR Supra lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/47967.shtml", "note": "EPA model year 2025 GR Supra lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
       ],
       "source": [
@@ -1839,8 +1839,7 @@
       "markets": ["us"],
       "fuel": "hydrogen-fuel-cell",
       "engines": [
-        {"power_kw": 56, "fuel": "hydrogen-fuel-cell", "years": {"start": 2016, "end": 2016}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/47525.shtml", "note": "EPA model year 2016 Mirai lists 56 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"power_kw": 113, "fuel": "hydrogen-fuel-cell", "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/47528.shtml", "note": "EPA model year 2017 Mirai lists 113 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/noframes/47538.shtml", "note": "EPA model year 2020 Mirai lists 113 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"power_kw": 113, "fuel": "hydrogen-fuel-cell", "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://global.toyota/en/detail/4198334", "note": "Toyota's first-generation Mirai launch technical specifications rate maximum drive motor output at 113 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Mirai."},
@@ -1854,7 +1853,7 @@
       "markets": ["us"],
       "fuel": "hydrogen-fuel-cell",
       "engines": [
-        {"power_kw": 134, "fuel": "hydrogen-fuel-cell", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/47542.shtml", "note": "EPA model year 2021 Mirai Limited lists 134 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/noframes/49064.shtml", "note": "EPA model year 2025 Mirai XLE lists 134 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"power_kw": 134, "fuel": "hydrogen-fuel-cell", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://global.toyota/en/newsroom/corporate/35008661.html", "note": "Toyota rates the second-generation Mirai drive motor at 134 kW."}, {"url": "https://pressroom.toyota.com/innovative-and-cutting-edge-the-toyota-mirai-streamlines-for-my2025/", "note": "Toyota confirms the US second-generation Mirai continues for 2025."}, {"url": "https://toyotacanada.scene7.com/is/content/toyotacanada/2025%20Mirai%20Product%20Informationpdf?%24%3Fcdh=attachment&bfc=off", "note": "Toyota Canada's 2025 North American product information confirms 134 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: Mirai LE, Mirai Limited, Mirai XLE."},
@@ -2636,7 +2635,7 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
-        {"power_kw": 115, "fuel": "electric", "years": {"start": 2012, "end": 2014}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/33308.shtml", "note": "EPA model year 2012 RAV4 EV lists 115 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/noframes/34425.shtml", "note": "EPA model year 2014 RAV4 EV lists 115 kW motor rating."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"power_kw": 115, "fuel": "electric", "years": {"start": 2012, "end": 2014}, "source": [{"url": "https://pressroom.toyota.com/all-electric-toyota-rav4-ev-first-drive-aug2012/", "note": "Toyota USA specifies 115 kW maximum output for the second-generation RAV4 EV."}, {"url": "https://pressroom.toyota.com/presskit/toyota-rav4-ev-2014/", "note": "Toyota's US press kit documents the 2014 model."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: RAV4 EV."},
@@ -2765,7 +2764,7 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"displacement_l": 2.7, "fuel": "petrol", "years": {"start": 2011, "end": 2013}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/30176.shtml", "note": "EPA model year 2011 Sienna 2WD lists 2.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33121.shtml", "note": "EPA model year 2013 Sienna 2WD lists 2.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.7, "fuel": "petrol", "years": {"start": 2011, "end": 2012}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/30176.shtml", "note": "EPA model year 2011 Sienna 2WD lists 2.7 L displacement."}, {"url": "https://pressroom.toyota.com/2012-toyota-sienna-adds-comfort-enhancements/", "note": "Toyota confirms the 2.7 L four-cylinder was available for model year 2012."}]},
         {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 2011, "end": 2020}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/30175.shtml", "note": "EPA model year 2011 Sienna 2WD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/41386.shtml", "note": "EPA model year 2020 Sienna 2WD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
       ],
       "source": [
