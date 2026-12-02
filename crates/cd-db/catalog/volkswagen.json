@@ -1207,22 +1207,13 @@
     {
       "model": "Jetta GLI",
       "generation": "Mk7",
-      "years": {"start": 2019, "end": 2019},
-      "markets": ["us"],
-      "fuel": "petrol",
-      "source": [
-        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Jetta GLI)."},
-        {"url": "https://media.vw.com/releases/1591", "note": "US nameplate and series history."}
-      ]
-    },
-    {
-      "model": "Jetta GLI",
-      "generation": "Mk7",
-      "years": {"start": 2021, "end": 2025},
+      "years": {"start": 2019, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GLI, Jetta GLI)."},
+        {"url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=42125&id=42126", "note": "EPA lists the 2020 manual and DSG 2.0 L GLI configurations under Jetta."},
+        {"url": "https://media.vw.com/press-kits/2020-jetta-gli-press-kit", "note": "Volkswagen of America confirms the 2020 Jetta GLI, its 2.0 L TSI engine and both transmissions."},
         {"url": "https://media.vw.com/releases/1591", "note": "US nameplate and series history."}
       ]
     },
