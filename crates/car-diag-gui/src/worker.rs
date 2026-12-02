@@ -1,15 +1,19 @@
-use cd_adapter::{Adapter, Protocol, ReadRequest};
+use crate::dashboard::PidLog;
+use cd_adapter::{Adapter, CanBus, Protocol, ReadRequest};
 use cd_db::{generic, vehicle::VehicleProfile};
 use cd_diag::{
     read::{self, EcuTarget, ProbeResult},
     source, ClearEvent, DTC_CATEGORIES,
 };
-use cd_transport::{connect_tcp, scan_ports, SerialTransport, Transport};
+use cd_transport::{
+    connect_tcp, replay_with_commands, scan_ports, RecordingTransport, SerialTransport, Transport,
+};
 use std::{
-    io,
+    fs::File,
+    io::{self, BufReader},
     path::{Path, PathBuf},
     process::Command,
-    sync::mpsc,
+    sync::{atomic::AtomicBool, mpsc, Arc},
     time::Duration,
 };
 
@@ -23,13 +27,47 @@ pub(crate) enum Kind {
     Usb,
     Bluetooth,
     Tcp,
+    SocketCan,
 }
 
 #[derive(Debug)]
 pub(crate) enum Endpoint {
-    Serial(PathBuf, u32, Kind),
+    Serial(PathBuf, u32, Kind, bool),
+    Bluetooth([u8; 6], u8),
+    SocketCan(String, u32),
     Tcp(String),
     Simulator,
+    Replay(PathBuf),
+    Record(Box<Endpoint>, PathBuf),
+    FixedProtocol(Box<Endpoint>, Protocol),
+    DefaultBus(Box<Endpoint>, CanBus),
+}
+
+impl Endpoint {
+    fn underlying(&self) -> &Self {
+        match self {
+            Self::Record(inner, _) | Self::FixedProtocol(inner, _) | Self::DefaultBus(inner, _) => {
+                inner.underlying()
+            }
+            _ => self,
+        }
+    }
+
+    fn protocol(&self) -> Option<Protocol> {
+        match self {
+            Self::Record(inner, _) | Self::DefaultBus(inner, _) => inner.protocol(),
+            Self::FixedProtocol(_, protocol) => Some(*protocol),
+            _ => None,
+        }
+    }
+
+    fn bus(&self) -> Option<CanBus> {
+        match self {
+            Self::Record(inner, _) | Self::FixedProtocol(inner, _) => inner.bus(),
+            Self::DefaultBus(_, bus) => Some(*bus),
+            _ => None,
+        }
+    }
 }
 
 #[derive(Debug)]
@@ -41,7 +79,15 @@ pub(crate) enum Job {
     Vin,
     Dtcs,
     Clear { backup: PathBuf },
-    Live(u8),
+    Dashboard(Vec<u8>),
+    StartPidLog(PathBuf, Arc<AtomicBool>),
+    StopPidLog,
+    ImportPidLog(PathBuf),
+    Coding(crate::coding::Action),
+    Oem(crate::oem::Action, bool),
+    Validate(PathBuf),
+    DtcsFiltered(usize),
+    LiveBatch(crate::live::Request),
 }
 
 #[derive(Debug)]
@@ -49,12 +95,24 @@ pub(crate) enum Data {
     Ports(Vec<String>, Vec<String>),
     Profiles(Vec<VehicleProfile>),
     Connected(Vec<String>),
+    AdapterReady(Vec<String>),
     ConnectionFailed(Vec<String>, String),
     Disconnected,
     Vin(String),
     Dtcs(Vec<DtcRow>),
     Clear(ClearReport),
     Live(Vec<String>),
+    Dashboard(Vec<crate::dashboard::Sample>),
+    PidRecording(bool),
+    PidLog(Vec<crate::dashboard::Entry>),
+    Coding(crate::coding::Output),
+    Validated(String),
+    Oem {
+        rows: Vec<String>,
+        result: Answer<()>,
+        reconnected: bool,
+        standard_obd: bool,
+    },
 }
 
 pub(crate) struct Worker {
@@ -97,11 +155,61 @@ impl Worker {
 
 struct Session {
     adapter: Link,
-    protocol: Protocol,
+    protocol: Option<Protocol>,
+    replay: bool,
+    fixed_protocol: Option<Protocol>,
+    pid_log: Option<PidLog>,
 }
 
 fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
     match job {
+        Job::ImportPidLog(path) => crate::dashboard::import(&path)
+            .map(Data::PidLog)
+            .map_err(|err| err.to_string()),
+        Job::Validate(path) => {
+            let profile = VehicleProfile::load(&path).map_err(|err| err.to_string())?;
+            Ok(Data::Validated(format!(
+                "Valid vehicle profile: {} ({} ECUs)",
+                profile.id,
+                profile.ecus.len()
+            )))
+        }
+        Job::Coding(action) => crate::coding::execute(action)
+            .map(Data::Coding)
+            .map_err(|err| err.to_string()),
+        Job::Oem(action, sim) => {
+            let link = session
+                .as_mut()
+                .ok_or("Run a successful connection test first.")?;
+            let (mut rows, result) = crate::oem::execute(&mut link.adapter, action, sim);
+            let reset = link.adapter.initialize().map(|_| ());
+            let reconnected = reset.is_ok();
+            let reset = reset.and_then(|_| {
+                if let Some(protocol) = link.fixed_protocol {
+                    link.adapter.select_standard_protocol(protocol)?;
+                }
+                link.adapter.detect_protocol()
+            });
+            match reset {
+                Ok(negotiated) => {
+                    link.protocol = Some(negotiated.protocol);
+                }
+                Err(err) => {
+                    link.protocol = None;
+                    rows.push(format!("Standard OBD unavailable: {err}."));
+                }
+            }
+            let standard_obd = link.protocol.is_some();
+            if !reconnected {
+                *session = None;
+            }
+            Ok(Data::Oem {
+                rows,
+                result,
+                reconnected,
+                standard_obd,
+            })
+        }
         Job::Scan(kind) => {
             let ports = scan_ports().map_err(|err| err.to_string())?;
             let hints =
@@ -130,8 +238,13 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
             let mut details = Vec::new();
             match connect(endpoint, profile.as_ref(), &mut details) {
                 Ok(connected) => {
+                    let standard_obd = connected.protocol.is_some();
                     *session = Some(connected);
-                    Ok(Data::Connected(details))
+                    Ok(if standard_obd {
+                        Data::Connected(details)
+                    } else {
+                        Data::AdapterReady(details)
+                    })
                 }
                 Err(error) => Ok(Data::ConnectionFailed(details, error)),
             }
@@ -144,11 +257,48 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
             let link = session
                 .as_mut()
                 .ok_or("Run a successful connection test first.")?;
+            if link.protocol.is_none() && !matches!(job, Job::StopPidLog) {
+                return Err("Standard OBD is unavailable; OEM diagnostics can still use the initialized adapter.".into());
+            }
             match job {
                 Job::Vin => vin(link).map(Data::Vin),
                 Job::Dtcs => dtcs(link).map(Data::Dtcs),
-                Job::Live(pid) => live(link, pid).map(Data::Live),
+                Job::DtcsFiltered(category) => read_dtcs(link, Some(category)).map(Data::Dtcs),
+                Job::StartPidLog(path, stop) => {
+                    link.pid_log = Some(PidLog::open(&path, stop).map_err(|err| err.to_string())?);
+                    Ok(Data::PidRecording(true))
+                }
+                Job::StopPidLog => {
+                    link.pid_log = None;
+                    Ok(Data::PidRecording(false))
+                }
+                Job::Dashboard(pids) => {
+                    let mut samples = Vec::with_capacity(pids.len());
+                    for pid in pids {
+                        let log_file = link.pid_log.as_mut().and_then(PidLog::active_file);
+                        let sample = crate::dashboard::read_sample(&mut link.adapter, pid);
+                        if let Some(file) = log_file {
+                            crate::dashboard::record(file, std::slice::from_ref(&sample))
+                                .map_err(|err| format!("Could not append PID log: {err}"))?;
+                        }
+                        samples.push(sample);
+                    }
+                    Ok(Data::Dashboard(samples))
+                }
+                Job::LiveBatch(request) => crate::live::run(
+                    &mut link.adapter,
+                    request,
+                    link.replay,
+                    link.pid_log.as_mut(),
+                )
+                .map(Data::Live)
+                .map_err(|err| err.to_string()),
                 Job::Clear { backup } => {
+                    if link.replay || link.protocol == Some(Protocol::SocketCan11Bit) {
+                        return Err(
+                            "DTC clearing is unavailable in replay and SocketCAN modes.".into()
+                        );
+                    }
                     let mut details = Vec::new();
                     let mut session_uncertain = false;
                     let mut verified = false;
@@ -193,14 +343,158 @@ fn connect(
     profile: Option<&VehicleProfile>,
     details: &mut Vec<String>,
 ) -> Answer<Session> {
-    let transport: Box<dyn Transport> = match &endpoint {
-        Endpoint::Serial(path, baud, kind) => Box::new(SerialTransport::open(path, *baud, TRANSPORT_TIMEOUT)
+    if let Endpoint::Replay(path) = endpoint.underlying() {
+        let file = File::open(path).map_err(|err| err.to_string())?;
+        let (transport, commands) =
+            replay_with_commands(BufReader::new(file)).map_err(|err| err.to_string())?;
+        return start_replay(Box::new(transport), &commands, details);
+    }
+    let transport = open_transport(&endpoint)?;
+    test_connection(transport, &endpoint, profile, details)
+}
+
+fn start_replay(
+    transport: Box<dyn Transport>,
+    commands: &[Vec<u8>],
+    details: &mut Vec<String>,
+) -> Answer<Session> {
+    let mut adapter = Adapter::new(transport, COMMAND_TIMEOUT);
+    let identity = adapter
+        .initialize()
+        .map_err(|err| format!("Could not replay adapter initialization: {err}"))?;
+    details.push(format!("Replayed adapter: {}", identity.ati));
+    let mut next = commands
+        .iter()
+        .map(Vec::as_slice)
+        .skip_while(|command| *command != b"STI")
+        .skip(1)
+        .peekable();
+    if next.peek() == Some(&b"STP33".as_slice()) || next.peek() == Some(&b"STP53".as_slice()) {
+        let bus = if next.next() == Some(b"STP53") {
+            CanBus::MsCan
+        } else {
+            CanBus::HsCan
+        };
+        if next.next() != Some(b"STPR") {
+            return Err("Expected STN protocol readback in connection setup trace.".into());
+        }
+        adapter.select_stn_bus(bus).map_err(|err| err.to_string())?;
+        adapter.initialize().map_err(|err| err.to_string())?;
+        while next.next().is_some_and(|command| command != b"STI") {}
+    }
+    let connection_test = next.peek() == Some(&b"ATRV".as_slice());
+    if connection_test {
+        next.next();
+        let _ = adapter.voltage();
+    }
+    let fixed_protocol = match next.peek().copied() {
+        Some(b"ATSP6") => Some(Protocol::Can11Bit500),
+        Some(b"ATSP7") => Some(Protocol::Can29Bit500),
+        Some(b"ATSP8") => Some(Protocol::Can11Bit250),
+        Some(b"ATSP9") => Some(Protocol::Can29Bit250),
+        Some(b"ATSP1") => Some(Protocol::J1850Pwm),
+        Some(b"ATSP2") => Some(Protocol::J1850Vpw),
+        Some(b"ATSP3") => Some(Protocol::Iso9141),
+        Some(b"ATSP4") => Some(Protocol::KwpSlow),
+        Some(b"ATSP5") => Some(Protocol::KwpFast),
+        _ => None,
+    }
+    .filter(|_| connection_test);
+    if let Some(protocol) = fixed_protocol {
+        next.next();
+        adapter
+            .select_standard_protocol(protocol)
+            .map_err(|err| err.to_string())?;
+    }
+    let protocol = if next.peek() == Some(&b"0100".as_slice()) {
+        let protocol = adapter
+            .detect_protocol()
+            .map_err(|err| format!("Could not replay protocol detection: {err}"))?
+            .protocol;
+        details.push(format!("Replayed vehicle protocol: {protocol:?}"));
+        if connection_test {
+            let remaining = next.skip(2).skip_while(|command| {
+                matches!(*command, b"ATCAF1" | b"ATH1" | b"ATCRA" | b"ATCFC1")
+            });
+            replay_probes(&mut adapter, remaining, details)?;
+        }
+        Some(protocol)
+    } else {
+        None
+    };
+    Ok(Session {
+        adapter,
+        protocol,
+        replay: true,
+        fixed_protocol,
+        pid_log: None,
+    })
+}
+
+fn replay_probes(
+    adapter: &mut Link,
+    mut commands: impl Iterator<Item = impl AsRef<[u8]>>,
+    details: &mut Vec<String>,
+) -> Answer<()> {
+    if commands
+        .next()
+        .is_none_or(|command| command.as_ref() != b"0100")
+    {
+        return Ok(());
+    }
+    let _ = adapter.read_only().query(ReadRequest::Live(0));
+    while let Some(command) = commands.next() {
+        let Some(id) = command
+            .as_ref()
+            .strip_prefix(b"ATSH")
+            .and_then(|id| std::str::from_utf8(id).ok())
+            .and_then(|id| u32::from_str_radix(id, 16).ok())
+        else {
+            break;
+        };
+        adapter.set_header(id).map_err(|err| err.to_string())?;
+        if id == 0x7df {
+            break;
+        }
+        if commands
+            .next()
+            .is_none_or(|command| command.as_ref() != b"0100")
+        {
+            return Err("Expected a read-only PID 00 probe in the connection trace.".into());
+        }
+        if let Ok(replies) = adapter.read_only().query(ReadRequest::Live(0)) {
+            details.extend(
+                replies
+                    .into_iter()
+                    .map(|reply| format!("Replayed probe reply: {}", source(reply.source))),
+            );
+        }
+    }
+    Ok(())
+}
+
+fn open_transport(endpoint: &Endpoint) -> Answer<Box<dyn Transport>> {
+    let transport: Box<dyn Transport> = match endpoint {
+        Endpoint::Serial(path, baud, kind, _) => Box::new(SerialTransport::open(path, *baud, TRANSPORT_TIMEOUT)
             .map_err(|err| serial_hint(path, *kind, &err))?),
         Endpoint::Tcp(address) => Box::new(connect_tcp(address.as_str(), TRANSPORT_TIMEOUT)
             .map_err(|err| format!("Could not connect to {address}: {err}. Join the adapter's Wi-Fi and check its host and port in the manual."))?),
+        #[cfg(target_os = "linux")]
+        Endpoint::Bluetooth(mac, channel) => Box::new(cd_transport::rfcomm::Rfcomm::connect(*mac, *channel, COMMAND_TIMEOUT, TRANSPORT_TIMEOUT)
+            .map_err(|err| format!("Could not open Bluetooth RFCOMM channel {channel}: {err}. Pair the adapter first and confirm its SPP channel."))?),
+        #[cfg(not(target_os = "linux"))]
+        Endpoint::Bluetooth(_, _) => return Err("Direct Bluetooth RFCOMM is supported on Linux only.".into()),
+        #[cfg(target_os = "linux")]
+        Endpoint::SocketCan(interface, _) => Box::new(cd_transport::isotp::IsoTp::open(interface, Duration::from_secs(1))
+            .map_err(|err| format!("Could not open SocketCAN interface {interface}: {err}. Configure the Linux CAN interface and bring it up first."))?),
+        #[cfg(not(target_os = "linux"))]
+        Endpoint::SocketCan(_, _) => return Err("SocketCAN is supported on Linux only.".into()),
         Endpoint::Simulator => Box::new(cd_sim::Vehicle::default().stationary(true).transport()),
+        Endpoint::Replay(_) => unreachable!("Replay uses its own startup"),
+        Endpoint::Record(inner, path) => Box::new(RecordingTransport::new(open_transport(inner)?, cd_diag::new_private_file(path).map_err(|err| err.to_string())?)),
+        Endpoint::FixedProtocol(inner, _) | Endpoint::DefaultBus(inner, _) => return open_transport(inner),
     };
-    test_connection(transport, &endpoint, profile, details)
+    Ok(transport)
 }
 
 fn test_connection(
@@ -210,9 +504,19 @@ fn test_connection(
     details: &mut Vec<String>,
 ) -> Answer<Session> {
     let mut adapter = Adapter::new(transport, COMMAND_TIMEOUT);
-    let identity = match endpoint {
-        Endpoint::Serial(path, baud, kind) => {
-            let (identity, working_baud) = adapter.initialize_serial(*baud).map_err(|err| {
+    if let Endpoint::SocketCan(interface, bitrate) = endpoint.underlying() {
+        details.push(format!(
+            "SocketCAN {interface} · expected {bitrate} bit/s (configured by Linux)."
+        ));
+    }
+    let identity = match endpoint.underlying() {
+        Endpoint::Serial(path, baud, kind, auto) => {
+            let initialization = if *auto {
+                adapter.initialize_serial(*baud)
+            } else {
+                adapter.initialize().map(|identity| (identity, *baud))
+            };
+            let (identity, working_baud) = initialization.map_err(|err| {
                 let mut steps = format!("Adapter did not initialize on {}: {err}. Check the adapter's power, close other diagnostics apps, and enter the baud from its manual.", path.display());
                 if let Some(holder) = port_service(path) { steps.push_str(&format!(" {holder} currently holds this port.")); }
                 if *kind == Kind::Bluetooth { steps.push_str(&format!(" {}", bluetooth_hint())); }
@@ -233,21 +537,45 @@ fn test_connection(
     if let Some(sti) = identity.sti {
         details.push(format!("STN identity: {sti}"));
     }
+    if let Some(bus) = endpoint.bus() {
+        adapter.select_stn_bus(bus).map_err(|err| err.to_string())?;
+        adapter.initialize().map_err(|err| err.to_string())?;
+        details.push(format!("STN default for physical diagnostics: {bus}."));
+    }
     details.push(match adapter.voltage() {
         Ok(volts) => format!("Adapter supply: {volts:.1} V"),
         Err(err) => format!("Adapter supply measurement unavailable: {err}"),
     });
-    let protocol = adapter.detect_protocol().map_err(|err| format!("Adapter replied but the vehicle protocol could not be confirmed: {err}. Check ignition, OBD plug seating, and vehicle compatibility."))?.protocol;
+    let fixed_protocol = endpoint.protocol();
+    if let Some(protocol) = fixed_protocol {
+        adapter
+            .select_standard_protocol(protocol)
+            .map_err(|err| format!("Could not select {protocol:?}: {err}"))?;
+    }
+    let protocol = match adapter.detect_protocol() {
+        Ok(detected) => detected.protocol,
+        Err(err) => {
+            details.push(format!("Vehicle protocol could not be confirmed: {err}. Check ignition, OBD plug seating, and vehicle compatibility. OEM diagnostics remain available."));
+            adapter.initialize().map_err(|err| err.to_string())?;
+            return Ok(Session {
+                adapter,
+                protocol: None,
+                replay: false,
+                fixed_protocol,
+                pid_log: None,
+            });
+        }
+    };
+    if fixed_protocol.is_some_and(|fixed| fixed != protocol) {
+        return Err(format!(
+            "Adapter negotiated {protocol:?} instead of the selected protocol."
+        ));
+    }
     details.push(format!("Vehicle protocol: {protocol:?}"));
     let targets: Vec<_> = profile
         .into_iter()
         .flat_map(|profile| &profile.ecus)
-        .map(|ecu| EcuTarget {
-            name: &ecu.name,
-            bus: ecu.bus,
-            request_id: ecu.request_id,
-            response_id: ecu.response_id,
-        })
+        .map(|ecu| EcuTarget::from_profile(ecu, endpoint.bus().unwrap_or(CanBus::HsCan)))
         .collect();
     read::probe(&mut adapter, protocol, &targets, |event| {
         details.push(match event {
@@ -256,7 +584,7 @@ fn test_connection(
                 "Named physical probes are only available for 11-bit CAN profiles.".into()
             }
             ProbeResult::MsCanSkipped(target) => format!(
-                "Not probed: {} (MS-CAN; use the CLI's uds read for an explicit target)",
+                "Not probed: {} (MS-CAN; use an explicit bus probe below)",
                 target.name,
             ),
             ProbeResult::Physical { target, result } => match result {
@@ -276,11 +604,21 @@ fn test_connection(
                 .into(),
         );
     }
-    Ok(Session { adapter, protocol })
+    Ok(Session {
+        adapter,
+        protocol: Some(protocol),
+        replay: matches!(endpoint.underlying(), Endpoint::Replay(_)),
+        fixed_protocol,
+        pid_log: None,
+    })
 }
 
 fn vin(link: &mut Session) -> Answer<String> {
-    if link.protocol.standard_can_id_width().is_none() {
+    if link
+        .protocol
+        .and_then(Protocol::standard_can_id_width)
+        .is_none()
+    {
         return Err("VIN decoding currently requires CAN.".into());
     }
     let mut vins: Vec<_> = read::vin(&mut link.adapter)
@@ -301,14 +639,26 @@ fn vin(link: &mut Session) -> Answer<String> {
 }
 
 fn dtcs(link: &mut Session) -> Answer<Vec<DtcRow>> {
+    read_dtcs(link, None)
+}
+
+fn read_dtcs(link: &mut Session, selected: Option<usize>) -> Answer<Vec<DtcRow>> {
     let mut rows = Vec::new();
-    for (mode, request, category) in DTC_CATEGORIES {
+    for (index, (mode, request, category)) in DTC_CATEGORIES.into_iter().enumerate() {
+        if selected.is_some_and(|category| category != index) {
+            continue;
+        }
         let row = |text| DtcRow {
             text,
             permanent: matches!(request, ReadRequest::PermanentDtcs),
         };
-        let replies = read::dtcs(&mut link.adapter, mode, request, link.protocol)
-            .map_err(|err| err.to_string())?;
+        let replies = read::dtcs(
+            &mut link.adapter,
+            mode,
+            request,
+            link.protocol.ok_or("Standard OBD is unavailable.")?,
+        )
+        .map_err(|err| err.to_string())?;
         if replies.is_empty() {
             rows.push(row(format!(
                 "{category}: no reply (not equivalent to zero codes)"
@@ -333,36 +683,23 @@ fn dtcs(link: &mut Session) -> Answer<Vec<DtcRow>> {
     Ok(rows)
 }
 
-fn live(link: &mut Session, pid: u8) -> Answer<Vec<String>> {
-    let replies = read::pid(&mut link.adapter, pid).map_err(|err| err.to_string())?;
-    if replies.is_empty() {
-        return Ok(vec!["No reply / unsupported on this vehicle.".into()]);
-    }
-    Ok(replies
-        .into_iter()
-        .map(|reply| {
-            let location = source(reply.source);
-            let value = match reply.value {
-                Ok(bytes) => match generic().pid(pid) {
-                    Some(definition) => definition.decode(&bytes).map_or_else(
-                        || "Reply too short for definition".into(),
-                        |values| {
-                            values
-                                .iter()
-                                .map(|value| {
-                                    format!("{} = {:.2} {}", value.label, value.value, value.unit)
-                                })
-                                .collect::<Vec<_>>()
-                                .join(", ")
-                        },
-                    ),
-                    None => format!("{bytes:02X?} (no generic definition)"),
+pub(crate) fn format_pid(pid: u8, value: Result<Vec<u8>, String>) -> String {
+    match value {
+        Ok(bytes) => match generic().pid(pid) {
+            Some(definition) => definition.decode(&bytes).map_or_else(
+                || "Reply too short for definition".into(),
+                |values| {
+                    values
+                        .iter()
+                        .map(|value| format!("{} = {:.2} {}", value.label, value.value, value.unit))
+                        .collect::<Vec<_>>()
+                        .join(", ")
                 },
-                Err(err) => err.to_string(),
-            };
-            format!("{location} · {value}")
-        })
-        .collect())
+            ),
+            None => format!("{bytes:02X?} (no generic definition)"),
+        },
+        Err(err) => err,
+    }
 }
 
 fn serial_hint(path: &Path, kind: Kind, err: &io::Error) -> String {
@@ -435,6 +772,153 @@ fn bluetooth_hint() -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use std::sync::atomic::Ordering;
+
+    #[test]
+    fn stopping_during_a_batch_read_logs_only_through_that_read() {
+        let path = std::env::temp_dir().join(format!(
+            "car-diag-batch-stop-{}-{}.jsonl",
+            std::process::id(),
+            std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)
+                .unwrap()
+                .as_nanos(),
+        ));
+        let stop = Arc::new(AtomicBool::new(false));
+        let stop_from_gui = Arc::clone(&stop);
+        let mut vehicle = cd_sim::Vehicle::default();
+        let mut reads = 0;
+        let transport = cd_transport::MemoryTransport::new(move |command: &[u8]| {
+            if command == b"010D" {
+                reads += 1;
+                if reads == 2 {
+                    stop_from_gui.store(true, Ordering::Relaxed);
+                }
+            }
+            vehicle.respond(command)
+        });
+        let mut session = Some(
+            test_connection(
+                Box::new(transport),
+                &Endpoint::Simulator,
+                None,
+                &mut Vec::new(),
+            )
+            .unwrap(),
+        );
+        execute(&mut session, Job::StartPidLog(path.clone(), stop)).unwrap();
+        let batch = execute(
+            &mut session,
+            Job::LiveBatch(crate::live::Request {
+                pids: vec![0x0d],
+                samples: 4,
+                interval_ms: 0,
+                speed_path: None,
+            }),
+        )
+        .unwrap();
+        assert!(
+            matches!(batch, Data::Live(rows) if rows.iter().any(|row| row.starts_with("Sample 4")))
+        );
+        execute(&mut session, Job::StopPidLog).unwrap();
+        let log = crate::dashboard::import(&path).unwrap();
+        std::fs::remove_file(&path).unwrap();
+        assert_eq!(log.len(), 2);
+    }
+
+    #[test]
+    fn recording_contains_batch_samples_and_subsequent_polls() {
+        let path = std::env::temp_dir().join(format!(
+            "car-diag-batch-{}-{}.jsonl",
+            std::process::id(),
+            std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)
+                .unwrap()
+                .as_nanos()
+        ));
+        let mut session = None;
+        execute(&mut session, Job::Connect(Endpoint::Simulator, None)).unwrap();
+        execute(
+            &mut session,
+            Job::StartPidLog(path.clone(), Arc::new(AtomicBool::new(false))),
+        )
+        .unwrap();
+        execute(
+            &mut session,
+            Job::LiveBatch(crate::live::Request {
+                pids: vec![0x0d],
+                samples: 2,
+                interval_ms: 0,
+                speed_path: None,
+            }),
+        )
+        .unwrap();
+        execute(&mut session, Job::Dashboard(vec![0x0c])).unwrap();
+        execute(&mut session, Job::StopPidLog).unwrap();
+        let log = std::fs::read_to_string(&path).unwrap();
+        std::fs::remove_file(&path).unwrap();
+        assert_eq!(log.lines().count(), 4);
+        assert_eq!(log.matches("\"pid\":13").count(), 2);
+        assert_eq!(log.matches("\"pid\":12").count(), 1);
+    }
+
+    #[test]
+    fn replay_consumes_the_recorded_startup_and_leaves_the_live_request() {
+        for option in [None, Some(None), Some(Some(Protocol::Can11Bit500))] {
+            let mut trace = Vec::new();
+            let mut recorded = Adapter::new(
+                RecordingTransport::new(cd_sim::Vehicle::default().transport(), &mut trace),
+                COMMAND_TIMEOUT,
+            );
+            recorded.initialize().unwrap();
+            if let Some(protocol) = option {
+                recorded.voltage().unwrap();
+                if let Some(protocol) = protocol {
+                    recorded.select_standard_protocol(protocol).unwrap();
+                }
+            }
+            let protocol = recorded.detect_protocol().unwrap().protocol;
+            if option.is_some() {
+                let profile = VehicleProfile::load_named("simulator").unwrap();
+                let targets: Vec<_> = profile
+                    .ecus
+                    .iter()
+                    .map(|ecu| EcuTarget::from_profile(ecu, CanBus::HsCan))
+                    .collect();
+                read::probe(&mut recorded, protocol, &targets, |_| {}).unwrap();
+            }
+            assert!(!read::pid(&mut recorded, 0x0c).unwrap().is_empty());
+            drop(recorded);
+            let (transport, commands) = replay_with_commands(trace.as_slice()).unwrap();
+            let mut session =
+                Some(start_replay(Box::new(transport), &commands, &mut Vec::new()).unwrap());
+            assert!(
+                matches!(execute(&mut session, Job::Dashboard(vec![0x0c])), Ok(Data::Dashboard(samples)) if samples[0].rows.iter().any(|row| row.contains("rpm")))
+            );
+        }
+    }
+
+    #[test]
+    fn simulator_oem_recipe_keeps_standard_obd_usable() {
+        let mut session = None;
+        execute(&mut session, Job::Connect(Endpoint::Simulator, None)).unwrap();
+        let action = crate::oem::Action::Recipe {
+            selector: "vw-golf-2015".into(),
+            name: "lambda-fuel-use".into(),
+            samples: 1,
+            interval_ms: 0,
+        };
+        let report = execute(&mut session, Job::Oem(action, true)).unwrap();
+        assert!(
+            matches!(report, Data::Oem { rows, result: Ok(()), reconnected: true, .. }
+            if rows.iter().any(|row| row.contains("outside range"))
+            && rows.iter().any(|row| row.contains("unverified")))
+        );
+        assert!(matches!(
+            execute(&mut session, Job::Dtcs),
+            Ok(Data::Dtcs(_))
+        ));
+    }
 
     #[test]
     fn failed_protocol_detection_preserves_initialized_adapter_details() {
@@ -453,9 +937,28 @@ mod tests {
             None,
             &mut details,
         );
+        let mut session = Some(result.unwrap());
+        assert!(session.as_ref().unwrap().protocol.is_none());
         assert!(
-            matches!(result, Err(error) if error.contains("vehicle protocol could not be confirmed"))
+            matches!(execute(&mut session, Job::Dtcs), Err(error) if error.contains("Standard OBD is unavailable"))
         );
+        let action = crate::oem::Action::Direct {
+            target: cd_adapter::UdsTarget {
+                bus: CanBus::HsCan,
+                request_id: 0x7e0,
+                response_id: 0x7e8,
+            },
+            did: 0xf190,
+        };
+        assert!(matches!(
+            execute(&mut session, Job::Oem(action, true)),
+            Ok(Data::Oem {
+                result: Ok(()),
+                reconnected: true,
+                standard_obd: false,
+                ..
+            })
+        ));
         assert!(details.iter().any(|line| line.starts_with("Adapter:")));
         assert!(details
             .iter()
@@ -547,7 +1050,7 @@ mod tests {
             matches!(execute(&mut session, Job::Dtcs), Ok(Data::Dtcs(rows)) if rows.iter().any(|row| row.text.contains("P0300")))
         );
         assert!(
-            matches!(execute(&mut session, Job::Live(0x0c)), Ok(Data::Live(rows)) if rows.iter().any(|row| row.contains("rpm")))
+            matches!(execute(&mut session, Job::Dashboard(vec![0x0c])), Ok(Data::Dashboard(samples)) if samples.iter().any(|sample| sample.rows.iter().any(|row| row.contains("rpm"))))
         );
     }
 }

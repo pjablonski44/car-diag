@@ -1,6 +1,6 @@
 use crate::Result;
 use cd_db::coding::Layout;
-use cd_diag::coding::{self, Backup, Change, Evidence, Outcome, Target, Value};
+use cd_diag::coding::{self, Backup, Change, Outcome, Target, Update, Value};
 use cd_sim::Vehicle;
 use clap::{Args, Subcommand, ValueEnum};
 use std::{
@@ -103,11 +103,6 @@ impl IdSelection {
 enum IdSet {
     Main,
     Alternate,
-}
-
-enum Update<'a> {
-    Write(Change<'a>),
-    Restore(&'a Backup),
 }
 
 pub(crate) fn run(action: Action, sim: bool, trace: Option<&Path>) -> Result<()> {
@@ -230,10 +225,7 @@ fn update(
     sim: bool,
     trace: Option<&Path>,
 ) -> Result<()> {
-    match change {
-        Update::Write(change) => service(target.validate(change))?,
-        Update::Restore(saved) => service(target.validate_backup(saved))?,
-    }
+    service(change.validate(&target))?;
     describe(&target);
     let backup = options.backup.as_deref();
     let state = options.state.as_deref();
@@ -261,11 +253,6 @@ fn update(
         .trace
         .as_deref()
         .ok_or("coding requires --trace PATH")?;
-    let state = paths.state.ok_or("coding requires --state PATH")?;
-    let evidence = Evidence { backup, trace };
-    let mut vehicle = Vehicle::default()
-        .stationary(true)
-        .with_coding_state(state.state.clone());
     let confirm = |saved: &Backup, desired: &[u8]| {
         if let Some(reason) = &saved.reason {
             eprintln!("Warning: current value could not be decoded ({reason}); exact raw bytes were backed up.");
@@ -278,14 +265,7 @@ fn update(
         );
         options.confirm
     };
-    let result = match change {
-        Update::Write(change) => target.write(&mut vehicle, change, evidence, confirm),
-        Update::Restore(saved) => target.restore(&mut vehicle, saved, evidence, confirm),
-    };
-    if vehicle.coding_state() != &state.state {
-        service(state.save(vehicle.coding_state()))?;
-    }
-    match service(result)? {
+    match service(paths.update(&target, change, confirm))? {
         Outcome::Unchanged(value) => {
             print_value(&value);
             println!("Already set; no write sent. Trace: {}", trace.display());

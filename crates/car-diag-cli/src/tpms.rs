@@ -1,8 +1,8 @@
 use super::{new_private_file, Result};
 use cd_db::vehicle::VehicleProfile;
 use cd_tpms::{
-    band_for_profile_vin, rank_recording, read_json_log, read_speed_log, write_suggestions_csv,
-    Analysis, Band, Capture, CaptureOptions, Market, Recording, SpeedSample, WheelCount,
+    rank_recording, read_json_log, read_speed_log, write_suggestions_csv, Analysis, Band, Capture,
+    CaptureOptions, Market, Recording, SpeedSample, WheelCount,
 };
 use clap::{Args, Subcommand, ValueEnum};
 use std::{
@@ -151,7 +151,7 @@ pub(crate) fn run(action: Action, sim: bool) -> Result<()> {
                         MarketArg::NorthAmerica => Market::NorthAmerica,
                         MarketArg::Japan => Market::Japan,
                     }.default_band(),
-                    (_, _, Some(vin)) => resolve_vin(&vin, vehicle.as_deref())?,
+                    (_, _, Some(vin)) => VehicleProfile::tpms_band_for_vin(&vin, vehicle.as_deref())?,
                     _ => return Err("select --band 315 or 433.92, --market, or a VIN that matches a verified profile; see docs/TPMS_HARDWARE.md".into()),
                 };
                 let capture = Capture::new(CaptureOptions {
@@ -172,48 +172,6 @@ pub(crate) fn run(action: Action, sim: bool) -> Result<()> {
         }
     };
     print_analysis(&recording, &speed, ranking)
-}
-
-fn resolve_vin(vin: &str, vehicle: Option<&str>) -> Result<Band> {
-    fn profile_band(vin: &str, profile: &VehicleProfile) -> Option<Band> {
-        if !profile.verified {
-            return None;
-        }
-        band_for_profile_vin(vin, &profile.vin_prefixes, profile.tpms_market?)
-    }
-    let no_match =
-        "no verified profile matches this VIN and specifies its market; use --market or --band";
-    if let Some(id) = vehicle {
-        return profile_band(vin, &VehicleProfile::load_named(id)?).ok_or_else(|| no_match.into());
-    }
-    let Some(directory) = VehicleProfile::user_dir() else {
-        return Err(no_match.into());
-    };
-    let entries = match std::fs::read_dir(directory) {
-        Ok(entries) => entries,
-        Err(err) if err.kind() == io::ErrorKind::NotFound => return Err(no_match.into()),
-        Err(err) => return Err(err.into()),
-    };
-    let mut matched = None;
-    for entry in entries {
-        let path = entry?.path();
-        if path.extension().is_none_or(|extension| extension != "json") {
-            continue;
-        }
-        let Ok(profile) = VehicleProfile::load_installed_file(&path) else {
-            continue;
-        };
-        if let Some(band) = profile_band(vin, &profile) {
-            if matched.is_some_and(|prev| prev != band) {
-                return Err(
-                    "matching VIN profiles disagree on band; select --vehicle, --market or --band"
-                        .into(),
-                );
-            }
-            matched = Some(band);
-        }
-    }
-    matched.ok_or_else(|| no_match.into())
 }
 
 fn print_analysis(recording: &Recording, speed: &[SpeedSample], options: Ranking) -> Result<()> {

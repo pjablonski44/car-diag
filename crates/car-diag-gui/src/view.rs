@@ -111,6 +111,8 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
                     Screen::Live => live(ui, model),
                     Screen::Help => help::show(ui),
                     Screen::Tpms => crate::tpms_view::show(ui, model),
+                    Screen::Coding => crate::coding::show(ui, model),
+                    Screen::Oem => crate::oem::show(ui, model),
                 });
         });
 }
@@ -129,10 +131,10 @@ fn connection(ui: &mut Ui, model: &mut Model) {
         "01  Choose an adapter",
         "Plug in the dongle, park safely and follow the vehicle manual for ignition.",
     );
-    let editable = model.busy.is_none() && !model.connected && !model.tpms.busy;
+    let editable = model.busy.is_none() && !model.adapter_ready && !model.tpms.busy;
     ui.add_enabled_ui(editable, |ui| {
         ui.horizontal_wrapped(|ui| {
-            for (kind, label) in [(Kind::Usb, "USB serial"), (Kind::Bluetooth, "Bluetooth RFCOMM"), (Kind::Tcp, "Wi-Fi TCP")] {
+            for (kind, label) in [(Kind::Usb, "USB serial"), (Kind::Bluetooth, "Bluetooth RFCOMM"), (Kind::Tcp, "Wi-Fi TCP"), (Kind::SocketCan, "SocketCAN")] {
                 if ui.selectable_label(!model.sim && model.kind == kind, label).clicked() {
                     model.set_mode(false);
                     model.select_kind(kind);
@@ -143,12 +145,34 @@ fn connection(ui: &mut Ui, model: &mut Model) {
         ui.add_space(8.0);
         if model.sim {
             ui.label("Uses built-in synthetic PCM, TCM and ABS. No adapter is required.");
+        } else if model.replaying() {
+            ui.label("Offline adapter transcript replay. Vehicle writes are disabled.");
+        } else if model.kind == Kind::SocketCan {
+            ui.label("Manual Linux SocketCAN · read-only 11-bit OBD-II and ISO-TP");
+            ui.horizontal_wrapped(|ui| {
+                let label = ui.label("CAN interface");
+                ui.text_edit_singleline(&mut model.can_interface).labelled_by(label.id);
+                let label = ui.label("Expected bitrate (bit/s)");
+                ui.add(egui::DragValue::new(&mut model.can_bitrate).range(1..=1_000_000)).labelled_by(label.id);
+            });
+            ui.label("Bitrate is informational. An administrator must configure and bring up the CAN interface in Linux; the app does not change it.");
         } else if model.kind == Kind::Tcp {
+            ui.label("Wi-Fi adapters do not provide a standard discovery service; enter the endpoint from the manual.");
             ui.horizontal(|ui| {
-                let label = ui.label("Host and port");
-                ui.add(egui::TextEdit::singleline(&mut model.tcp).hint_text("192.168.0.10:35000")).labelled_by(label.id);
+                let label = ui.label("IP address or hostname");
+                ui.add(egui::TextEdit::singleline(&mut model.tcp).hint_text("192.168.0.10")).labelled_by(label.id);
+                let label = ui.label("TCP port");
+                ui.add(egui::TextEdit::singleline(&mut model.tcp_port).hint_text("35000").desired_width(65.0)).labelled_by(label.id);
             });
             ui.label("Join the dongle’s Wi-Fi and use the endpoint from its manual.");
+        } else if model.kind == Kind::Bluetooth && model.manual {
+            ui.label("Pair the Bluetooth Classic adapter in Ubuntu first. Use the SPP channel from the adapter manual.");
+            ui.horizontal(|ui| {
+                let label = ui.label("Bluetooth MAC address");
+                ui.add(egui::TextEdit::singleline(&mut model.bluetooth_mac).hint_text("00:11:22:33:44:55")).labelled_by(label.id);
+                let label = ui.label("RFCOMM channel");
+                ui.add(egui::DragValue::new(&mut model.bluetooth_channel).range(1..=30)).labelled_by(label.id);
+            });
         } else {
             let ports: Vec<_> = model.visible_ports().cloned().collect();
             ui.horizontal_wrapped(|ui| {
@@ -158,12 +182,12 @@ fn connection(ui: &mut Ui, model: &mut Model) {
                 }).response.accessible_name("Detected serial ports");
                 if ui.button("Scan ports").clicked() { model.scan(); }
             });
-            ui.horizontal(|ui| {
+            if model.manual { ui.horizontal(|ui| {
                 let label = ui.label("Serial path");
                 ui.add(egui::TextEdit::singleline(&mut model.serial).hint_text(if model.kind == Kind::Bluetooth { "/dev/rfcomm0" } else { "/dev/ttyUSB0" })).labelled_by(label.id);
                 let label = ui.label("Baud");
                 ui.add(egui::DragValue::new(&mut model.baud).range(1200..=1_000_000)).labelled_by(label.id);
-            });
+            }); }
             if ports.is_empty() {
                 ui.label(if model.kind == Kind::Bluetooth {
                     "Pair the adapter in Ubuntu Bluetooth Settings, expose its SPP serial device, then scan again."
@@ -172,9 +196,45 @@ fn connection(ui: &mut Ui, model: &mut Model) {
                 });
             }
         }
+        if !model.sim && !model.replaying() && !model.socket_can() {
+            ui.horizontal(|ui| {
+                ui.label("Connection settings");
+                ui.selectable_value(&mut model.manual, false, "Auto");
+                ui.selectable_value(&mut model.manual, true, "Manual");
+            });
+            if model.manual {
+                egui::ComboBox::from_label("OBD protocol")
+                    .selected_text(model.protocol.map_or("Detect automatically".into(), |protocol| format!("{protocol:?}")))
+                    .show_ui(ui, |ui| {
+                        ui.selectable_value(&mut model.protocol, None, "Detect automatically");
+                        for protocol in [
+                            cd_adapter::Protocol::J1850Pwm, cd_adapter::Protocol::J1850Vpw,
+                            cd_adapter::Protocol::Iso9141, cd_adapter::Protocol::KwpSlow, cd_adapter::Protocol::KwpFast,
+                            cd_adapter::Protocol::Can11Bit500, cd_adapter::Protocol::Can29Bit500,
+                            cd_adapter::Protocol::Can11Bit250, cd_adapter::Protocol::Can29Bit250,
+                        ] {
+                            ui.selectable_value(&mut model.protocol, Some(protocol), format!("{protocol:?}"));
+                        }
+                    });
+                crate::oem::bus_picker(ui, "STN default bus", &mut model.stn_bus, "Automatic (HS-CAN)");
+                ui.label("This default applies to physical diagnostics unless the ECU or request declares a bus. Generic emissions OBD remains on its standard protocol.");
+            }
+        }
+        if !model.sim {
+            ui.horizontal(|ui| {
+                let label = ui.label("Replay adapter JSONL path (optional)");
+                ui.text_edit_singleline(&mut model.replay).labelled_by(label.id);
+            });
+        }
+        if !model.replaying() && !model.socket_can() {
+            ui.horizontal(|ui| {
+                let label = ui.label("New adapter trace JSONL path (optional)");
+                ui.text_edit_singleline(&mut model.trace).labelled_by(label.id);
+            });
+        }
     });
     for hint in &model.hints {
-        if !model.sim && model.kind != Kind::Tcp {
+        if !model.sim && matches!(model.kind, Kind::Usb | Kind::Bluetooth) {
             ui.label(hint);
         }
     }
@@ -192,7 +252,7 @@ fn connection(ui: &mut Ui, model: &mut Model) {
         }
         if ui
             .add_enabled(
-                model.connected && model.busy.is_none(),
+                model.adapter_ready && model.busy.is_none(),
                 egui::Button::new("Disconnect"),
             )
             .clicked()
@@ -213,6 +273,33 @@ fn connection(ui: &mut Ui, model: &mut Model) {
             }),
         );
     }
+    let targets: Vec<_> = model
+        .selected_profile()
+        .into_iter()
+        .flat_map(|profile| &profile.ecus)
+        .map(|ecu| {
+            let target = cd_diag::read::EcuTarget::from_profile(ecu, model.default_bus());
+            (
+                format!("Probe {} ({})", target.name, target.address().bus),
+                target.address(),
+            )
+        })
+        .collect();
+    ui.add_enabled_ui(model.adapter_ready && model.busy.is_none(), |ui| {
+        ui.horizontal_wrapped(|ui| {
+            for (label, target) in targets {
+                if ui.button(label).clicked() {
+                    model.request_oem(crate::oem::Action::Probe(target));
+                }
+            }
+            if ui.button("Choose an explicit bus and address").clicked() {
+                model.navigate(Screen::Oem);
+            }
+        });
+    });
+    for row in &model.oem.rows {
+        ui.label(row);
+    }
 }
 
 fn vehicle(ui: &mut Ui, model: &mut Model) {
@@ -221,6 +308,31 @@ fn vehicle(ui: &mut Ui, model: &mut Model) {
         "Installed profiles",
         "Use a matching profile for named ECU probes and vehicle-specific notes.",
     );
+    ui.horizontal(|ui| {
+        let label = ui.label("Vehicle profile JSON path");
+        if ui
+            .text_edit_singleline(&mut model.validate_path)
+            .labelled_by(label.id)
+            .changed()
+        {
+            model.validation.clear();
+        }
+        if ui
+            .add_enabled(
+                model.busy.is_none() && !model.validate_path.trim().is_empty(),
+                egui::Button::new("Validate profile"),
+            )
+            .clicked()
+        {
+            model.send(
+                Job::Validate(model.validate_path.trim().into()),
+                "Validating vehicle profile",
+            );
+        }
+    });
+    if !model.validation.is_empty() {
+        ui.label(&model.validation);
+    }
     if model.sim {
         ui.label("Synthetic simulator (automatically selected)");
     } else {
@@ -312,11 +424,26 @@ fn dtcs(ui: &mut Ui, model: &mut Model) {
         "Stored, pending and permanent OBD-II codes from responding ECUs.",
     );
     let ready = model.connected && model.busy.is_none();
+    egui::ComboBox::from_label("DTC category")
+        .selected_text(
+            model
+                .dtc_category
+                .map_or("All", |index| cd_diag::DTC_CATEGORIES[index].2),
+        )
+        .show_ui(ui, |ui| {
+            ui.selectable_value(&mut model.dtc_category, None, "All");
+            for (index, (_, _, label)) in cd_diag::DTC_CATEGORIES.into_iter().enumerate() {
+                ui.selectable_value(&mut model.dtc_category, Some(index), label);
+            }
+        });
     if ui
         .add_enabled(ready, egui::Button::new("Read DTCs"))
         .clicked()
     {
-        model.send(Job::Dtcs, "Reading diagnostic trouble codes");
+        model.send(
+            model.dtc_category.map_or(Job::Dtcs, Job::DtcsFiltered),
+            "Reading diagnostic trouble codes",
+        );
     }
     for dtc in &model.dtcs {
         ui.label(&dtc.text);
@@ -328,7 +455,10 @@ fn dtcs(ui: &mut Ui, model: &mut Model) {
         "This erases diagnostic history and resets readiness. The evidence file cannot restore it.",
     );
     ui.label("Requires a new evidence file, adequate voltage, speed zero and engine off. Permanent codes are not cleared.");
-    ui.add_enabled_ui(ready, |ui| {
+    if model.socket_can() {
+        ui.label("SocketCAN is read-only; clearing DTCs requires an adapter with supply voltage measurement.");
+    }
+    ui.add_enabled_ui(ready && model.can_clear_dtcs(), |ui| {
         ui.horizontal(|ui| {
             let label = ui.label("Evidence file path");
             if ui
@@ -362,72 +492,11 @@ fn dtcs(ui: &mut Ui, model: &mut Model) {
 }
 
 fn live(ui: &mut Ui, model: &mut Model) {
-    section(
-        ui,
-        "Select a live parameter",
-        "Values are grouped by responding ECU. Unsupported PIDs are not shown as zero.",
-    );
-    let generic = cd_db::generic();
-    ui.add_enabled_ui(model.busy.is_none(), |ui| {
-        let old = model.pid;
-        egui::ComboBox::from_id_salt("pid")
-            .selected_text(generic.pid(model.pid).map_or_else(
-                || format!("{:02X}", model.pid),
-                |p| format!("{:02X} · {}", p.id, p.name),
-            ))
-            .show_ui(ui, |ui| {
-                for pid in &generic.pids {
-                    ui.selectable_value(
-                        &mut model.pid,
-                        pid.id,
-                        format!("{:02X} · {}", pid.id, pid.name),
-                    );
-                }
-            })
-            .response
-            .accessible_name("Live parameter");
-        if old != model.pid {
-            model.live.clear();
-        }
-    });
-    if let Some(description) = generic.pid(model.pid).map(|p| p.description.as_str()) {
-        ui.label(description);
-    }
-    if let Some((profile, description)) = model
-        .selected_profile()
-        .and_then(|p| p.pid_descriptions.get(&model.pid).map(|d| (p, d)))
-    {
-        ui.label(
-            RichText::new(format!(
-                "Profile note ({}): {description}",
-                if profile.verified {
-                    "verified profile"
-                } else {
-                    "unverified / synthetic"
-                }
-            ))
-            .color(TEAL),
-        );
-    }
-    ui.add_space(8.0);
-    ui.horizontal(|ui| {
-        if ui
-            .add_enabled(
-                model.connected && model.busy.is_none(),
-                egui::Button::new("Read sample"),
-            )
-            .clicked()
-        {
-            model.request_live();
-        }
-        ui.add_enabled(
-            model.connected,
-            egui::Checkbox::new(&mut model.auto_live, "Refresh every second"),
-        );
-    });
+    crate::dashboard::show(ui, model);
     for reading in &model.live {
         ui.monospace(reading);
     }
+    crate::live::show(ui, model);
 }
 
 #[cfg(test)]
@@ -444,6 +513,8 @@ mod tests {
             (Screen::Live, "Read sample"),
             (Screen::Help, "Choose and connect an adapter on Ubuntu"),
             (Screen::Tpms, "See SDR and antenna guidance"),
+            (Screen::Coding, "Procedure"),
+            (Screen::Oem, "Run recipe"),
         ] {
             let (mut model, _jobs, _results) = crate::state::tests::fixture();
             model.screen = screen;

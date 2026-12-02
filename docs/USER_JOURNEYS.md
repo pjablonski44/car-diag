@@ -1,6 +1,6 @@
 # Car Diag user journeys
 
-The desktop screenshots show **Simulator mode** on Ubuntu. The command output was captured from the simulator too. Neither demonstrates compatibility with a real vehicle or adapter. The examples use the packaged `car-diag` CLI; from a source checkout, substitute `cargo run -p car-diag-cli --`.
+The screenshots show Car Diag on Ubuntu. Unless noted, they show **Simulator mode** and do not demonstrate compatibility with a real vehicle or adapter.
 
 ## 1. Connect an adapter for the first time
 
@@ -9,12 +9,22 @@ The desktop screenshots show **Simulator mode** on Ubuntu. The command output wa
 **Who:** An Ubuntu user with a USB STN1170 adapter, or a Bluetooth Classic adapter with serial support.
 
 1. Download the Ubuntu `.deb` from [Releases](https://github.com/pjablonski44/car-diag/releases). From that directory, run `sudo apt install ./car-diag_<version>-1_amd64.deb`, replacing `<version>` with the downloaded version. Launch **Car Diag**. If installation added your account to `dialout`, log out and back in before using it.
-2. Park, follow your vehicle manual for ignition, and plug the adapter into the OBD-II port and USB. In **Connection**, leave **Simulator mode** off, choose **USB serial**, then click **Scan ports**. Select the detected device, preferably the stable path under `/dev/serial/by-id/` if available, or enter its path manually.
+2. Park, follow your vehicle manual for ignition, and plug the adapter into the OBD-II port and USB. In **Connection**, leave **Simulator mode** off, choose **USB serial**, leave **Auto** selected, and click **Scan ports**. Prefer the stable path under `/dev/serial/by-id/` if available. Choose **Manual** to enter the device path, fixed baud rate and optional OBD protocol. For **Wi-Fi TCP**, join the dongle's network and enter its IP address and port from the adapter manual.
+
+   ![Manual USB connection settings before an adapter is plugged in](images/journeys/connection-manual.png)
 3. If Ubuntu denies access, check the port with `ls -l /dev/ttyUSB0` (substitute your path). If the port belongs to `dialout` and you are not a member, run `sudo usermod -aG dialout "$USER"` and log out and back in. For a busy port, close other diagnostic apps and try `fuser /dev/ttyUSB0`. If ModemManager or brltty is involved, follow the device-specific advice in [Adapter setup](ADAPTER_SETUP.md#troubleshoot). Do not run Car Diag as root or disable a service you rely on.
-4. **Bluetooth alternative:** Pair a Bluetooth Classic SPP adapter in Ubuntu Bluetooth Settings. Use the vendor's Linux instructions to expose an RFCOMM serial device, then choose **Bluetooth RFCOMM** and scan or enter its path, for example `/dev/rfcomm0`. Pairing alone may not create a serial device. The app does not pair adapters or support BLE-only dongles; use USB if an RFCOMM device is unavailable.
+4. **Bluetooth alternative:** Pair a Bluetooth Classic SPP adapter in Ubuntu Bluetooth Settings. Choose **Bluetooth RFCOMM** → **Manual**, and enter the six-pair MAC address and the RFCOMM channel from the adapter manual. For **Auto**, follow the vendor's Linux instructions to expose an RFCOMM serial device such as `/dev/rfcomm0`, then scan. The app does not pair adapters or support BLE-only dongles.
+
+   ![Manual Bluetooth Classic settings with MAC and RFCOMM channel fields](images/journeys/connection-bluetooth.png)
 5. If you have a matching installed vehicle profile, select it in **Vehicle**, then return to **Connection** and click **Run connection test**. Check the adapter identity, supply voltage, protocol, and **Responded** lines. The test is read-only. Below, the simulated PCM (powertrain), TCM (transmission), and ABS all respond. On real hardware, a module that does not appear is not necessarily faulty: the test does not probe MS-CAN, and named probes depend on the profile.
 
 ![Read-only connection test showing simulated PCM, TCM, and ABS responses](images/journeys/connection.png)
+
+For a Linux CAN interface instead of an ELM/STN adapter, choose **SocketCAN** and enter the interface name (for example, `can0`). The expected bitrate is informational: have an administrator configure and bring up the interface in Linux. This path supports read-only 11-bit OBD and physical ISO-TP.
+
+![Manual SocketCAN settings with interface and informational bitrate](images/journeys/connection-socketcan.png)
+
+For an STN adapter, **Manual** also offers a connection-wide HS-CAN/MS-CAN default for physical diagnostics. An ECU profile or explicit request bus overrides it. The generic emissions connection test still uses standard OBD and does not test MS-CAN modules automatically.
 
 ## 2. Investigate a check-engine light
 
@@ -44,31 +54,15 @@ The desktop screenshots show **Simulator mode** on Ubuntu. The command output wa
 
 **Who:** A diesel owner who wants evidence before replacing a sensor.
 
-1. In **Live PIDs**, choose a parameter such as **Engine speed** and click **Read sample**, or enable **Refresh every second**. Read values by ECU and check the units and profile notes. The parked simulator fixture below reports 0 rpm; an unsupported PID is not reported as zero.
+1. In **Live PIDs**, expand **Select live PIDs** and select several parameters, such as engine speed and fuel rate. Click **Read sample** to read them once, or enable **Poll selected PIDs continuously** to update them in turn. Choose **Value**, **Chart**, **Bar**, or **Gauge** for each PID. The optional combined chart overlays measurements that share a unit. An unsupported PID is not reported as zero.
 
-   ![Live engine speed of zero rpm and a synthetic profile note](images/journeys/live-pids.png)
+2. Enter a new **PID log JSONL path** and click **Record to log**. When finished, click **Stop recording** and **Import log** on the same screen. Move the timeline slider to revisit earlier values in the same displays. Turn off **Follow latest chart sample** to pan or zoom along the time axis.
 
-2. Run the read-only, CLI-only recipe with synthetic data:
+   ![An imported PID log showing the timeline slider and engine speed chart](images/journeys/live-pids.png)
 
-   ```sh
-   car-diag --sim recipe run lambda-fuel-use
-   ```
+   ![The imported PID log after dragging the scrubber from 0.00 to 11.38 seconds](images/journeys/live-pids-scrubbed.png)
 
-   Selected lines from the simulator:
-
-   ```text
-   Overlay vw-golf-2015: Volkswagen Golf TDI 2015 CRUA (unverified)
-   Sample 1
-   Diesel engine ECU DID E202: Measured lambda = 1.100 ratio (outside range; expected 1.2–4)
-   Diesel engine ECU PID 5E: Engine fuel rate = 2.600 L/h (within range; expected 1–4)
-   Diesel engine ECU PID 0C: Engine speed = 1125.000 rpm (within range; expected 900–2400)
-   Sample 3
-   Diesel engine ECU DID E202: Measured lambda = 1.100 ratio (outside range; expected 1.2–4)
-   Diesel engine ECU PID 5E: Engine fuel rate = 2.900 L/h (within range; expected 1–4)
-   Diesel engine ECU PID 0C: Engine speed = 1575.000 rpm (within range; expected 900–2400)
-   ```
-
-3. Read the hints before interpreting the result: lambda stayed outside the **demo** range, and fuel rate rose within its range, but RPM rose too. Compare repeat measurements at similar RPM and load and account for regeneration before drawing a conclusion. This unverified recipe uses synthetic mappings and ranges, not Volkswagen service limits.
+3. With Simulator mode enabled and connected, open **OEM**, select the `vw-golf-2015` overlay and the `lambda-fuel-use` recipe, then click **Run recipe**. Read the per-signal ranges and hints: lambda can stay outside the **demo** range while fuel rate and RPM both rise. Compare repeat measurements at similar RPM and load and account for regeneration before drawing a conclusion. This unverified recipe uses synthetic mappings and ranges, not Volkswagen service limits.
 
 ## 4. Identify sensors after fitting new wheels
 
@@ -82,7 +76,11 @@ The desktop screenshots show **Simulator mode** on Ubuntu. The command output wa
 
    ![Simulated TPMS ranking showing four suggestions, confidence, and frames per drive minute](images/journeys/tpms-ranking.png)
 
-4. Below the ranking, enter an unused path in **New export CSV path** and click **Export suggested IDs**. The CSV records hex IDs, decimal IDs, and confidence. This receive-only workflow does not transmit or register sensors.
+4. To analyze the recording later, enter the saved JSONL path and click **Replay saved capture** on the same screen. Select a **Sensor ID** below the ranking to inspect its pressure over time. Use the timeline slider to scrub; turn off **Follow latest sensor frame** to pan or zoom. Supply the original speed CSV if you want to reproduce the speed-aware ranking.
+
+   ![Replayed TPMS pressure timeline for a selected sensor](images/journeys/tpms-timeline.png)
+
+5. Below the ranking, enter an unused path in **New export CSV path** and click **Export suggested IDs**. The CSV records hex IDs, decimal IDs, and confidence. This receive-only workflow does not transmit or register sensors.
 
    ![Simulator ranking with the suggested-IDs export controls visible](images/journeys/tpms-export.png)
 
@@ -92,7 +90,19 @@ The desktop screenshots show **Simulator mode** on Ubuntu. The command output wa
 
 **Who:** A user rehearsing auto-lock or TPMS bank changes without touching a vehicle.
 
-**Simulator only.** These CLI commands use synthetic settings and do not support hardware. Run the examples in a new working directory so output files do not already exist. Keep backups and traces private.
+**Simulator only.** The **Coding** screen uses synthetic settings and cannot write to a real vehicle. Keep backups and traces private.
+
+1. Enable **Simulator mode** and open **Coding**. Select `lexus-lx570-2013/auto-lock`, enter a new simulator state path, click **Initialize new state**, and then **Read current value**.
+2. Enter unused backup and trace paths, choose **20 km/h**, and click **Preview change**. The preview opens no transport and writes no files. Check the target, proposed value, and backup path in the confirmation dialog before choosing **Write and verify**. Check that the result reports the new value and verified readback.
+
+   ![Simulator coding confirmation showing the proposed auto-lock value and backup path](images/journeys/coding-preview.png)
+
+3. Keep the same simulator state and use the original backup in **Restore from backup path**. Supply new backup and trace paths, click **Preview restore**, then **Restore backup**. Check that readback reports the original value.
+4. To try TPMS IDs, run the synthetic drive in **TPMS**, then select the alternate-bank procedure under **Coding**. Choose **Use latest TPMS ranked suggestions** or enter an exported ranking CSV. Read the current bank, preview the proposed IDs, and use the same write and restore steps. The main bank is unchanged.
+
+### CLI equivalent
+
+The examples use the packaged `car-diag` CLI; from source, substitute `cargo run -p car-diag-cli --`. Use a new working directory so output files do not already exist.
 
 1. Create a simulated vehicle state, then preview the auto-lock change. The preview checks supplied paths but does not create evidence or open a transport.
 

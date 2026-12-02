@@ -21,7 +21,7 @@ pub struct Target {
     address: UdsTarget,
 }
 
-#[derive(Debug, Deserialize, Serialize)]
+#[derive(Clone, Debug, Deserialize, Serialize)]
 #[serde(deny_unknown_fields)]
 pub struct Backup {
     version: u32,
@@ -55,6 +55,52 @@ pub struct CodingPaths {
     pub state: Option<SimulatorStateFile>,
     pub backup: Option<PathBuf>,
     pub trace: Option<PathBuf>,
+}
+
+#[derive(Clone, Copy)]
+pub enum Update<'a> {
+    Write(Change<'a>),
+    Restore(&'a Backup),
+}
+
+impl Update<'_> {
+    pub fn validate(self, target: &Target) -> Result<()> {
+        match self {
+            Self::Write(change) => target.validate(change),
+            Self::Restore(saved) => target.validate_backup(saved),
+        }
+    }
+}
+
+impl CodingPaths {
+    pub fn update(
+        &self,
+        target: &Target,
+        change: Update<'_>,
+        confirm: impl FnOnce(&Backup, &[u8]) -> bool,
+    ) -> Result<Outcome> {
+        let backup = self
+            .backup
+            .as_deref()
+            .ok_or("coding requires --backup PATH")?;
+        let trace = self
+            .trace
+            .as_deref()
+            .ok_or("coding requires --trace PATH")?;
+        let state = self.state.as_ref().ok_or("coding requires --state PATH")?;
+        let evidence = Evidence { backup, trace };
+        let mut vehicle = Vehicle::default()
+            .stationary(true)
+            .with_coding_state(state.state.clone());
+        let result = match change {
+            Update::Write(change) => target.write(&mut vehicle, change, evidence, confirm),
+            Update::Restore(saved) => target.restore(&mut vehicle, saved, evidence, confirm),
+        };
+        if vehicle.coding_state() != &state.state {
+            state.save(vehicle.coding_state())?;
+        }
+        result
+    }
 }
 
 pub struct SimulatorStateFile {

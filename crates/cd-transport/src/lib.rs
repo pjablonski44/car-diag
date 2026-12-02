@@ -9,8 +9,16 @@ use std::{
 
 #[cfg(target_os = "linux")]
 pub mod can;
+#[cfg(target_os = "linux")]
+pub mod isotp;
+#[cfg(target_os = "linux")]
+pub mod rfcomm;
 
 pub trait Transport: Read + Write + Send {
+    fn can_diagnostics(&mut self) -> Option<&mut dyn CanDiagnostics> {
+        None
+    }
+
     fn record_command_timeout(&mut self) -> io::Result<()> {
         Ok(())
     }
@@ -20,7 +28,20 @@ pub trait Transport: Read + Write + Send {
     }
 }
 
+pub struct CanReply {
+    pub id: u32,
+    pub data: Vec<u8>,
+}
+
+pub trait CanDiagnostics: Send {
+    fn query(&mut self, tx: u32, rx: Option<u32>, payload: &[u8]) -> io::Result<Vec<CanReply>>;
+}
+
 impl Transport for Box<dyn Transport> {
+    fn can_diagnostics(&mut self) -> Option<&mut dyn CanDiagnostics> {
+        (**self).can_diagnostics()
+    }
+
     fn record_command_timeout(&mut self) -> io::Result<()> {
         (**self).record_command_timeout()
     }
@@ -265,6 +286,12 @@ impl<T: Transport, W: Write + Send> Transport for RecordingTransport<T, W> {
 }
 
 pub fn replay(reader: impl io::BufRead) -> io::Result<impl Transport> {
+    replay_with_commands(reader).map(|(transport, _)| transport)
+}
+
+pub fn replay_with_commands(
+    reader: impl io::BufRead,
+) -> io::Result<(impl Transport + 'static, Vec<Vec<u8>>)> {
     let mut exchanges = reader
         .lines()
         .map(|line| Ok(serde_json::from_str::<TraceExchange>(&line?)?))
@@ -284,21 +311,34 @@ pub fn replay(reader: impl io::BufRead) -> io::Result<impl Transport> {
             "trace contains an adapter command timeout and cannot be replayed",
         ));
     }
-    Ok(MemoryTransport::new(move |command: &[u8]| {
-        let expected = exchanges.front().ok_or_else(|| {
-            io::Error::new(
-                io::ErrorKind::UnexpectedEof,
-                "trace has no further commands",
-            )
-        })?;
-        if expected.command.strip_suffix(b"\r") != Some(command) {
-            return Err(io::Error::new(
-                io::ErrorKind::InvalidData,
-                "command does not match trace",
-            ));
-        }
-        Ok(exchanges.pop_front().unwrap().reply)
-    }))
+    let commands = exchanges
+        .iter()
+        .map(|exchange| {
+            exchange
+                .command
+                .strip_suffix(b"\r")
+                .unwrap_or(&exchange.command)
+                .to_vec()
+        })
+        .collect();
+    Ok((
+        MemoryTransport::new(move |command: &[u8]| {
+            let expected = exchanges.front().ok_or_else(|| {
+                io::Error::new(
+                    io::ErrorKind::UnexpectedEof,
+                    "trace has no further commands",
+                )
+            })?;
+            if expected.command.strip_suffix(b"\r") != Some(command) {
+                return Err(io::Error::new(
+                    io::ErrorKind::InvalidData,
+                    "command does not match trace",
+                ));
+            }
+            Ok(exchanges.pop_front().unwrap().reply)
+        }),
+        commands,
+    ))
 }
 
 #[cfg(test)]

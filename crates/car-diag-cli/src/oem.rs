@@ -1,10 +1,10 @@
 use crate::Result;
 use cd_adapter::{Adapter, CanBus, UdsTarget};
 use cd_db::overlay::{self, Did, Overlay, Signal};
-use cd_diag::recipe;
+use cd_diag::{oem, recipe};
 use cd_transport::Transport;
 use clap::{Args, Subcommand, ValueEnum};
-use std::{path::PathBuf, time::Duration};
+use std::time::Duration;
 
 #[derive(Subcommand)]
 pub enum UdsAction {
@@ -77,16 +77,14 @@ impl Run {
             bus,
         } = action;
         let (target, overlay) = if let Some(selector) = &overlay.overlay {
-            let overlay = load(selector, sim)?;
+            let overlay = oem::load_overlay(selector, sim)
+                .map_err(|err| -> Box<dyn std::error::Error> { err })?;
             let ecu_id = ecu
                 .as_ref()
                 .ok_or("--overlay requires --ecu for a DID read")?;
-            let ecu = overlay.ecu(ecu_id).ok_or("ECU not found in overlay")?;
-            let definition = ecu.did(*did).ok_or("DID not found for this overlay ECU")?;
-            if !sim && (!overlay.verified || !definition.verified) {
-                return Err("unverified overlay/DID: use --sim or a verified definition".into());
-            }
-            (recipe::target(ecu), Some((overlay, ecu_id.clone())))
+            let (target, _) = oem::read_target(&overlay, ecu_id, *did, sim)
+                .map_err(|err| -> Box<dyn std::error::Error> { err })?;
+            (target, Some((overlay, ecu_id.clone())))
         } else {
             (
                 UdsTarget {
@@ -131,14 +129,10 @@ impl Run {
                 .map(|overlay| overlay.id.as_str())
             })
             .ok_or("select a recipe overlay with --overlay")?;
-        let overlay = load(selector, sim)?;
-        let recipe = overlay.recipe(name).ok_or("recipe not found in overlay")?;
-        if !sim && (!overlay.verified || recipe.watches.iter().any(|watch| {
-            matches!(watch.signal, Signal::Did { id } if
-                !overlay.ecu(&watch.ecu).and_then(|ecu| ecu.did(id)).is_some_and(|did| did.verified))
-        })) {
-            return Err("unverified overlay/DID: use --sim or verified definitions".into());
-        }
+        let overlay = oem::load_overlay(selector, sim)
+            .map_err(|err| -> Box<dyn std::error::Error> { err })?;
+        oem::select_recipe(&overlay, name, sim)
+            .map_err(|err| -> Box<dyn std::error::Error> { err })?;
         Ok(Self::Recipe {
             overlay,
             name: name.clone(),
@@ -203,20 +197,6 @@ impl Run {
             }
         }
     }
-}
-
-fn load(selector: &str, sim: bool) -> Result<Overlay> {
-    let path = PathBuf::from(selector);
-    let overlay = if let Some(overlay) = overlay::bundled().iter().find(|item| item.id == selector)
-    {
-        Overlay::load_bundled(&overlay.id)?
-    } else {
-        Overlay::load(&path)?
-    };
-    if overlay.simulator_only && !sim {
-        return Err("unverified simulator-only overlay: use --sim; it does not contain real OEM addresses or DIDs".into());
-    }
-    Ok(overlay)
 }
 
 fn print_observation(observation: recipe::Observation<'_>) {

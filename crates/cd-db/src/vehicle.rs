@@ -32,7 +32,7 @@ pub struct EcuProfile {
     pub request_id: u32,
     pub response_id: u32,
     #[serde(default)]
-    pub bus: Bus,
+    pub bus: Option<Bus>,
     #[serde(default)]
     pub part_numbers: Vec<String>,
     #[serde(default)]
@@ -83,8 +83,8 @@ impl VehicleProfile {
         let mut responses = HashSet::new();
         for ecu in &profile.ecus {
             if ecu.name.trim().is_empty()
-                || !requests.insert((ecu.bus, ecu.request_id))
-                || !responses.insert((ecu.bus, ecu.response_id))
+                || !requests.insert((ecu.bus.unwrap_or_default(), ecu.request_id))
+                || !responses.insert((ecu.bus.unwrap_or_default(), ecu.response_id))
                 || ecu.request_id == ecu.response_id
                 || ecu.request_id == 0x7df
                 || ecu.request_id > 0x7ff
@@ -159,6 +159,33 @@ impl VehicleProfile {
         }
         profiles.sort_by(|a, b| a.id.cmp(&b.id));
         Ok(profiles)
+    }
+
+    pub fn tpms_band_for_vin(vin: &str, vehicle: Option<&str>) -> io::Result<cd_tpms::Band> {
+        let band = |profile: &Self| {
+            if !profile.verified {
+                return None;
+            }
+            cd_tpms::band_for_profile_vin(vin, &profile.vin_prefixes, profile.tpms_market?)
+        };
+        let no_match = || {
+            invalid("no verified profile matches this VIN and specifies its market; select a market or band")
+        };
+        if let Some(id) = vehicle {
+            return band(&Self::load_named(id)?).ok_or_else(no_match);
+        }
+        let mut matched = None;
+        for profile in Self::installed()? {
+            if let Some(candidate) = band(&profile) {
+                if matched.is_some_and(|previous| previous != candidate) {
+                    return Err(invalid(
+                        "matching VIN profiles disagree on band; select a vehicle, market or band",
+                    ));
+                }
+                matched = Some(candidate);
+            }
+        }
+        matched.ok_or_else(no_match)
     }
 }
 

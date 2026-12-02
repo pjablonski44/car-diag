@@ -1,6 +1,8 @@
 use crate::state::{Model, Screen};
-use cd_tpms::Band;
+use crate::tpms::BandSource;
+use cd_tpms::{Band, Market, WheelCount};
 use eframe::egui::{self, Ui};
+use egui_plot::{Line, Plot, VLine};
 
 pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
     ui.heading("Receive-only wheel sensor capture");
@@ -19,7 +21,29 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
                 tpms.start(true);
             }
         } else {
+            egui::ComboBox::from_label("Band source")
+                .selected_text(format!("{:?}", tpms.band_source))
+                .show_ui(ui, |ui| {
+                    for (source, label) in [
+                        (BandSource::Manual, "Manual band"),
+                        (BandSource::Market(Market::Europe), "Europe"),
+                        (BandSource::Market(Market::NorthAmerica), "North America"),
+                        (BandSource::Market(Market::Japan), "Japan"),
+                        (BandSource::Vin, "Verified VIN profile"),
+                    ] {
+                        ui.selectable_value(&mut tpms.band_source, source, label);
+                    }
+                });
+            if tpms.band_source == BandSource::Vin {
+                path_input(ui, "VIN", &mut tpms.vin, "Required for verified VIN lookup");
+                path_input(ui, "Vehicle profile ID", &mut tpms.vehicle, "Optional");
+            }
+            ui.horizontal(|ui| {
+                let label = ui.label("Capture duration (seconds)");
+                ui.add(egui::DragValue::new(&mut tpms.duration_seconds).range(1..=28800)).labelled_by(label.id);
+            });
             ui.horizontal_wrapped(|ui| {
+                if tpms.band_source == BandSource::Manual {
                 egui::ComboBox::from_id_salt("tpms-band")
                     .selected_text(tpms.band.to_string())
                     .show_ui(ui, |ui| {
@@ -29,6 +53,7 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
                     })
                     .response
                     .accessible_name("TPMS capture band");
+                }
                 if ui.button("Check rtl_433").clicked() {
                     tpms.check();
                 }
@@ -40,6 +65,11 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
             ui.label("Use the IDs from rtl_433 -R help, as with the CLI's --protocol option. Leave blank for rtl_433 defaults.");
         }
         ui.add_space(8.0);
+        ui.horizontal(|ui| {
+            ui.label("Wheel count");
+            ui.selectable_value(&mut tpms.wheels, WheelCount::Four, "4");
+            ui.selectable_value(&mut tpms.wheels, WheelCount::Five, "5");
+        });
         path_input(
             ui,
             "Capture / replay JSONL path",
@@ -48,7 +78,7 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
         );
         path_input(
             ui,
-            "Replay speed CSV path",
+            "Capture / replay speed CSV path",
             &mut tpms.speed_path,
             "Optional OBD speed log",
         );
@@ -149,6 +179,65 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
         .clicked()
     {
         tpms.export();
+    }
+    if !tpms.timeline.is_empty() {
+        ui.heading("Sensor pressure timeline");
+        egui::ComboBox::from_label("Sensor ID")
+            .selected_text(
+                tpms.sensor
+                    .map_or_else(|| "Select".into(), |sensor| format!("{sensor:08X}")),
+            )
+            .show_ui(ui, |ui| {
+                for &sensor in tpms.timeline.keys() {
+                    ui.selectable_value(&mut tpms.sensor, Some(sensor), format!("{sensor:08X}"));
+                }
+            });
+        let end = tpms
+            .timeline
+            .values()
+            .filter_map(|points| points.last().map(|p| p[0]))
+            .fold(0.0, f64::max);
+        ui.checkbox(&mut tpms.follow, "Follow latest sensor frame");
+        if tpms.follow {
+            tpms.cursor = tpms
+                .sensor
+                .and_then(|sensor| tpms.timeline.get(&sensor))
+                .and_then(|points| points.last())
+                .map_or(end, |point| point[0]);
+        }
+        let label = ui.label("Timeline position (seconds)");
+        if ui
+            .add(egui::Slider::new(&mut tpms.cursor, 0.0..=end))
+            .labelled_by(label.id)
+            .changed()
+        {
+            tpms.follow = false;
+        }
+        if let Some((sensor, points)) = tpms
+            .sensor
+            .and_then(|sensor| tpms.timeline.get(&sensor).map(|points| (sensor, points)))
+        {
+            Plot::new("tpms-pressure")
+                .height(180.0)
+                .x_axis_label("Elapsed seconds")
+                .y_axis_label("Pressure (kPa)")
+                .allow_drag([true, false])
+                .allow_zoom([true, false])
+                .allow_scroll([true, false])
+                .show(ui, |plot| {
+                    plot.line(Line::new(format!("{sensor:08X}"), points.clone()));
+                    plot.vline(VLine::new("Timeline position", tpms.cursor));
+                    let right = tpms.cursor.max(120.0);
+                    if tpms.follow {
+                        plot.set_plot_bounds_x(right - 120.0..=right);
+                    }
+                });
+            if let Some([seconds, pressure]) =
+                points.iter().rev().find(|point| point[0] <= tpms.cursor)
+            {
+                ui.label(format!("{pressure:.1} kPa at {seconds:.1} s"));
+            }
+        }
     }
 }
 

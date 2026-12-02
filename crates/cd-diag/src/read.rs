@@ -1,5 +1,5 @@
-use cd_adapter::{Adapter, Error, Protocol, ReadRequest};
-use cd_db::vehicle::Bus;
+use cd_adapter::{Adapter, CanBus, Error, Protocol, ReadRequest, UdsTarget};
+use cd_db::vehicle::{Bus, EcuProfile};
 use cd_protocol::{obd, Mode, ProtocolError};
 use cd_transport::Transport;
 
@@ -18,6 +18,48 @@ pub enum ProbeResult<'a> {
         target: &'a EcuTarget<'a>,
         result: Result<bool, Error>,
     },
+}
+
+pub fn probe_named(
+    adapter: &mut Adapter<impl Transport>,
+    target: UdsTarget,
+) -> Result<bool, Error> {
+    let mut session = adapter.uds(target)?;
+    let response = match target.bus {
+        CanBus::HsCan => session.read_pid(0).map(|bytes| bytes.len() == 4),
+        CanBus::MsCan => session.read_dtcs(0xff).map(|_| true),
+    };
+    match response {
+        Ok(confirmed) => Ok(confirmed),
+        Err(Error::NoData) => Ok(false),
+        Err(error) => Err(error),
+    }
+}
+
+impl<'a> EcuTarget<'a> {
+    pub fn from_profile(ecu: &'a EcuProfile, default_bus: CanBus) -> Self {
+        let bus = ecu.bus.unwrap_or(match default_bus {
+            CanBus::HsCan => Bus::HsCan,
+            CanBus::MsCan => Bus::MsCan,
+        });
+        Self {
+            name: &ecu.name,
+            bus,
+            request_id: ecu.request_id,
+            response_id: ecu.response_id,
+        }
+    }
+
+    pub fn address(&self) -> UdsTarget {
+        UdsTarget {
+            bus: match self.bus {
+                Bus::HsCan => CanBus::HsCan,
+                Bus::MsCan => CanBus::MsCan,
+            },
+            request_id: self.request_id,
+            response_id: self.response_id,
+        }
+    }
 }
 
 pub fn probe(
@@ -52,6 +94,9 @@ pub fn probe(
                 continue;
             }
             adapter.set_header(target.request_id)?;
+            if protocol == Protocol::SocketCan11Bit {
+                adapter.set_rx_filter(Some(target.response_id))?;
+            }
             let result = match adapter.read_only().query(ReadRequest::Live(0)) {
                 Ok(replies) => Ok(replies
                     .iter()
@@ -113,4 +158,30 @@ pub fn vin(adapter: &mut Adapter<impl Transport>) -> Result<Vec<Reply<String>>, 
     read(adapter, ReadRequest::VehicleInfo(2), |data| {
         obd::can_vin(data).map(str::to_owned)
     })
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn a_declared_bus_overrides_the_connection_default() {
+        let mut ecu: EcuProfile =
+            serde_json::from_str(r#"{"name":"test","request_id":2016,"response_id":2024}"#)
+                .unwrap();
+        assert_eq!(
+            EcuTarget::from_profile(&ecu, CanBus::MsCan).address().bus,
+            CanBus::MsCan
+        );
+        ecu.bus = Some(Bus::HsCan);
+        assert_eq!(
+            EcuTarget::from_profile(&ecu, CanBus::MsCan).address().bus,
+            CanBus::HsCan
+        );
+        ecu.bus = Some(Bus::MsCan);
+        assert_eq!(
+            EcuTarget::from_profile(&ecu, CanBus::HsCan).address().bus,
+            CanBus::MsCan
+        );
+    }
 }
