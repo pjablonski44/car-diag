@@ -699,6 +699,105 @@ mod tests {
     }
 
     #[test]
+    fn hyundai_eu_engines_cover_documented_launches() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/hyundai.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (model, generation, fuel, year, expected) in [
+            (
+                "i20",
+                "2. Generation",
+                Fuel::Diesel,
+                2014,
+                &[(1.1, 55.0)][..],
+            ),
+            (
+                "i20",
+                "2. Generation",
+                Fuel::Petrol,
+                2014,
+                &[(1.2, 62.0)][..],
+            ),
+            (
+                "i20",
+                "2. Generation",
+                Fuel::Petrol,
+                2017,
+                &[(1.2, 62.0)][..],
+            ),
+            (
+                "i20",
+                "2. Generation",
+                Fuel::Petrol,
+                2018,
+                &[(1.2, 55.0), (1.2, 62.0)][..],
+            ),
+            (
+                "i30",
+                "2. Generation",
+                Fuel::Diesel,
+                2012,
+                &[(1.6, 94.0)][..],
+            ),
+            (
+                "i30",
+                "2. Generation",
+                Fuel::Petrol,
+                2012,
+                &[(1.6, 99.0)][..],
+            ),
+            (
+                "i40",
+                "1. Generation",
+                Fuel::Diesel,
+                2011,
+                &[(1.7, 85.0), (1.7, 100.0)][..],
+            ),
+            (
+                "i40",
+                "1. Generation",
+                Fuel::Petrol,
+                2011,
+                &[(1.6, 99.0), (2.0, 130.0)][..],
+            ),
+            (
+                "H350",
+                "1. Generation",
+                Fuel::Diesel,
+                2015,
+                &[(2.5, 110.0), (2.5, 125.0)][..],
+            ),
+        ] {
+            let entry = catalog
+                .entries
+                .iter()
+                .find(|entry| {
+                    entry.model == model
+                        && entry.generation == generation
+                        && entry.markets == [Market::Eu]
+                        && entry.fuel == fuel
+                })
+                .unwrap();
+            let engines = entry.engines.as_ref().unwrap();
+            for applicable_year in entry.years.start..=entry.years.end {
+                assert!(
+                    engines
+                        .iter()
+                        .any(|engine| (engine.years.start..=engine.years.end)
+                            .contains(&applicable_year)),
+                    "{model} {fuel:?}: no engine for {applicable_year}"
+                );
+            }
+            let mut variants = engines
+                .iter()
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .filter_map(|engine| Some((engine.displacement_l?, engine.power_kw?)))
+                .collect::<Vec<_>>();
+            variants.sort_by(|a, b| a.0.total_cmp(&b.0).then_with(|| a.1.total_cmp(&b.1)));
+            assert_eq!(variants, expected, "{model} {fuel:?} {year}");
+        }
+    }
+
+    #[test]
     fn loads_hyundai_catalog() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/hyundai.json");
         let catalog = Catalog::load(path).unwrap();
