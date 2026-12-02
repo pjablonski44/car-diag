@@ -406,6 +406,14 @@ mod tests {
             }));
         }
         assert_eq!(catalog.make, "Volkswagen");
+        assert!(catalog.entries.iter().any(|entry| {
+            entry.model == "Jetta GLI"
+                && entry.markets.contains(&Market::Us)
+                && entry.engines.iter().flatten().any(|engine| {
+                    engine.displacement_l == Some(2.0)
+                        && (engine.years.start..=engine.years.end).contains(&2020)
+                })
+        }));
     }
 
     #[test]
