@@ -3749,6 +3749,28 @@ mod tests {
     }
 
     #[test]
+    fn loads_volvo_catalog() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/volvo.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert_eq!(catalog.make, "Volvo");
+        for (market, model, fuel, year) in [
+            (Market::Eu, "V60", Fuel::DieselPlugInHybrid, 2013),
+            (Market::Eu, "V60 Cross Country", Fuel::DieselHybrid, 2022),
+            (Market::Eu, "ES90", Fuel::Electric, 2025),
+            (Market::Us, "S80", Fuel::Petrol, 2001),
+            (Market::Us, "V60", Fuel::PetrolPlugInHybrid, 2024),
+            (Market::Us, "EX40", Fuel::Electric, 2025),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.markets.contains(&market)
+                    && entry.fuel == fuel
+                    && (entry.years.start..=entry.years.end).contains(&year)
+            }));
+        }
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();

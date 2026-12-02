@@ -1,0 +1,10 @@
+# Volvo catalog coverage and gaps
+
+Volvo is [rank 22](brands.md). The [catalog](../../crates/cd-db/catalog/volvo.json) separates US model years from EU calendar years. Availability does not verify diagnostic or coding compatibility.
+
+| Scope | Unresolved coverage or exclusion |
+| --- | --- |
+| European body and fuel variants | [ADAC](https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/) groups sedan, wagon and Cross Country derivatives on some pages. The catalog uses individual model evidence rather than extending a sedan's range to every wagon. The earlier V70 XC naming transition, S60 Cross Country, late S60 and S90 plug-in country availability, and remaining national range boundaries need reconciliation. |
+| Engines and naming | B-series petrol and diesel mild hybrids are separate where identified. CNG Bi-Fuel and E85 Flexifuel are not interchangeable. The first V60 diesel plug-in is separate from the later petrol plug-in; late 2012 production and market-specific delivery dates need reconciliation. T8/Twin Engine/Recharge can refer to plug-in drivetrains, while XC40 Recharge electric is distinguished from the XC40 petrol plug-in. |
+| EV market transitions | [Volvo renamed XC40 Recharge and C40 Recharge to EX40 and EC40](https://www.volvocars.com/intl/news/corporate/new-name-new-me-say-hello-to-the-ex40-and-ec40/) in 2024; the US catalog follows the 2025 model-year naming. [Volvo US identifies the EX30 Single Motor as a 2026 addition](https://www.volvocars.com/us/media/press-releases/A2ED18400A01D55B/), so 2025 EPA single-motor listings do not broaden the verified US range. The ES90 has 2025 French sales evidence but no corroborated 2025 US offering. |
+| US grouped labels | The [EPA dataset](https://www.fueleconomy.gov/feg/download.shtml) groups the transition 1997 960/S90 and 960 Wagon/V90 records; the catalog keeps those records under 960 and starts separate S90/V90 entries with the distinct 1998 records. Polestar performance trims are grouped under the Volvo parent model, not confused with the separate Polestar make. |

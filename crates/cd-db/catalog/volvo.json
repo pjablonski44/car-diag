@@ -1,0 +1,1661 @@
+{
+  "version": 1,
+  "make": "Volvo",
+  "entries": [
+    {
+      "model": "850",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 850, 850 Wagon)."},
+        {"url": "https://www.volvocars.com/us/cars/legacy-models/850-sedan/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "960",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 960, 960 Wagon, 960 Wagon/V90)."},
+        {"url": "https://www.cars.com/research/volvo-960/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "C30",
+      "generation": "1. Generation",
+      "years": {"start": 2006, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/c30/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/c30/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "C30",
+      "generation": "1. Generation",
+      "years": {"start": 2006, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/c30/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/c30/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "C30",
+      "generation": "1. Generation",
+      "years": {"start": 2007, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/c30/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/c30/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "C30",
+      "generation": "First generation",
+      "years": {"start": 2008, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. C30 FWD)."},
+        {"url": "https://www.cars.com/research/volvo-c30/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "C40 Recharge",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/c40/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "C40 Recharge",
+      "generation": "First generation",
+      "years": {"start": 2022, "end": 2024},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. C40 Recharge, C40 Recharge twin)."},
+        {"url": "https://www.cars.com/research/volvo-c40_recharge/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "C70",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/c70/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/c70/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "C70",
+      "generation": "2. Generation",
+      "years": {"start": 2006, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/c70/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/c70/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "C70",
+      "generation": "2. Generation",
+      "years": {"start": 2006, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/c70/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/c70/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "C70",
+      "generation": "First generation",
+      "years": {"start": 1998, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. C70, C70 Convertible, C70 Coupe)."},
+        {"url": "https://www.cars.com/research/volvo-c70/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "C70",
+      "generation": "Second generation",
+      "years": {"start": 2006, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. C70 Convertible, C70 FWD, New C70 Convertible)."},
+        {"url": "https://www.cars.com/research/volvo-c70/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "EC40",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/ec40/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "EC40",
+      "generation": "First generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. EC40, EC40 Twin)."},
+        {"url": "https://www.cars.com/research/volvo-ec40/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "ES90",
+      "generation": "1. Generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/es90/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.volvocars.com/fr/media/corporate/sales-volumes/2025-12/", "note": "Volvo France reports 16 ES90 sales in December 2025."}
+      ]
+    },
+    {
+      "model": "EX30",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/ex30/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "EX30",
+      "generation": "First generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. EX30 Twin Performance (19 Inch Wheels), EX30 Twin Performance (20 Inch Wheels))."},
+        {"url": "https://www.cars.com/research/volvo-ex30/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "EX40",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/ex40/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "EX40",
+      "generation": "First generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. EX40, EX40 Twin)."},
+        {"url": "https://www.cars.com/research/volvo-ex40/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "EX90",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/ex90/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "EX90",
+      "generation": "First generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. EX90 Twin Motor (20 and 22 Inch Wheels), EX90 Twin Motor (21 Inch Wheels), EX90 Twin Motor Performance (20 and 22 Inch Wheels))."},
+        {"url": "https://www.cars.com/research/volvo-ex90/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "S40",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s40-v40-v50/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S40",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s40-v40-v50/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S40",
+      "generation": "2. Generation",
+      "years": {"start": 2004, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s40-v40-v50/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s40-v40-v50/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S40",
+      "generation": "2. Generation",
+      "years": {"start": 2004, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s40-v40-v50/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s40-v40-v50/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S40",
+      "generation": "2. Generation",
+      "years": {"start": 2007, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s40-v40-v50/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S40",
+      "generation": "First generation",
+      "years": {"start": 2000, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S40 FWD)."},
+        {"url": "https://www.media.volvocars.com/us/en-us/heritagemodels/volvo-40-and-50-series/241063", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "S40",
+      "generation": "Second generation",
+      "years": {"start": 2005, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S40 AWD, S40 FWD)."},
+        {"url": "https://www.media.volvocars.com/us/en-us/heritagemodels/volvo-40-and-50-series/241063", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "S60",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s60-v60/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s60-v60/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S60",
+      "generation": "1. Generation",
+      "years": {"start": 2002, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s60-v60/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s60-v60/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S60",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s60-v60/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s60-v60/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S60",
+      "generation": "2. Generation",
+      "years": {"start": 2010, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s60-v60/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s60-v60/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S60",
+      "generation": "2. Generation",
+      "years": {"start": 2010, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s60-v60/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s60-v60/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S60",
+      "generation": "2. Generation",
+      "years": {"start": 2011, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s60-v60/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S60",
+      "generation": "3. Generation",
+      "years": {"start": 2019, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s60-v60/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S60",
+      "generation": "3. Generation",
+      "years": {"start": 2019, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s60-v60/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.volvocars.com/de/media/press-releases/8F27FBE16E081EAF/", "note": "Volvo Germany documents the plug-in hybrid S60, V60, S90, V90, XC60 and XC90 range in 2021."},
+        {"url": "https://www.volvocars.com/de/media/models/s60/2023/", "note": "Volvo Germany documents the 2023 S60 range."}
+      ]
+    },
+    {
+      "model": "S60",
+      "generation": "3. Generation",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s60-v60/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S60",
+      "generation": "First generation",
+      "years": {"start": 2001, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S60, S60 AWD, S60 FWD)."},
+        {"url": "https://www.cars.com/research/volvo-s60/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "S60",
+      "generation": "Second generation",
+      "years": {"start": 2011, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S60 AWD, S60 FWD, S60 Inscription AWD)."},
+        {"url": "https://www.cars.com/research/volvo-s60/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "S60",
+      "generation": "Third generation",
+      "years": {"start": 2019, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S60 AWD, S60 FWD)."},
+        {"url": "https://www.cars.com/research/volvo-s60/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "S60",
+      "generation": "Third generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S60 AWD PHEV, S60 T8 AWD, S60 T8 AWD Recharge)."},
+        {"url": "https://www.cars.com/research/volvo-s60/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "S60",
+      "generation": "Third generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S60 B5, S60 B5 AWD)."},
+        {"url": "https://www.cars.com/research/volvo-s60/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "S60 Cross Country",
+      "generation": "First generation",
+      "years": {"start": 2016, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S60 CC AWD)."},
+        {"url": "https://www.cars.com/research/volvo-s60_cross_country/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "S70",
+      "generation": "First generation",
+      "years": {"start": 1998, "end": 2000},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S70, S70 AWD)."},
+        {"url": "https://www.cars.com/research/volvo-s70/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "S80",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s80/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s80/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S80",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s80/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s80/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S80",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s80/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s80/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S80",
+      "generation": "2. Generation",
+      "years": {"start": 2006, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s80/2generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s80/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s80/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S80",
+      "generation": "2. Generation",
+      "years": {"start": 2006, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s80/2generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s80/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s80/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S80",
+      "generation": "2. Generation",
+      "years": {"start": 2008, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s80/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s80/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S80",
+      "generation": "First generation",
+      "years": {"start": 1999, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S80, S80 AWD, S80 FWD)."},
+        {"url": "https://www.cars.com/research/volvo-s80/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "S80",
+      "generation": "Second generation",
+      "years": {"start": 2007, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S80 AWD, S80 FWD)."},
+        {"url": "https://www.cars.com/research/volvo-s80/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "S90",
+      "generation": "2. Generation",
+      "years": {"start": 2016, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s90-v90/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s90-v90/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S90",
+      "generation": "2. Generation",
+      "years": {"start": 2016, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s90-v90/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S90",
+      "generation": "2. Generation",
+      "years": {"start": 2017, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s90-v90/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.volvocars.com/de/media/press-releases/8F27FBE16E081EAF/", "note": "Volvo Germany documents the plug-in hybrid S60, V60, S90, V90, XC60 and XC90 range in 2021."},
+        {"url": "https://www.volvocars.com/de/media/press-releases/EFC534B2945368D1/", "note": "Volvo Germany documents the S90 Recharge in 2023."}
+      ]
+    },
+    {
+      "model": "S90",
+      "generation": "2. Generation",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s90-v90/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S90",
+      "generation": "2. Generation",
+      "years": {"start": 2020, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s90-v90/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "S90",
+      "generation": "First generation",
+      "years": {"start": 1998, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S90)."},
+        {"url": "https://www.cars.com/research/volvo-s90/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "S90",
+      "generation": "Second generation",
+      "years": {"start": 2017, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S90 AWD, S90 FWD)."},
+        {"url": "https://www.cars.com/research/volvo-s90/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "S90",
+      "generation": "Second generation",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S90 T8 AWD)."},
+        {"url": "https://www.cars.com/research/volvo-s90/", "note": "US nameplate and series history."},
+        {"url": "https://news.cision.com/volvo-car-usa/r/volvo-car-usa-announces-full-2024-model-year-pricing,c4194307", "note": "Volvo US's dated price announcement confirms the 2024 plug-in offerings."}
+      ]
+    },
+    {
+      "model": "S90",
+      "generation": "Second generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S90 B6 AWD)."},
+        {"url": "https://www.cars.com/research/volvo-s90/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "V40",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.volvocars.com/de/media/press-releases/E24726E2FE482463/", "note": "Volvo's German heritage archive documents the original V40 and its petrol engines."}
+      ]
+    },
+    {
+      "model": "V40",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.volvocars.com/de/media/press-releases/E24726E2FE482463/", "note": "Volvo documents the original V40 diesel and the end of the series in 2004."}
+      ]
+    },
+    {
+      "model": "V40",
+      "generation": "2. Generation",
+      "years": {"start": 2012, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s40-v40-v50/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s40-v40-v50/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "V40",
+      "generation": "2. Generation",
+      "years": {"start": 2012, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s40-v40-v50/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s40-v40-v50/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "V40",
+      "generation": "First generation",
+      "years": {"start": 2000, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. V40)."},
+        {"url": "https://www.volvocars.com/de/cars/legacy-models/v40-generation-1/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "V40 Cross Country",
+      "generation": "1. Generation",
+      "years": {"start": 2013, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.volvocars.com/de/media/press-releases/4C234EEDCC426467/", "note": "Volvo Germany announces the V40 Cross Country in showrooms in 2013."},
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v40/2-generation-typ-m/technische-daten/", "note": "Auto Motor und Sport documents V40 Cross Country diesel variants."}
+      ]
+    },
+    {
+      "model": "V40 Cross Country",
+      "generation": "1. Generation",
+      "years": {"start": 2013, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.volvocars.com/de/media/press-releases/4C234EEDCC426467/", "note": "Volvo Germany announces the V40 Cross Country in showrooms in 2013."},
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v40/2-generation-typ-m/technische-daten/", "note": "Auto Motor und Sport documents V40 Cross Country petrol variants through 2019."}
+      ]
+    },
+    {
+      "model": "V50",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0452-volvo-v50-2004-2012-diesel-bericht.pdf", "note": "ADAC's separate V50 guide covers diesel cars."}
+      ]
+    },
+    {
+      "model": "V50",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0451-volvo-v50-2004-2012-benziner-bericht.pdf", "note": "ADAC's separate V50 guide covers petrol cars."}
+      ]
+    },
+    {
+      "model": "V50",
+      "generation": "1. Generation",
+      "years": {"start": 2007, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v50/technische-daten/", "note": "Auto Motor und Sport dates the V50 1.8F and 2.0F variants."},
+        {"url": "https://www.volvocars.com/de/media/press-releases/A7DFC9DF80A20056/", "note": "Volvo describes the V50 powertrain line."}
+      ]
+    },
+    {
+      "model": "V50",
+      "generation": "First generation",
+      "years": {"start": 2005, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. V50 AWD, V50 FWD)."},
+        {"url": "https://www.volvocars.com/de/cars/legacy-models/v50/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "V60",
+      "generation": "1. Generation",
+      "years": {"start": 2010, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v60/1-generation/technische-daten/", "note": "Auto Motor und Sport lists dated first-generation V60 and Cross Country engine variants."}
+      ]
+    },
+    {
+      "model": "V60",
+      "generation": "1. Generation",
+      "years": {"start": 2010, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v60/1-generation/technische-daten/", "note": "Auto Motor und Sport lists dated first-generation V60 and Cross Country engine variants."}
+      ]
+    },
+    {
+      "model": "V60",
+      "generation": "1. Generation",
+      "years": {"start": 2011, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v60/1-generation/technische-daten/", "note": "Auto Motor und Sport lists dated first-generation V60 and Cross Country engine variants."},
+        {"url": "https://www.volvocars.com/de/media/press-releases/58D2E7E9DD7739BF/", "note": "Volvo Germany documents its Flexifuel powertrain in the first-generation V60."}
+      ]
+    },
+    {
+      "model": "V60",
+      "generation": "1. Generation",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.volvocars.com/de/media/press-releases/A5E54EBF65CBB0D2/", "note": "Volvo Germany identifies the original diesel plug-in hybrid powertrain."},
+        {"url": "https://www.autoscout24.de/auto/technische-daten/volvo/v60/v60-hybrid-17507/", "note": "AutoScout24 documents the first-generation V60 hybrid through 2018."}
+      ]
+    },
+    {
+      "model": "V60",
+      "generation": "2. Generation",
+      "years": {"start": 2018, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.volvocars.com/de/media/press-releases/F01377961F248671/", "note": "Volvo Germany introduces the second-generation V60 and its engine range in 2018."},
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v60/2-generation/technische-daten/", "note": "Auto Motor und Sport lists dated second-generation V60 and Cross Country engine variants."}
+      ]
+    },
+    {
+      "model": "V60",
+      "generation": "2. Generation",
+      "years": {"start": 2018, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.volvocars.com/de/media/press-releases/F01377961F248671/", "note": "Volvo Germany introduces the second-generation V60 and its engine range in 2018."},
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v60/2-generation/technische-daten/", "note": "Auto Motor und Sport lists dated second-generation V60 and Cross Country engine variants."}
+      ]
+    },
+    {
+      "model": "V60",
+      "generation": "2. Generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.volvocars.com/de/media/press-releases/F01377961F248671/", "note": "Volvo Germany introduces the second-generation V60 and its engine range in 2018."},
+        {"url": "https://www.volvocars.com/de/media/press-releases/8F27FBE16E081EAF/", "note": "Volvo Germany documents the plug-in hybrid S60, V60, S90, V90, XC60 and XC90 range in 2021."},
+        {"url": "https://www.volvocars.com/de/media/models/v60/2025/specifications/", "note": "Volvo's German technical archive lists the 2025 V60 range."}
+      ]
+    },
+    {
+      "model": "V60",
+      "generation": "2. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v60/2-generation/technische-daten/", "note": "Auto Motor und Sport lists dated second-generation V60 and Cross Country engine variants."},
+        {"url": "https://www.volvocars.com/de/media/models/v60/2025/specifications/", "note": "Volvo's German technical archive lists the 2025 V60 range."}
+      ]
+    },
+    {
+      "model": "V60",
+      "generation": "2. Generation",
+      "years": {"start": 2021, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v60/2-generation/technische-daten/", "note": "Auto Motor und Sport lists dated second-generation V60 and Cross Country engine variants."}
+      ]
+    },
+    {
+      "model": "V60",
+      "generation": "First generation",
+      "years": {"start": 2015, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. V60 AWD, V60 FWD, V60 PoleStar AWD)."},
+        {"url": "https://www.cars.com/research/volvo-v60/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "V60",
+      "generation": "Second generation",
+      "years": {"start": 2019, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. V60 AWD, V60 FWD)."},
+        {"url": "https://www.cars.com/research/volvo-v60/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "V60",
+      "generation": "Second generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. V60 T8 AWD)."},
+        {"url": "https://www.cars.com/research/volvo-v60/", "note": "US nameplate and series history."},
+        {"url": "https://news.cision.com/volvo-car-usa/r/volvo-car-usa-announces-full-2024-model-year-pricing,c4194307", "note": "Volvo US's dated price announcement confirms the 2024 plug-in offerings."}
+      ]
+    },
+    {
+      "model": "V60 Cross Country",
+      "generation": "1. Generation",
+      "years": {"start": 2015, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v60/1-generation/technische-daten/", "note": "Auto Motor und Sport lists dated first-generation V60 and Cross Country engine variants."}
+      ]
+    },
+    {
+      "model": "V60 Cross Country",
+      "generation": "1. Generation",
+      "years": {"start": 2015, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v60/1-generation/technische-daten/", "note": "Auto Motor und Sport lists dated first-generation V60 and Cross Country engine variants."}
+      ]
+    },
+    {
+      "model": "V60 Cross Country",
+      "generation": "2. Generation",
+      "years": {"start": 2019, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v60/2-generation/technische-daten/", "note": "Auto Motor und Sport lists dated second-generation V60 and Cross Country engine variants."}
+      ]
+    },
+    {
+      "model": "V60 Cross Country",
+      "generation": "2. Generation",
+      "years": {"start": 2019, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v60/2-generation/technische-daten/", "note": "Auto Motor und Sport lists dated second-generation V60 and Cross Country engine variants."}
+      ]
+    },
+    {
+      "model": "V60 Cross Country",
+      "generation": "2. Generation",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v60/2-generation/technische-daten/", "note": "Auto Motor und Sport lists dated second-generation V60 and Cross Country engine variants."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s60-v60/3generation/313704/", "note": "ADAC dates the B4 Diesel AWD Cross Country to July 2020."}
+      ]
+    },
+    {
+      "model": "V60 Cross Country",
+      "generation": "2. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v60/2-generation/technische-daten/", "note": "Auto Motor und Sport lists dated second-generation V60 and Cross Country engine variants."}
+      ]
+    },
+    {
+      "model": "V60 Cross Country",
+      "generation": "First generation",
+      "years": {"start": 2015, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. V60 CC AWD, V60 CC FWD)."},
+        {"url": "https://www.cars.com/research/volvo-v60_cross_country/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "V60 Cross Country",
+      "generation": "Second generation",
+      "years": {"start": 2019, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. V60 CC AWD, V60CC T5 AWD)."},
+        {"url": "https://www.cars.com/research/volvo-v60_cross_country/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "V60 Cross Country",
+      "generation": "Second generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. V60CC B5 AWD)."},
+        {"url": "https://www.cars.com/research/volvo-v60_cross_country/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "V70",
+      "generation": "2. Generation",
+      "years": {"start": 2001, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s70-v70-xc70/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s70-v70-xc70/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "V70",
+      "generation": "2. Generation",
+      "years": {"start": 2001, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s70-v70-xc70/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s70-v70-xc70/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "V70",
+      "generation": "2. Generation",
+      "years": {"start": 2004, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s70-v70-xc70/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s70-v70-xc70/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "V70",
+      "generation": "3. Generation",
+      "years": {"start": 2007, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s70-v70-xc70/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s70-v70-xc70/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "V70",
+      "generation": "3. Generation",
+      "years": {"start": 2007, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s70-v70-xc70/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s70-v70-xc70/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "V70",
+      "generation": "3. Generation",
+      "years": {"start": 2008, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/s70-v70-xc70/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "V70",
+      "generation": "First generation",
+      "years": {"start": 1998, "end": 2000},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. V70 AWD, V70 FWD)."},
+        {"url": "https://www.cars.com/research/volvo-v70/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "V70",
+      "generation": "Second generation",
+      "years": {"start": 2001, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. V70 AWD, V70 FWD, V70 R AWD)."},
+        {"url": "https://www.cars.com/research/volvo-v70/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "V70",
+      "generation": "Third generation",
+      "years": {"start": 2008, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. V70 FWD)."},
+        {"url": "https://www.cars.com/research/volvo-v70/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "V70 XC",
+      "generation": "First generation",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. V70 XC AWD)."},
+        {"url": "https://www.volvocars.com/us/cars/legacy-models/v70-v70xc-classic/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "V90",
+      "generation": "2. Generation",
+      "years": {"start": 2016, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v90/2-generation/technische-daten/", "note": "Auto Motor und Sport lists the dated V90 and V90 Cross Country engine variants."}
+      ]
+    },
+    {
+      "model": "V90",
+      "generation": "2. Generation",
+      "years": {"start": 2016, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v90/2-generation/technische-daten/", "note": "Auto Motor und Sport lists the dated V90 and V90 Cross Country engine variants."}
+      ]
+    },
+    {
+      "model": "V90",
+      "generation": "2. Generation",
+      "years": {"start": 2017, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.volvocars.com/de/media/press-releases/85BB0C31D7980EF7/", "note": "Volvo Germany announces V90 plug-in hybrid availability in 2017."},
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v90/2-generation/technische-daten/", "note": "Auto Motor und Sport lists the dated V90 and V90 Cross Country engine variants."}
+      ]
+    },
+    {
+      "model": "V90",
+      "generation": "2. Generation",
+      "years": {"start": 2020, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v90/2-generation/technische-daten/", "note": "Auto Motor und Sport lists the dated V90 and V90 Cross Country engine variants."}
+      ]
+    },
+    {
+      "model": "V90",
+      "generation": "2. Generation",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v90/2-generation/technische-daten/", "note": "Auto Motor und Sport lists the dated V90 and V90 Cross Country engine variants."}
+      ]
+    },
+    {
+      "model": "V90",
+      "generation": "First generation",
+      "years": {"start": 1998, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. V90)."},
+        {"url": "https://www.cars.com/research/volvo-v90/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "V90",
+      "generation": "Second generation",
+      "years": {"start": 2018, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. V90 AWD, V90 FWD)."},
+        {"url": "https://www.cars.com/research/volvo-v90/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "V90 Cross Country",
+      "generation": "1. Generation",
+      "years": {"start": 2017, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.volvocars.com/de/media/press-releases/96040AC771B53A26/", "note": "Volvo Germany describes the original V90 Cross Country petrol and diesel engines in 2017."},
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v90/2-generation/technische-daten/", "note": "Auto Motor und Sport lists the dated V90 and V90 Cross Country engine variants."}
+      ]
+    },
+    {
+      "model": "V90 Cross Country",
+      "generation": "1. Generation",
+      "years": {"start": 2017, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.volvocars.com/de/media/press-releases/96040AC771B53A26/", "note": "Volvo Germany describes the original V90 Cross Country petrol and diesel engines in 2017."},
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v90/2-generation/technische-daten/", "note": "Auto Motor und Sport lists the dated V90 and V90 Cross Country engine variants."}
+      ]
+    },
+    {
+      "model": "V90 Cross Country",
+      "generation": "1. Generation",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v90/2-generation/technische-daten/", "note": "Auto Motor und Sport lists the dated V90 and V90 Cross Country engine variants."}
+      ]
+    },
+    {
+      "model": "V90 Cross Country",
+      "generation": "1. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/v90/2-generation/technische-daten/", "note": "Auto Motor und Sport lists the dated V90 and V90 Cross Country engine variants."},
+        {"url": "https://www.volvocars.com/de/media/models/v90cc/2025/specifications/", "note": "Volvo Germany documents the 2025 V90 Cross Country."}
+      ]
+    },
+    {
+      "model": "V90 Cross Country",
+      "generation": "First generation",
+      "years": {"start": 2017, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. V90 CC AWD)."},
+        {"url": "https://www.cars.com/research/volvo-v90_cross_country/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "V90 Cross Country",
+      "generation": "First generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. V90CC B6 AWD)."},
+        {"url": "https://www.cars.com/research/volvo-v90_cross_country/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "XC40",
+      "generation": "1. Generation",
+      "years": {"start": 2018, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc40/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XC40",
+      "generation": "1. Generation",
+      "years": {"start": 2018, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc40/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc40/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XC40",
+      "generation": "1. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc40/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc40/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XC40",
+      "generation": "1. Generation",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc40/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.volvocars.com/de/media/press-releases/4DC702C5C96488F9/", "note": "Volvo Germany announces the XC40 petrol plug-in hybrid is in dealers in February 2020."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc40/1generation-facelift/324764/", "note": "ADAC dates the T5 Recharge plug-in variant through January 2024."}
+      ]
+    },
+    {
+      "model": "XC40",
+      "generation": "First generation",
+      "years": {"start": 2019, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. XC40 AWD, XC40 FWD, XC40 T4)."},
+        {"url": "https://www.cars.com/research/volvo-xc40/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "XC40",
+      "generation": "First generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. XC40 B4, XC40 B5 AWD)."},
+        {"url": "https://www.cars.com/research/volvo-xc40/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "XC40 Recharge",
+      "generation": "1. Generation",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.volvocars.com/intl/media/press-releases/F6E91EA12A432B6A/", "note": "Volvo starts production in Belgium in 2020 and schedules first European deliveries that month."},
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/xc40/technische-daten/", "note": "Auto Motor und Sport lists dated electric XC40 Recharge variants through 2024."}
+      ]
+    },
+    {
+      "model": "XC40 Recharge",
+      "generation": "First generation",
+      "years": {"start": 2021, "end": 2024},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. XC40 AWD BEV, XC40 Recharge, XC40 Recharge twin)."},
+        {"url": "https://www.cars.com/research/volvo-xc40_recharge/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "XC60",
+      "generation": "1. Generation",
+      "years": {"start": 2008, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc60/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc60/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XC60",
+      "generation": "1. Generation",
+      "years": {"start": 2008, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc60/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc60/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XC60",
+      "generation": "2. Generation",
+      "years": {"start": 2017, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc60/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XC60",
+      "generation": "2. Generation",
+      "years": {"start": 2017, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc60/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XC60",
+      "generation": "2. Generation",
+      "years": {"start": 2017, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc60/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.volvocars.com/de/media/press-releases/8F27FBE16E081EAF/", "note": "Volvo Germany documents the plug-in hybrid S60, V60, S90, V90, XC60 and XC90 range in 2021."},
+        {"url": "https://www.volvocars.com/de/cars/xc60-hybrid/", "note": "Volvo Germany documents the current XC60 plug-in range."}
+      ]
+    },
+    {
+      "model": "XC60",
+      "generation": "2. Generation",
+      "years": {"start": 2019, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc60/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc60/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XC60",
+      "generation": "2. Generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc60/2generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc60/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc60/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XC60",
+      "generation": "First generation",
+      "years": {"start": 2009, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. XC60 AWD, XC60 FWD)."},
+        {"url": "https://www.cars.com/research/volvo-xc60/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "XC60",
+      "generation": "Second generation",
+      "years": {"start": 2018, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. XC60 AWD, XC60 FWD)."},
+        {"url": "https://www.cars.com/research/volvo-xc60/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "XC60",
+      "generation": "Second generation",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. XC60 AWD PHEV, XC60 T8 AWD, XC60 T8 AWD Recharge)."},
+        {"url": "https://www.cars.com/research/volvo-xc60/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "XC60",
+      "generation": "Second generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. XC60 B5, XC60 B5 AWD, XC60 B6 AWD)."},
+        {"url": "https://www.cars.com/research/volvo-xc60/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "XC70",
+      "generation": "1. Generation",
+      "years": {"start": 2002, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/xc70/typ-p2/technische-daten/", "note": "Auto Motor und Sport lists the dated P2 XC70 petrol and diesel variants."}
+      ]
+    },
+    {
+      "model": "XC70",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/volvo/xc70/typ-p2/technische-daten/", "note": "Auto Motor und Sport lists the dated P2 XC70 petrol and diesel variants."}
+      ]
+    },
+    {
+      "model": "XC70",
+      "generation": "2. Generation",
+      "years": {"start": 2007, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.volvocars.com/de/media/press-releases/BC6D136E6A18E6D7/", "note": "Volvo Germany presents the new XC70 and its diesel engine in 2007."},
+        {"url": "https://www.volvocars.com/de/media/press-releases/68F7A1A6C733A847/", "note": "Volvo Germany documents the 2016 XC70 diesel range."}
+      ]
+    },
+    {
+      "model": "XC70",
+      "generation": "2. Generation",
+      "years": {"start": 2007, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.volvocars.com/de/media/press-releases/BC6D136E6A18E6D7/", "note": "Volvo Germany presents the XC70 and its petrol engine in 2007."},
+        {"url": "https://www.volvocars.com/de/media/press-releases/68F7A1A6C733A847/", "note": "Volvo Germany documents the 2016 XC70 including petrol variants."}
+      ]
+    },
+    {
+      "model": "XC70",
+      "generation": "First generation",
+      "years": {"start": 2003, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. XC70 AWD)."},
+        {"url": "https://www.cars.com/research/volvo-xc70/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "XC70",
+      "generation": "Second generation",
+      "years": {"start": 2008, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. XC70 AWD, XC70 FWD)."},
+        {"url": "https://www.cars.com/research/volvo-xc70/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "XC90",
+      "generation": "1. Generation",
+      "years": {"start": 2002, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc90/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc90/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XC90",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc90/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc90/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XC90",
+      "generation": "2. Generation",
+      "years": {"start": 2015, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc90/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XC90",
+      "generation": "2. Generation",
+      "years": {"start": 2015, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc90/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc90/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XC90",
+      "generation": "2. Generation",
+      "years": {"start": 2015, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.volvocars.com/de/media/press-releases/2DB77955FC86EA3B/", "note": "Volvo Germany introduces the XC90 T8 petrol plug-in hybrid in 2015."},
+        {"url": "https://www.volvocars.com/de/media/press-releases/8F27FBE16E081EAF/", "note": "Volvo Germany documents the plug-in hybrid S60, V60, S90, V90, XC60 and XC90 range in 2021."},
+        {"url": "https://www.volvocars.com/de/cars/xc90-hybrid/", "note": "Volvo Germany identifies the updated XC90 plug-in hybrid."}
+      ]
+    },
+    {
+      "model": "XC90",
+      "generation": "2. Generation",
+      "years": {"start": 2019, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc90/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XC90",
+      "generation": "2. Generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc90/2generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/volvo/xc90/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XC90",
+      "generation": "First generation",
+      "years": {"start": 2003, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. XC90 AWD, XC90 FWD)."},
+        {"url": "https://www.cars.com/research/volvo-xc90/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "XC90",
+      "generation": "Second generation",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. XC90 AWD, XC90 FWD, XC90 T5)."},
+        {"url": "https://www.cars.com/research/volvo-xc90/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "XC90",
+      "generation": "Second generation",
+      "years": {"start": 2016, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. XC90 AWD PHEV, XC90 T8 AWD, XC90 T8 AWD Recharge)."},
+        {"url": "https://www.cars.com/research/volvo-xc90/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "XC90",
+      "generation": "Second generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. XC90 B5 AWD, XC90 B6 AWD)."},
+        {"url": "https://www.cars.com/research/volvo-xc90/", "note": "US nameplate and series history."}
+      ]
+    }
+  ]
+}
