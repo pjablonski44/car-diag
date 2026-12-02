@@ -407,16 +407,8 @@ fn vehicle(ui: &mut Ui, model: &mut Model) {
                 "unverified / synthetic"
             }
         ));
-        ui.label(format!(
-            "Named ECU targets: {}",
-            profile
-                .ecus
-                .iter()
-                .map(|ecu| ecu.name.as_str())
-                .collect::<Vec<_>>()
-                .join(", ")
-        ));
     }
+    module_list(ui, model);
     if ui
         .add_enabled(model.busy.is_none(), egui::Button::new("Refresh profiles"))
         .clicked()
@@ -455,6 +447,40 @@ fn vehicle(ui: &mut Ui, model: &mut Model) {
                 }
             ));
         }
+    }
+}
+
+fn module_list(ui: &mut Ui, model: &mut Model) {
+    let Some(profile) = model.selected_profile() else {
+        return;
+    };
+    let mut selected = None;
+    ui.group(|ui| {
+        ui.strong("Profile modules");
+        ui.label("Configured targets, not a wiring map. Status is from the connection test; no reply is not proof of a fault.");
+        for bus in [cd_adapter::CanBus::HsCan, cd_adapter::CanBus::MsCan] {
+            let mut targets = profile.ecus.iter().map(|ecu| {
+                let target = cd_diag::read::EcuTarget::from_profile(ecu, model.default_bus());
+                (target.name, target.address())
+            }).filter(|(_, target)| target.bus == bus).peekable();
+            if targets.peek().is_none() {
+                continue;
+            }
+            ui.strong(bus.to_string());
+            for (name, target) in targets {
+                ui.horizontal_wrapped(|ui| {
+                    if ui.link(name).on_hover_text("Open this address in OEM diagnostics").clicked() {
+                        selected = Some(target);
+                    }
+                    ui.monospace(format!("{:X} → {:X}", target.request_id, target.response_id));
+                    ui.label(model.module_status(target));
+                });
+            }
+        }
+    });
+    if let Some(target) = selected {
+        model.oem.select_module(target);
+        model.navigate(Screen::Oem);
     }
 }
 
@@ -641,6 +667,7 @@ mod tests {
         model.connection_info = Some(crate::worker::ConnectionInfo {
             adapter: "Test adapter".into(),
             protocol: None,
+            modules: Vec::new(),
         });
         let harness = Harness::builder()
             .with_size(egui::vec2(1000.0, 720.0))
@@ -676,5 +703,20 @@ mod tests {
         harness.get_by_label("P0300").click();
         harness.run();
         harness.get_by_label("P0300 details");
+    }
+
+    #[test]
+    fn configured_module_opens_oem_without_a_probe() {
+        let (mut model, jobs, _results) = crate::state::tests::fixture();
+        model.screen = Screen::Vehicle;
+        model.sim = true;
+        model.profiles = vec![cd_db::vehicle::VehicleProfile::load_named("simulator").unwrap()];
+        let mut harness = Harness::builder()
+            .with_size(egui::vec2(1000.0, 720.0))
+            .build_ui_state(show, model);
+        harness.get_by_label("simulated PCM").click();
+        harness.run();
+        harness.get_by_label("OEM diagnostics");
+        assert!(jobs.try_recv().is_err());
     }
 }

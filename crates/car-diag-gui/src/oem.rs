@@ -192,6 +192,14 @@ impl Default for Form {
     }
 }
 
+impl Form {
+    pub fn select_module(&mut self, target: UdsTarget) {
+        self.request = format!("{:X}", target.request_id);
+        self.response = format!("{:X}", target.response_id);
+        self.bus = Some(target.bus);
+    }
+}
+
 fn field(ui: &mut egui::Ui, name: &str, value: &mut String) {
     ui.horizontal(|ui| {
         let label = ui.label(name);

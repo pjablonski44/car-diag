@@ -411,6 +411,27 @@ impl Model {
         self.profiles.iter().find(|profile| profile.id == id)
     }
 
+    pub fn module_status(&self, target: cd_adapter::UdsTarget) -> &'static str {
+        let Some(info) = self.connection_info.as_ref().filter(|_| self.adapter_ready) else {
+            return "Not tested";
+        };
+        if let Some(observation) = info.modules.iter().find(|observation| {
+            observation.target.bus == target.bus
+                && observation.target.request_id == target.request_id
+                && observation.target.response_id == target.response_id
+        }) {
+            return observation.status;
+        }
+        if info
+            .protocol
+            .is_some_and(|protocol| protocol.standard_can_id_width() != Some(3))
+        {
+            "Unsupported by connection test"
+        } else {
+            "Not tested"
+        }
+    }
+
     pub fn connect(&mut self) {
         if self.adapter_ready || self.connected || self.busy.is_some() {
             return;

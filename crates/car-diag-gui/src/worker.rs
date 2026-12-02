@@ -1,5 +1,5 @@
 use crate::dashboard::PidLog;
-use cd_adapter::{Adapter, CanBus, Protocol, ReadRequest};
+use cd_adapter::{Adapter, CanBus, Protocol, ReadRequest, UdsTarget};
 use cd_db::{generic, vehicle::VehicleProfile};
 use cd_diag::{
     read::{self, EcuTarget, ProbeResult},
@@ -119,6 +119,13 @@ pub(crate) enum Data {
 pub(crate) struct ConnectionInfo {
     pub adapter: String,
     pub protocol: Option<Protocol>,
+    pub modules: Vec<ModuleObservation>,
+}
+
+#[derive(Debug, Clone, Copy)]
+pub(crate) struct ModuleObservation {
+    pub target: UdsTarget,
+    pub status: &'static str,
 }
 
 pub(crate) struct Worker {
@@ -165,6 +172,7 @@ impl Worker {
 struct Session {
     adapter: Link,
     identity: String,
+    modules: Vec<ModuleObservation>,
     protocol: Option<Protocol>,
     replay: bool,
     fixed_protocol: Option<Protocol>,
@@ -252,6 +260,7 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                     let info = ConnectionInfo {
                         adapter: connected.identity.clone(),
                         protocol: connected.protocol,
+                        modules: connected.modules.clone(),
                     };
                     *session = Some(connected);
                     Ok(if standard_obd {
@@ -439,6 +448,7 @@ fn start_replay(
     Ok(Session {
         adapter,
         identity: identity.ati,
+        modules: Vec::new(),
         protocol,
         replay: true,
         fixed_protocol,
@@ -575,6 +585,7 @@ fn test_connection(
             return Ok(Session {
                 adapter,
                 identity: identity.ati,
+                modules: Vec::new(),
                 protocol: None,
                 replay: false,
                 fixed_protocol,
@@ -593,6 +604,7 @@ fn test_connection(
         .flat_map(|profile| &profile.ecus)
         .map(|ecu| EcuTarget::from_profile(ecu, endpoint.bus().unwrap_or(CanBus::HsCan)))
         .collect();
+    let mut modules = Vec::new();
     read::probe(&mut adapter, protocol, &targets, |event| {
         details.push(match event {
             ProbeResult::Functional(id) => format!("Responded: {} (functional OBD)", source(id)),
@@ -603,14 +615,24 @@ fn test_connection(
                 "Not probed: {} (MS-CAN; use an explicit bus probe below)",
                 target.name,
             ),
-            ProbeResult::Physical { target, result } => match result {
-                Ok(true) => format!("Responded: {} ({:03X})", target.name, target.response_id),
-                Ok(false) => format!(
-                    "Not confirmed: {} (no matching reply; not proof of a fault)",
-                    target.name
-                ),
-                Err(err) => format!("Probe failed: {} ({err})", target.name),
-            },
+            ProbeResult::Physical { target, result } => {
+                modules.push(ModuleObservation {
+                    target: target.address(),
+                    status: match &result {
+                        Ok(true) => "Responding",
+                        Ok(false) => "Not confirmed",
+                        Err(_) => "Probe failed",
+                    },
+                });
+                match result {
+                    Ok(true) => format!("Responded: {} ({:03X})", target.name, target.response_id),
+                    Ok(false) => format!(
+                        "Not confirmed: {} (no matching reply; not proof of a fault)",
+                        target.name
+                    ),
+                    Err(err) => format!("Probe failed: {} ({err})", target.name),
+                }
+            }
         })
     })
     .map_err(|err| err.to_string())?;
@@ -623,6 +645,7 @@ fn test_connection(
     Ok(Session {
         adapter,
         identity: identity.ati,
+        modules,
         protocol: Some(protocol),
         replay: matches!(endpoint.underlying(), Endpoint::Replay(_)),
         fixed_protocol,
@@ -1058,9 +1081,14 @@ mod tests {
             Job::Connect(Endpoint::Simulator, Some("simulator".into())),
         )
         .unwrap();
-        let Data::Connected(rows, _) = ready else {
+        let Data::Connected(rows, info) = ready else {
             panic!("Expected a connected simulator")
         };
+        assert_eq!(info.modules.len(), 3);
+        assert!(info
+            .modules
+            .iter()
+            .all(|module| module.status == "Responding"));
         for ecu in ["PCM", "TCM", "ABS"] {
             assert!(
                 rows.iter()
