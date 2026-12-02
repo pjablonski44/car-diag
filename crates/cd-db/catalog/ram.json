@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "make": "Ram",
+  "entries": [
+    {
+      "model": "1500",
+      "generation": "DT",
+      "years": {"start": 2019, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.aecsolutions.com/press/aec-introduces-exclusive-new-bioethanol-system-for-2019-ram-1500-dt-models-2/", "note": "AEC's January 2019 release documents the official importer's E85 conversion, not a factory powertrain."}
+      ]
+    },
+    {
+      "model": "1500",
+      "generation": "DT",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.aecsolutions.com/press/ram-trucks-imported-by-aec-to-europe-are-all-wltp-compliant-and-are-available-for-customers-2/", "note": "Official importer AEC documents the HEMI MY2019 Ram 1500 offered in Europe."},
+        {"url": "https://www.aeceurope.com/wp-content/uploads/2022/10/AEC-2022-Ram-1500-Brochure_EN.pdf", "note": "AEC's European 2022 brochure documents petrol HEMI variants."},
+        {"url": "https://www.media.stellantis.com/em-en/ram/press/ram-trucks-introduces-the-new-ram-1500-in-europe", "note": "Ram introduces the Hurricane petrol engines for the renewed European 1500 range."}
+      ]
+    },
+    {
+      "model": "1500",
+      "generation": "DT",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.aeceurope.com/wp-content/uploads/2022/10/AEC-2022-Ram-1500-Brochure_EN.pdf", "note": "AEC's 2022 European brochure lists available HEMI eTorque mild-hybrid technology."},
+        {"url": "https://www.media.stellantis.com/em-en/ram/press/ram-announces-the-european-launch-of-the-3-6-liter-pentastar-v-6-engine-with-etorque-mild-hybrid-system", "note": "Ram announces the Pentastar eTorque in Europe in 2023."},
+        {"url": "https://www.media.stellantis.com/em-en/ram/press/ram-trucks-introduces-the-new-ram-1500-in-europe", "note": "Ram documents Pentastar eTorque in the renewed European 1500 range."}
+      ]
+    },
+    {
+      "model": "1500",
+      "generation": "DS",
+      "years": {"start": 2010, "end": 2018},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "The EPA US dataset lists 2010–2012 Dodge Ram 1500 Pickup configurations with gasoline or E85."},
+        {"url": "https://www.cars.com/research/ram-1500/", "note": "US nameplate and series history."},
+        {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=11407", "note": "Ram's own US press kit identifies the 2012 Ram 1500 brand and model."}
+      ]
+    },
+    {
+      "model": "1500",
+      "generation": "DS",
+      "years": {"start": 2010, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 1500 2WD, 1500 4WD, 1500 HFE 2WD)."},
+        {"url": "https://www.cars.com/research/ram-1500/", "note": "US nameplate and series history."},
+        {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=8939", "note": "Ram's US press kit names the 2010 Ram 1500."},
+        {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=11407", "note": "Ram's US press kit documents the 2012 Ram 1500; EPA groups these years under Dodge Ram 1500 Pickup."}
+      ]
+    },
+    {
+      "model": "1500",
+      "generation": "DS",
+      "years": {"start": 2014, "end": 2018},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 1500 2WD, 1500 4WD, 1500 HFE 2WD)."},
+        {"url": "https://www.cars.com/research/ram-1500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "1500",
+      "generation": "DT",
+      "years": {"start": 2019, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 1500 2WD, 1500 4WD)."},
+        {"url": "https://www.cars.com/research/ram-1500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "1500",
+      "generation": "DT",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 1500 2WD, 1500 4WD, 1500 HFE 2WD)."},
+        {"url": "https://www.cars.com/research/ram-1500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "1500",
+      "generation": "DT",
+      "years": {"start": 2020, "end": 2023},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 1500 2WD, 1500 4WD, 1500 HFE 2WD)."},
+        {"url": "https://www.cars.com/research/ram-1500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "1500",
+      "generation": "DT",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 1500 2WD, 1500 4WD, 1500 HO 4WD)."},
+        {"url": "https://www.cars.com/research/ram-1500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "1500 Classic",
+      "generation": "DS",
+      "years": {"start": 2018, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.media.stellantis.com/em-en/fiat-professional/press/ram-at-the-2018-international-motor-show-in-hanover", "note": "Ram announces September 2018 European sales of the HEMI Ram 1500 SLT Classic."}
+      ]
+    },
+    {
+      "model": "1500 Classic",
+      "generation": "DS",
+      "years": {"start": 2019, "end": 2019},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 1500 Classic 2WD, 1500 Classic 4WD)."},
+        {"url": "https://www.cars.com/research/ram-1500_classic/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "1500 Classic",
+      "generation": "DS",
+      "years": {"start": 2019, "end": 2019},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 1500 Classic 2WD, 1500 Classic 4WD)."},
+        {"url": "https://www.cars.com/research/ram-1500_classic/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "1500 Classic",
+      "generation": "DS",
+      "years": {"start": 2019, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 1500 Classic 2WD, 1500 Classic 4WD)."},
+        {"url": "https://www.cars.com/research/ram-1500_classic/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "1500 TRX",
+      "generation": "DT",
+      "years": {"start": 2021, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.aecsolutions.com/press/aec-dodge-and-ram-aec-launches-new-2021-ram-1500-trx-for-european-market-2/", "note": "Official importer AEC documents arrival of the petrol TRX for the European market in 2021."},
+        {"url": "https://www.aeceurope.com/wp-content/uploads/2022/10/AEC-2022-Ram-1500-Brochure_EN.pdf", "note": "AEC lists the supercharged HEMI TRX in its 2022 European brochure."},
+        {"url": "https://www.media.stellantis.com/em-en/ram/press/at-the-pietramurata-mxgp-ram-raises-the-european-curtain-on-ram-1500-trx-havoc-edition", "note": "Ram announces the Europe-bound TRX Havoc Edition in 2023."}
+      ]
+    },
+    {
+      "model": "1500 TRX",
+      "generation": "DT",
+      "years": {"start": 2021, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 1500 TRX 4WD)."},
+        {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25237", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "C/V",
+      "generation": "First generation",
+      "years": {"start": 2012, "end": 2015},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. C/V, C/V Cargo Van, C/V Tradesman)."},
+        {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=11414&mid=299", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "C/V",
+      "generation": "First generation",
+      "years": {"start": 2014, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. C/V, C/V Tradesman)."},
+        {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=11414&mid=299", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "ProMaster City",
+      "generation": "First generation",
+      "years": {"start": 2015, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Promaster City)."},
+        {"url": "https://www.cars.com/research/ram-promaster_city/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "ProMaster EV",
+      "generation": "First generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26616", "note": "Ram's US 2025 cargo van announcement confirms the 2024 step van and two 2025 cargo versions."}
+      ]
+    }
+  ]
+}

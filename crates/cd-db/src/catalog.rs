@@ -822,6 +822,27 @@ mod tests {
     }
 
     #[test]
+    fn loads_ram_catalog() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ram.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert_eq!(catalog.make, "Ram");
+        for (market, model, fuel, year) in [
+            (Market::Us, "1500", Fuel::FlexFuel, 2010),
+            (Market::Us, "1500 Classic", Fuel::Diesel, 2019),
+            (Market::Us, "ProMaster EV", Fuel::Electric, 2025),
+            (Market::Eu, "1500", Fuel::FlexFuel, 2019),
+            (Market::Eu, "1500 TRX", Fuel::Petrol, 2021),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.markets.contains(&market)
+                    && entry.fuel == fuel
+                    && (entry.years.start..=entry.years.end).contains(&year)
+            }));
+        }
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
