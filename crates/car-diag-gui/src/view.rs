@@ -631,7 +631,7 @@ fn fault_table(ui: &mut Ui, model: &mut Model) {
                     )
                     .clicked()
                 {
-                    model.selected_dtc = Some(index);
+                    model.selected_dtc = (model.selected_dtc != Some(index)).then_some(index);
                     model.freeze_rows.clear();
                 }
             } else {
@@ -664,6 +664,7 @@ fn freeze_frame(ui: &mut Ui, model: &mut Model) {
     let filter = fault.and_then(|fault| fault.source.zip(fault.code.clone()));
     if let Some((source, code)) = &filter {
         ui.label(format!("Freeze frame for ECU {source:X} · {code}"));
+        ui.label("Select the same fault again to read standalone freeze frames.");
     } else if fault.is_some() {
         ui.label("The fault has no ECU address. Reading standalone freeze frames instead.");
     } else {
@@ -761,8 +762,9 @@ mod tests {
 
     #[test]
     fn fault_table_selects_details_and_distinguishes_missing_replies() {
-        let (mut model, _jobs, _results) = crate::state::tests::fixture();
+        let (mut model, jobs, _results) = crate::state::tests::fixture();
         model.screen = Screen::Dtcs;
+        model.connected = true;
         model.dtcs = vec![
             crate::worker::DtcRow {
                 category: "Stored",
@@ -786,6 +788,16 @@ mod tests {
         harness.get_by_label("P0300").click();
         harness.run();
         harness.get_by_label("P0300 details");
+        harness.get_by_label("Freeze frame for ECU 7E8 · P0300");
+        harness.get_by_label("P0300").click();
+        harness.run();
+        harness.get_by_label("Standalone freeze frame — no DTC read required");
+        harness.get_by_label("Read freeze frame").click();
+        harness.run_steps(2);
+        assert!(matches!(
+            jobs.try_recv(),
+            Ok(Job::FreezeFrame { filter: None, .. })
+        ));
     }
 
     #[test]
