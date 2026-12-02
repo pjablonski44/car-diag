@@ -70,11 +70,12 @@
     {
       "model": "Aveo",
       "generation": "T200/T250",
-      "years": {"start": 2008, "end": 2011},
+      "years": {"start": 2006, "end": 2011},
       "markets": ["eu"],
       "fuel": "petrol",
       "source": [
-        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/aveo/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/aveo/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.auto-preisliste.de/download-preislisten-aller-marken/17-chevrolet/1348-chevrolet-aveo-t250-2006-2011", "note": "Archived 2006 and 2007 German Chevrolet price lists document the T250 petrol sedan before the hatchback joined the Aveo range."}
       ]
     },
     {
@@ -591,10 +592,12 @@
     {
       "model": "Cruze",
       "generation": "1. Generation",
-      "years": {"start": 2011, "end": 2014},
+      "years": {"start": 2009, "end": 2014},
       "markets": ["eu"],
       "fuel": "diesel",
       "source": [
+        {"url": "https://de.motor1.com/news/165583/chevrolet-gibt-die-preise-fur-den-cruze-bekannt/", "note": "Period German launch pricing confirms the 2.0 L diesel for May 2009."},
+        {"url": "https://www.autokosten.net/chevrolet/cruze-stufenheck/cruze-2-0-d/cruze-stufenheck-05-09-09-12_12/technische-daten", "note": "The German 2.0 L diesel sedan with automatic transmission was offered from January 2010 to January 2011."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -602,10 +605,11 @@
     {
       "model": "Cruze",
       "generation": "1. Generation",
-      "years": {"start": 2011, "end": 2014},
+      "years": {"start": 2009, "end": 2014},
       "markets": ["eu"],
       "fuel": "petrol",
       "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation/217922/", "note": "ADAC dates the German 1.6 L petrol sedan from May 2009 to January 2011."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1209,11 +1213,22 @@
     {
       "model": "Nubira",
       "generation": "1. Generation",
-      "years": {"start": 2005, "end": 2006},
+      "years": {"start": 2005, "end": 2010},
       "markets": ["eu"],
       "fuel": "petrol",
       "source": [
-        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/nubira/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/nubira/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/nubira/1generation/200910/", "note": "ADAC dates the German 1.6 L petrol wagon from January 2005 to November 2010."}
+      ]
+    },
+    {
+      "model": "Nubira",
+      "generation": "1. Generation",
+      "years": {"start": 2007, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/nubira/1generation/209172/", "note": "ADAC dates the German 2.0 L diesel wagon from February 2007 to November 2010."}
       ]
     },
     {

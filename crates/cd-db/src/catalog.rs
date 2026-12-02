@@ -222,6 +222,31 @@ mod tests {
     }
 
     #[test]
+    fn chevrolet_catalog_covers_early_eu_sedans_and_nubira_wagons() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/chevrolet.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (model, generation, fuel, first, last) in [
+            ("Aveo", "T200/T250", Fuel::Petrol, 2006, 2007),
+            ("Cruze", "1. Generation", Fuel::Petrol, 2009, 2010),
+            ("Cruze", "1. Generation", Fuel::Diesel, 2009, 2010),
+            ("Nubira", "1. Generation", Fuel::Petrol, 2007, 2010),
+            ("Nubira", "1. Generation", Fuel::Diesel, 2007, 2010),
+        ] {
+            assert!(
+                catalog.entries.iter().any(|entry| {
+                    entry.model == model
+                        && entry.generation == generation
+                        && entry.markets.contains(&Market::Eu)
+                        && entry.fuel == fuel
+                        && entry.years.start <= first
+                        && entry.years.end >= last
+                }),
+                "{model} {fuel:?}: missing EU coverage for {first}–{last}"
+            );
+        }
+    }
+
+    #[test]
     fn loads_chevrolet_catalog() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/chevrolet.json");
         let catalog = Catalog::load(path).unwrap();
