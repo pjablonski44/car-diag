@@ -28,6 +28,10 @@ Store one versioned JSON file per make at `crates/cd-db/catalog/<make>.json`, se
 
 The `cd-db` loader rejects unknown fields, empty names or source lists, invalid years, years after 2025, and duplicate or overlapping entries for the same normalized make/model/generation/market/fuel. It checks lower bounds against the market and fuel rule (including the 1997 US diesel screening year). Use an optional `obd2_from` and cite the applicable rule when a later emissions phase-in is established for the entry. Electric and hydrogen fuel-cell entries use the market's inventory window but are not emissions OBD-II entries. Catalog validation is separate from runtime compatibility and vehicle selection.
 
+An entry may include a nonempty `engines` list. For each variant, record the published `code` when known, `displacement_l` in litres for combustion engines (including hybrids), the entry's `fuel`, optional `power_kw`, inclusive `years` within the entry, and a `source` list with public URLs and notes for the specifications and applicability. For electric and fuel-cell powertrains, omit displacement and give a published code or power figure. Do not infer a code or claim more precision than the source provides. Power values must describe a consistent measurement within the entry; note when a value refers to the complete hybrid system rather than its combustion engine.
+
+Keep distinct sourced power or displacement variants separate. Overlapping year ranges for the same normalized code, displacement and power are rejected. An engine row applies to the entry's markets; split the parent entry by market if offerings differ. Omit the list when no variant is corroborated, and document unresolved variants in the make's gap list. A populated list does not imply exhaustive coverage or verify diagnostic compatibility.
+
 | Rank | Make | Catalog | Unresolved coverage |
 | --- | --- | --- | --- |
 | 1 | Toyota | [JSON](../crates/cd-db/catalog/toyota.json) | [Gaps](vehicles/toyota-gaps.md) |

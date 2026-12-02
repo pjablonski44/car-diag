@@ -1584,10 +1584,11 @@
     {
       "model": "Tucson",
       "generation": "TL",
-      "years": {"start": 2019, "end": 2020},
+      "years": {"start": 2018, "end": 2020},
       "markets": ["eu"],
       "fuel": "diesel-hybrid",
       "source": [
+        {"url": "https://www.hyundai.news/it/articles/press-releases/nuova-hyundai-tucson-open-weekend-di-lancio-in-tutti-gli-showroom.html", "note": "Hyundai Italy confirms the 48 V diesel mild hybrid at the September 2018 facelift launch."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
     },
