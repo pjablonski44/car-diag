@@ -247,20 +247,23 @@
     {
       "model": "Ceed",
       "generation": "CD",
-      "years": {"start": 2020, "end": 2020},
+      "years": {"start": 2020, "end": 2024},
       "markets": ["eu"],
       "fuel": "petrol-plug-in-hybrid",
       "source": [
-        {"url": "https://press.kia.com/fr/fr/home/press-releases/2020/kia-motors-france-lance-la-commercialisation-des-versions-hybrides-rechargeables-des-modeles-ceed-sw-et-x-ceed.html", "note": "Kia France confirms 2020 Ceed Sportswagon PHEV sales."}
+        {"url": "https://press.kia.com/fr/fr/home/press-releases/2020/kia-motors-france-lance-la-commercialisation-des-versions-hybrides-rechargeables-des-modeles-ceed-sw-et-x-ceed.html", "note": "Kia France confirms 2020 Ceed Sportswagon PHEV sales."},
+        {"url": "https://press.kia.com/sk/sk/home/media-resouces/press-releases/2021/inovovany-rad-kia-ceed.html", "note": "Kia Slovakia identifies the plug-in hybrid Sportswagon in the 2021 facelift range."},
+        {"url": "https://www.auto-preisliste.de/download-preislisten-aller-marken/38-kia/1805-kia-ceed-cd-2018/46610-2024-04-preisliste-kia-ceed-sw-plug-in-hybrid?tmpl=component", "note": "The archive lists Kia's April 2024 German Ceed Sportswagon plug-in hybrid price list."}
       ]
     },
     {
       "model": "Ceed",
       "generation": "CD",
-      "years": {"start": 2021, "end": 2023},
+      "years": {"start": 2020, "end": 2023},
       "markets": ["eu"],
       "fuel": "diesel-hybrid",
       "source": [
+        {"url": "https://press.kia.com/es/es/home/notas-de-prensa/press-releases/2020/kia-motors-lanza-al-mercado-versiones-hibridas-de-48v-para-la-ga.html", "note": "Kia Spain confirms the 48 V 1.6 diesel was on sale in the Ceed family in September 2020."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ceed/cd-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ceed/cd/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -736,10 +739,12 @@
     {
       "model": "Optima",
       "generation": "JF",
-      "years": {"start": 2018, "end": 2019},
+      "years": {"start": 2016, "end": 2019},
       "markets": ["eu"],
       "fuel": "petrol-plug-in-hybrid",
       "source": [
+        {"url": "https://www.presseportal.de/en/pm/33685/3437002", "note": "Kia Germany dates the Optima plug-in hybrid sedan's market launch to September 2016."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/optima/jf/280052/", "note": "ADAC dates the pre-facelift plug-in hybrid Sportswagon from July 2017 through August 2018."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/optima/jf-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
     },
@@ -1556,13 +1561,35 @@
     },
     {
       "model": "Sportage",
+      "generation": "QL",
+      "years": {"start": 2018, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/ql-facelift/292502/", "note": "ADAC dates the 2.0 CRDi Eco-Dynamics+ diesel mild hybrid from July 2018."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/ql-facelift/303222/", "note": "ADAC dates a later 2.0 CRDi Eco-Dynamics+ variant through January 2022."}
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": "NQ5",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/nq5/322644/", "note": "ADAC identifies the launch-era 48 V CRDi on the NQ5 Sportage."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/nq5-facelift/341144/", "note": "ADAC identifies a 2025 facelift 48 V diesel variant."}
+      ]
+    },
+    {
+      "model": "Sportage",
       "generation": "NQ5",
       "years": {"start": 2022, "end": 2025},
       "markets": ["eu"],
       "fuel": "diesel",
       "source": [
-        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/nq5-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
-        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/sportage/nq5/", "note": "ADAC German-market series and dated fuel-variant listings."}
+        {"url": "https://press.kia.com/es/es/home/notas-de-prensa/press-releases/2022/el-nuevo-kia-sportage--un-atractivo-suv-hecho-a-medida-para-euro.html", "note": "Kia Spain distinguishes the 115 CV conventional diesel from the 136 CV mild hybrid."},
+        {"url": "https://www.km77.com/coches/kia/sportage/2022/estandar/estandar/sportage-16-crdi-drive-85-kw-115-cv-4x2/datos", "note": "KM77 dates Spain's conventional 1.6 CRDi 115 CV to 2022–2025."}
       ]
     },
     {
@@ -1806,10 +1833,11 @@
     {
       "model": "XCeed",
       "generation": "CD",
-      "years": {"start": 2021, "end": 2023},
+      "years": {"start": 2020, "end": 2023},
       "markets": ["eu"],
       "fuel": "diesel-hybrid",
       "source": [
+        {"url": "https://press.kia.com/es/es/home/notas-de-prensa/press-releases/2020/kia-motors-lanza-al-mercado-versiones-hibridas-de-48v-para-la-ga.html", "note": "Kia Spain confirms the 48 V XCeed diesel was on sale in September 2020."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/xceed/cd-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/xceed/cd/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
