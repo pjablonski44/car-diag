@@ -283,16 +283,14 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                     }
                     Ok(Data::Dashboard(samples))
                 }
-                Job::LiveBatch(request) => {
-                    if link.pid_log.is_some() {
-                        return Err(
-                            "Stop the continuous PID recording before running a batch.".into()
-                        );
-                    }
-                    crate::live::run(&mut link.adapter, request, link.replay)
-                        .map(Data::Live)
-                        .map_err(|err| err.to_string())
-                }
+                Job::LiveBatch(request) => crate::live::run(
+                    &mut link.adapter,
+                    request,
+                    link.replay,
+                    link.pid_log.as_mut(),
+                )
+                .map(Data::Live)
+                .map_err(|err| err.to_string()),
                 Job::Clear { backup } => {
                     if link.replay || link.protocol == Some(Protocol::SocketCan11Bit) {
                         return Err(
@@ -772,6 +770,38 @@ fn bluetooth_hint() -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn recording_contains_batch_samples_and_subsequent_polls() {
+        let path = std::env::temp_dir().join(format!(
+            "car-diag-batch-{}-{}.jsonl",
+            std::process::id(),
+            std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)
+                .unwrap()
+                .as_nanos()
+        ));
+        let mut session = None;
+        execute(&mut session, Job::Connect(Endpoint::Simulator, None)).unwrap();
+        execute(&mut session, Job::StartPidLog(path.clone())).unwrap();
+        execute(
+            &mut session,
+            Job::LiveBatch(crate::live::Request {
+                pids: vec![0x0d],
+                samples: 2,
+                interval_ms: 0,
+                speed_path: None,
+            }),
+        )
+        .unwrap();
+        execute(&mut session, Job::Dashboard(vec![0x0c])).unwrap();
+        execute(&mut session, Job::StopPidLog).unwrap();
+        let log = std::fs::read_to_string(&path).unwrap();
+        std::fs::remove_file(&path).unwrap();
+        assert_eq!(log.lines().count(), 4);
+        assert_eq!(log.matches("\"pid\":13").count(), 2);
+        assert_eq!(log.matches("\"pid\":12").count(), 1);
+    }
 
     #[test]
     fn replay_consumes_the_recorded_startup_and_leaves_the_live_request() {

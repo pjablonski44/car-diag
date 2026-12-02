@@ -83,12 +83,19 @@ pub(crate) fn import(path: &Path) -> io::Result<Vec<Entry>> {
 }
 
 pub(crate) fn read_sample(adapter: &mut Adapter<impl Transport>, pid: u8) -> Sample {
+    sample_from_replies(pid, read::pid(adapter, pid))
+}
+
+pub(crate) fn sample_from_replies(
+    pid: u8,
+    replies: Result<Vec<read::Reply<Vec<u8>>>, cd_adapter::Error>,
+) -> Sample {
     let mut sample = Sample {
         pid,
         rows: Vec::new(),
         readings: Vec::new(),
     };
-    match read::pid(adapter, pid) {
+    match replies {
         Ok(replies) => {
             for reply in replies {
                 if let Ok(bytes) = &reply.value {
@@ -566,6 +573,38 @@ mod tests {
         assert_eq!(history.len(), HISTORY);
         assert_eq!(history.front(), Some(&[2.0, 2.0]));
         assert!(dashboard.selected[&0x0d].series.is_empty());
+    }
+
+    #[test]
+    fn dragging_the_imported_log_slider_changes_its_cursor_and_values() {
+        use egui_kittest::{kittest::Queryable, Harness};
+        let (mut model, _, _) = crate::state::tests::fixture();
+        model.dashboard.load(
+            (0..=4)
+                .map(|index| Entry {
+                    time: index.into(),
+                    sample: Sample {
+                        pid: 0x0c,
+                        rows: vec![index.to_string()],
+                        readings: Vec::new(),
+                    },
+                })
+                .collect(),
+        );
+        let mut harness = Harness::new_ui_state(show, model);
+        let slider = harness.get_by_role(egui::accesskit::Role::Slider).rect();
+        let start = egui::pos2(slider.left() + 5.0, slider.center().y);
+        let end = egui::pos2(slider.right() - 5.0, slider.center().y);
+        harness.hover_at(start);
+        harness.drag_at(start);
+        harness.run();
+        assert_eq!(harness.state().dashboard.cursor, 0);
+        harness.hover_at(end);
+        harness.run();
+        assert_eq!(harness.state().dashboard.cursor, 4);
+        assert_eq!(harness.state().dashboard.selected[&0x0c].values, ["4"]);
+        harness.drop_at(end);
+        harness.run();
     }
 
     #[test]

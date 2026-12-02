@@ -11,10 +11,10 @@ use std::{
 
 #[derive(Debug)]
 pub(crate) struct Request {
-    pids: Vec<u8>,
-    samples: u16,
-    interval_ms: u64,
-    speed_path: Option<PathBuf>,
+    pub(crate) pids: Vec<u8>,
+    pub(crate) samples: u16,
+    pub(crate) interval_ms: u64,
+    pub(crate) speed_path: Option<PathBuf>,
 }
 
 pub(crate) struct Form {
@@ -39,6 +39,7 @@ pub(crate) fn run(
     adapter: &mut Adapter<impl Transport>,
     request: Request,
     replay: bool,
+    mut pid_log: Option<&mut std::fs::File>,
 ) -> Result<Vec<String>, Box<dyn std::error::Error + Send + Sync>> {
     let Request {
         pids,
@@ -65,7 +66,7 @@ pub(crate) fn run(
                     "Sample {sample} · PID {pid:02X}: no reply / unsupported"
                 ));
             }
-            for reply in replies {
+            for reply in &replies {
                 if let (0x0d, false, Ok([kmh]), Some(file)) =
                     (pid, speed_recorded, reply.value.as_deref(), &mut speed)
                 {
@@ -73,12 +74,24 @@ pub(crate) fn run(
                     writeln!(file, "{:.3},{kmh}", now.as_secs_f64())?;
                     speed_recorded = true;
                 }
-                let value =
-                    crate::worker::format_pid(pid, reply.value.map_err(|err| err.to_string()));
+                let value = crate::worker::format_pid(
+                    pid,
+                    reply
+                        .value
+                        .as_ref()
+                        .map(Clone::clone)
+                        .map_err(|err| err.to_string()),
+                );
                 rows.push(format!(
                     "Sample {sample} · {} · PID {pid:02X}: {value}",
                     source(reply.source)
                 ));
+            }
+            if let Some(file) = pid_log.as_deref_mut() {
+                crate::dashboard::record(
+                    file,
+                    &[crate::dashboard::sample_from_replies(pid, Ok(replies))],
+                )?;
             }
         }
         if sample < samples {
@@ -110,12 +123,9 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
             ui.text_edit_singleline(&mut form.speed_path)
                 .labelled_by(label.id);
         });
-        if model.dashboard.recording {
-            ui.label("Stop the continuous PID recording before running a batch.");
-        }
         if ui
             .add_enabled(
-                model.connected && model.busy.is_none() && !model.dashboard.recording,
+                model.connected && model.busy.is_none(),
                 egui::Button::new("Run live batch"),
             )
             .clicked()
@@ -143,7 +153,6 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
         }
     });
     if let Some(request) = request {
-        model.auto_live = false;
         model.send(Job::LiveBatch(request), "Sampling live PIDs");
     }
 }
