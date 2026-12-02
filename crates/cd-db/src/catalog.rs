@@ -21,6 +21,18 @@ pub struct Entry {
     pub fuel: Fuel,
     pub obd2_from: Option<u16>,
     pub source: Vec<Source>,
+    pub engines: Option<Vec<Engine>>,
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Engine {
+    pub code: Option<String>,
+    pub displacement_l: Option<f64>,
+    pub fuel: Fuel,
+    pub power_kw: Option<f64>,
+    pub years: Years,
+    pub source: Vec<Source>,
 }
 
 #[derive(Clone, Copy, Debug, Deserialize)]
@@ -101,16 +113,12 @@ impl Catalog {
             if years.start > years.end || years.end > LAST_YEAR {
                 return Err(error("invalid year range or end after 2025"));
             }
-            if entry.source.is_empty()
-                || entry
-                    .source
-                    .iter()
-                    .any(|s| !public_url(&s.url) || s.note.trim().is_empty())
-            {
+            if !valid_sources(&entry.source) {
                 return Err(error(
                     "at least one HTTP(S) source with a nonempty note is required",
                 ));
             }
+            entry.validate_engines().map_err(error)?;
             for &market in &entry.markets {
                 let lower = entry.fuel.inventory_start(market);
                 if years.start < lower {
@@ -139,11 +147,74 @@ impl Catalog {
     }
 }
 
+impl Entry {
+    fn validate_engines(&self) -> Result<(), &'static str> {
+        let Some(engines) = &self.engines else {
+            return Ok(());
+        };
+        if engines.is_empty() {
+            return Err("engine list must not be empty when present");
+        }
+        for (index, engine) in engines.iter().enumerate() {
+            let code = engine.code.as_deref().map(normalized);
+            if code.as_ref().is_some_and(String::is_empty) {
+                return Err("engine code must not be empty");
+            }
+            if engine
+                .power_kw
+                .is_some_and(|kw| !kw.is_finite() || kw <= 0.0)
+            {
+                return Err("engine power must be finite and positive");
+            }
+            if engine.fuel != self.fuel {
+                return Err("engine fuel must match the catalog entry");
+            }
+            if engine.fuel.is_emissions_obd2_applicable() {
+                if !engine.displacement_l.is_some_and(|litres| litres > 0.0) {
+                    return Err("combustion engines require positive displacement");
+                }
+            } else if engine.displacement_l.is_some()
+                || (code.is_none() && engine.power_kw.is_none())
+            {
+                return Err(
+                    "non-combustion powertrains require a code or power, without displacement",
+                );
+            }
+            if engine.years.start > engine.years.end
+                || engine.years.start < self.years.start
+                || engine.years.end > self.years.end
+            {
+                return Err("engine years must be within the catalog entry");
+            }
+            if !valid_sources(&engine.source) {
+                return Err("engine requires an HTTP(S) source with a nonempty note");
+            }
+            if engines[..index].iter().any(|other| {
+                other.code.as_deref().map(normalized) == code
+                    && other.displacement_l == engine.displacement_l
+                    && other.power_kw == engine.power_kw
+                    && other.years.start <= engine.years.end
+                    && engine.years.start <= other.years.end
+            }) {
+                return Err("duplicate engine or overlapping engine year range");
+            }
+        }
+        Ok(())
+    }
+}
+
 fn normalized(name: &str) -> String {
     name.split_whitespace()
         .collect::<Vec<_>>()
         .join(" ")
         .to_lowercase()
+}
+
+fn valid_sources(sources: &[Source]) -> bool {
+    !sources.is_empty()
+        && sources
+            .iter()
+            .all(|s| public_url(&s.url) && !s.note.trim().is_empty())
 }
 
 fn public_url(url: &str) -> bool {
@@ -430,6 +501,79 @@ mod tests {
                     && entry.years.end == 2025
             }));
         }
+    }
+
+    #[test]
+    fn accepts_optional_engines_and_distinct_power_variants() {
+        assert!(parse(&example()).unwrap().entries[0].engines.is_none());
+        let mut catalog = example();
+        let engine = example_engine();
+        let mut higher_power = engine.clone();
+        higher_power["power_kw"] = json!(110);
+        let mut non_overlapping = engine.clone();
+        non_overlapping["years"] = json!({"start": 2007, "end": 2007});
+        catalog["entries"][0]["engines"] = json!([engine, higher_power, non_overlapping]);
+        let parsed = parse(&catalog).unwrap();
+        assert_eq!(parsed.entries[0].engines.as_ref().unwrap().len(), 3);
+
+        catalog["entries"][0]["fuel"] = json!("electric");
+        let mut motor = example_engine();
+        motor["fuel"] = json!("electric");
+        motor["power_kw"] = json!(73.5);
+        motor.as_object_mut().unwrap().remove("displacement_l");
+        catalog["entries"][0]["engines"] = json!([motor]);
+        let parsed = parse(&catalog).unwrap();
+        assert_eq!(
+            parsed.entries[0].engines.as_ref().unwrap()[0].power_kw,
+            Some(73.5)
+        );
+    }
+
+    fn example_engine() -> Value {
+        json!({
+            "code": "EX 1", "displacement_l": 1.8, "fuel": "petrol-hybrid",
+            "power_kw": 100, "years": {"start": 2004, "end": 2006},
+            "source": [{"url": "https://example.com/engine", "note": "Engine and model years"}]
+        })
+    }
+
+    #[test]
+    fn rejects_invalid_engine_fields_and_duplicate_ranges() {
+        let mut catalog = example();
+        let engine = example_engine();
+        catalog["entries"][0]["engines"] = json!([]);
+        assert!(parse(&catalog).is_err());
+        for (field, value) in [
+            ("unknown", json!(true)),
+            ("code", json!(" ")),
+            ("power_kw", json!(0)),
+            ("power_kw", json!(-0.5)),
+            ("displacement_l", json!(0)),
+            ("displacement_l", Value::Null),
+            ("fuel", json!("diesel")),
+            ("years", json!({"start": 2003, "end": 2006})),
+            ("years", json!({"start": 2004, "end": 2008})),
+            ("years", json!({"start": 2006, "end": 2005})),
+            ("source", json!([])),
+            (
+                "source",
+                json!([{"url": "file:///engine", "note": "Engine"}]),
+            ),
+            (
+                "source",
+                json!([{"url": "https://example.com", "note": " "}]),
+            ),
+        ] {
+            let mut invalid_engine = engine.clone();
+            invalid_engine[field] = value;
+            catalog["entries"][0]["engines"] = json!([invalid_engine]);
+            assert!(parse(&catalog).is_err(), "{field}");
+        }
+        let mut duplicate = engine.clone();
+        duplicate["code"] = json!("ex  1");
+        duplicate["years"] = json!({"start": 2006, "end": 2007});
+        catalog["entries"][0]["engines"] = json!([engine, duplicate]);
+        assert!(parse(&catalog).is_err());
     }
 
     #[test]
