@@ -9,6 +9,8 @@ use std::{
 
 #[cfg(target_os = "linux")]
 pub mod can;
+#[cfg(target_os = "linux")]
+pub mod rfcomm;
 
 pub trait Transport: Read + Write + Send {
     fn record_command_timeout(&mut self) -> io::Result<()> {

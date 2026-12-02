@@ -156,6 +156,14 @@ fn connection(ui: &mut Ui, model: &mut Model) {
                 ui.add(egui::TextEdit::singleline(&mut model.tcp_port).hint_text("35000").desired_width(65.0)).labelled_by(label.id);
             });
             ui.label("Join the dongle’s Wi-Fi and use the endpoint from its manual.");
+        } else if model.kind == Kind::Bluetooth && model.manual {
+            ui.label("Pair the Bluetooth Classic adapter in Ubuntu first. Use the SPP channel from the adapter manual.");
+            ui.horizontal(|ui| {
+                let label = ui.label("Bluetooth MAC address");
+                ui.add(egui::TextEdit::singleline(&mut model.bluetooth_mac).hint_text("00:11:22:33:44:55")).labelled_by(label.id);
+                let label = ui.label("RFCOMM channel");
+                ui.add(egui::DragValue::new(&mut model.bluetooth_channel).range(1..=30)).labelled_by(label.id);
+            });
         } else {
             let ports: Vec<_> = model.visible_ports().cloned().collect();
             ui.horizontal_wrapped(|ui| {

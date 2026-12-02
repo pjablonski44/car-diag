@@ -66,6 +66,8 @@ pub(crate) struct Model {
     pub serial: String,
     pub baud: u32,
     pub manual: bool,
+    pub bluetooth_mac: String,
+    pub bluetooth_channel: u8,
     pub protocol: Option<cd_adapter::Protocol>,
     pub tcp_port: String,
     pub tcp: String,
@@ -116,6 +118,8 @@ impl Model {
             serial: String::new(),
             baud: 38400,
             manual: false,
+            bluetooth_mac: String::new(),
+            bluetooth_channel: 1,
             protocol: None,
             tcp_port: String::new(),
             tcp: String::new(),
@@ -380,6 +384,30 @@ impl Model {
             Endpoint::Replay(PathBuf::from(self.replay.trim()))
         } else {
             match self.kind {
+                Kind::Bluetooth if self.manual => {
+                    let mut parts = self.bluetooth_mac.trim().split(':');
+                    let mut mac = [0; 6];
+                    for byte in &mut mac {
+                        *byte = parts
+                            .next()
+                            .filter(|part| {
+                                part.len() == 2 && part.bytes().all(|byte| byte.is_ascii_hexdigit())
+                            })
+                            .and_then(|part| u8::from_str_radix(part, 16).ok())
+                            .ok_or(
+                                "Enter a Bluetooth MAC address as six colon-separated hex pairs.",
+                            )?;
+                    }
+                    if parts.next().is_some() {
+                        return Err(
+                            "Enter a Bluetooth MAC address as six colon-separated hex pairs.",
+                        );
+                    }
+                    if !(1..=30).contains(&self.bluetooth_channel) {
+                        return Err("Enter a Bluetooth RFCOMM channel between 1 and 30.");
+                    }
+                    Endpoint::Bluetooth(mac, self.bluetooth_channel)
+                }
                 Kind::Tcp => {
                     let host = self.tcp.trim();
                     let port = self
@@ -505,6 +533,34 @@ pub(crate) mod tests {
         assert!(matches!(model.endpoint(), Ok(Endpoint::Tcp(address)) if address == "[::1]:35000"));
         model.tcp_port = "0".into();
         assert!(model.endpoint().is_err());
+    }
+
+    #[test]
+    fn manual_bluetooth_validates_and_dispatches_address_and_channel() {
+        let (mut model, jobs, _) = fixture();
+        model.kind = Kind::Bluetooth;
+        model.manual = true;
+        for invalid in [
+            "00:11:22:33:44",
+            "00:11:22:33:44:ZZ",
+            "00:11:22:33:44:55:66",
+            "+1:11:22:33:44:55",
+        ] {
+            model.bluetooth_mac = invalid.into();
+            assert!(model.endpoint().is_err(), "{invalid}");
+        }
+        model.bluetooth_mac = "01:aB:23:45:67:89".into();
+        model.bluetooth_channel = 31;
+        assert!(model.endpoint().is_err());
+        model.bluetooth_channel = 3;
+        model.connect();
+        assert!(matches!(
+            jobs.try_recv(),
+            Ok(Job::Connect(
+                Endpoint::Bluetooth([1, 0xab, 0x23, 0x45, 0x67, 0x89], 3),
+                None
+            ))
+        ));
     }
 
     pub(crate) fn fixture() -> (

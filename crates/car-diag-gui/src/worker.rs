@@ -31,6 +31,7 @@ pub(crate) enum Kind {
 #[derive(Debug)]
 pub(crate) enum Endpoint {
     Serial(PathBuf, u32, Kind, bool),
+    Bluetooth([u8; 6], u8),
     Tcp(String),
     Simulator,
     Replay(PathBuf),
@@ -319,6 +320,11 @@ fn open_transport(endpoint: &Endpoint) -> Answer<Box<dyn Transport>> {
             .map_err(|err| serial_hint(path, *kind, &err))?),
         Endpoint::Tcp(address) => Box::new(connect_tcp(address.as_str(), TRANSPORT_TIMEOUT)
             .map_err(|err| format!("Could not connect to {address}: {err}. Join the adapter's Wi-Fi and check its host and port in the manual."))?),
+        #[cfg(target_os = "linux")]
+        Endpoint::Bluetooth(mac, channel) => Box::new(cd_transport::rfcomm::Rfcomm::connect(*mac, *channel, COMMAND_TIMEOUT, TRANSPORT_TIMEOUT)
+            .map_err(|err| format!("Could not open Bluetooth RFCOMM channel {channel}: {err}. Pair the adapter first and confirm its SPP channel."))?),
+        #[cfg(not(target_os = "linux"))]
+        Endpoint::Bluetooth(_, _) => return Err("Direct Bluetooth RFCOMM is supported on Linux only.".into()),
         Endpoint::Simulator => Box::new(cd_sim::Vehicle::default().stationary(true).transport()),
         Endpoint::Replay(path) => Box::new(replay(BufReader::new(File::open(path).map_err(|err| err.to_string())?)).map_err(|err| err.to_string())?),
         Endpoint::Record(inner, path) => Box::new(RecordingTransport::new(open_transport(inner)?, cd_diag::new_private_file(path).map_err(|err| err.to_string())?)),
