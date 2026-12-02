@@ -2996,6 +2996,27 @@ mod tests {
     }
 
     #[test]
+    fn loads_gmc_catalog() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/gmc.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert_eq!(catalog.make, "GMC");
+        for (market, model, fuel, year) in [
+            (Market::Eu, "Sierra 1500", Fuel::Petrol, 2024),
+            (Market::Eu, "Yukon", Fuel::Petrol, 2025),
+            (Market::Us, "Hummer EV Pickup", Fuel::Electric, 2022),
+            (Market::Us, "Sierra EV", Fuel::Electric, 2024),
+            (Market::Us, "Savana", Fuel::Cng, 2004),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.markets.contains(&market)
+                    && entry.fuel == fuel
+                    && (entry.years.start..=entry.years.end).contains(&year)
+            }));
+        }
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();

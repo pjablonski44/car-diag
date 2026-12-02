@@ -1,0 +1,10 @@
+# GMC catalog coverage and gaps
+
+GMC is [rank 17](brands.md). The [catalog](../../crates/cd-db/catalog/gmc.json) uses US model years and EU calendar years. Availability does not establish diagnostic or coding compatibility.
+
+| Scope | Unresolved coverage or exclusion |
+| --- | --- |
+| EU specialist importer offerings | [AEC's European price and availability announcement](https://aecsv.com/aecsv-announces-official-european-pricing-for-gm-vehicles-highlighting-new-corvette-models/) establishes a limited Sierra 1500 and Yukon offering, not a broader GMC lineup. Country-by-country registration dates, homologation classes, approved fuel conversions, earlier importer listings and other models (including Hummer EV) need further evidence. Private imports alone are not counted. |
+| US heavy-duty and fleet variants | The [EPA download](https://www.fueleconomy.gov/feg/download.shtml) includes some Savana 2500/3500, Sierra HD, Yukon XL 2500, van conversions and cab/chassis records. Complete GVWR, emissions class and fleet-only dates are unresolved. The [1500 Savana ended after 2014](https://www.motortrend.com/news/1406-gmc-savana-and-chevrolet-express-1500-vans-quietly-dropped-for-2015); do not extend that range using later heavy-duty rows. Grouped early Savana rows do not identify every weight class. |
+| US naming and dates | The [Smithsonian identifies EV1 as a General Motors vehicle](https://americanhistory.si.edu/press/releases/1997-ev1-donated-national-museum-american-history), despite the EPA's GMC label; it is not cataloged as GMC. The 2006 EPA Envoy XUV conflicts with [period reporting of the model's 2005 cancellation](https://www.autoweek.com/news/a2075771/gmcs-sliding-roof-slides-away-envoy-xuv-didnt-come-close-sales-predictions/). The earlier Jimmy Envoy trim and EPA's 2007 Envoy XL label need reconciliation against US order guides. |
+| US fuel and emissions scope | Diesel rows before the schema's 1997 US cutoff are omitted. Sierra eAssist and Yukon two-mode hybrids are distinct from the electric pickups and SUV. E85 and CNG rows identify fuel-capable configurations, not every trim or proof of applicable emissions OBD-II. |
