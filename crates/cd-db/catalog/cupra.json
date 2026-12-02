@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "make": "Cupra",
+  "entries": [
+    {
+      "model": "Ateca",
+      "generation": "1. Generation",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/ateca/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/ateca/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Born",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/born/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Formentor",
+      "generation": "1. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Formentor",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Formentor",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Formentor",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Leon",
+      "generation": "1. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.seat-cupra-mediacenter.com/content/dam/seat-media-center/allnews/news/2020/12/2020-12-02c/Hollywood-actor-Daniel-Bruhl-joins-the-CUPRA-Tribe-for-the-launch-of-the-CUPRA-Leon-e-HYBRID.pdf", "note": "Cupra documents the December 2020 Leon e-HYBRID launch."},
+        {"url": "https://highmotor.com/en/cupra-leon-e-hybrid-compact-plug-in-hybrid-sports-car-price-spain.html", "note": "Spanish period reporting confirms the 2020 local sale launch and pricing."}
+      ]
+    },
+    {
+      "model": "Leon",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Leon",
+      "generation": "1. Generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Leon",
+      "generation": "1. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tavascan",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/tavascan/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Terramar",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/terramar/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Terramar",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/terramar/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Terramar",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/terramar/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    }
+  ]
+}
