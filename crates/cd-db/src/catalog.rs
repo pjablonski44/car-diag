@@ -830,10 +830,166 @@ mod tests {
     }
 
     #[test]
+    fn hyundai_eu_engines_cover_documented_launches() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/hyundai.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (model, generation, fuel, year, expected) in [
+            (
+                "i20",
+                "2. Generation",
+                Fuel::Diesel,
+                2014,
+                &[(1.1, 55.0)][..],
+            ),
+            (
+                "i20",
+                "2. Generation",
+                Fuel::Petrol,
+                2014,
+                &[(1.2, 62.0)][..],
+            ),
+            (
+                "i20",
+                "2. Generation",
+                Fuel::Petrol,
+                2017,
+                &[(1.2, 62.0)][..],
+            ),
+            (
+                "i20",
+                "2. Generation",
+                Fuel::Petrol,
+                2018,
+                &[(1.2, 55.0), (1.2, 62.0)][..],
+            ),
+            (
+                "i30",
+                "2. Generation",
+                Fuel::Diesel,
+                2012,
+                &[(1.6, 94.0)][..],
+            ),
+            (
+                "i30",
+                "2. Generation",
+                Fuel::Petrol,
+                2012,
+                &[(1.6, 99.0)][..],
+            ),
+            (
+                "i40",
+                "1. Generation",
+                Fuel::Diesel,
+                2011,
+                &[(1.7, 85.0), (1.7, 100.0)][..],
+            ),
+            (
+                "i40",
+                "1. Generation",
+                Fuel::Petrol,
+                2011,
+                &[(1.6, 99.0), (2.0, 130.0)][..],
+            ),
+            (
+                "H350",
+                "1. Generation",
+                Fuel::Diesel,
+                2015,
+                &[(2.5, 110.0), (2.5, 125.0)][..],
+            ),
+        ] {
+            let entry = catalog
+                .entries
+                .iter()
+                .find(|entry| {
+                    entry.model == model
+                        && entry.generation == generation
+                        && entry.markets == [Market::Eu]
+                        && entry.fuel == fuel
+                })
+                .unwrap();
+            let engines = entry.engines.as_ref().unwrap();
+            for applicable_year in entry.years.start..=entry.years.end {
+                assert!(
+                    engines
+                        .iter()
+                        .any(|engine| (engine.years.start..=engine.years.end)
+                            .contains(&applicable_year)),
+                    "{model} {fuel:?}: no engine for {applicable_year}"
+                );
+            }
+            let mut variants = engines
+                .iter()
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .filter_map(|engine| Some((engine.displacement_l?, engine.power_kw?)))
+                .collect::<Vec<_>>();
+            variants.sort_by(|a, b| a.0.total_cmp(&b.0).then_with(|| a.1.total_cmp(&b.1)));
+            assert_eq!(variants, expected, "{model} {fuel:?} {year}");
+        }
+    }
+
+    #[test]
     fn loads_hyundai_catalog() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/hyundai.json");
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "Hyundai");
+        assert!(catalog.entries.iter().any(|entry| {
+            entry.model == "i30"
+                && entry.generation == "3. Generation"
+                && entry.markets == [Market::Eu]
+                && entry.fuel == Fuel::Petrol
+                && entry.engines.iter().flatten().any(|engine| {
+                    engine.displacement_l == Some(1.0)
+                        && (engine.years.start..=engine.years.end).contains(&2021)
+                })
+        }));
+        for (model, fuel, year, ratings) in [
+            ("IONIQ", Fuel::Electric, 2019, &[88.0][..]),
+            ("IONIQ", Fuel::Electric, 2020, &[100.0][..]),
+            ("IONIQ 5", Fuel::Electric, 2023, &[125.0, 168.0, 239.0][..]),
+            (
+                "IONIQ 5",
+                Fuel::Electric,
+                2025,
+                &[125.0, 168.0, 239.0, 448.0][..],
+            ),
+            ("IONIQ 6", Fuel::Electric, 2025, &[111.0, 168.0, 239.0][..]),
+            ("Kona", Fuel::Electric, 2023, &[150.0][..]),
+            ("Kona", Fuel::Electric, 2025, &[99.0, 150.0][..]),
+            ("Nexo", Fuel::HydrogenFuelCell, 2025, &[120.0][..]),
+            (
+                "Tucson Fuel Cell",
+                Fuel::HydrogenFuelCell,
+                2017,
+                &[100.0][..],
+            ),
+        ] {
+            let mut power: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model && entry.markets == [Market::Us] && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .filter_map(|engine| engine.power_kw)
+                .collect();
+            power.sort_by(f64::total_cmp);
+            assert_eq!(power, ratings, "{model} {year}");
+        }
+        for (displacement, start) in [(1.6, 2019), (2.0, 2018)] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == "Tucson"
+                    && entry.generation == "TL"
+                    && entry.markets.contains(&Market::Eu)
+                    && entry.fuel == Fuel::DieselHybrid
+                    && entry.engines.iter().flatten().any(|engine| {
+                        engine.displacement_l == Some(displacement)
+                            && engine.years.start == start
+                            && engine.years.end == 2020
+                    })
+            }));
+        }
         assert!(catalog.entries.iter().any(|entry| {
             entry.model == "Tucson"
                 && entry.generation == "TL"
