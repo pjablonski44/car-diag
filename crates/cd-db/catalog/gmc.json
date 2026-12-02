@@ -1,0 +1,781 @@
+{
+  "version": 1,
+  "make": "GMC",
+  "entries": [
+    {
+      "model": "Acadia",
+      "generation": "First generation",
+      "years": {"start": 2007, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Acadia AWD, Acadia FWD)."},
+        {"url": "https://www.cars.com/research/gmc-acadia/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Acadia",
+      "generation": "Second generation",
+      "years": {"start": 2017, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Acadia AWD, Acadia FWD)."},
+        {"url": "https://www.cars.com/research/gmc-acadia/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Acadia",
+      "generation": "Third generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Acadia AWD, Acadia FWD)."},
+        {"url": "https://www.cars.com/research/gmc-acadia/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Acadia Limited",
+      "generation": "First generation carryover",
+      "years": {"start": 2017, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Acadia Limited AWD, Acadia Limited FWD)."},
+        {"url": "https://www.cars.com/research/gmc-acadia_limited/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Canyon",
+      "generation": "First generation",
+      "years": {"start": 2004, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Canyon 2WD, Canyon 4WD, Canyon Crew Cab 2WD)."},
+        {"url": "https://www.cars.com/research/gmc-canyon/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Canyon",
+      "generation": "Second generation",
+      "years": {"start": 2015, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Canyon 2WD, Canyon 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-canyon/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Canyon",
+      "generation": "Second generation",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Canyon 2WD, Canyon 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-canyon/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Canyon",
+      "generation": "Third generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Canyon 2WD, Canyon 4WD, Canyon AT4X 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-canyon/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Envoy",
+      "generation": "GMT360",
+      "years": {"start": 2002, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Envoy 2WD, Envoy 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-envoy/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Envoy XL",
+      "generation": "GMT370",
+      "years": {"start": 2002, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Envoy XL 2WD, Envoy XL 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-envoy_xl/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Envoy XUV",
+      "generation": "GMT305",
+      "years": {"start": 2004, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Envoy XUV 2WD, Envoy XUV 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-envoy_xuv/", "note": "US nameplate and series history."},
+        {"url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2004/2k04envoyxuv.pdf", "note": "The GM US manual names the 2004 Envoy XUV and its petrol engines."}
+      ]
+    },
+    {
+      "model": "Hummer EV Pickup",
+      "generation": "First generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Hummer EV Pickup, Hummer EV Pickup 2M20, Hummer EV Pickup 2X)."},
+        {"url": "https://www.cars.com/research/gmc-hummer_ev_pickup/", "note": "US nameplate and series history."},
+        {"url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2021/dec/1217-hummer.html", "note": "GM documents first customer deliveries of the 2022 pickup."},
+        {"url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2023/apr/0421-hummer.html", "note": "GM confirms 2023 pickup model-year availability, distinct from the 2024 SUV."}
+      ]
+    },
+    {
+      "model": "Hummer EV SUV",
+      "generation": "First generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Hummer EV SUV, Hummer EV SUV 2M20, Hummer EV SUV 2X)."},
+        {"url": "https://www.cars.com/research/gmc-hummer_ev_suv/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Jimmy",
+      "generation": "Second S-series generation",
+      "years": {"start": 1996, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Jimmy 2WD, Jimmy 4WD, Jimmy AWD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Safari",
+      "generation": "Second generation",
+      "years": {"start": 1996, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Safari 2WD (Passenger), Safari 2WD (cargo), Safari 2WD (passenger))."},
+        {"url": "https://www.cars.com/research/gmc-safari/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Savana",
+      "generation": "GMT600",
+      "years": {"start": 1996, "end": 2002},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Savana 1500/2500  2WD (Passenger), Savana 1500/2500 2WD (Passenger), Savana 1500/2500 2WD (cargo))."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Express", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Savana",
+      "generation": "GMT610",
+      "years": {"start": 2003, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Savana 1500 2WD (Passenger), Savana 1500 2WD (cargo), Savana 1500 AWD (Passenger))."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Express", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Savana",
+      "generation": "GMT610",
+      "years": {"start": 2004, "end": 2004},
+      "markets": ["us"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Savana (cargo) (Bi-fuel), Savana Cargo (dedicated CNG), Savana Passenger (Bi-fuel))."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Express", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Savana",
+      "generation": "GMT610",
+      "years": {"start": 2007, "end": 2014},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Savana 1500  AWD (cargo), Savana 1500 2WD (Passenger), Savana 1500 2WD (cargo))."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Express", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 1500",
+      "generation": "T1XX",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://aecsv.com/aecsv-announces-official-european-pricing-for-gm-vehicles-highlighting-new-corvette-models/", "note": "AEC documents the petrol MY2024 Sierra Denali already available in Europe in July 2024."},
+        {"url": "https://aecsv.com/wp-content/uploads/2024/11/2025-AECSV_GMC_Pricelist_EN-MSRP-Net_Nov24.pdf", "note": "AEC's European price and specification list identifies the MY2025 6.2 L petrol Sierra 1500."}
+      ]
+    },
+    {
+      "model": "Sierra 1500",
+      "generation": "GMT400",
+      "years": {"start": 1996, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 1500 2WD, Sierra 1500 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 1500",
+      "generation": "GMT400",
+      "years": {"start": 1997, "end": 1998},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 1500 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 1500",
+      "generation": "GMT800",
+      "years": {"start": 1999, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 1500 2WD, Sierra 1500 4WD, Sierra 1500 AWD)."},
+        {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 1500",
+      "generation": "GMT800",
+      "years": {"start": 2003, "end": 2006},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 1500 2WD, Sierra 1500 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 1500",
+      "generation": "GMT800",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 15 Hybrid 2WD, Sierra 15 Hybrid 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 1500",
+      "generation": "GMT900",
+      "years": {"start": 2007, "end": 2013},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra C15 2WD, Sierra C15 XFE 2WD, Sierra K15 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 1500",
+      "generation": "GMT900",
+      "years": {"start": 2007, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra C15 2WD, Sierra K15 4WD, Sierra K15 AWD)."},
+        {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 1500",
+      "generation": "GMT900",
+      "years": {"start": 2009, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 15 Hybrid 2WD, Sierra 15 Hybrid 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 1500",
+      "generation": "K2XX",
+      "years": {"start": 2014, "end": 2018},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra C15 2WD, Sierra K15 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 1500",
+      "generation": "K2XX",
+      "years": {"start": 2014, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra C15 2WD, Sierra K15 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 1500",
+      "generation": "K2XX",
+      "years": {"start": 2016, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 15 Hybrid 2WD, Sierra 15 Hybrid 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 1500",
+      "generation": "T1XX",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 2WD, Sierra 4WD, Sierra C10 2WD)."},
+        {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 1500",
+      "generation": "T1XX",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 2WD, Sierra 4WD, Sierra 4WD AT4)."},
+        {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 1500",
+      "generation": "T1XX",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 2WD, Sierra 4WD, Sierra 4WD AT4)."},
+        {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 1500 Classic",
+      "generation": "GMT800 carryover",
+      "years": {"start": 2007, "end": 2007},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra Classic 1500 2WD, Sierra Classic 1500 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-sierra_1500_classic/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 1500 Classic",
+      "generation": "GMT800 carryover",
+      "years": {"start": 2007, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra Classic 1500 2WD, Sierra Classic 1500 4WD, Sierra Classic 1500 AWD)."},
+        {"url": "https://www.cars.com/research/gmc-sierra_1500_classic/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 1500 Classic",
+      "generation": "GMT800 carryover",
+      "years": {"start": 2007, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra Classic 15 Hybrid 2WD, Sierra Classic 15 Hybrid 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-sierra_1500_classic/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 1500 Limited",
+      "generation": "K2XX carryover",
+      "years": {"start": 2019, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra LTD C15 2WD, Sierra LTD K15 4WD)."},
+        {"url": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2019-models/2019-gmc-sierra-ld-brochure.pdf", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 2500",
+      "generation": "GMT400",
+      "years": {"start": 1996, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 2500 2WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 2500",
+      "generation": "GMT400",
+      "years": {"start": 1997, "end": 1998},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 2500 2WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 2500",
+      "generation": "GMT800",
+      "years": {"start": 1999, "end": 2000},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 2500 2WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra EV",
+      "generation": "First generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra EV)."},
+        {"url": "https://www.cars.com/research/gmc-sierra_ev/", "note": "US nameplate and series history."},
+        {"url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/aug/0821-gmcsierradenaliev.html", "note": "GM confirms deliveries of the US 2024 Sierra EV Denali Edition 1."}
+      ]
+    },
+    {
+      "model": "Sonoma",
+      "generation": "Second generation",
+      "years": {"start": 1996, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sonoma 2WD, Sonoma 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-sonoma/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sonoma",
+      "generation": "Second generation",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sonoma 2WD (FFV))."},
+        {"url": "https://www.cars.com/research/gmc-sonoma/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Suburban 1500",
+      "generation": "GMT400",
+      "years": {"start": 1996, "end": 1999},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Suburban 1500 2WD, Suburban 1500 4WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Chevrolet_Suburban", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Terrain",
+      "generation": "First generation",
+      "years": {"start": 2010, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Terrain AWD, Terrain FWD)."},
+        {"url": "https://www.cars.com/research/gmc-terrain/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Terrain",
+      "generation": "First generation",
+      "years": {"start": 2011, "end": 2017},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Terrain AWD, Terrain FWD)."},
+        {"url": "https://www.cars.com/research/gmc-terrain/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Terrain",
+      "generation": "Second generation",
+      "years": {"start": 2018, "end": 2019},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Terrain AWD, Terrain FWD)."},
+        {"url": "https://www.cars.com/research/gmc-terrain/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Terrain",
+      "generation": "Second generation",
+      "years": {"start": 2018, "end": 2024},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Terrain AWD, Terrain FWD)."},
+        {"url": "https://www.cars.com/research/gmc-terrain/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Terrain",
+      "generation": "Third generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Terrain AWD, Terrain FWD)."},
+        {"url": "https://www.cars.com/research/gmc-terrain/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Yukon",
+      "generation": "T1XX",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.aecsolutions.com/press/aec-adds-gmc-yukon-and-sierra-to-its-growing-general-motors-vehicle-lineup/", "note": "AEC announces the MY2025 Yukon for its European importer lineup."},
+        {"url": "https://aecsv.com/aecsv-announces-official-european-pricing-for-gm-vehicles-highlighting-new-corvette-models/", "note": "AEC identifies the 6.2 L petrol Yukon Denali for Europe."},
+        {"url": "https://www.aecsolutions.com/blog/the-cars-that-connect-us-bringing-gm-icons-to-european-roads/", "note": "AEC discusses its Yukon offering on European roads in November 2025."}
+      ]
+    },
+    {
+      "model": "Yukon",
+      "generation": "GMT400",
+      "years": {"start": 1996, "end": 1999},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon 1500 2WD, Yukon 1500 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Yukon",
+      "generation": "GMT400",
+      "years": {"start": 1997, "end": 1999},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon 1500 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Yukon",
+      "generation": "GMT800",
+      "years": {"start": 2000, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon 1500 2WD, Yukon 1500 4WD, Yukon 1500 AWD)."},
+        {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Yukon",
+      "generation": "GMT800",
+      "years": {"start": 2002, "end": 2006},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon 1500 2WD, Yukon 1500 4WD, Yukon 1500 AWD)."},
+        {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Yukon",
+      "generation": "GMT900",
+      "years": {"start": 2007, "end": 2014},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon 1500 2WD, Yukon 1500 4WD, Yukon 1500 XFE 2WD)."},
+        {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Yukon",
+      "generation": "GMT900",
+      "years": {"start": 2007, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon 1500 2WD, Yukon Denali 1500 AWD)."},
+        {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Yukon",
+      "generation": "GMT900",
+      "years": {"start": 2008, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon 1500 Hybrid 2WD, Yukon 1500 Hybrid 4WD, Yukon Denali 1500 Hybrid 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Yukon",
+      "generation": "K2XX",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon C1500 2WD, Yukon K1500 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Yukon",
+      "generation": "K2XX",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon C1500 2WD, Yukon K1500 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Yukon",
+      "generation": "T1XX",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon 2WD, Yukon 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Yukon",
+      "generation": "T1XX",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon 2WD, Yukon 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Yukon XL",
+      "generation": "GMT800",
+      "years": {"start": 2000, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon Denali XL 1500 AWD, Yukon XL 1500 2WD, Yukon XL 1500 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-yukon_xl/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Yukon XL",
+      "generation": "GMT800",
+      "years": {"start": 2002, "end": 2006},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon XL 1500 2WD, Yukon XL 1500 4WD, Yukon XL 1500 AWD)."},
+        {"url": "https://www.cars.com/research/gmc-yukon_xl/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Yukon XL",
+      "generation": "GMT900",
+      "years": {"start": 2007, "end": 2014},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon XL 1500 2WD, Yukon XL 1500 4WD, Yukon XL 1500 AWD)."},
+        {"url": "https://www.cars.com/research/gmc-yukon_xl/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Yukon XL",
+      "generation": "GMT900",
+      "years": {"start": 2007, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon XL 1500 2WD, Yukon XL 1500 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-yukon_xl/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Yukon XL",
+      "generation": "K2XX",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon C1500 XL 2WD, Yukon K1500 XL 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-yukon_xl/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Yukon XL",
+      "generation": "K2XX",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon C1500 XL 2WD, Yukon K1500 XL 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-yukon_xl/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Yukon XL",
+      "generation": "T1XX",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon XL 2WD, Yukon XL 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-yukon_xl/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Yukon XL",
+      "generation": "T1XX",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon XL 2WD, Yukon XL 4WD)."},
+        {"url": "https://www.cars.com/research/gmc-yukon_xl/", "note": "US nameplate and series history."}
+      ]
+    }
+  ]
+}
