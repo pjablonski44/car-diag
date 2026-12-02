@@ -199,6 +199,29 @@ mod tests {
     }
 
     #[test]
+    fn loads_ford_catalog() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert_eq!(catalog.make, "Ford");
+        for (market, model) in [(Market::Eu, "Puma Gen-E"), (Market::Us, "F-150 Lightning")] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.markets.contains(&market)
+                    && entry.fuel == Fuel::Electric
+                    && !entry.fuel.is_emissions_obd2_applicable()
+                    && entry.years.end == 2025
+            }));
+        }
+        assert!(catalog.entries.iter().any(|entry| {
+            entry.model == "Ranger"
+                && entry.markets.contains(&Market::Us)
+                && entry.fuel == Fuel::FlexFuel
+                && entry.years.start == 1999
+                && entry.years.end == 2003
+        }));
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();

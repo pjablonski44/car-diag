@@ -28,7 +28,10 @@ Store one versioned JSON file per make at `crates/cd-db/catalog/<make>.json`, se
 
 The `cd-db` loader rejects unknown fields, empty names or source lists, invalid years, years after 2025, and duplicate or overlapping entries for the same normalized make/model/generation/market/fuel. It checks lower bounds against the market and fuel rule (including the 1997 US diesel screening year). Use an optional `obd2_from` and cite the applicable rule when a later emissions phase-in is established for the entry. Electric and hydrogen fuel-cell entries use the market's inventory window but are not emissions OBD-II entries. Catalog validation is separate from runtime compatibility and vehicle selection.
 
-Toyota is the first make: [catalog](../crates/cd-db/catalog/toyota.json) and [coverage gaps](vehicles/toyota-gaps.md).
+| Rank | Make | Catalog | Unresolved coverage |
+| --- | --- | --- | --- |
+| 1 | Toyota | [JSON](../crates/cd-db/catalog/toyota.json) | [Gaps](vehicles/toyota-gaps.md) |
+| 2 | Ford | [JSON](../crates/cd-db/catalog/ford.json) | [Gaps](vehicles/ford-gaps.md) |
 
 ## 3. Add and verify functions model by model
 
