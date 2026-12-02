@@ -3,6 +3,8 @@ Native Linux OBD-II, vehicle diagnostics and TPMS project for Ubuntu. The deskto
 
 This project is an experiment in coding with AI bots: Devin sessions collaborated on the design and implementation. Simulator tests do not establish compatibility with real vehicles or adapters.
 
+See the [vehicle profile list and roadmap](docs/supported-vehicles.md) for bundled simulator overlays and planned models.
+
 ## Quick start
 
 For a prebuilt Debian package, AppImage, or tarball, see the [Linux installation guide](docs/INSTALL.md).
