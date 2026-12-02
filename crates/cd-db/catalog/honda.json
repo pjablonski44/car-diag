@@ -1283,12 +1283,12 @@
     {
       "model": "Prelude",
       "generation": "Fifth generation",
-      "years": {"start": 1998, "end": 2001},
+      "years": {"start": 1997, "end": 2001},
       "markets": ["us"],
       "fuel": "petrol",
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Prelude)."},
-        {"url": "https://en.wikipedia.org/wiki/Honda_Prelude", "note": "US nameplate and series history."}
+        {"url": "https://hondanews.com/en-US/releases/release-a8da26bb45b75ab1893bfe50c1001831-fifth-generation-honda-prelude-1997-2001", "note": "Honda US identifies 1997 as the first model year of the fifth-generation Prelude."}
       ]
     },
     {

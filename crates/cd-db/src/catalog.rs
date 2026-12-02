@@ -336,6 +336,19 @@ mod tests {
     }
 
     #[test]
+    fn honda_catalog_covers_1997_us_prelude() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/honda.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert!(catalog.entries.iter().any(|entry| {
+            entry.model == "Prelude"
+                && entry.generation == "Fifth generation"
+                && entry.markets.contains(&Market::Us)
+                && entry.fuel == Fuel::Petrol
+                && entry.years.start == 1997
+        }));
+    }
+
+    #[test]
     fn loads_honda_catalog() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/honda.json");
         let catalog = Catalog::load(path).unwrap();
