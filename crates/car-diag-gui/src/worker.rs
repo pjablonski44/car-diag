@@ -94,8 +94,8 @@ pub(crate) enum Job {
 pub(crate) enum Data {
     Ports(Vec<String>, Vec<String>),
     Profiles(Vec<VehicleProfile>),
-    Connected(Vec<String>),
-    AdapterReady(Vec<String>),
+    Connected(Vec<String>, ConnectionInfo),
+    AdapterReady(Vec<String>, ConnectionInfo),
     ConnectionFailed(Vec<String>, String),
     Disconnected,
     Vin(String),
@@ -113,6 +113,12 @@ pub(crate) enum Data {
         reconnected: bool,
         standard_obd: bool,
     },
+}
+
+#[derive(Debug, Clone)]
+pub(crate) struct ConnectionInfo {
+    pub adapter: String,
+    pub protocol: Option<Protocol>,
 }
 
 pub(crate) struct Worker {
@@ -155,6 +161,7 @@ impl Worker {
 
 struct Session {
     adapter: Link,
+    identity: String,
     protocol: Option<Protocol>,
     replay: bool,
     fixed_protocol: Option<Protocol>,
@@ -239,11 +246,15 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
             match connect(endpoint, profile.as_ref(), &mut details) {
                 Ok(connected) => {
                     let standard_obd = connected.protocol.is_some();
+                    let info = ConnectionInfo {
+                        adapter: connected.identity.clone(),
+                        protocol: connected.protocol,
+                    };
                     *session = Some(connected);
                     Ok(if standard_obd {
-                        Data::Connected(details)
+                        Data::Connected(details, info)
                     } else {
-                        Data::AdapterReady(details)
+                        Data::AdapterReady(details, info)
                     })
                 }
                 Err(error) => Ok(Data::ConnectionFailed(details, error)),
@@ -424,6 +435,7 @@ fn start_replay(
     };
     Ok(Session {
         adapter,
+        identity: identity.ati,
         protocol,
         replay: true,
         fixed_protocol,
@@ -559,6 +571,7 @@ fn test_connection(
             adapter.initialize().map_err(|err| err.to_string())?;
             return Ok(Session {
                 adapter,
+                identity: identity.ati,
                 protocol: None,
                 replay: false,
                 fixed_protocol,
@@ -606,6 +619,7 @@ fn test_connection(
     }
     Ok(Session {
         adapter,
+        identity: identity.ati,
         protocol: Some(protocol),
         replay: matches!(endpoint.underlying(), Endpoint::Replay(_)),
         fixed_protocol,
@@ -981,7 +995,7 @@ mod tests {
         };
         assert!(matches!(
             run(Job::Connect(Endpoint::Simulator, None)),
-            Data::Connected(_)
+            Data::Connected(..)
         ));
 
         let stamp = std::time::SystemTime::now()
@@ -1033,7 +1047,7 @@ mod tests {
             Job::Connect(Endpoint::Simulator, Some("simulator".into())),
         )
         .unwrap();
-        let Data::Connected(rows) = ready else {
+        let Data::Connected(rows, _) = ready else {
             panic!("Expected a connected simulator")
         };
         for ecu in ["PCM", "TCM", "ABS"] {

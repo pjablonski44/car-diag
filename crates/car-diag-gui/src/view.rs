@@ -62,6 +62,7 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
                 }
             });
         });
+    connection_status(ui, model);
     egui::CentralPanel::default()
         .frame(
             egui::Frame::new()
@@ -80,17 +81,6 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
             );
             ui.heading(RichText::new(model.screen.title()).size(29.0).color(NAVY));
             ui.horizontal(|ui| {
-                ui.label(
-                    RichText::new(if model.connected {
-                        "Connected"
-                    } else {
-                        "Not connected"
-                    })
-                    .color(if model.connected { TEAL } else { MUTED }),
-                );
-                if model.sim {
-                    ui.label(RichText::new("No real vehicle communication").color(MUTED));
-                }
                 if let Some(message) = model.busy {
                     ui.spinner();
                     ui.label(message);
@@ -114,6 +104,57 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
                     Screen::Coding => crate::coding::show(ui, model),
                     Screen::Oem => crate::oem::show(ui, model),
                 });
+        });
+}
+
+fn connection_status(ui: &mut Ui, model: &mut Model) {
+    egui::Panel::top("connection_status")
+        .frame(egui::Frame::new().inner_margin(12))
+        .show(ui, |ui| {
+            ui.horizontal_wrapped(|ui| {
+                let mode = if model.sim {
+                    "Simulator — no vehicle communication"
+                } else if model.replaying() {
+                    "Replay — recorded exchanges"
+                } else {
+                    "Hardware"
+                };
+                ui.strong(mode);
+                let (status, next) = if model.connected {
+                    ("OBD ready", None)
+                } else if model.adapter_ready {
+                    ("Adapter ready — OEM only", Some(Screen::Oem))
+                } else {
+                    (
+                        "Disconnected — previous readings are not live",
+                        Some(Screen::Connection),
+                    )
+                };
+                ui.colored_label(if model.adapter_ready { TEAL } else { MUTED }, status);
+                if let Some(info) = model
+                    .connection_info
+                    .as_ref()
+                    .filter(|_| model.adapter_ready)
+                {
+                    ui.label(&info.adapter);
+                    if let Some(protocol) = info.protocol.filter(|_| model.connected) {
+                        ui.label(format!("{protocol:?}"));
+                    }
+                }
+                if let Some(profile) = model.selected_profile() {
+                    ui.label(format!("Profile: {}", profile.name));
+                } else {
+                    ui.label("No vehicle profile selected");
+                }
+                if let Some(screen) = next {
+                    if ui.link(screen.tab()).clicked() {
+                        model.navigate(screen);
+                    }
+                    if ui.link("Connection help").clicked() {
+                        model.navigate(Screen::Help);
+                    }
+                }
+            });
         });
 }
 
@@ -524,5 +565,21 @@ mod tests {
             harness.get_by_label("Simulator mode");
             harness.get_by_label(unique);
         }
+    }
+
+    #[test]
+    fn oem_only_connection_is_not_labeled_disconnected() {
+        let (mut model, _jobs, _results) = crate::state::tests::fixture();
+        model.screen = Screen::Live;
+        model.adapter_ready = true;
+        model.connection_info = Some(crate::worker::ConnectionInfo {
+            adapter: "Test adapter".into(),
+            protocol: None,
+        });
+        let harness = Harness::builder()
+            .with_size(egui::vec2(1000.0, 720.0))
+            .build_ui_state(show, model);
+        harness.get_by_label("Adapter ready — OEM only");
+        harness.get_by_label("Test adapter");
     }
 }

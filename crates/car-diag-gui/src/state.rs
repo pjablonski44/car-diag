@@ -90,6 +90,7 @@ pub(crate) struct Model {
     pub validation: String,
     pub connected: bool,
     pub adapter_ready: bool,
+    pub connection_info: Option<crate::worker::ConnectionInfo>,
     pub busy: Option<&'static str>,
     pub error: Option<String>,
     pub details: Vec<String>,
@@ -148,6 +149,7 @@ impl Model {
             validation: String::new(),
             connected: false,
             adapter_ready: false,
+            connection_info: None,
             busy: None,
             error: None,
             details: Vec::new(),
@@ -253,15 +255,17 @@ impl Model {
                     }
                 }
             }
-            Data::Connected(details) => {
+            Data::Connected(details, info) => {
                 self.connected = true;
                 self.adapter_ready = true;
                 self.details = details;
+                self.connection_info = Some(info);
             }
-            Data::AdapterReady(details) => {
+            Data::AdapterReady(details, info) => {
                 self.adapter_ready = true;
                 self.connected = false;
                 self.details = details;
+                self.connection_info = Some(info);
             }
             Data::ConnectionFailed(details, error) => {
                 self.connected = false;
