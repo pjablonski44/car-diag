@@ -2664,7 +2664,7 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
-+        {"power_kw": 197, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025%20Ford-Mustang-Mach-E-Technical-Specifications.pdf", "note": "Ford rates the 2025 standard-range RWD motor at 197 kW."}]},
+        {"power_kw": 197, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025%20Ford-Mustang-Mach-E-Technical-Specifications.pdf", "note": "Ford rates the 2025 standard-range RWD motor at 197 kW."}]},
         {"power_kw": 203, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025%20Ford-Mustang-Mach-E-Technical-Specifications.pdf", "note": "Ford rates the 2025 extended-range RWD motor at 203 kW."}]},
         {"power_kw": 242, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025%20Ford-Mustang-Mach-E-Technical-Specifications.pdf", "note": "Ford rates the 2025 standard-range eAWD system at 242 kW."}]},
         {"power_kw": 276, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025%20Ford-Mustang-Mach-E-Technical-Specifications.pdf", "note": "Ford rates the 2025 extended-range eAWD system at 276 kW."}]},
