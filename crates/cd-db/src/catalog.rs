@@ -212,6 +212,13 @@ mod tests {
                     && entry.years.end == 2025
             }));
         }
+        assert!(catalog.entries.iter().any(|entry| {
+            entry.model == "Ranger"
+                && entry.markets.contains(&Market::Us)
+                && entry.fuel == Fuel::FlexFuel
+                && entry.years.start == 1999
+                && entry.years.end == 2003
+        }));
     }
 
     #[test]

@@ -2193,18 +2193,19 @@
       "markets": ["us"],
       "fuel": "petrol",
       "source": [
-        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Ranger 2WD, Ranger 2WD FFV)."},
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and gasoline records for Ranger."},
         {"url": "https://www.cars.com/research/ford-ranger/", "note": "Generation or nameplate history."}
       ]
     },
     {
       "model": "Ranger",
       "generation": "Third US generation",
-      "years": {"start": 2000, "end": 2003},
+      "years": {"start": 1999, "end": 2003},
       "markets": ["us"],
       "fuel": "flex-fuel",
       "source": [
-        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Ranger 2WD FFV, Ranger 4WD FFV)."},
+        {"url": "https://www.theautochannel.com/news/press/date/19990524/press023832.html", "note": "Ford's May 1999 release identifies the US 1999 3.0 L Ranger as E85-capable."},
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA lists Ranger 2WD and 4WD FFV records for model years within 2000–2003."},
         {"url": "https://www.cars.com/research/ford-ranger/", "note": "Generation or nameplate history."}
       ]
     },
