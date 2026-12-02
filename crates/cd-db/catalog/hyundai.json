@@ -2083,7 +2083,7 @@
       "fuel": "diesel-hybrid",
       "engines": [
         {"displacement_l": 1.6, "fuel": "diesel-hybrid", "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/2generation-facelift/298937/", "note": "ADAC dates the German variant and identifies its nominal displacement: Hyundai Tucson 1.6 CRDi 48V-Mildhybrid Trend (04/19 - 12/20)."}]},
-        {"displacement_l": 2.0, "fuel": "diesel-hybrid", "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/2generation-facelift/298956/", "note": "ADAC dates the German variant and identifies its nominal displacement: Hyundai Tucson 2.0 CRDi 48V-Mildhybrid Style 4WD (04/19 - 12/20)."}]}
+        {"displacement_l": 2.0, "fuel": "diesel-hybrid", "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.hyundai.news/uk/articles/press-releases/hyundai-motor-uk-announce-new-tucson-pricing-and-specifications.html", "note": "Hyundai UK lists the 2.0 CRDi 48 V mild hybrid in its July 2018 launch specifications."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/tucson/2generation-facelift/298956/", "note": "ADAC dates the German variant and identifies its nominal displacement: Hyundai Tucson 2.0 CRDi 48V-Mildhybrid Style 4WD (04/19 - 12/20)."}]}
       ],
       "source": [
         {"url": "https://www.hyundai.news/it/articles/press-releases/nuova-hyundai-tucson-open-weekend-di-lancio-in-tutti-gli-showroom.html", "note": "Hyundai Italy confirms the 48 V diesel mild hybrid at the September 2018 facelift launch."},
