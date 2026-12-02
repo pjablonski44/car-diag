@@ -261,6 +261,25 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/toyota.json");
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "Toyota");
+        for (model, displacement, code, power) in [
+            ("Corolla Cross", 1.8, "2ZR-FXE", 103.0),
+            ("Corolla Cross", 2.0, "M20A-FXS", 145.0),
+            ("Corolla Cross", 2.0, "M20A-FXS", 132.0),
+            ("Yaris Cross", 1.5, "M15A-FXE", 85.0),
+            ("Yaris Cross", 1.5, "M15A-FXE", 96.0),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.markets.contains(&Market::Eu)
+                    && entry.fuel == Fuel::PetrolHybrid
+                    && entry.engines.iter().flatten().any(|engine| {
+                        engine.displacement_l == Some(displacement)
+                            && engine.code.as_deref() == Some(code)
+                            && engine.power_kw == Some(power)
+                            && engine.years.end == 2025
+                    })
+            }));
+        }
         for market in [Market::Eu, Market::Us] {
             assert!(catalog.entries.iter().any(|entry| {
                 entry.model == "Corolla Cross"
