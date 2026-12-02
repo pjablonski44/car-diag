@@ -317,7 +317,7 @@
       "markets": ["eu"],
       "fuel": "diesel",
       "engines": [
-        {"displacement_l": 1.6, "power_kw": 85, "fuel": "diesel", "years": {"start": 2021, "end": 2021}, "source": [{"url": "https://www.largus.fr/fiche-technique/Kia/Ceed/III/2021/Berline+5+Portes/16+CRDI+115ch+Motion+MY20-2133574.html", "note": "L’argus lists the 2021 French 1,598 cc Ceed CRDi 115 separately from the mild hybrid."}]},
+        {"displacement_l": 1.6, "power_kw": 85, "fuel": "diesel", "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://www.largus.fr/fiche-technique/Kia/Ceed/III/2021/Berline+5+Portes/16+CRDI+115ch+Motion+MY20-2133574.html", "note": "L’argus lists the French 1,598 cc conventional Ceed CRDi 115 with a July 2019 new-car price and a January 2021 end of sale."}]},
         {"code": "D4FE", "displacement_l": 1.6, "power_kw": 100.0, "fuel": "diesel", "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ceed/cd/291878/", "note": "ADAC technical data for Kia Ceed 1.6 CRDi Platinum Edition DCT7 (06/18 - 08/19); 1598 cc; motor code D4FE; 100 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/kia/ceed/cd/304825/", "note": "ADAC technical data for Kia Ceed 1.6 CRDi Platinum Edition DCT7 (09/19 - 04/20); 1598 cc; motor code D4FE; 100 kW system output."}]}
       ],
       "source": [

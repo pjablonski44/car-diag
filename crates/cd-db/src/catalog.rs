@@ -1228,6 +1228,23 @@ mod tests {
                 2022,
                 &[104.0][..],
             ),
+            (
+                Market::Eu,
+                "Ceed",
+                "CD",
+                Fuel::Diesel,
+                2019,
+                &[85.0, 100.0][..],
+            ),
+            (
+                Market::Eu,
+                "Ceed",
+                "CD",
+                Fuel::Diesel,
+                2020,
+                &[85.0, 100.0][..],
+            ),
+            (Market::Eu, "Ceed", "CD", Fuel::Diesel, 2021, &[85.0][..]),
         ] {
             let mut powers: Vec<_> = catalog
                 .entries
