@@ -942,6 +942,133 @@ mod tests {
     }
 
     #[test]
+    fn bmw_engine_specifications_distinguish_outputs_and_years() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/bmw.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (model, generation, market, fuel, displacement, year, expected) in [
+            (
+                "i5",
+                "G60",
+                Market::Us,
+                Fuel::Electric,
+                None,
+                2024,
+                &[250.0, 442.0][..],
+            ),
+            (
+                "i5",
+                "G60",
+                Market::Us,
+                Fuel::Electric,
+                None,
+                2025,
+                &[250.0, 290.0, 442.0][..],
+            ),
+            (
+                "i7",
+                "G70",
+                Market::Us,
+                Fuel::Electric,
+                None,
+                2023,
+                &[400.0][..],
+            ),
+            (
+                "i7",
+                "G70",
+                Market::Us,
+                Fuel::Electric,
+                None,
+                2025,
+                &[335.0, 400.0, 485.0][..],
+            ),
+            (
+                "X5",
+                "G05/F95",
+                Market::Us,
+                Fuel::PetrolPlugInHybrid,
+                Some(3.0),
+                2023,
+                &[290.0][..],
+            ),
+            (
+                "X5",
+                "G05/F95",
+                Market::Us,
+                Fuel::PetrolPlugInHybrid,
+                Some(3.0),
+                2024,
+                &[360.0][..],
+            ),
+            (
+                "5 Series Gran Turismo",
+                "F07",
+                Market::Us,
+                Fuel::Petrol,
+                Some(4.4),
+                2010,
+                &[298.0][..],
+            ),
+            (
+                "5 Series Gran Turismo",
+                "F07",
+                Market::Us,
+                Fuel::Petrol,
+                Some(4.4),
+                2016,
+                &[332.0][..],
+            ),
+            (
+                "5 Series",
+                "G30/G31/F90",
+                Market::Eu,
+                Fuel::PetrolPlugInHybrid,
+                Some(2.0),
+                2019,
+                &[185.0][..],
+            ),
+            (
+                "5 Series",
+                "G30/G31/F90",
+                Market::Eu,
+                Fuel::PetrolPlugInHybrid,
+                Some(2.0),
+                2021,
+                &[215.0][..],
+            ),
+        ] {
+            let mut outputs: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model
+                        && entry.generation == generation
+                        && entry.markets == [market]
+                        && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| {
+                    engine.displacement_l == displacement
+                        && (engine.years.start..=engine.years.end).contains(&year)
+                })
+                .map(|engine| engine.power_kw.unwrap())
+                .collect();
+            outputs.sort_by(f64::total_cmp);
+            assert_eq!(outputs, expected, "{model} {market:?} {year}");
+        }
+        let z8 = catalog
+            .entries
+            .iter()
+            .find(|entry| entry.model == "Z8" && entry.markets == [Market::Eu])
+            .unwrap();
+        let [engine] = z8.engines.as_deref().unwrap() else {
+            panic!("expected one EU Z8 engine");
+        };
+        assert_eq!(engine.displacement_l, Some(4.9));
+        assert_eq!(engine.code.as_deref(), Some("S62B50"));
+    }
+
+    #[test]
     fn loads_bmw_catalog() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/bmw.json");
         let catalog = Catalog::load(path).unwrap();

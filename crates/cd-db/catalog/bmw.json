@@ -478,8 +478,8 @@
       "markets": ["eu"],
       "fuel": "diesel",
       "engines": [
-        {"displacement_l": 2.0, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e46-facelift/112799/", "note": "ADAC technical data for BMW 320d (03/03 - 03/05); displacement 1995 cc; 110 kW system output."}]},
-        {"displacement_l": 2.0, "power_kw": 85.0, "fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e46-facelift/112817/", "note": "ADAC technical data for BMW 318d (03/03 - 03/05); displacement 1995 cc; 85 kW system output."}]}
+        {"code": "M47D20TÜ", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e46-facelift/112799/", "note": "ADAC technical data for BMW 320d (03/03 - 03/05); displacement 1995 cc; 110 kW system output; motor code M47D20TÜ."}]},
+        {"code": "M47D20TÜ", "displacement_l": 2.0, "power_kw": 85.0, "fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e46-facelift/112817/", "note": "ADAC technical data for BMW 318d (03/03 - 03/05); displacement 1995 cc; 85 kW system output; motor code M47D20TÜ."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e46-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -957,7 +957,7 @@
       "markets": ["eu"],
       "fuel": "diesel",
       "engines": [
-        {"displacement_l": 2.5, "power_kw": 130.0, "fuel": "diesel", "years": {"start": 2004, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/e60-e61/997539/", "note": "ADAC technical data for BMW 525d DPF (03/04 - 03/07); displacement 2497 cc; 130 kW system output."}]},
+        {"code": "M57D25TÜ", "displacement_l": 2.5, "power_kw": 130.0, "fuel": "diesel", "years": {"start": 2004, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/e60-e61/997539/", "note": "ADAC technical data for BMW 525d DPF (03/04 - 03/07); displacement 2497 cc; 130 kW system output; motor code M57D25TÜ."}]},
         {"code": "M57D30UL", "displacement_l": 3.0, "power_kw": 145.0, "fuel": "diesel", "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/e60-e61-facelift/209089/", "note": "ADAC technical data for BMW 525d (03/07 - 01/10); displacement 2993 cc; motor code M57D30UL; 145 kW system output."}]}
       ],
       "source": [
@@ -1048,8 +1048,8 @@
       "markets": ["eu"],
       "fuel": "petrol-plug-in-hybrid",
       "engines": [
-        {"code": "B48B20A", "displacement_l": 2.0, "power_kw": 185.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2017, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90/266789/", "note": "ADAC technical data for BMW 530e iPerformance Steptronic (03/17 - 06/18); displacement 1998 cc; motor code B48B20A; 185 kW system output."}]},
-        {"code": "B48B20A", "displacement_l": 2.0, "power_kw": 215.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90-facelift/312428/", "note": "ADAC technical data for BMW 530e Steptronic (07/20 - 05/23); displacement 1998 cc; motor code B48B20A; 215 kW system output."}]}
+        {"code": "B48B20A", "displacement_l": 2, "power_kw": 185, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90/266789/", "note": "ADAC technical data for BMW 530e iPerformance Steptronic (03/17 - 06/18); displacement 1998 cc; motor code B48B20A; 185 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90/291410/", "note": "ADAC dates the 185 kW 1998 cc B48B20A 530e iPerformance from July 2018 to June 2019."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90/300222/", "note": "ADAC dates the 185 kW 1998 cc B48B20A 530e from July 2019 to May 2020."}]},
+        {"code": "B48B20A", "displacement_l": 2, "power_kw": 215, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90-facelift/312428/", "note": "ADAC technical data for BMW 530e Steptronic (07/20 - 05/23); displacement 1998 cc; motor code B48B20A; 215 kW system output."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/5er-reihe/g30-g31-f90-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1268,9 +1268,9 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 2010, "end": 2017}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/29924.shtml", "note": "EPA model year 2010 535i Gran Turismo lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37632.shtml", "note": "EPA model year 2017 535i Gran Turismo lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 4.4, "fuel": "petrol", "years": {"start": 2011, "end": 2015}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/30677.shtml", "note": "EPA model year 2011 550i Gran Turismo lists 4.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/35445.shtml", "note": "EPA model year 2015 550i xDrive Gran Turismo lists 4.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 4.4, "fuel": "petrol", "years": {"start": 2017, "end": 2017}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/37388.shtml", "note": "EPA model year 2017 550i xDrive Gran Turismo lists 4.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"displacement_l": 3, "fuel": "petrol", "years": {"start": 2010, "end": 2017}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/29924.shtml", "note": "EPA model year 2010 535i Gran Turismo lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37632.shtml", "note": "EPA model year 2017 535i Gran Turismo lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 4.4, "power_kw": 298, "fuel": "petrol", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.autoblog.com/news/bmw-550i-gran-turismo-starts-at-64-725", "note": "Period US launch reporting identifies the 2010 4.4 L 400 hp 550i GT."}, {"url": "https://www.edmunds.com/bmw/5-series-gran-turismo/2012/features-specs/", "note": "2012 specifications list the 400 hp 550i GT."}, {"url": "https://www.motormatchup.com/catalog/BMW/550-Gran-Turismo/2013/I-4DR-RWD-Hatchback", "note": "2013 US 550i GT specifications list the 4.4 L 400 hp V8."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30677.shtml", "note": "EPA model year 2011 550i Gran Turismo lists 4.4 L displacement."}]},
+        {"code": "N63", "displacement_l": 4.4, "power_kw": 332, "fuel": "petrol", "years": {"start": 2014, "end": 2017}, "source": [{"url": "https://www.caranddriver.com/bmw/5-series/specs/2014/bmw_5-series_bmw-5-series-gran-turismo_2014", "note": "US 2014 550i GT specifications list the 4.4 L 445 hp V8."}, {"url": "https://www.caranddriver.com/bmw/5-series/specs/2015/bmw_5-series_bmw-5-series-gran-turismo_2015", "note": "US 2015 550i GT specifications list the 4.4 L 445 hp V8."}, {"url": "https://www.caranddriver.com/bmw/5-series/specs/2016/bmw_5-series_bmw-5-series-gran-turismo_2016", "note": "US 2016 550i GT specifications list the 4.4 L 445 hp V8."}, {"url": "https://www.caranddriver.com/bmw/5-series/specs/2017/bmw_5-series_bmw-5-series-gran-turismo_2017", "note": "US 2017 550i GT specifications list the 4.4 L 445 hp V8."}, {"url": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10147859-9999.pdf", "note": "BMW's 2016 service bulletin identifies the F07 550i GT engine family as N63."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 535i Gran Turismo, 535i xDrive Gran Turismo, 550i Gran Turismo)."},
@@ -1299,7 +1299,7 @@
       "markets": ["eu"],
       "fuel": "diesel",
       "engines": [
-        {"displacement_l": 3.0, "power_kw": 210.0, "fuel": "diesel", "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/e63-e64-facelift/210766/", "note": "ADAC technical data for BMW 635d Coupé Sport-Automatic (10/07 - 11/10); displacement 2993 cc; 210 kW system output."}]}
+        {"code": "M57D30TÜ", "displacement_l": 3.0, "power_kw": 210.0, "fuel": "diesel", "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/e63-e64-facelift/210766/", "note": "ADAC technical data for BMW 635d Coupé Sport-Automatic (10/07 - 11/10); displacement 2993 cc; 210 kW system output; motor code M57D30TÜ."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/6er-reihe/e63-e64-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -1443,8 +1443,8 @@
       "markets": ["eu"],
       "fuel": "diesel",
       "engines": [
-        {"displacement_l": 3.0, "power_kw": 160.0, "fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/e65-e66/995285/", "note": "ADAC technical data for BMW 730d Automatic (07/02 - 04/05); displacement 2993 cc; 160 kW system output."}]},
-        {"displacement_l": 3.0, "power_kw": 170.0, "fuel": "diesel", "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/e65-e66-facelift/211051/", "note": "ADAC technical data for BMW 730d DPF Automatic (10/07 - 11/08); displacement 2993 cc; 170 kW system output."}]}
+        {"code": "M57D30TÜ", "displacement_l": 3.0, "power_kw": 160.0, "fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/e65-e66/995285/", "note": "ADAC technical data for BMW 730d Automatic (07/02 - 04/05); displacement 2993 cc; 160 kW system output; motor code M57D30TÜ."}]},
+        {"code": "M57D30TÜ2", "displacement_l": 3.0, "power_kw": 170.0, "fuel": "diesel", "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/e65-e66-facelift/211051/", "note": "ADAC technical data for BMW 730d DPF Automatic (10/07 - 11/08); displacement 2993 cc; 170 kW system output; motor code M57D30TÜ2."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/7er-reihe/e65-e66-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1943,7 +1943,7 @@
       "fuel": "electric",
       "engines": [
         {"code": "HA0001N0", "power_kw": 250.0, "fuel": "electric", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/i5/g60-g61/328670/", "note": "ADAC technical data for BMW i5 eDrive40 (ab 10/23); motor code HA0001N0; 250 kW system output."}]},
-        {"power_kw": 290.0, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/i5/g60-g61/332317/", "note": "ADAC technical data for BMW i5 xDrive40 (ab 03/24); 290 kW system output."}]}
+        {"code": "HA0002N0,HA0003N0", "power_kw": 290.0, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/i5/g60-g61/332317/", "note": "ADAC technical data for BMW i5 xDrive40 (ab 03/24); 290 kW system output; motor code HA0002N0,HA0003N0."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/i5/g60-g61/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -1955,6 +1955,11 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"power_kw": 250, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://newsroom.bmwgroup.com/americas/the-all-new-2024-bmw-5-series/", "note": "BMW US rates the 2024 i5 eDrive40 at 335 hp."}, {"url": "https://www.caranddriver.com/bmw/i5-2025", "note": "US 2025 specifications confirm the 335 hp eDrive40."}]},
+        {"power_kw": 442, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://newsroom.bmwgroup.com/americas/the-all-new-2024-bmw-5-series/", "note": "BMW US rates the 2024 i5 M60 xDrive at 593 hp combined."}, {"url": "https://www.caranddriver.com/bmw/i5-2025", "note": "US 2025 specifications confirm the 593 hp M60 xDrive."}]},
+        {"power_kw": 290, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://newsroom.bmwgroup.com/americas/bmw-model-update-measures-for-spring-2024/", "note": "BMW specifies the i5 xDrive40 dual-motor system rating."}, {"url": "https://www.caranddriver.com/bmw/i5-2025", "note": "US 2025 specifications date the xDrive40 at 389 hp combined."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. i5 M60 xDrive Sedan (19 inch Wheels), i5 M60 xDrive Sedan (20 inch Wheels), i5 M60 xDrive Sedan (21 inch Wheels))."},
         {"url": "https://en.wikipedia.org/wiki/BMW_5_Series_(G60)", "note": "US nameplate and series history."}
@@ -1980,6 +1985,11 @@
       "years": {"start": 2023, "end": 2025},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"power_kw": 400, "fuel": "electric", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://newsroom.bmwgroup.com/americas/the-new-bmw-7-series/", "note": "BMW US rates the 2023 i7 xDrive60 at 536 hp combined."}, {"url": "https://www.caranddriver.com/bmw/i7-2024", "note": "US 2024 specifications confirm 536 hp for the xDrive60."}, {"url": "https://www.caranddriver.com/bmw/i7-2025", "note": "US 2025 specifications confirm 536 hp for the xDrive60."}]},
+        {"power_kw": 335, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://newsroom.bmwgroup.com/global/bmw-model-update-measures-for-summer-2023/", "note": "BMW rates the i7 eDrive50 single motor at 335 kW."}, {"url": "https://www.caranddriver.com/bmw/i7-2024", "note": "US 2024 specifications confirm the eDrive50 launch and 449 hp."}, {"url": "https://www.caranddriver.com/bmw/i7-2025", "note": "US 2025 specifications confirm 449 hp for the eDrive50."}]},
+        {"power_kw": 485, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://newsroom.bmwgroup.com/americas/the-bmw-i7-m70-xdrive/", "note": "BMW US rates the 2024 M70 xDrive at 650 hp combined."}, {"url": "https://www.caranddriver.com/bmw/i7-2025", "note": "US 2025 specifications confirm the 650 hp M70 xDrive."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. i7 M70 xDrive Sedan (20 inch Wheels), i7 M70 xDrive Sedan (21 inch Wheels), i7 eDrive50 Sedan (19 inch Wheels))."},
         {"url": "https://en.wikipedia.org/wiki/BMW_7_Series_(G70)", "note": "US nameplate and series history."}
@@ -2036,7 +2046,7 @@
       "fuel": "electric",
       "engines": [
         {"code": "HA0001N0", "power_kw": 385.0, "fuel": "electric", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix/i20/317861/", "note": "ADAC technical data for BMW iX xDrive50 (11/21 - 01/25); motor code HA0001N0; 385 kW system output."}]},
-        {"power_kw": 300.0, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix/i20-facelift/338529/", "note": "ADAC technical data for BMW iX xDrive45 (ab 03/25); 300 kW system output."}]}
+        {"code": "HA0002N0,HA0001N1", "power_kw": 300.0, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix/i20-facelift/338529/", "note": "ADAC technical data for BMW iX xDrive45 (ab 03/25); 300 kW system output; motor code HA0002N0,HA0001N1."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix/i20-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -2078,7 +2088,7 @@
       "markets": ["eu"],
       "fuel": "electric",
       "engines": [
-        {"power_kw": 230.0, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix2/u10/329949/", "note": "ADAC technical data for BMW iX2 xDrive30 (03/24 - 01/26); 230 kW system output."}]},
+        {"code": "HB0001N0,HB0002N0", "power_kw": 230.0, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix2/u10/329949/", "note": "ADAC technical data for BMW iX2 xDrive30 (03/24 - 01/26); 230 kW system output; motor code HB0001N0,HB0002N0."}]},
         {"code": "HB0003N0", "power_kw": 150.0, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/ix2/u10/332320/", "note": "ADAC technical data for BMW iX2 eDrive20 (03/24 - 01/26); motor code HB0003N0; 150 kW system output."}]}
       ],
       "source": [
@@ -2946,7 +2956,7 @@
       "markets": ["eu"],
       "fuel": "diesel",
       "engines": [
-        {"displacement_l": 3.0, "power_kw": 160.0, "fuel": "diesel", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e53-facelift/996397/", "note": "ADAC technical data for BMW X5 3.0d (10/03 - 10/05); displacement 2993 cc; 160 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e53-facelift/204303/", "note": "ADAC technical data for BMW X5 3.0d DPF Automatic (10/05 - 11/06); displacement 2993 cc; 160 kW system output."}]}
+        {"code": "M57D30TÜ", "displacement_l": 3.0, "power_kw": 160.0, "fuel": "diesel", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e53-facelift/996397/", "note": "ADAC technical data for BMW X5 3.0d (10/03 - 10/05); displacement 2993 cc; 160 kW system output; motor code M57D30TÜ."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e53-facelift/204303/", "note": "ADAC technical data for BMW X5 3.0d DPF Automatic (10/05 - 11/06); displacement 2993 cc; 160 kW system output; motor code M57D30TÜ."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e53-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -2959,7 +2969,7 @@
       "markets": ["eu"],
       "fuel": "diesel",
       "engines": [
-        {"displacement_l": 3.0, "power_kw": 173.0, "fuel": "diesel", "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e70/211066/", "note": "ADAC technical data for BMW X5 3.0d DPF Automatic (10/07 - 09/08); displacement 2993 cc; 173 kW system output."}]},
+        {"code": "M57D30TÜ2", "displacement_l": 3.0, "power_kw": 173.0, "fuel": "diesel", "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e70/211066/", "note": "ADAC technical data for BMW X5 3.0d DPF Automatic (10/07 - 09/08); displacement 2993 cc; 173 kW system output; motor code M57D30TÜ2."}]},
         {"code": "N57D30A", "displacement_l": 3.0, "power_kw": 180.0, "fuel": "diesel", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/x5/e70-facelift/222354/", "note": "ADAC technical data for BMW X5 xDrive30d Automatic (06/10 - 09/13); displacement 2993 cc; motor code N57D30A; 180 kW system output."}]}
       ],
       "source": [
@@ -3195,8 +3205,8 @@
       "markets": ["us"],
       "fuel": "petrol-plug-in-hybrid",
       "engines": [
-        {"displacement_l": 3.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/42807.shtml", "note": "EPA model year 2021 X5 xDrive45e lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/46248.shtml", "note": "EPA model year 2023 X5 xDrive45e lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 3.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/49009.shtml", "note": "EPA model year 2025 X5 xDrive50e lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"displacement_l": 3, "power_kw": 290, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://newsroom.bmwgroup.com/americas/the-2021-bmw-x5-xdrive45e-phev-sports-activity-vehicle/", "note": "BMW US rates the 3.0 L xDrive45e at 389 hp combined."}, {"url": "https://www.fueleconomy.gov/feg/noframes/42807.shtml", "note": "EPA model year 2021 X5 xDrive45e lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/46248.shtml", "note": "EPA model year 2023 X5 xDrive45e lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3, "power_kw": 360, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://bmwusanews.com/newsrelease.do?id=4104&mid=", "note": "BMW USA confirms the 2024 xDrive50e launch."}, {"url": "https://newsroom.bmwgroup.com/americas/en-ca/the-new-2024-bmw-x5-and-x6/", "note": "BMW's North American launch specifications list a 3.0 L engine and 483 hp system output."}, {"url": "https://www.caranddriver.com/bmw/x5-2025", "note": "US 2025 specifications confirm the 483 hp xDrive50e."}, {"url": "https://www.fueleconomy.gov/feg/noframes/49009.shtml", "note": "EPA model year 2025 X5 xDrive50e lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X5 xDrive50e)."},
@@ -3607,8 +3617,7 @@
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
-        {"code": "S62B50", "displacement_l": 4.9, "power_kw": 294.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z8/e52/991093/", "note": "ADAC technical data for BMW Z8 5.0 V8 (04/00 - 07/03); displacement 4941 cc; motor code S62B50; 294 kW system output."}]},
-        {"displacement_l": 5.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z8/e52/991093/", "note": "ADAC dates the German variant and identifies its nominal displacement: BMW Z8 5.0 V8 (04/00 - 07/03)."}]}
+        {"code": "S62B50", "displacement_l": 4.9, "power_kw": 294, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z8/e52/991093/", "note": "ADAC technical data for BMW Z8 5.0 V8 (04/00 - 07/03); displacement 4941 cc; motor code S62B50; 294 kW system output."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/z8/e52/", "note": "ADAC German-market series and dated fuel-variant listings."}
