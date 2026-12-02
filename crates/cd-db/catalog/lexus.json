@@ -1,0 +1,1216 @@
+{
+  "version": 1,
+  "make": "Lexus",
+  "entries": [
+    {
+      "model": "CT",
+      "generation": "A10",
+      "years": {"start": 2011, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ct/a10-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ct/a10-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ct/a10/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CT",
+      "generation": "First generation",
+      "years": {"start": 2011, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CT 200h)."},
+        {"url": "https://www.cars.com/research/lexus-ct_200h/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "ES",
+      "generation": "XZ1",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/es/xz1-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/es/xz1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "ES",
+      "generation": "Second generation",
+      "years": {"start": 1996, "end": 1996},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ES 300)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "ES",
+      "generation": "Third generation",
+      "years": {"start": 1997, "end": 2001},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ES 300)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "ES",
+      "generation": "Fourth generation",
+      "years": {"start": 2002, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ES 300, ES 330)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "ES",
+      "generation": "Fifth generation",
+      "years": {"start": 2007, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ES 350)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "ES",
+      "generation": "Sixth generation",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ES 350)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "ES",
+      "generation": "Sixth generation",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ES 300h)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "ES",
+      "generation": "Seventh generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ES 250 AWD, ES 350, ES 350 F Sport)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "ES",
+      "generation": "Seventh generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ES 300h)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "S16",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s16/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "S19",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "S19",
+      "years": {"start": 2006, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "L10",
+      "years": {"start": 2012, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "L10",
+      "years": {"start": 2012, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "L10",
+      "years": {"start": 2016, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GS 300)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "Second generation",
+      "years": {"start": 1998, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GS 300/GS 400, GS 300/GS 430)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "Third generation",
+      "years": {"start": 2006, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GS 300 4WD, GS 300/GS 430, GS 350)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "Third generation",
+      "years": {"start": 2007, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GS 450h)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "Fourth generation",
+      "years": {"start": 2013, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GS 200t, GS 200t F Sport, GS 300)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "Fourth generation",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GS 450h)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GS F",
+      "generation": "L10",
+      "years": {"start": 2016, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/test/lexus-gs-f-v8/technische-daten/", "note": "The German GS F road test documents the production V8 model."},
+        {"url": "https://newsroom.lexus.eu/2018-lexus-celebrates-the-10th-anniversary-of-its-f-marque/", "note": "Lexus Europe confirms the GS F in its 2018 performance range."}
+      ]
+    },
+    {
+      "model": "GS F",
+      "generation": "First generation",
+      "years": {"start": 2016, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GS F)."},
+        {"url": "https://www.cars.com/research/lexus-gs_f/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GX",
+      "generation": "First generation",
+      "years": {"start": 2003, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GX 470)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GX",
+      "generation": "Second generation",
+      "years": {"start": 2010, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GX 460)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GX",
+      "generation": "Third generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GX 550)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "HS",
+      "generation": "First generation",
+      "years": {"start": 2010, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. HS 250h)."},
+        {"url": "https://www.cars.com/research/lexus-hs_250h/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "IS",
+      "generation": "XE1",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "IS",
+      "generation": "XE2",
+      "years": {"start": 2005, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "IS",
+      "generation": "XE2",
+      "years": {"start": 2005, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "IS",
+      "generation": "XE3",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "IS",
+      "generation": "XE3",
+      "years": {"start": 2013, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "IS",
+      "generation": "First generation",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. IS 300)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "IS",
+      "generation": "Second generation",
+      "years": {"start": 2006, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. IS 250, IS 250 AWD, IS 250/IS 250C)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "IS",
+      "generation": "Third generation",
+      "years": {"start": 2014, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. IS 200t, IS 250, IS 250 AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "IS C",
+      "generation": "First generation",
+      "years": {"start": 2010, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA groups the 2010–2013 IS 250C and IS 350C with their sedan counterparts."},
+        {"url": "https://pressroom.lexus.com/2015-lexus-is-250c-350c-product-specs/", "note": "US nameplate and series history."},
+        {"url": "https://pressroom.lexus.com/2015-lexus-isc-double-life/", "note": "Lexus identifies the US IS retractable-hardtop range."}
+      ]
+    },
+    {
+      "model": "IS F",
+      "generation": "First generation",
+      "years": {"start": 2008, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. IS F)."},
+        {"url": "https://www.cars.com/research/lexus-is_f/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LBX",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lbx/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "LC",
+      "generation": "Z10",
+      "years": {"start": 2017, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lc/z10/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "LC",
+      "generation": "Z10",
+      "years": {"start": 2017, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lc/z10/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "LC",
+      "generation": "First generation",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LC 500, LC 500 Convertible)."},
+        {"url": "https://www.cars.com/research/lexus-lc_500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LC",
+      "generation": "First generation",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LC 500h)."},
+        {"url": "https://www.cars.com/research/lexus-lc_500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LFA",
+      "generation": "First generation",
+      "years": {"start": 2011, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://newsroom.lexus.eu/2013-final-lexus-lfa-delivery-in-europe/", "note": "Lexus records the final European delivery in 2013 and describes the earlier delivery run."}
+      ]
+    },
+    {
+      "model": "LFA",
+      "generation": "First generation",
+      "years": {"start": 2012, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LFA)."},
+        {"url": "https://www.cars.com/research/lexus-lfa/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LM",
+      "generation": "2. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lm/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "XF30",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf30-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf30/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "XF40",
+      "years": {"start": 2007, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "XF40",
+      "years": {"start": 2007, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "XF50",
+      "years": {"start": 2018, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf50/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "XF50",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf50-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf50/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "Second generation",
+      "years": {"start": 1996, "end": 2000},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LS 400)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "Third generation",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LS 430)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "Fourth generation",
+      "years": {"start": 2007, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LS 460, LS 460 AWD, LS 460 L)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "Fourth generation",
+      "years": {"start": 2008, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LS 600h L)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "Fifth generation",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LS 500, LS 500 AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "Fifth generation",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LS 500h, LS 500h AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LX",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LX 450)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LX",
+      "generation": "Second generation",
+      "years": {"start": 1998, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LX 470)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LX",
+      "generation": "Third generation",
+      "years": {"start": 2008, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LX 570)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LX",
+      "generation": "Third generation",
+      "years": {"start": 2013, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LX 570)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LX",
+      "generation": "Fourth generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LX 600)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LX",
+      "generation": "Fourth generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LX 700h)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "NX",
+      "generation": "AZ1",
+      "years": {"start": 2014, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az1-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "NX",
+      "generation": "AZ1",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az1-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "NX",
+      "generation": "AZ2",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "NX",
+      "generation": "AZ2",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "NX",
+      "generation": "First generation",
+      "years": {"start": 2015, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. NX 200t, NX 200t AWD, NX 200t AWD F Sport)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "NX",
+      "generation": "First generation",
+      "years": {"start": 2015, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. NX 300h, NX 300h AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "NX",
+      "generation": "Second generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. NX 250, NX 250 AWD, NX 350 AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "NX",
+      "generation": "Second generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. NX 350h AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "NX",
+      "generation": "Second generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. NX 450h Plus AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RC",
+      "generation": "XC1",
+      "years": {"start": 2016, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rc/xc1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RC",
+      "generation": "XC1",
+      "years": {"start": 2016, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rc/xc1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RC",
+      "generation": "First generation",
+      "years": {"start": 2015, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RC 200t, RC 300, RC 300 AWD)."},
+        {"url": "https://www.cars.com/research/lexus-rc_350/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RC F",
+      "generation": "XC1",
+      "years": {"start": 2015, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/lexus/rc/technische-daten/", "note": "Auto Motor und Sport dates the original RC F and its facelift."}
+      ]
+    },
+    {
+      "model": "RC F",
+      "generation": "XC1",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/lexus/rc/technische-daten/", "note": "Auto Motor und Sport documents the late German RC F variant."}
+      ]
+    },
+    {
+      "model": "RC F",
+      "generation": "First generation",
+      "years": {"start": 2015, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RC F)."},
+        {"url": "https://www.cars.com/research/lexus-rc_f/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "XU1",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/xu1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "XU3",
+      "years": {"start": 2003, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/xu3/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "XU3",
+      "years": {"start": 2005, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/xu3/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "AL1",
+      "years": {"start": 2009, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al1-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "AL1",
+      "years": {"start": 2009, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al1-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "AL2",
+      "years": {"start": 2016, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al2-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "AL2",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al2-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "AL3",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "AL3",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "First generation",
+      "years": {"start": 1999, "end": 2003},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX 300, RX 300 4WD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "Second generation",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX 330 2WD, RX 330 4WD, RX 350 2WD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "Second generation",
+      "years": {"start": 2006, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX 400h 2WD, RX 400h 4WD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "Third generation",
+      "years": {"start": 2010, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX 350, RX 350 2WD, RX 350 AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "Third generation",
+      "years": {"start": 2010, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX 450h, RX 450h AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "Fourth generation",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX 350, RX 350 AWD, RX 350 L)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "Fourth generation",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX 450h, RX 450h AWD, RX 450h L AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "Fifth generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX 350, RX 350 AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "Fifth generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX 350h AWD, RX 500h AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "Fifth generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX 450h Plus AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."},
+        {"url": "https://pressroom.lexus.com/electrifying-an-icon-the-2024-lexus-rx-450h/", "note": "Lexus announces its RX 450h+ for US model year 2024."}
+      ]
+    },
+    {
+      "model": "RZ",
+      "generation": "1. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rz/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rz/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RZ",
+      "generation": "First generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RZ 300e (18 inch wheels), RZ 300e (20 inch wheels), RZ 450e AWD (18 inch Wheels))."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "SC",
+      "generation": "Z4",
+      "years": {"start": 2001, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/sc/z4-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/sc/z4/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "SC",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 2000},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. SC, SC 300/SC 400)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "SC",
+      "generation": "Second generation",
+      "years": {"start": 2002, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. SC 300/SC 430, SC 430)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "TX",
+      "generation": "First generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. TX 350, TX 350 AWD)."},
+        {"url": "https://pressroom.lexus.com/three-rows-zero-compromise-the-first-ever-2024-lexus-tx/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "TX",
+      "generation": "First generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. TX 500h AWD)."},
+        {"url": "https://pressroom.lexus.com/three-rows-zero-compromise-the-first-ever-2024-lexus-tx/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "TX",
+      "generation": "First generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. TX 550h Plus AWD)."},
+        {"url": "https://pressroom.lexus.com/three-rows-zero-compromise-the-first-ever-2024-lexus-tx/", "note": "US nameplate and series history."},
+        {"url": "https://pressroom.lexus.com/vehicle/2024-lexus-tx-550h/", "note": "Lexus lists TX 550h+ in the US model-year 2024 product archive."}
+      ]
+    },
+    {
+      "model": "UX",
+      "generation": "ZA1",
+      "years": {"start": 2019, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ux/za1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "UX",
+      "generation": "ZA1",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ux/za1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "UX",
+      "generation": "ZA1",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://newsroom.lexus.eu/all-electric-lexus-ux-300e-hits-europes-roads-with-a-distinctly-japanese-soul/", "note": "Lexus describes the European launch of the UX 300e in 2020."},
+        {"url": "https://newsroom.lexus.eu/lexus-consolidates-sales-and-market-share-in-europe-in-2021/", "note": "Lexus records European UX 300e sales for 2021."},
+        {"url": "https://newsroom.lexus.eu/upgrades-improve-the-all-electric-lexus-ux-300e-compact-luxury-suv/", "note": "Lexus describes the updated battery-electric UX 300e."},
+        {"url": "https://www.auto-preisliste.de/download-preislisten-aller-marken/44-lexus/1914-lexus-ux-2019/47258-2025-01-preisliste-lexus-ux-300e?tmpl=component", "note": "Archived January 2025 Lexus price list identifies the UX 300e."}
+      ]
+    },
+    {
+      "model": "UX",
+      "generation": "First generation",
+      "years": {"start": 2019, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. UX 200)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "UX",
+      "generation": "First generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. UX 250h, UX 250h AWD, UX 300h)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    }
+  ]
+}
