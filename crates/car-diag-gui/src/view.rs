@@ -148,9 +148,12 @@ fn connection(ui: &mut Ui, model: &mut Model) {
         } else if model.replaying() {
             ui.label("Offline adapter transcript replay. Vehicle writes are disabled.");
         } else if model.kind == Kind::Tcp {
+            ui.label("Wi-Fi adapters do not provide a standard discovery service; enter the endpoint from the manual.");
             ui.horizontal(|ui| {
-                let label = ui.label("Host and port");
-                ui.add(egui::TextEdit::singleline(&mut model.tcp).hint_text("192.168.0.10:35000")).labelled_by(label.id);
+                let label = ui.label("IP address or hostname");
+                ui.add(egui::TextEdit::singleline(&mut model.tcp).hint_text("192.168.0.10")).labelled_by(label.id);
+                let label = ui.label("TCP port");
+                ui.add(egui::TextEdit::singleline(&mut model.tcp_port).hint_text("35000").desired_width(65.0)).labelled_by(label.id);
             });
             ui.label("Join the dongle’s Wi-Fi and use the endpoint from its manual.");
         } else {
@@ -162,18 +165,41 @@ fn connection(ui: &mut Ui, model: &mut Model) {
                 }).response.accessible_name("Detected serial ports");
                 if ui.button("Scan ports").clicked() { model.scan(); }
             });
-            ui.horizontal(|ui| {
+            if model.manual { ui.horizontal(|ui| {
                 let label = ui.label("Serial path");
                 ui.add(egui::TextEdit::singleline(&mut model.serial).hint_text(if model.kind == Kind::Bluetooth { "/dev/rfcomm0" } else { "/dev/ttyUSB0" })).labelled_by(label.id);
                 let label = ui.label("Baud");
                 ui.add(egui::DragValue::new(&mut model.baud).range(1200..=1_000_000)).labelled_by(label.id);
-            });
+            }); }
             if ports.is_empty() {
                 ui.label(if model.kind == Kind::Bluetooth {
                     "Pair the adapter in Ubuntu Bluetooth Settings, expose its SPP serial device, then scan again."
                 } else {
                     "No USB serial port detected. Check the cable and port; you can also enter the path manually."
                 });
+            }
+        }
+        if !model.sim && !model.replaying() {
+            ui.horizontal(|ui| {
+                ui.label("Connection settings");
+                ui.selectable_value(&mut model.manual, false, "Auto");
+                ui.selectable_value(&mut model.manual, true, "Manual");
+            });
+            if model.manual {
+                egui::ComboBox::from_label("OBD protocol")
+                    .selected_text(model.protocol.map_or("Detect automatically".into(), |protocol| format!("{protocol:?}")))
+                    .show_ui(ui, |ui| {
+                        ui.selectable_value(&mut model.protocol, None, "Detect automatically");
+                        for protocol in [
+                            cd_adapter::Protocol::J1850Pwm, cd_adapter::Protocol::J1850Vpw,
+                            cd_adapter::Protocol::Iso9141, cd_adapter::Protocol::KwpSlow, cd_adapter::Protocol::KwpFast,
+                            cd_adapter::Protocol::Can11Bit500, cd_adapter::Protocol::Can29Bit500,
+                            cd_adapter::Protocol::Can11Bit250, cd_adapter::Protocol::Can29Bit250,
+                        ] {
+                            ui.selectable_value(&mut model.protocol, Some(protocol), format!("{protocol:?}"));
+                        }
+                    });
+                ui.label("For an STN physical ECU, choose HS-CAN or MS-CAN in the explicit bus test below.");
             }
         }
         if !model.sim {
@@ -450,69 +476,7 @@ fn dtcs(ui: &mut Ui, model: &mut Model) {
 }
 
 fn live(ui: &mut Ui, model: &mut Model) {
-    section(
-        ui,
-        "Select a live parameter",
-        "Values are grouped by responding ECU. Unsupported PIDs are not shown as zero.",
-    );
-    let generic = cd_db::generic();
-    ui.add_enabled_ui(model.busy.is_none(), |ui| {
-        let old = model.pid;
-        egui::ComboBox::from_id_salt("pid")
-            .selected_text(generic.pid(model.pid).map_or_else(
-                || format!("{:02X}", model.pid),
-                |p| format!("{:02X} · {}", p.id, p.name),
-            ))
-            .show_ui(ui, |ui| {
-                for pid in &generic.pids {
-                    ui.selectable_value(
-                        &mut model.pid,
-                        pid.id,
-                        format!("{:02X} · {}", pid.id, pid.name),
-                    );
-                }
-            })
-            .response
-            .accessible_name("Live parameter");
-        if old != model.pid {
-            model.live.clear();
-        }
-    });
-    if let Some(description) = generic.pid(model.pid).map(|p| p.description.as_str()) {
-        ui.label(description);
-    }
-    if let Some((profile, description)) = model
-        .selected_profile()
-        .and_then(|p| p.pid_descriptions.get(&model.pid).map(|d| (p, d)))
-    {
-        ui.label(
-            RichText::new(format!(
-                "Profile note ({}): {description}",
-                if profile.verified {
-                    "verified profile"
-                } else {
-                    "unverified / synthetic"
-                }
-            ))
-            .color(TEAL),
-        );
-    }
-    ui.add_space(8.0);
-    ui.horizontal(|ui| {
-        if ui
-            .add_enabled(
-                model.connected && model.busy.is_none(),
-                egui::Button::new("Read sample"),
-            )
-            .clicked()
-        {
-            model.request_live();
-        }
-        ui.add_enabled(
-            model.connected,
-            egui::Checkbox::new(&mut model.auto_live, "Refresh every second"),
-        );
-    });
+    crate::dashboard::show(ui, model);
     for reading in &model.live {
         ui.monospace(reading);
     }

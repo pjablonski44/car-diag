@@ -1,4 +1,5 @@
 mod coding;
+mod dashboard;
 mod help;
 mod live;
 mod oem;

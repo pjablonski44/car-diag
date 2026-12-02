@@ -1,8 +1,9 @@
 use cd_diag::new_private_file;
 use cd_tpms::{
     rank_recording, read_json_log, read_speed_log, write_suggestions_csv, Analysis, Band, Capture,
-    CaptureOptions, Market, WheelCount,
+    CaptureOptions, Market, Recording, SensorId, SpeedSample, WheelCount,
 };
+use std::collections::BTreeMap;
 use std::{
     fs::File,
     io::{self, BufReader, Write},
@@ -50,8 +51,39 @@ struct CaptureRanking {
 }
 
 enum Event {
-    Progress(Analysis),
-    Complete(Result<(Option<Analysis>, String), String>),
+    Progress(Observation),
+    Complete(Result<(Option<Observation>, String), String>),
+}
+
+#[derive(Debug)]
+struct Observation {
+    analysis: Analysis,
+    timeline: BTreeMap<SensorId, Vec<[f64; 2]>>,
+}
+
+impl Observation {
+    fn from_recording(recording: &Recording, speed: &[SpeedSample], wheels: WheelCount) -> Self {
+        let analysis = rank_recording(recording, speed, wheels);
+        let start = recording
+            .samples
+            .iter()
+            .map(|frame| frame.time)
+            .min_by(f64::total_cmp)
+            .unwrap_or_default();
+        let mut timeline = BTreeMap::<_, Vec<_>>::new();
+        for frame in &recording.samples {
+            if let Some(pressure) = frame.pressure_kpa {
+                timeline
+                    .entry(frame.id)
+                    .or_default()
+                    .push([frame.time - start, pressure]);
+            }
+        }
+        for points in timeline.values_mut() {
+            points.sort_by(|a, b| a[0].total_cmp(&b[0]));
+        }
+        Self { analysis, timeline }
+    }
 }
 
 pub(crate) struct Worker {
@@ -142,7 +174,10 @@ impl Write for CaptureLog<'_> {
     }
 }
 
-fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analysis>, String)> {
+fn run(
+    job: Job,
+    mut progress: impl FnMut(Observation),
+) -> io::Result<(Option<Observation>, String)> {
     match job {
         Job::Check => {
             check_radio()?;
@@ -177,7 +212,7 @@ fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analy
                 capture.record_live(Path::new(RTL), &mut output, &stop, |recording| {
                     if last.is_none_or(|last| last.elapsed() >= Duration::from_secs(2)) {
                         last = Some(Instant::now());
-                        progress(rank_recording(recording, &[], wheels));
+                        progress(Observation::from_recording(recording, &[], wheels));
                     }
                 })?;
             let ended = if stop.load(Ordering::Relaxed) {
@@ -191,7 +226,7 @@ fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analy
                 _ => String::new(),
             };
             Ok((
-                Some(rank_recording(
+                Some(Observation::from_recording(
                     &recording,
                     &load_speed(options.speed)?,
                     wheels,
@@ -212,7 +247,7 @@ fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analy
             let recording = read_json_log(data.as_slice())?;
             let speed = read_speed_log(speed.as_slice())?;
             Ok((
-                Some(rank_recording(&recording, &speed, wheels)),
+                Some(Observation::from_recording(&recording, &speed, wheels)),
                 "Synthetic one-hour drive complete; no radio or vehicle was used.".into(),
             ))
         }
@@ -220,7 +255,7 @@ fn run(job: Job, mut progress: impl FnMut(Analysis)) -> io::Result<(Option<Analy
             let recording = read_json_log(BufReader::new(File::open(&raw)?))?;
             let speed = load_speed(speed)?;
             Ok((
-                Some(rank_recording(&recording, &speed, wheels)),
+                Some(Observation::from_recording(&recording, &speed, wheels)),
                 format!("Replayed {}. No radio or vehicle was used.", raw.display()),
             ))
         }
@@ -262,6 +297,10 @@ pub(crate) struct Model {
     pub speed_path: String,
     pub export_path: String,
     pub analysis: Option<Arc<Analysis>>,
+    pub timeline: BTreeMap<SensorId, Vec<[f64; 2]>>,
+    pub sensor: Option<SensorId>,
+    pub follow: bool,
+    pub cursor: f64,
     pub message: String,
     pub error: bool,
     pub busy: bool,
@@ -284,6 +323,10 @@ impl Default for Model {
             speed_path: String::new(),
             export_path: String::new(),
             analysis: None,
+            timeline: BTreeMap::new(),
+            sensor: None,
+            follow: true,
+            cursor: 0.0,
             message: String::new(),
             error: false,
             busy: false,
@@ -360,6 +403,7 @@ impl Model {
         };
         if started {
             self.analysis = None;
+            self.timeline.clear();
             self.source = if sim {
                 "Simulator (synthetic OBD speed)"
             } else {
@@ -385,6 +429,7 @@ impl Model {
                 "Reading the saved capture...",
             ) {
                 self.analysis = None;
+                self.timeline.clear();
                 self.source = source;
             }
         }
@@ -443,15 +488,15 @@ impl Model {
     pub fn update(&mut self) {
         while let Some(worker) = &self.worker {
             match worker.events.try_recv() {
-                Ok(Event::Progress(analysis)) => self.analysis = Some(Arc::new(analysis)),
+                Ok(Event::Progress(observation)) => self.apply_observation(observation),
                 Ok(Event::Complete(result)) => {
                     self.stop = None;
                     self.busy = false;
                     self.error = result.is_err();
                     match result {
                         Ok((analysis, message)) => {
-                            if let Some(analysis) = analysis {
-                                self.analysis = Some(Arc::new(analysis));
+                            if let Some(observation) = analysis {
+                                self.apply_observation(observation);
                             }
                             self.message = message;
                         }
@@ -467,6 +512,24 @@ impl Model {
                     self.message = "The TPMS worker stopped. Restart the application.".into();
                 }
             }
+        }
+    }
+
+    fn apply_observation(&mut self, observation: Observation) {
+        self.analysis = Some(Arc::new(observation.analysis));
+        self.timeline = observation.timeline;
+        if !self
+            .sensor
+            .is_some_and(|sensor| self.timeline.contains_key(&sensor))
+        {
+            self.sensor = self.timeline.keys().next().copied();
+        }
+        if self.follow {
+            self.cursor = self
+                .timeline
+                .values()
+                .filter_map(|points| points.last().map(|p| p[0]))
+                .fold(0.0, f64::max);
         }
     }
 }
@@ -585,6 +648,39 @@ mod tests {
     }
 
     #[test]
+    fn simulator_capture_and_import_use_the_same_pressure_timeline() {
+        let raw = std::env::temp_dir().join(format!(
+            "car-diag-tpms-timeline-{}.jsonl",
+            std::process::id()
+        ));
+        let wheels = WheelCount::Four;
+        let (live, _) = run(
+            Job::Simulate {
+                raw: Some(raw.clone()),
+                wheels,
+            },
+            |_| {},
+        )
+        .unwrap();
+        let (imported, _) = run(
+            Job::Replay {
+                raw: raw.clone(),
+                speed: None,
+                wheels,
+            },
+            |_| {},
+        )
+        .unwrap();
+        std::fs::remove_file(raw).unwrap();
+        let mut model = Model::default();
+        model.apply_observation(live.unwrap());
+        assert!(model.cursor > 0.0);
+        let timeline = std::mem::take(&mut model.timeline);
+        model.apply_observation(imported.unwrap());
+        assert_eq!(model.timeline, timeline);
+    }
+
+    #[test]
     fn capture_stop_retains_the_latest_ranking_until_completion() {
         let (jobs, input) = mpsc::sync_channel(1);
         let (output, events) = mpsc::channel();
@@ -610,7 +706,12 @@ mod tests {
         assert_eq!(band, Band::Mhz315);
         assert_eq!(protocols, [110, 203, 204]);
         assert_eq!(raw.as_deref(), Some(Path::new("capture.jsonl")));
-        output.send(Event::Progress(Analysis::default())).unwrap();
+        output
+            .send(Event::Progress(Observation {
+                analysis: Analysis::default(),
+                timeline: BTreeMap::new(),
+            }))
+            .unwrap();
         model.update();
         assert!(model.analysis.is_some());
         assert!(!model.analysis.as_ref().unwrap().has_speed);

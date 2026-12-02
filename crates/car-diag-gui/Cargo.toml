@@ -11,7 +11,10 @@ cd-sim.workspace = true
 cd-tpms.workspace = true
 cd-transport.workspace = true
 eframe = { version = "0.38.0", default-features = false, features = ["accesskit", "default_fonts", "glow", "links", "wayland", "x11"] }
+egui_plot = "0.39.0"
 pulldown-cmark = { version = "0.13", default-features = false }
+serde.workspace = true
+serde_json.workspace = true
 
 [dev-dependencies]
 egui_kittest = "0.38.0"

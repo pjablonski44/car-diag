@@ -65,6 +65,9 @@ pub(crate) struct Model {
     pub kind: Kind,
     pub serial: String,
     pub baud: u32,
+    pub manual: bool,
+    pub protocol: Option<cd_adapter::Protocol>,
+    pub tcp_port: String,
     pub tcp: String,
     pub replay: String,
     pub trace: String,
@@ -85,7 +88,7 @@ pub(crate) struct Model {
     pub backup: String,
     pub confirm_clear: bool,
     pub clearing: bool,
-    pub pid: u8,
+    pub dashboard: crate::dashboard::Dashboard,
     pub live: Vec<String>,
     pub live_batch: crate::live::Form,
     pub auto_live: bool,
@@ -112,6 +115,9 @@ impl Model {
             kind: Kind::Usb,
             serial: String::new(),
             baud: 38400,
+            manual: false,
+            protocol: None,
+            tcp_port: String::new(),
             tcp: String::new(),
             replay: String::new(),
             trace: String::new(),
@@ -132,7 +138,7 @@ impl Model {
             backup: String::new(),
             confirm_clear: false,
             clearing: false,
-            pid: 0x0c,
+            dashboard: crate::dashboard::Dashboard::default(),
             live: Vec::new(),
             live_batch: crate::live::Form::default(),
             auto_live: false,
@@ -162,6 +168,7 @@ impl Model {
                     self.clearing = false;
                     self.coding.applying = false;
                     match result {
+                        Ok(Data::Dashboard(samples)) => self.dashboard.apply_live(samples, time),
                         Ok(data) => self.apply(data),
                         Err(err) => {
                             self.auto_live = false;
@@ -185,8 +192,12 @@ impl Model {
             self.startup_scan = false;
             self.scan();
         }
-        if self.polling() && time >= self.next_live && self.request_live() {
-            self.next_live = time + 1.0;
+        let next = (self.polling() && time >= self.next_live)
+            .then(|| self.dashboard.next_pid())
+            .flatten();
+        if next.is_some_and(|pid| self.send(Job::Dashboard(vec![pid]), "Reading live PID")) {
+            self.dashboard.advance();
+            self.next_live = time + 0.2;
         }
     }
 
@@ -228,6 +239,18 @@ impl Model {
             Data::Validated(message) => self.validation = message,
             Data::Dtcs(codes) => self.dtcs = codes,
             Data::Live(rows) => self.live = rows,
+            Data::Dashboard(samples) => self.dashboard.apply(samples, 0.0),
+            Data::PidRecording(recording) => {
+                self.dashboard.recording = recording;
+                if recording {
+                    self.dashboard.reset();
+                }
+                self.auto_live = recording;
+            }
+            Data::PidLog(entries) => {
+                self.auto_live = false;
+                self.dashboard.load(entries);
+            }
             Data::Coding(output) => self.coding.apply(output),
             Data::Oem {
                 rows,
@@ -281,6 +304,8 @@ impl Model {
             self.vin = None;
             self.dtcs.clear();
             self.live.clear();
+            self.dashboard.reset();
+            self.dashboard.recording = false;
             self.clear_details.clear();
             self.oem.rows.clear();
             self.backup.clear();
@@ -329,33 +354,12 @@ impl Model {
         if self.connected || self.busy.is_some() {
             return;
         }
-        let endpoint = if self.sim {
-            Endpoint::Simulator
-        } else if self.replaying() {
-            Endpoint::Replay(PathBuf::from(self.replay.trim()))
-        } else {
-            match self.kind {
-                Kind::Tcp if !self.tcp.trim().is_empty() => {
-                    Endpoint::Tcp(self.tcp.trim().to_owned())
-                }
-                Kind::Tcp => {
-                    self.error =
-                        Some("Enter the host and port shown in the adapter's manual.".into());
-                    return;
-                }
-                _ if !self.serial.trim().is_empty() => {
-                    Endpoint::Serial(PathBuf::from(self.serial.trim()), self.baud, self.kind)
-                }
-                _ => {
-                    self.error = Some("Choose a detected port or enter its device path. Open Help for setup steps.".into());
-                    return;
-                }
+        let endpoint = match self.endpoint() {
+            Ok(endpoint) => endpoint,
+            Err(error) => {
+                self.error = Some(error.into());
+                return;
             }
-        };
-        let endpoint = if !self.replaying() && !self.trace.trim().is_empty() {
-            Endpoint::Record(Box::new(endpoint), PathBuf::from(self.trace.trim()))
-        } else {
-            endpoint
         };
         let profile = if self.sim {
             Some("simulator".into())
@@ -367,6 +371,68 @@ impl Model {
             Job::Connect(endpoint, profile),
             "Running the read-only connection test",
         );
+    }
+
+    fn endpoint(&self) -> Result<Endpoint, &'static str> {
+        let mut endpoint = if self.sim {
+            Endpoint::Simulator
+        } else if self.replaying() {
+            Endpoint::Replay(PathBuf::from(self.replay.trim()))
+        } else {
+            match self.kind {
+                Kind::Tcp => {
+                    let host = self.tcp.trim();
+                    let port = self
+                        .tcp_port
+                        .trim()
+                        .parse::<std::num::NonZeroU16>()
+                        .map_err(|_| "Enter the TCP port (1–65535) shown in the adapter manual.")?;
+                    if host.is_empty() || host.chars().any(char::is_whitespace) {
+                        return Err("Enter the adapter IP address or hostname.");
+                    }
+                    let address = if let Ok(ip) = host.parse::<std::net::IpAddr>() {
+                        std::net::SocketAddr::new(ip, port.get()).to_string()
+                    } else if host
+                        .bytes()
+                        .all(|c| c.is_ascii_alphanumeric() || c == b'.' || c == b'-')
+                    {
+                        format!("{host}:{port}")
+                    } else {
+                        return Err("Enter a valid adapter IP address or hostname.");
+                    };
+                    Endpoint::Tcp(address)
+                }
+                _ => {
+                    let port = if self.manual || !self.serial.is_empty() {
+                        self.serial.trim()
+                    } else {
+                        self.visible_ports().next().map_or("", String::as_str)
+                    };
+                    if !port.starts_with("/dev/") {
+                        return Err("Choose a detected port or enter a /dev/ device path.");
+                    }
+                    if self.manual && !(1200..=1_000_000).contains(&self.baud) {
+                        return Err("Enter a baud rate between 1200 and 1000000.");
+                    }
+                    Endpoint::Serial(
+                        PathBuf::from(port),
+                        if self.manual { self.baud } else { 38400 },
+                        self.kind,
+                        !self.manual,
+                    )
+                }
+            }
+        };
+        if let Some(protocol) = self
+            .protocol
+            .filter(|_| !self.sim && !self.replaying() && self.manual)
+        {
+            endpoint = Endpoint::FixedProtocol(Box::new(endpoint), protocol);
+        }
+        if !self.replaying() && !self.trace.trim().is_empty() {
+            endpoint = Endpoint::Record(Box::new(endpoint), PathBuf::from(self.trace.trim()));
+        }
+        Ok(endpoint)
     }
 
     pub fn confirm_and_clear(&mut self) {
@@ -388,11 +454,16 @@ impl Model {
     }
 
     pub fn polling(&self) -> bool {
-        self.connected && self.auto_live && self.screen == Screen::Live
+        self.connected
+            && self.auto_live
+            && (self.screen == Screen::Live || self.dashboard.recording)
     }
 
     pub fn request_live(&mut self) -> bool {
-        self.connected && self.send(Job::Live(self.pid), "Reading live PID")
+        let pids = self.dashboard.pids();
+        self.connected
+            && !pids.is_empty()
+            && self.send(Job::Dashboard(pids), "Reading selected live PIDs")
     }
 
     pub fn replaying(&self) -> bool {
@@ -402,7 +473,7 @@ impl Model {
     pub fn navigate(&mut self, screen: Screen) {
         if self.screen != screen {
             self.confirm_clear = false;
-            self.auto_live = false;
+            self.auto_live = self.dashboard.recording;
             self.screen = screen;
         }
     }
@@ -418,6 +489,23 @@ impl Model {
 #[cfg(test)]
 pub(crate) mod tests {
     use super::*;
+
+    #[test]
+    fn manual_connection_validates_transport_parameters_before_dispatch() {
+        let (mut model, jobs, _) = fixture();
+        model.manual = true;
+        model.serial = "/dev/ttyUSB0".into();
+        model.baud = 0;
+        model.connect();
+        assert!(jobs.try_recv().is_err());
+        assert!(model.error.as_deref().unwrap().contains("baud rate"));
+        model.kind = Kind::Tcp;
+        model.tcp = "::1".into();
+        model.tcp_port = "35000".into();
+        assert!(matches!(model.endpoint(), Ok(Endpoint::Tcp(address)) if address == "[::1]:35000"));
+        model.tcp_port = "0".into();
+        assert!(model.endpoint().is_err());
+    }
 
     pub(crate) fn fixture() -> (
         Model,

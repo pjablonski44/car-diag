@@ -2,6 +2,7 @@ use crate::state::{Model, Screen};
 use crate::tpms::BandSource;
 use cd_tpms::{Band, Market, WheelCount};
 use eframe::egui::{self, Ui};
+use egui_plot::{Line, Plot, VLine};
 
 pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
     ui.heading("Receive-only wheel sensor capture");
@@ -178,6 +179,65 @@ pub(crate) fn show(ui: &mut Ui, model: &mut Model) {
         .clicked()
     {
         tpms.export();
+    }
+    if !tpms.timeline.is_empty() {
+        ui.heading("Sensor pressure timeline");
+        egui::ComboBox::from_label("Sensor ID")
+            .selected_text(
+                tpms.sensor
+                    .map_or_else(|| "Select".into(), |sensor| format!("{sensor:08X}")),
+            )
+            .show_ui(ui, |ui| {
+                for &sensor in tpms.timeline.keys() {
+                    ui.selectable_value(&mut tpms.sensor, Some(sensor), format!("{sensor:08X}"));
+                }
+            });
+        let end = tpms
+            .timeline
+            .values()
+            .filter_map(|points| points.last().map(|p| p[0]))
+            .fold(0.0, f64::max);
+        ui.checkbox(&mut tpms.follow, "Follow latest sensor frame");
+        if tpms.follow {
+            tpms.cursor = tpms
+                .sensor
+                .and_then(|sensor| tpms.timeline.get(&sensor))
+                .and_then(|points| points.last())
+                .map_or(end, |point| point[0]);
+        }
+        let label = ui.label("Timeline position (seconds)");
+        if ui
+            .add(egui::Slider::new(&mut tpms.cursor, 0.0..=end))
+            .labelled_by(label.id)
+            .changed()
+        {
+            tpms.follow = false;
+        }
+        if let Some((sensor, points)) = tpms
+            .sensor
+            .and_then(|sensor| tpms.timeline.get(&sensor).map(|points| (sensor, points)))
+        {
+            Plot::new("tpms-pressure")
+                .height(180.0)
+                .x_axis_label("Elapsed seconds")
+                .y_axis_label("Pressure (kPa)")
+                .allow_drag([true, false])
+                .allow_zoom([true, false])
+                .allow_scroll([true, false])
+                .show(ui, |plot| {
+                    plot.line(Line::new(format!("{sensor:08X}"), points.clone()));
+                    plot.vline(VLine::new("Timeline position", tpms.cursor));
+                    let right = tpms.cursor.max(120.0);
+                    if tpms.follow {
+                        plot.set_plot_bounds_x(right - 120.0..=right);
+                    }
+                });
+            if let Some([seconds, pressure]) =
+                points.iter().rev().find(|point| point[0] <= tpms.cursor)
+            {
+                ui.label(format!("{pressure:.1} kPa at {seconds:.1} s"));
+            }
+        }
     }
 }
 

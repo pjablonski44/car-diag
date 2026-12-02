@@ -255,6 +255,22 @@ impl<T: Transport> Adapter<T> {
         Ok(detected)
     }
 
+    pub fn select_standard_protocol(&mut self, protocol: Protocol) -> Result<(), Error> {
+        let number = match protocol {
+            Protocol::J1850Pwm => 1,
+            Protocol::J1850Vpw => 2,
+            Protocol::Iso9141 => 3,
+            Protocol::KwpSlow => 4,
+            Protocol::KwpFast => 5,
+            Protocol::Can11Bit500 => 6,
+            Protocol::Can29Bit500 => 7,
+            Protocol::Can11Bit250 => 8,
+            Protocol::Can29Bit250 => 9,
+            _ => return Err(Error::Rejected("unsupported manual OBD protocol".into())),
+        };
+        self.expect_ok(&format!("ATSP{number}"))
+    }
+
     pub fn set_header(&mut self, id: u32) -> Result<(), Error> {
         let width = self.validate_can_id(id)?;
         self.expect_ok(&format!("ATSH{id:0width$X}"))

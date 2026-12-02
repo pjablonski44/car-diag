@@ -30,18 +30,27 @@ pub(crate) enum Kind {
 
 #[derive(Debug)]
 pub(crate) enum Endpoint {
-    Serial(PathBuf, u32, Kind),
+    Serial(PathBuf, u32, Kind, bool),
     Tcp(String),
     Simulator,
     Replay(PathBuf),
     Record(Box<Endpoint>, PathBuf),
+    FixedProtocol(Box<Endpoint>, Protocol),
 }
 
 impl Endpoint {
     fn underlying(&self) -> &Self {
         match self {
-            Self::Record(inner, _) => inner.underlying(),
+            Self::Record(inner, _) | Self::FixedProtocol(inner, _) => inner.underlying(),
             _ => self,
+        }
+    }
+
+    fn protocol(&self) -> Option<Protocol> {
+        match self {
+            Self::Record(inner, _) => inner.protocol(),
+            Self::FixedProtocol(_, protocol) => Some(*protocol),
+            _ => None,
         }
     }
 }
@@ -55,7 +64,10 @@ pub(crate) enum Job {
     Vin,
     Dtcs,
     Clear { backup: PathBuf },
-    Live(u8),
+    Dashboard(Vec<u8>),
+    StartPidLog(PathBuf),
+    StopPidLog,
+    ImportPidLog(PathBuf),
     Coding(crate::coding::Action),
     Oem(crate::oem::Action, bool),
     Validate(PathBuf),
@@ -74,6 +86,9 @@ pub(crate) enum Data {
     Dtcs(Vec<DtcRow>),
     Clear(ClearReport),
     Live(Vec<String>),
+    Dashboard(Vec<crate::dashboard::Sample>),
+    PidRecording(bool),
+    PidLog(Vec<crate::dashboard::Entry>),
     Coding(crate::coding::Output),
     Validated(String),
     Oem {
@@ -125,10 +140,15 @@ struct Session {
     adapter: Link,
     protocol: Protocol,
     replay: bool,
+    fixed_protocol: Option<Protocol>,
+    pid_log: Option<File>,
 }
 
 fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
     match job {
+        Job::ImportPidLog(path) => crate::dashboard::import(&path)
+            .map(Data::PidLog)
+            .map_err(|err| err.to_string()),
         Job::Validate(path) => {
             let profile = VehicleProfile::load(&path).map_err(|err| err.to_string())?;
             Ok(Data::Validated(format!(
@@ -145,10 +165,12 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                 .as_mut()
                 .ok_or("Run a successful connection test first.")?;
             let (mut rows, result) = crate::oem::execute(&mut link.adapter, action, sim);
-            let reset = link
-                .adapter
-                .initialize()
-                .and_then(|_| link.adapter.detect_protocol());
+            let reset = link.adapter.initialize().and_then(|_| {
+                if let Some(protocol) = link.fixed_protocol {
+                    link.adapter.select_standard_protocol(protocol)?;
+                }
+                link.adapter.detect_protocol()
+            });
             let reconnected = match reset {
                 Ok(negotiated) => {
                     link.protocol = negotiated.protocol;
@@ -214,7 +236,26 @@ fn execute(session: &mut Option<Session>, job: Job) -> Answer<Data> {
                 Job::Vin => vin(link).map(Data::Vin),
                 Job::Dtcs => dtcs(link).map(Data::Dtcs),
                 Job::DtcsFiltered(category) => read_dtcs(link, Some(category)).map(Data::Dtcs),
-                Job::Live(pid) => live(link, pid).map(Data::Live),
+                Job::StartPidLog(path) => {
+                    link.pid_log =
+                        Some(crate::dashboard::open_log(&path).map_err(|err| err.to_string())?);
+                    Ok(Data::PidRecording(true))
+                }
+                Job::StopPidLog => {
+                    link.pid_log = None;
+                    Ok(Data::PidRecording(false))
+                }
+                Job::Dashboard(pids) => {
+                    let samples: Vec<_> = pids
+                        .into_iter()
+                        .map(|pid| crate::dashboard::read_sample(&mut link.adapter, pid))
+                        .collect();
+                    if let Some(file) = &mut link.pid_log {
+                        crate::dashboard::record(file, &samples)
+                            .map_err(|err| format!("Could not append PID log: {err}"))?;
+                    }
+                    Ok(Data::Dashboard(samples))
+                }
                 Job::LiveBatch(request) => {
                     crate::live::run(&mut link.adapter, request, link.replay)
                         .map(Data::Live)
@@ -269,18 +310,19 @@ fn connect(
     details: &mut Vec<String>,
 ) -> Answer<Session> {
     let transport = open_transport(&endpoint)?;
-    test_connection(transport, endpoint.underlying(), profile, details)
+    test_connection(transport, &endpoint, profile, details)
 }
 
 fn open_transport(endpoint: &Endpoint) -> Answer<Box<dyn Transport>> {
     let transport: Box<dyn Transport> = match endpoint {
-        Endpoint::Serial(path, baud, kind) => Box::new(SerialTransport::open(path, *baud, TRANSPORT_TIMEOUT)
+        Endpoint::Serial(path, baud, kind, _) => Box::new(SerialTransport::open(path, *baud, TRANSPORT_TIMEOUT)
             .map_err(|err| serial_hint(path, *kind, &err))?),
         Endpoint::Tcp(address) => Box::new(connect_tcp(address.as_str(), TRANSPORT_TIMEOUT)
             .map_err(|err| format!("Could not connect to {address}: {err}. Join the adapter's Wi-Fi and check its host and port in the manual."))?),
         Endpoint::Simulator => Box::new(cd_sim::Vehicle::default().stationary(true).transport()),
         Endpoint::Replay(path) => Box::new(replay(BufReader::new(File::open(path).map_err(|err| err.to_string())?)).map_err(|err| err.to_string())?),
         Endpoint::Record(inner, path) => Box::new(RecordingTransport::new(open_transport(inner)?, cd_diag::new_private_file(path).map_err(|err| err.to_string())?)),
+        Endpoint::FixedProtocol(inner, _) => return open_transport(inner),
     };
     Ok(transport)
 }
@@ -292,9 +334,14 @@ fn test_connection(
     details: &mut Vec<String>,
 ) -> Answer<Session> {
     let mut adapter = Adapter::new(transport, COMMAND_TIMEOUT);
-    let identity = match endpoint {
-        Endpoint::Serial(path, baud, kind) => {
-            let (identity, working_baud) = adapter.initialize_serial(*baud).map_err(|err| {
+    let identity = match endpoint.underlying() {
+        Endpoint::Serial(path, baud, kind, auto) => {
+            let initialization = if *auto {
+                adapter.initialize_serial(*baud)
+            } else {
+                adapter.initialize().map(|identity| (identity, *baud))
+            };
+            let (identity, working_baud) = initialization.map_err(|err| {
                 let mut steps = format!("Adapter did not initialize on {}: {err}. Check the adapter's power, close other diagnostics apps, and enter the baud from its manual.", path.display());
                 if let Some(holder) = port_service(path) { steps.push_str(&format!(" {holder} currently holds this port.")); }
                 if *kind == Kind::Bluetooth { steps.push_str(&format!(" {}", bluetooth_hint())); }
@@ -319,7 +366,18 @@ fn test_connection(
         Ok(volts) => format!("Adapter supply: {volts:.1} V"),
         Err(err) => format!("Adapter supply measurement unavailable: {err}"),
     });
+    let fixed_protocol = endpoint.protocol();
+    if let Some(protocol) = fixed_protocol {
+        adapter
+            .select_standard_protocol(protocol)
+            .map_err(|err| format!("Could not select {protocol:?}: {err}"))?;
+    }
     let protocol = adapter.detect_protocol().map_err(|err| format!("Adapter replied but the vehicle protocol could not be confirmed: {err}. Check ignition, OBD plug seating, and vehicle compatibility."))?.protocol;
+    if fixed_protocol.is_some_and(|fixed| fixed != protocol) {
+        return Err(format!(
+            "Adapter negotiated {protocol:?} instead of the selected protocol."
+        ));
+    }
     details.push(format!("Vehicle protocol: {protocol:?}"));
     let targets: Vec<_> = profile
         .into_iter()
@@ -361,7 +419,9 @@ fn test_connection(
     Ok(Session {
         adapter,
         protocol,
-        replay: matches!(endpoint, Endpoint::Replay(_)),
+        replay: matches!(endpoint.underlying(), Endpoint::Replay(_)),
+        fixed_protocol,
+        pid_log: None,
     })
 }
 
@@ -424,21 +484,6 @@ fn read_dtcs(link: &mut Session, selected: Option<usize>) -> Answer<Vec<DtcRow>>
         }
     }
     Ok(rows)
-}
-
-fn live(link: &mut Session, pid: u8) -> Answer<Vec<String>> {
-    let replies = read::pid(&mut link.adapter, pid).map_err(|err| err.to_string())?;
-    if replies.is_empty() {
-        return Ok(vec!["No reply / unsupported on this vehicle.".into()]);
-    }
-    Ok(replies
-        .into_iter()
-        .map(|reply| {
-            let location = source(reply.source);
-            let value = format_pid(pid, reply.value.map_err(|err| err.to_string()));
-            format!("{location} · {value}")
-        })
-        .collect())
 }
 
 pub(crate) fn format_pid(pid: u8, value: Result<Vec<u8>, String>) -> String {
@@ -664,7 +709,7 @@ mod tests {
             matches!(execute(&mut session, Job::Dtcs), Ok(Data::Dtcs(rows)) if rows.iter().any(|row| row.text.contains("P0300")))
         );
         assert!(
-            matches!(execute(&mut session, Job::Live(0x0c)), Ok(Data::Live(rows)) if rows.iter().any(|row| row.contains("rpm")))
+            matches!(execute(&mut session, Job::Dashboard(vec![0x0c])), Ok(Data::Dashboard(samples)) if samples.iter().any(|sample| sample.rows.iter().any(|row| row.contains("rpm"))))
         );
     }
 }
