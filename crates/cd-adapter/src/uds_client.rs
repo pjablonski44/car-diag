@@ -1,4 +1,4 @@
-use crate::{Adapter, Error, Transport};
+use crate::{Adapter, Error, Protocol, Transport};
 use cd_protocol::{
     obd,
     uds::{self, Reply, Request, Session},
@@ -85,6 +85,10 @@ impl<T: Transport> Adapter<T> {
             });
         }
         if self.uds_bus != Some(target.bus) {
+            let keep_hs_250 = target.bus == CanBus::HsCan
+                && self
+                    .protocol
+                    .is_some_and(|detected| detected.protocol == Protocol::Can11Bit250);
             // A fixed bus, filter and physical header cannot be reused by the
             // functional OBD clear service.
             self.protocol = None;
@@ -92,7 +96,9 @@ impl<T: Transport> Adapter<T> {
             self.uds_bus = None;
             self.capabilities.can_flow_control = false;
             self.capabilities.can_rx_filter = false;
-            if self.capabilities.reports_stn {
+            if keep_hs_250 {
+                self.select_standard_protocol(Protocol::Can11Bit250)?;
+            } else if self.capabilities.reports_stn {
                 self.select_stn_bus(target.bus)?;
             } else if !self.probe_ok("ATSP6")? {
                 return Err(Error::BusUnavailable(target.bus));
@@ -217,6 +223,44 @@ mod tests {
     use super::*;
     use cd_transport::MemoryTransport;
     use std::time::Duration;
+
+    #[test]
+    fn physical_hs_probe_keeps_the_detected_250_kbit_protocol() {
+        for stn in [false, true] {
+            let mut headers = false;
+            let transport = MemoryTransport::new(move |command: &[u8]| {
+                let reply = match command {
+                    b"ATZ" | b"ATI" => "ELM327",
+                    b"STI" if stn => "STN1170",
+                    b"STI" => "?",
+                    b"ATDPN" => "A8",
+                    b"ATH1" => {
+                        headers = true;
+                        "OK"
+                    }
+                    b"0100" if headers => "7E8 06 41 00 BE 1F A8 13",
+                    b"0100" => "41 00 BE 1F A8 13",
+                    b"ATSP6" | b"STP33" => panic!("switched away from the working 250 kbit/s bus"),
+                    _ => "OK",
+                };
+                Ok(format!("{reply}\r>").into_bytes())
+            });
+            let mut adapter = Adapter::new(transport, Duration::from_millis(100));
+            adapter.initialize().unwrap();
+            assert_eq!(
+                adapter.detect_protocol().unwrap().protocol,
+                Protocol::Can11Bit250
+            );
+            let mut target = adapter
+                .uds(UdsTarget {
+                    bus: CanBus::HsCan,
+                    request_id: 0x7e0,
+                    response_id: 0x7e8,
+                })
+                .unwrap();
+            assert_eq!(target.read_pid(0).unwrap(), [0xbe, 0x1f, 0xa8, 0x13]);
+        }
+    }
 
     fn adapter(stn: bool, ms: bool) -> Adapter<impl Transport> {
         Adapter::new(
