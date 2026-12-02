@@ -1,3 +1,4 @@
+| EU Golf Plus derivatives | Golf Plus and its successor Golf Sportsvan are separate entries. Country-specific CrossGolf, Golf Plus MultiFuel and LPG BiFuel ranges still need reconciliation; LPG is outside the current schema. |
 # Volkswagen catalog coverage and gaps
 
 Volkswagen is [rank 4](brands.md). The [catalog](../../crates/cd-db/catalog/volkswagen.json) covers Volkswagen-badged passenger and selected commercial models and fuel variants. It is an inventory, not a statement of diagnostic or coding compatibility.

@@ -870,6 +870,28 @@
       ]
     },
     {
+      "model": "Golf Plus",
+      "generation": "First generation",
+      "years": {"start": 2005, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/v/201300/", "note": "ADAC dates the German 1.9 TDI from January 2005."},
+        {"url": "https://de.wikipedia.org/wiki/VW_Golf_Plus", "note": "The engine chronology lists TDI variants through January 2014."}
+      ]
+    },
+    {
+      "model": "Golf Plus",
+      "generation": "First generation",
+      "years": {"start": 2005, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.volkswagen-newsroom.com/en/golf-plus-3604", "note": "Volkswagen documents the Golf Plus as a separate model in the range."},
+        {"url": "https://de.wikipedia.org/wiki/VW_Golf_Plus", "note": "The engine chronology documents original and facelift petrol variants through January 2014."}
+      ]
+    },
+    {
       "model": "Golf R",
       "generation": "Mk6",
       "years": {"start": 2012, "end": 2013},
@@ -922,6 +944,26 @@
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Golf SportWagen, Golf SportWagen 4motion)."},
         {"url": "https://www.cars.com/research/volkswagen-golf_sportwagen/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Golf Sportsvan",
+      "generation": "AUV",
+      "years": {"start": 2014, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.volkswagen.de/de/besitzer-und-service/ueber-ihr-auto/vorgaengermodelle/mpv/golf-sportsvan.html", "note": "Volkswagen Germany dates the AUV series and lists its original and facelift TDI engines."}
+      ]
+    },
+    {
+      "model": "Golf Sportsvan",
+      "generation": "AUV",
+      "years": {"start": 2014, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.volkswagen.de/de/besitzer-und-service/ueber-ihr-auto/vorgaengermodelle/mpv/golf-sportsvan.html", "note": "Volkswagen Germany dates the AUV series and lists its original and facelift TSI engines."}
       ]
     },
     {

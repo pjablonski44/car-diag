@@ -296,6 +296,23 @@ mod tests {
     }
 
     #[test]
+    fn volkswagen_catalog_covers_eu_golf_plus_and_sportsvan() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/volkswagen.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (model, first, last) in [("Golf Plus", 2005, 2014), ("Golf Sportsvan", 2014, 2020)] {
+            for fuel in [Fuel::Petrol, Fuel::Diesel] {
+                assert!(catalog.entries.iter().any(|entry| {
+                    entry.model == model
+                        && entry.markets.contains(&Market::Eu)
+                        && entry.fuel == fuel
+                        && entry.years.start <= first
+                        && entry.years.end >= last
+                }));
+            }
+        }
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
