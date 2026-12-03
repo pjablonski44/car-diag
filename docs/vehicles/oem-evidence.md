@@ -149,6 +149,15 @@ The replay tests use five pinned MY2017 replies, including negative and zero cur
 - **CLI:** `car-diag-cli --sim uds read 3203 --overlay renault-zoe-2017 --ecu power-electronics`. Read `3204` for current.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `renault-zoe-2017`, `power-electronics`, and `3203` or `3204`.
 
+## Eighth bundled overlay: 2020 Opel Corsa-e
+
+The [2020 Corsa-e overlay](../../crates/cd-db/overlays/opel-corsa-e-2020.json) uses only UDS `0x22` reads at physical 11-bit CAN `0x6B4 → 0x694`. DID `D410` reports calibrated high-voltage battery charge (raw ÷ 512 percent); DID `D815` reports high-voltage battery voltage (raw ÷ 16 V). Both read unsigned 16-bit big-endian counts after the SID and DID echo. The [pinned OBDb signalset](https://github.com/OBDb/VauxhallOpel-Corsa-e/blob/361c8038247726d5e66dc94e6bc65b6d127917dd/signalsets/v3/default.json) supplies the decoders, and the [MY2020 command support file](https://github.com/OBDb/VauxhallOpel-Corsa-e/blob/361c8038247726d5e66dc94e6bc65b6d127917dd/tests/test_cases/2020/command_support.yaml) lists both addressed requests, matching the reply ID in all four replayed frames.
+
+The source groups the Opel and Vauxhall Corsa-e and does not establish which badge, market, pack revision, ECU software or diagnostic-port access conditions apply to the MY2020 captures. The overlay is blocked outside simulation. No hardware was tested by this project, and the evidence does not establish support for other years or for other Stellantis models.
+
+- **CLI:** `car-diag-cli --sim uds read D410 --overlay opel-corsa-e-2020 --ecu hv-battery`. Read `D815` for voltage.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `opel-corsa-e-2020`, `hv-battery`, and `D410` or `D815`.
+
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
 [gts]: https://www.techdoc-toyota.com/api/diagnostic-tools/resource/td4-assets/diagnostic-tools/software-file/7/GTS+%20Independent%20User%20Guide.pdf

@@ -517,6 +517,14 @@ mod tests {
                 " A",
                 -10.0,
             ),
+            (
+                "opel-corsa-e-2020",
+                "hv-battery",
+                0xd410,
+                "Calibrated state of charge: ",
+                " %",
+                58.5,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,
