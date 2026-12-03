@@ -603,6 +603,79 @@ mod tests {
     }
 
     #[test]
+    fn chevrolet_powertrain_variants_cover_every_catalog_year() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/chevrolet.json");
+        let catalog = Catalog::load(path).unwrap();
+        for entry in &catalog.entries {
+            for year in entry.years.start..=entry.years.end {
+                assert!(
+                    entry
+                        .engines
+                        .iter()
+                        .flatten()
+                        .any(|engine| (engine.years.start..=engine.years.end).contains(&year)),
+                    "{} {} {:?} {:?} {year}",
+                    entry.model,
+                    entry.generation,
+                    entry.markets,
+                    entry.fuel
+                );
+            }
+        }
+
+        for (model, market, fuel, year, expected) in [
+            (
+                "Corvette",
+                Market::Eu,
+                Fuel::PetrolHybrid,
+                2025,
+                &[473.0][..],
+            ),
+            (
+                "Volt",
+                Market::Eu,
+                Fuel::PetrolPlugInHybrid,
+                2011,
+                &[111.0][..],
+            ),
+            (
+                "Monte Carlo",
+                Market::Us,
+                Fuel::Petrol,
+                1997,
+                &[119.0, 160.0][..],
+            ),
+            (
+                "Monte Carlo",
+                Market::Us,
+                Fuel::Petrol,
+                1998,
+                &[119.0, 149.0][..],
+            ),
+            (
+                "Silverado EV",
+                Market::Us,
+                Fuel::Electric,
+                2024,
+                &[380.0, 562.0][..],
+            ),
+        ] {
+            let mut power: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model && entry.markets == [market] && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .filter_map(|engine| engine.power_kw)
+                .collect();
+            power.sort_by(f64::total_cmp);
+            assert_eq!(power, expected, "{model} {year}");
+        }
+    }
+
+    #[test]
     fn loads_chevrolet_catalog() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/chevrolet.json");
         let catalog = Catalog::load(path).unwrap();
