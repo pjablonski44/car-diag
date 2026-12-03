@@ -3097,6 +3097,17 @@ mod tests {
                 "{model} {generation} {year} {code}"
             );
         }
+        for year in [2015, 2016] {
+            let mut llt_outputs: Vec<_> = engines("Acadia", "First generation", Fuel::Petrol, year)
+                .into_iter()
+                .filter(|engine| {
+                    engine.code.as_deref() == Some("LLT") && engine.displacement_l == Some(3.6)
+                })
+                .map(|engine| engine.power_kw.unwrap())
+                .collect();
+            llt_outputs.sort_by(f64::total_cmp);
+            assert_eq!(llt_outputs, [210.0, 215.0], "{year}");
+        }
         let acadia = engines("Acadia", "Second generation", Fuel::Petrol, 2017);
         assert!(acadia.iter().any(|engine| {
             engine.code.as_deref() == Some("LGX") && engine.power_kw == Some(231.0)

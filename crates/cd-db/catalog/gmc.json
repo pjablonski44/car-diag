@@ -10,7 +10,8 @@
       "fuel": "petrol",
       "engines": [
         {"code": "LY7", "displacement_l": 3.6, "power_kw": 205, "fuel": "petrol", "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://gmauthority.com/blog/gm/gmc/acadia/", "note": "US first-generation Acadia launch V6. 3564 cc. 275 hp."}]},
-        {"code": "LLT", "displacement_l": 3.6, "power_kw": 215, "fuel": "petrol", "years": {"start": 2009, "end": 2016}, "source": [{"url": "https://gmauthority.com/blog/gm/gmc/acadia/", "note": "US first-generation Acadia direct-injected V6 from MY2009. 3564 cc. 288 hp."}]}
+        {"code": "LLT", "displacement_l": 3.6, "power_kw": 215, "fuel": "petrol", "years": {"start": 2009, "end": 2016}, "source": [{"url": "https://gmauthority.com/blog/gm/gmc/acadia/", "note": "US first-generation Acadia direct-injected V6 from MY2009. 3564 cc. 288 hp."}, {"url": "https://consumerguide.com/gmc/2015-acadia/", "note": "The MY2015 Denali makes 288 hp, while the other trims make 281 hp."}, {"url": "https://www.kbb.com/gmc/acadia/2016/specs/", "note": "MY2016 US trim specifications retain the 288 hp Denali rating."}]},
+        {"code": "LLT", "displacement_l": 3.6, "power_kw": 210, "fuel": "petrol", "years": {"start": 2015, "end": 2016}, "source": [{"url": "https://consumerguide.com/gmc/2015-acadia/", "note": "MY2015 non-Denali trims use the 281 hp calibration of the 3.6 V6."}, {"url": "https://www.kbb.com/gmc/acadia/2016/specs/", "note": "MY2016 SL, SLE and SLT trims are rated at 281 hp, separately from the Denali."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Acadia AWD, Acadia FWD)."},
