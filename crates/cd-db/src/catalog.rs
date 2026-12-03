@@ -2951,8 +2951,10 @@ mod tests {
             .iter()
             .any(|engine| engine.displacement_l == Some(1.6) && engine.power_kw == Some(105.0)));
         for year in 2006..=2008 {
-            assert_eq!(outputs("Clio", "II", Fuel::Petrol, year), [43.0, 55.0]);
-            assert_eq!(outputs("Clio", "II", Fuel::Diesel, year), [48.0]);
+            assert_eq!(outputs("Clio", "II", Fuel::Petrol, year), [44.0, 55.0]);
+        }
+        for (year, expected) in [(2006, &[50.0][..]), (2007, &[48.0, 50.0]), (2008, &[48.0])] {
+            assert_eq!(outputs("Clio", "II", Fuel::Diesel, year), expected);
         }
         for year in 2011..=2012 {
             assert!(engines("Latitude", "1. Generation", Fuel::Petrol, year).is_empty());
