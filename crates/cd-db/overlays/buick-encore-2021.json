@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "buick-encore-2021",
+  "vehicle": {
+    "make": "Buick",
+    "model": "Encore",
+    "year": 2021,
+    "engine": "Engine variant unverified"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb MY2021 Buick Encore command support: https://github.com/OBDb/Buick-Encore/blob/2927f41a648dd65bdb15df7429ada275cc4fec41/tests/test_cases/2021/command_support.yaml. Market, engine variant and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "engine",
+      "name": "Engine control module",
+      "bus": "hs-can",
+      "request_id": 2016,
+      "response_id": 2024,
+      "dids": [
+        {
+          "did": 4417,
+          "description": "Ignition 1 voltage",
+          "hints": ["This is the voltage reported for the Ignition 1 circuit."],
+          "source": "OBDb MY2021 capture: https://github.com/OBDb/Buick-Encore/blob/2927f41a648dd65bdb15df7429ada275cc4fec41/tests/test_cases/2021/commands/7E0.7E8.221141.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Ignition 1 voltage", "unit": "V", "offset": 0, "width": 1, "scale": 0.1, "bias": 0}
+          ]
+        },
+        {
+          "did": 4436,
+          "description": "Calculated engine oil temperature",
+          "hints": ["This is an ECU calculation, not a direct oil temperature measurement."],
+          "source": "OBDb MY2021 capture: https://github.com/OBDb/Buick-Encore/blob/2927f41a648dd65bdb15df7429ada275cc4fec41/tests/test_cases/2021/commands/7E0.7E8.221154.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Calculated engine oil temperature", "unit": "°C", "offset": 0, "width": 1, "scale": 1, "bias": -40}
+          ]
+        }
+      ]
+    }
+  ]
+}

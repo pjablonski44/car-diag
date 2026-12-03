@@ -22,6 +22,7 @@ const BORN: &str = "cupra-born-2022";
 const LEON: &str = "seat-leon-2018";
 const DUSTER: &str = "dacia-duster-2018";
 const PEUGEOT_208: &str = "peugeot-208-2021";
+const ENCORE: &str = "buick-encore-2021";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -628,6 +629,36 @@ fn peugeot_208_decodes_pinned_2021_engine_replies() {
     }
 }
 
+#[test]
+fn encore_decodes_pinned_2021_engine_replies() {
+    for (response, expected) in [
+        (&b"7E80462114100\r>"[..], 0.0),
+        (&b"7E8046211418B\r>"[..], 13.9),
+    ] {
+        assert_capture(
+            ENCORE,
+            "engine",
+            (0x7e0, 0x7e8),
+            0x1141,
+            response,
+            &[("Ignition 1 voltage", expected, "V")],
+        );
+    }
+    for (response, expected) in [
+        (&b"7E8046211545C\r>"[..], 52.0),
+        (&b"7E80462115492\r>"[..], 106.0),
+    ] {
+        assert_capture(
+            ENCORE,
+            "engine",
+            (0x7e0, 0x7e8),
+            0x1154,
+            response,
+            &[("Calculated engine oil temperature", expected, "°C")],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -683,6 +714,7 @@ fn capture_backed_overlays_reject_live_use_at_lookup_and_target_selection() {
         LEON,
         DUSTER,
         PEUGEOT_208,
+        ENCORE,
     ] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error
