@@ -59,7 +59,7 @@ Same order as the [catalog ranking](brands.md). **Definitions** means a public m
 | 2 | Ford | Definitions: [Mustang Mach-E](https://github.com/OBDb/Ford-Mustang-Mach-E); [FORScan](https://forscan.org/home.html) adds adapter/model context, not validation of every database entry. |
 | 3 | Chevrolet | Definitions: [Bolt EV](https://github.com/OBDb/Chevrolet-Bolt-EV); [GM service portal][gm] for exact build; no automatic carryover to Ultium vehicles. |
 | 4 | Volkswagen | Definitions: [ID.4](https://github.com/OBDb/Volkswagen-ID.4); [Ross-Tech measurements][ross] for tool context, not proof of cross-model MEB access. |
-| 5 | Honda | Definitions: [CR-V Hybrid](https://github.com/OBDb/Honda-CR-V-Hybrid); confirm powertrain generation and market against Honda service information. |
+| 5 | Honda | Model-year captures: [2024 CR-V Hybrid](#2024-honda-cr-v-hybrid); simulator-only, with market and exact powertrain variant unverified. |
 | 6 | Hyundai | Definitions: [IONIQ 5](https://github.com/OBDb/Hyundai-IONIQ-5); E-GMP battery telemetry is a follow-up candidate, not proof for facelift/CAN FD variants. |
 | 7 | Kia | Definitions: [EV6](https://github.com/OBDb/Kia-EV6); check build, battery revision and gateway independently of IONIQ 5. |
 | 8 | Nissan | Definitions: [LEAF](https://github.com/OBDb/nissan-LEAF), with both `0x21` and `0x22` entries; identify service and pack generation before choosing a read. |
@@ -278,6 +278,15 @@ The replay tests use two MY2015 V60 single-frame replies per DID. The source doe
 
 - **CLI:** `car-diag-cli --sim uds read 402A --overlay volvo-v60-2015 --ecu cem`; use `4029` for battery temperature.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `volvo-v60-2015`, `cem`, and `4029` or `402A`.
+
+### 2024 Honda CR-V Hybrid
+
+The [2024 Honda CR-V Hybrid overlay](../../crates/cd-db/overlays/honda-cr-v-hybrid-2024.json) uses only engine ECU UDS `0x22` reads over 29-bit physical CAN `0x18DA10F1 → 0x18DAF110`. The [pinned OBDb signalset](https://github.com/OBDb/Honda-CR-V-Hybrid/blob/675b7b9875e63e6c1587a4272cc64eb3c060ec21/signalsets/v3/default.json) identifies the `DA10` engine target; the captured replies supply the full response header. The reply bytes contain no separate ISO-TP target address byte. DID `2611` reports the air/gas ratio (unsigned big-endian value at data offset 8 × 29.4 ÷ 65535), not the commanded equivalence ratio. DID `2660` reports the odometer (24-bit unsigned km at data offset 43) and time since engine start (16-bit unsigned seconds at data offset 46).
+
+[MY2024 command support](https://github.com/OBDb/Honda-CR-V-Hybrid/blob/675b7b9875e63e6c1587a4272cc64eb3c060ec21/tests/test_cases/2024/command_support.yaml) lists both reads. The replay tests use two MY2024 multi-frame replies per DID. The sources do not establish market, trim, exact engine variant, ECU software, bitrate, or diagnostic-port access. The overlay does not establish compatibility with non-hybrid CR-Vs, the Accord, or other model years. Live use is blocked; no hardware was tested and no writes were added.
+
+- **CLI:** `car-diag-cli --sim uds read 2660 --overlay honda-cr-v-hybrid-2024 --ecu engine`; use `2611` for air/gas ratio.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `honda-cr-v-hybrid-2024`, `engine`, and `2611` or `2660`.
 
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair

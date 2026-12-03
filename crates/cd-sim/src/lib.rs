@@ -333,12 +333,38 @@ impl Vehicle {
     }
 
     fn addressed_did(&self, command: &str) -> String {
-        let (source, address, flow, did) =
+        let (source, address, flow, payload) =
             match (self.can_29bit, self.request_address, self.header, command) {
-                (true, None, 0x18da_10f1, "22F1A0") => (0x18da_f110, None, "300000", 0xa0),
-                (false, Some(0x07), 0x6f1, "22F1A1") => (0x607, Some(0xf1), "07300000", 0xa1),
-                (true, Some(0x08), 0x18da_11f1, "22F1A2") => {
-                    (0x18da_f111, Some(0xf2), "08300000", 0xa2)
+                (true, None, 0x18da_10f1, "22F1A0") => (
+                    0x18da_f110,
+                    None,
+                    "300000",
+                    vec![0x62, 0xf1, 0xa0, 1, 2, 3, 4],
+                ),
+                (false, Some(0x07), 0x6f1, "22F1A1") => (
+                    0x607,
+                    Some(0xf1),
+                    "07300000",
+                    vec![0x62, 0xf1, 0xa1, 1, 2, 3, 4],
+                ),
+                (true, Some(0x08), 0x18da_11f1, "22F1A2") => (
+                    0x18da_f111,
+                    Some(0xf2),
+                    "08300000",
+                    vec![0x62, 0xf1, 0xa2, 1, 2, 3, 4],
+                ),
+                (true, None, 0x18da_10f1, "222611") => {
+                    let mut payload = vec![0; 57];
+                    payload[..3].copy_from_slice(&[0x62, 0x26, 0x11]);
+                    payload[11..13].copy_from_slice(&0x8000u16.to_be_bytes());
+                    (0x18da_f110, None, "300000", payload)
+                }
+                (true, None, 0x18da_10f1, "222660") => {
+                    let mut payload = vec![0; 57];
+                    payload[..3].copy_from_slice(&[0x62, 0x26, 0x60]);
+                    payload[46..49].copy_from_slice(&25_000u32.to_be_bytes()[1..]);
+                    payload[49..51].copy_from_slice(&1200u16.to_be_bytes());
+                    (0x18da_f110, None, "300000", payload)
                 }
                 _ => return "NO DATA".into(),
             };
@@ -351,7 +377,6 @@ impl Vehicle {
         {
             return "NO DATA".into();
         }
-        let payload = [0x62, 0xf1, did, 1, 2, 3, 4];
         let width = if self.can_29bit { 8 } else { 3 };
         let joiner = if self.spaces { " " } else { "" };
         cd_protocol::isotp::segment_addressed(&payload, address)

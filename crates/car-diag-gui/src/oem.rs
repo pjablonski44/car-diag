@@ -657,6 +657,22 @@ mod tests {
                 " V",
                 13.5,
             ),
+            (
+                "honda-cr-v-hybrid-2024",
+                "engine",
+                0x2611,
+                "Air/gas ratio: ",
+                " ratio",
+                32768.0 * 29.4 / 65535.0,
+            ),
+            (
+                "honda-cr-v-hybrid-2024",
+                "engine",
+                0x2660,
+                "Time since engine start: ",
+                " s",
+                1200.0,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,
