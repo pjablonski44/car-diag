@@ -22,6 +22,7 @@ const SIERRA_BCM_REPLY: u16 = 0x641;
 const MEB_CLIMATE_ECU: u16 = 0x746;
 const MEB_CLIMATE_REPLY: u16 = 0x7b0;
 const V60_CEM: u16 = 0x726;
+const COROLLA_CROSS_HYBRID_ECU: u16 = 0x7d2;
 
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
 pub enum Personality {
@@ -415,6 +416,13 @@ impl Vehicle {
     }
 
     fn ecu(&mut self, id: u16, command: &str) -> Option<Vec<u8>> {
+        if id == COROLLA_CROSS_HYBRID_ECU && self.preset != 53 {
+            return match command {
+                "221040" => Some(vec![0x62, 0x10, 0x40, 0, 0, 0x5a]),
+                "2210B2" => Some(vec![0x62, 0x10, 0xb2, 0x50]),
+                _ => None,
+            };
+        }
         if id == V60_CEM && self.preset != 53 {
             return match command {
                 "224029" => Some(vec![0x62, 0x40, 0x29, 0x3c]),

@@ -55,7 +55,7 @@ Same order as the [catalog ranking](brands.md). **Definitions** means a public m
 
 | Rank | Make | Best public lead and limitation |
 | ---: | --- | --- |
-| 1 | Toyota | Definitions and 2025 replies: [Corolla Cross][cross-fixtures]; EU provenance unresolved, but best first candidate after an authorized capture. |
+| 1 | Toyota | Model-year captures: [2025 Corolla Cross hybrid temperatures](#2025-toyota-corolla-cross-hybrid--capture-backed-reads); simulator-only, with market and powertrain variant unverified. |
 | 2 | Ford | Definitions: [Mustang Mach-E](https://github.com/OBDb/Ford-Mustang-Mach-E); [FORScan](https://forscan.org/home.html) adds adapter/model context, not validation of every database entry. |
 | 3 | Chevrolet | Definitions: [Bolt EV](https://github.com/OBDb/Chevrolet-Bolt-EV); [GM service portal][gm] for exact build; no automatic carryover to Ultium vehicles. |
 | 4 | Volkswagen | Definitions: [ID.4](https://github.com/OBDb/Volkswagen-ID.4); [Ross-Tech measurements][ross] for tool context, not proof of cross-model MEB access. |
@@ -305,6 +305,15 @@ The [2021 BMW i3 overlay](../../crates/cd-db/overlays/bmw-i3-2021.json) uses onl
 
 - **CLI:** `car-diag-cli --sim uds read DD68 --overlay bmw-i3-2021 --ecu battery`; use `DDBC` for state of charge.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `bmw-i3-2021`, `battery`, and `DD68` or `DDBC`.
+
+### 2025 Toyota Corolla Cross hybrid — capture-backed reads
+
+The [2025 Corolla Cross hybrid overlay](../../crates/cd-db/overlays/toyota-corolla-cross-2025-hybrid-captures.json) uses UDS `0x22` over 11-bit physical CAN `0x7D2 → 0x7DA`, with no separate ISO-TP address byte. The [pinned OBDb signalset][cross-signals] and [MY2025 command support](https://github.com/OBDb/Toyota-Corolla-Cross/blob/96c7cd12ae0225f37ef84769f3cf92ecfba55a71/tests/test_cases/2025/command_support.yaml) agree on the addressed reads: DID `1040` reports transaxle oil temperature (data byte 2 minus 40 °C) and DID `10B2` reports inverter coolant temperature (data byte 0 minus 40 °C). This does not replace the existing synthetic engine-specific overlays.
+
+Tests replay all five single-frame replies for these two DIDs. The extended-address TPMS captures were not selected: they include unavailable values that the current field decoder cannot represent, and slot-to-wheel mapping remains unverified. The chosen captures establish neither market nor exact engine, battery, drivetrain, facelift, ECU software, bitrate, or diagnostic-port access. Live use is blocked, no hardware was tested, and no writes were added.
+
+- **CLI:** `car-diag-cli --sim uds read 1040 --overlay toyota-corolla-cross-2025-hybrid-captures --ecu hybrid`; use `10B2` for inverter coolant temperature.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `toyota-corolla-cross-2025-hybrid-captures`, `hybrid`, and `1040` or `10B2`.
 
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair

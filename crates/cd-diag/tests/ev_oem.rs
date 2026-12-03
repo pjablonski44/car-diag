@@ -55,6 +55,7 @@ const V60: &str = "volvo-v60-2015";
 const CR_V_HYBRID: &str = "honda-cr-v-hybrid-2024";
 const FIAT_500E: &str = "fiat-500e-2022";
 const BMW_I3: &str = "bmw-i3-2021";
+const COROLLA_CROSS: &str = "toyota-corolla-cross-2025-hybrid-captures";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -859,6 +860,38 @@ fn i3_decodes_pinned_2021_extended_address_battery_replies() {
     }
 }
 
+#[test]
+fn corolla_cross_decodes_pinned_2025_hybrid_temperature_replies() {
+    let addresses = (0x7d2, 0x7da);
+    for (response, temperature) in [
+        (&b"7DA06621040A9F05B\r>"[..], 51.0),
+        (&b"7DA06621040B40053\r>"[..], 43.0),
+        (&b"7DA06621040C66042\r>"[..], 26.0),
+    ] {
+        assert_capture(
+            COROLLA_CROSS,
+            "hybrid",
+            addresses,
+            0x1040,
+            response,
+            &[("Transaxle oil temperature", temperature, "°C")],
+        );
+    }
+    for (response, temperature) in [
+        (&b"7DA046210B247\r>"[..], 31.0),
+        (&b"7DA046210B257\r>"[..], 47.0),
+    ] {
+        assert_capture(
+            COROLLA_CROSS,
+            "hybrid",
+            addresses,
+            0x10b2,
+            response,
+            &[("Inverter coolant temperature", temperature, "°C")],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -919,6 +952,7 @@ fn capture_backed_overlays_reject_live_use_at_lookup_and_target_selection() {
         CR_V_HYBRID,
         FIAT_500E,
         BMW_I3,
+        COROLLA_CROSS,
     ] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error
