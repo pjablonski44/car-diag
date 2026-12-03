@@ -697,6 +697,22 @@ mod tests {
                 " %",
                 65.0,
             ),
+            (
+                "toyota-corolla-cross-2025-hybrid-captures",
+                "hybrid",
+                0x1040,
+                "Transaxle oil temperature: ",
+                " °C",
+                50.0,
+            ),
+            (
+                "toyota-corolla-cross-2025-hybrid-captures",
+                "hybrid",
+                0x10b2,
+                "Inverter coolant temperature: ",
+                " °C",
+                40.0,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,

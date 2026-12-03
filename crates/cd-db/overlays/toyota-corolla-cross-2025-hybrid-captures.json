@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "toyota-corolla-cross-2025-hybrid-captures",
+  "vehicle": {
+    "make": "Toyota",
+    "model": "Corolla Cross",
+    "year": 2025,
+    "engine": "Hybrid; engine variant unverified"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb MY2025 Corolla Cross command support: https://github.com/OBDb/Toyota-Corolla-Cross/blob/96c7cd12ae0225f37ef84769f3cf92ecfba55a71/tests/test_cases/2025/command_support.yaml. Market, engine variant and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "hybrid",
+      "name": "Hybrid control ECU",
+      "bus": "hs-can",
+      "request_id": 2002,
+      "response_id": 2010,
+      "dids": [
+        {
+          "did": 4160,
+          "description": "Transaxle oil temperature",
+          "hints": ["This is the reported transaxle oil temperature, not engine oil temperature."],
+          "source": "OBDb MY2025 capture: https://github.com/OBDb/Toyota-Corolla-Cross/blob/96c7cd12ae0225f37ef84769f3cf92ecfba55a71/tests/test_cases/2025/commands/7D2.7DA.221040%7Cf%3D2023-.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Transaxle oil temperature", "unit": "°C", "offset": 2, "width": 1, "scale": 1, "bias": -40}
+          ]
+        },
+        {
+          "did": 4274,
+          "description": "Inverter coolant temperature",
+          "hints": ["This is the reported inverter coolant temperature, not engine coolant temperature."],
+          "source": "OBDb MY2025 capture: https://github.com/OBDb/Toyota-Corolla-Cross/blob/96c7cd12ae0225f37ef84769f3cf92ecfba55a71/tests/test_cases/2025/commands/7D2.7DA.2210B2%7Cf%3D2023-.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Inverter coolant temperature", "unit": "°C", "offset": 0, "width": 1, "scale": 1, "bias": -40}
+          ]
+        }
+      ]
+    }
+  ]
+}
