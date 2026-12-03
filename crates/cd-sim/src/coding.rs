@@ -113,7 +113,7 @@ impl Vehicle {
     }
 
     pub(crate) fn coding_write(&mut self, command: &str) -> (String, bool) {
-        let header = self.header;
+        let header = self.header as u16;
         let reply = |data: &[u8]| self.frame(header + 8, data, false).join("\n");
         let Some(hex) = command.get(2..6) else {
             return (reply(&[0x7f, 0x2e, 0x31]), false);

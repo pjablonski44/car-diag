@@ -1,4 +1,4 @@
-use cd_adapter::{Adapter, CanBus, Error as AdapterError, UdsTarget};
+use cd_adapter::{Adapter, CanAddressing, CanBus, Error as AdapterError, UdsTarget};
 use cd_db::{
     overlay::{Did, Ecu, Overlay, Recipe, Signal, Watch},
     vehicle::Bus,
@@ -69,6 +69,13 @@ pub fn target(ecu: &Ecu) -> UdsTarget {
         },
         request_id: ecu.request_id,
         response_id: ecu.response_id,
+        addressing: CanAddressing {
+            can_29bit: ecu.can_29bit,
+            extended_address: ecu
+                .isotp_extended_address
+                .as_ref()
+                .map(|a| [a.request, a.response]),
+        },
     }
 }
 

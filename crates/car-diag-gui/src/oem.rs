@@ -440,6 +440,7 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
                     bus: form.bus.unwrap_or(default_bus),
                     request_id: request.into(),
                     response_id: response.into(),
+                    addressing: Default::default(),
                 });
             if let (Some(target), Some(did)) = (target, hex(&form.did)) {
                 if ui.button("Read direct DID").clicked() {
@@ -465,6 +466,33 @@ pub(crate) fn show(ui: &mut egui::Ui, model: &mut Model) {
 mod tests {
     use super::*;
     use egui_kittest::{kittest::Queryable, Harness};
+
+    #[test]
+    fn overlay_gui_reads_addressed_dids_only_with_simulation_enabled() {
+        let mut adapter = Adapter::new(
+            cd_sim::Vehicle::default().transport(),
+            std::time::Duration::from_millis(250),
+        );
+        adapter.initialize().unwrap();
+        let selector = concat!(
+            env!("CARGO_MANIFEST_DIR"),
+            "/../cd-diag/tests/addressing-overlay.json"
+        );
+        for (ecu, did) in [("can29", 0xf1a0), ("isotp", 0xf1a1), ("combined", 0xf1a2)] {
+            let action = || Action::Overlay {
+                selector: selector.into(),
+                ecu: ecu.into(),
+                did,
+            };
+            let (rows, result) = execute(&mut adapter, action(), true);
+            assert_eq!(result, Ok(()));
+            assert!(rows.iter().any(|row| row == "Synthetic value: 772 V"));
+            let (_, result) = execute(&mut adapter, action(), false);
+            assert!(result
+                .unwrap_err()
+                .contains("unverified simulator-only overlay"));
+        }
+    }
 
     #[test]
     fn capture_backed_overlays_show_decoded_readings_in_simulation() {

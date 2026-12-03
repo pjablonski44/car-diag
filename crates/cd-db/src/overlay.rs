@@ -36,7 +36,18 @@ pub struct Ecu {
     pub bus: Bus,
     pub request_id: u32,
     pub response_id: u32,
+    #[serde(default)]
+    pub can_29bit: bool,
+    #[serde(default)]
+    pub isotp_extended_address: Option<ExtendedAddress>,
     pub dids: Vec<Did>,
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct ExtendedAddress {
+    pub request: u8,
+    pub response: u8,
 }
 
 #[derive(Debug, Deserialize)]
@@ -102,12 +113,28 @@ impl Overlay {
             if !valid_id(&ecu.id)
                 || !nonempty(&[&ecu.name])
                 || !names.insert(&ecu.id)
-                || !tx.insert((ecu.bus, ecu.request_id))
-                || !rx.insert((ecu.bus, ecu.response_id))
-                || ecu.request_id == ecu.response_id
-                || ecu.request_id == 0x7df
-                || ecu.request_id > 0x7ff
-                || ecu.response_id > 0x7ff
+                || !tx.insert((
+                    ecu.bus,
+                    ecu.can_29bit,
+                    ecu.request_id,
+                    ecu.isotp_extended_address
+                        .as_ref()
+                        .map(|address| address.request),
+                ))
+                || !rx.insert((
+                    ecu.bus,
+                    ecu.can_29bit,
+                    ecu.response_id,
+                    ecu.isotp_extended_address
+                        .as_ref()
+                        .map(|address| address.response),
+                ))
+                || !cd_protocol::isotp::physical_ids_valid(
+                    ecu.request_id,
+                    ecu.response_id,
+                    ecu.can_29bit,
+                )
+                || (ecu.can_29bit && ecu.bus == Bus::MsCan)
             {
                 return Err(invalid("invalid or duplicate overlay ECU address or ID"));
             }
@@ -143,7 +170,7 @@ impl Overlay {
                     .ok_or_else(|| invalid("unknown recipe ECU"))?;
                 let fields = match watch.signal {
                     Signal::Did { id } => ecu.did(id).map(|did| did.fields.as_slice()),
-                    Signal::Pid { id } if ecu.bus == Bus::HsCan => {
+                    Signal::Pid { id } if ecu.bus == Bus::HsCan && !ecu.addressed_dids_only() => {
                         generic().pid(id).map(|pid| pid.fields.as_slice())
                     }
                     _ => None,
@@ -163,7 +190,9 @@ impl Overlay {
             if !valid_id(&procedure.id)
                 || !coding.insert(&procedure.id)
                 || !targets.insert((&procedure.ecu, procedure.did))
-                || overlay.ecu(&procedure.ecu).is_none()
+                || !overlay
+                    .ecu(&procedure.ecu)
+                    .is_some_and(|ecu| !ecu.addressed_dids_only())
                 || !procedure.is_valid()
                 || (procedure.verified && (!overlay.verified || overlay.simulator_only))
             {
@@ -187,6 +216,10 @@ impl Overlay {
 }
 
 impl Ecu {
+    fn addressed_dids_only(&self) -> bool {
+        self.can_29bit || self.isotp_extended_address.is_some()
+    }
+
     pub fn did(&self, id: u16) -> Option<&Did> {
         self.dids.iter().find(|did| did.did == id)
     }
@@ -250,6 +283,51 @@ pub fn bundled() -> &'static [Overlay] {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn validates_physical_address_width_and_extended_address_bytes() {
+        let fixture = include_str!("../../cd-diag/tests/addressing-overlay.json");
+        let parsed = Overlay::parse(fixture).unwrap();
+        assert!(parsed.ecu("can29").unwrap().can_29bit);
+        let ext = parsed
+            .ecu("isotp")
+            .unwrap()
+            .isotp_extended_address
+            .as_ref()
+            .unwrap();
+        assert_eq!((ext.request, ext.response), (7, 0xf1));
+        let json: serde_json::Value = serde_json::from_str(fixture).unwrap();
+        for (idx, key, value) in [
+            (0, "can_29bit", false.into()),
+            (0, "response_id", 0x2000_0000u32.into()),
+            (0, "request_id", 0x18db_33f1u32.into()),
+            (0, "bus", "ms-can".into()),
+            (1, "request_id", 0x7df.into()),
+            (1, "response_id", 0x6f1.into()),
+            (
+                1,
+                "isotp_extended_address",
+                serde_json::json!({"request": 256, "response": 241}),
+            ),
+            (
+                1,
+                "isotp_extended_address",
+                serde_json::json!({"request": 7}),
+            ),
+        ] {
+            let mut invalid = json.clone();
+            invalid["ecus"][idx][key] = value;
+            assert!(Overlay::parse(&invalid.to_string()).is_err(), "{key}");
+        }
+        let mut shared = json;
+        let mut second = shared["ecus"][1].clone();
+        second["id"] = "another".into();
+        shared["ecus"].as_array_mut().unwrap().push(second);
+        assert!(Overlay::parse(&shared.to_string()).is_err());
+        shared["ecus"][3]["isotp_extended_address"] =
+            serde_json::json!({"request": 8, "response": 242});
+        assert!(Overlay::parse(&shared.to_string()).is_ok());
+    }
 
     #[test]
     fn every_overlay_file_parses_and_is_bundled_under_a_unique_key() {

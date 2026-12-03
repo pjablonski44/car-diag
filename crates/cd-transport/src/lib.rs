@@ -33,8 +33,27 @@ pub struct CanReply {
     pub data: Vec<u8>,
 }
 
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub struct CanAddressing {
+    pub can_29bit: bool,
+    pub extended_address: Option<[u8; 2]>,
+}
+
 pub trait CanDiagnostics: Send {
     fn query(&mut self, tx: u32, rx: Option<u32>, payload: &[u8]) -> io::Result<Vec<CanReply>>;
+
+    fn query_addressed(
+        &mut self,
+        tx: u32,
+        rx: u32,
+        addressing: CanAddressing,
+        payload: &[u8],
+    ) -> io::Result<Vec<CanReply>> {
+        if addressing != CanAddressing::default() {
+            return Err(io::ErrorKind::Unsupported.into());
+        }
+        self.query(tx, Some(rx), payload)
+    }
 }
 
 impl Transport for Box<dyn Transport> {
@@ -292,7 +311,7 @@ pub fn replay(reader: impl io::BufRead) -> io::Result<impl Transport> {
 pub fn replay_with_commands(
     reader: impl io::BufRead,
 ) -> io::Result<(impl Transport + 'static, Vec<Vec<u8>>)> {
-    let mut exchanges = reader
+    let exchanges = reader
         .lines()
         .map(|line| Ok(serde_json::from_str::<TraceExchange>(&line?)?))
         .collect::<io::Result<VecDeque<_>>>()?;
@@ -311,6 +330,27 @@ pub fn replay_with_commands(
             "trace contains an adapter command timeout and cannot be replayed",
         ));
     }
+    let mut exchanges: VecDeque<_> = exchanges
+        .into_iter()
+        .flat_map(|mut exchange| {
+            let memory_off = if matches!(
+                exchange.command.as_slice(),
+                [b'A', b'T', b'S', b'P', b'1'..=b'9', b'\r']
+            ) {
+                exchange.command[2] = b'T';
+                Some(TraceExchange {
+                    elapsed_ms: exchange.elapsed_ms,
+                    command: b"ATM0\r".to_vec(),
+                    reply: b"OK\r>".to_vec(),
+                    baud_change: None,
+                    timed_out: false,
+                })
+            } else {
+                None
+            };
+            memory_off.into_iter().chain(std::iter::once(exchange))
+        })
+        .collect();
     let commands = exchanges
         .iter()
         .map(|exchange| {
@@ -344,6 +384,41 @@ pub fn replay_with_commands(
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn replays_legacy_fixed_protocol_selection_without_changing_wire_reads() {
+        let mut trace = Vec::new();
+        for (command, reply) in [
+            (&b"ATSP9\r"[..], &b"OK\r>"[..]),
+            (&b"22F1A0\r"[..], &b"18DAF1100462F1A02A\r>"[..]),
+        ] {
+            serde_json::to_writer(
+                &mut trace,
+                &TraceExchange {
+                    elapsed_ms: 0,
+                    command: command.to_vec(),
+                    reply: reply.to_vec(),
+                    baud_change: None,
+                    timed_out: false,
+                },
+            )
+            .unwrap();
+            trace.push(b'\n');
+        }
+        let (mut transport, commands) = replay_with_commands(trace.as_slice()).unwrap();
+        assert_eq!(commands, [&b"ATM0"[..], &b"ATTP9"[..], &b"22F1A0"[..]]);
+        assert!(transport.write_all(b"ATSP9\r").is_err());
+        for (command, reply) in [
+            (&b"ATM0\r"[..], &b"OK\r>"[..]),
+            (&b"ATTP9\r"[..], &b"OK\r>"[..]),
+            (&b"22F1A0\r"[..], &b"18DAF1100462F1A02A\r>"[..]),
+        ] {
+            transport.write_all(command).unwrap();
+            let mut received = vec![0; reply.len()];
+            transport.read_exact(&mut received).unwrap();
+            assert_eq!(received, reply);
+        }
+    }
 
     #[test]
     fn split_command_and_trace_round_trip() {

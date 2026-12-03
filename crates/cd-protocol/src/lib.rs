@@ -142,13 +142,38 @@ pub mod isotp {
         pending: Option<(usize, u8, Vec<u8>)>,
     }
 
+    pub fn physical_ids_valid(tx: u32, rx: u32, can_29bit: bool) -> bool {
+        let max = if can_29bit { 0x1fff_ffff } else { 0x7ff };
+        let functional = if can_29bit {
+            tx & 0x1fff_0000 == 0x18db_0000
+        } else {
+            tx == 0x7df
+        };
+        tx <= max && rx <= max && tx != rx && !functional
+    }
+
     impl Reassembler {
         pub fn is_pending(&self) -> bool {
             self.pending.is_some()
         }
 
         pub fn push(&mut self, frame: &[u8]) -> Result<Option<Vec<u8>>, ProtocolError> {
-            if !(2..=8).contains(&frame.len()) {
+            self.push_addressed(frame, None)
+        }
+
+        pub fn push_addressed(
+            &mut self,
+            frame: &[u8],
+            address: Option<u8>,
+        ) -> Result<Option<Vec<u8>>, ProtocolError> {
+            let capacity = 8 - usize::from(address.is_some());
+            let frame = match address {
+                Some(address) => frame
+                    .strip_prefix(&[address])
+                    .ok_or(ProtocolError::Malformed)?,
+                None => frame,
+            };
+            if !(2..=capacity).contains(&frame.len()) {
                 return Err(ProtocolError::Malformed);
             }
             match frame[0] >> 4 {
@@ -164,9 +189,9 @@ pub mod isotp {
                             .to_vec(),
                     ))
                 }
-                1 if self.pending.is_none() && frame.len() == 8 => {
+                1 if self.pending.is_none() && frame.len() == capacity => {
                     let size = (usize::from(frame[0] & 15) << 8) | usize::from(frame[1]);
-                    if size <= 7 {
+                    if size < capacity {
                         return Err(ProtocolError::Malformed);
                     }
                     self.pending = Some((size, 1, frame[2..].to_vec()));
@@ -180,7 +205,7 @@ pub mod isotp {
                         return Err(ProtocolError::WrongSequence { expected: seq, got });
                     }
                     let remaining = size - data.len();
-                    if remaining > frame.len() - 1 && frame.len() != 8 {
+                    if remaining > frame.len() - 1 && frame.len() != capacity {
                         return Err(ProtocolError::Malformed);
                     }
                     data.extend_from_slice(&frame[1..1 + remaining.min(frame.len() - 1)]);
@@ -197,19 +222,29 @@ pub mod isotp {
     }
 
     pub fn segment(payload: &[u8]) -> Result<Vec<Vec<u8>>, ProtocolError> {
-        match payload.len() {
-            0 => Err(ProtocolError::Malformed),
-            size @ 1..=7 => Ok(vec![[&[size as u8], payload].concat()]),
-            size @ 8..=4095 => {
-                let first = [(0x10 | (size >> 8)) as u8, size as u8];
-                let mut frames = vec![[&first, &payload[..6]].concat()];
-                for (index, chunk) in payload[6..].chunks(7).enumerate() {
-                    frames.push([&[0x20 | ((index + 1) & 15) as u8], chunk].concat());
-                }
-                Ok(frames)
-            }
-            _ => Err(ProtocolError::Malformed),
+        segment_addressed(payload, None)
+    }
+
+    pub fn segment_addressed(
+        payload: &[u8],
+        address: Option<u8>,
+    ) -> Result<Vec<Vec<u8>>, ProtocolError> {
+        let size = payload.len();
+        if !(1..=4095).contains(&size) {
+            return Err(ProtocolError::Malformed);
         }
+        let prefix = address.as_slice();
+        let capacity = 7 - prefix.len();
+        if size <= capacity {
+            return Ok(vec![[prefix, &[size as u8], payload].concat()]);
+        }
+        let first = [(0x10 | (size >> 8)) as u8, size as u8];
+        let (start, rest) = payload.split_at(capacity - 1);
+        let mut frames = vec![[prefix, &first, start].concat()];
+        for (index, chunk) in rest.chunks(capacity).enumerate() {
+            frames.push([prefix, &[0x20 | ((index + 1) & 15) as u8], chunk].concat());
+        }
+        Ok(frames)
     }
 }
 
@@ -381,6 +416,39 @@ mod tests {
         assert_eq!(
             obd::can_vin(b"\x49\x02\x01JTJHY7AX0D4100001"),
             Ok("JTJHY7AX0D4100001")
+        );
+    }
+
+    #[test]
+    fn extended_isotp_has_six_byte_single_frames_and_checks_every_address() {
+        let request = [0x22, 0xf1, 0xa1];
+        assert_eq!(
+            isotp::segment_addressed(&request, Some(7)).unwrap(),
+            [vec![7, 3, 0x22, 0xf1, 0xa1]]
+        );
+        let single = isotp::segment_addressed(&[1, 2, 3, 4, 5, 6], Some(0xf1)).unwrap();
+        assert_eq!(single, [vec![0xf1, 6, 1, 2, 3, 4, 5, 6]]);
+        let payload = [0x62, 0xf1, 0xa1, 1, 2, 3, 4];
+        let frames = isotp::segment_addressed(&payload, Some(0xf1)).unwrap();
+        assert_eq!(
+            frames,
+            [
+                vec![0xf1, 0x10, 7, 0x62, 0xf1, 0xa1, 1, 2],
+                vec![0xf1, 0x21, 3, 4]
+            ]
+        );
+        let mut state = isotp::Reassembler::default();
+        assert_eq!(
+            state.push_addressed(&single[0], Some(0xf1)).unwrap(),
+            Some(vec![1, 2, 3, 4, 5, 6])
+        );
+        assert_eq!(state.push_addressed(&frames[0], Some(0xf1)).unwrap(), None);
+        assert!(state
+            .push_addressed(&[0xf2, 0x21, 3, 4], Some(0xf1))
+            .is_err());
+        assert_eq!(
+            state.push_addressed(&frames[1], Some(0xf1)).unwrap(),
+            Some(payload.to_vec())
         );
     }
 

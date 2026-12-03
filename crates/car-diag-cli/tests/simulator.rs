@@ -111,6 +111,69 @@ fn uds_routes_to_ms_can_and_refuses_simulator_overlays_without_sim_flag() {
 }
 
 #[test]
+fn overlay_cli_reads_addressed_dids_only_with_simulation_enabled() {
+    let path = concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/../cd-diag/tests/addressing-overlay.json"
+    );
+    for (ecu, did, address) in [
+        ("can29", "F1A0", "18DAF110"),
+        ("isotp", "F1A1", "607"),
+        ("combined", "F1A2", "18DAF111"),
+    ] {
+        let args = ["uds", "read", did, "--overlay", path, "--ecu", ecu];
+        let reply = output(cli(&[&["--sim"][..], &args].concat()));
+        assert!(reply.contains(&format!("HS-CAN {address} DID {did}: [01, 02, 03, 04]")));
+        assert!(reply.contains("Synthetic value: 772 V"));
+        let refused = cli(&args);
+        assert!(!refused.status.success());
+        assert!(
+            String::from_utf8_lossy(&refused.stderr).contains("unverified simulator-only overlay")
+        );
+    }
+}
+
+#[test]
+fn cli_addressed_overlay_honors_250_kbit_without_functional_obd() {
+    let overlay = concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/../cd-diag/tests/addressing-overlay.json"
+    );
+    let path = artifact("addressed-can250.jsonl");
+    let reply = output(cli(&[
+        "--sim",
+        "--trace",
+        path.to_str().unwrap(),
+        "uds",
+        "read",
+        "F1A0",
+        "--overlay",
+        overlay,
+        "--ecu",
+        "can29",
+        "--can-bitrate",
+        "250000",
+    ]));
+    let trace = std::fs::read_to_string(&path).unwrap();
+    std::fs::remove_file(path).unwrap();
+    assert!(reply.contains("HS-CAN 18DAF110 DID F1A0:"));
+    let commands: Vec<_> = trace
+        .lines()
+        .map(|line| {
+            let exchange: TraceExchange = serde_json::from_str(line).unwrap();
+            exchange.command
+        })
+        .collect();
+    assert!(commands
+        .windows(2)
+        .any(|pair| pair[0] == b"ATM0\r" && pair[1] == b"ATTP9\r"));
+    assert!(!commands.iter().any(|command| command == b"ATSP7\r"
+        || command == b"ATSP9\r"
+        || command == b"ATTP7\r"
+        || command == b"0100\r"));
+}
+
+#[test]
 fn simulator_cli_basics() {
     assert_eq!(
         output(cli(&["scan-ports", "--sim"])).trim(),
@@ -290,6 +353,7 @@ fn typed_uds_read_session_only_emits_read_sids_and_non_programming_sessions() {
                 bus: cd_adapter::CanBus::HsCan,
                 request_id: 0x7e0,
                 response_id: 0x7e8,
+                addressing: Default::default(),
             })
             .unwrap();
         read.set_session(cd_protocol::uds::Session::Extended)

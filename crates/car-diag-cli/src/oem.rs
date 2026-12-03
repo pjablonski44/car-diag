@@ -1,5 +1,5 @@
 use crate::Result;
-use cd_adapter::{Adapter, CanBus, UdsTarget};
+use cd_adapter::{Adapter, CanBus, Protocol, UdsTarget};
 use cd_db::overlay::{self, Did, Overlay, Signal};
 use cd_diag::{oem, recipe};
 use cd_transport::Transport;
@@ -50,15 +50,37 @@ pub struct OverlayArgs {
     /// Bundled overlay ID or path to an overlay JSON file.
     #[arg(long)]
     overlay: Option<String>,
+    /// HS-CAN bus bitrate in bit/s (default: 500000 for OEM reads).
+    #[arg(long, value_enum)]
+    can_bitrate: Option<CanBitrate>,
+}
+
+#[derive(Clone, Copy, ValueEnum)]
+pub enum CanBitrate {
+    #[value(name = "250000")]
+    K250,
+    #[value(name = "500000")]
+    K500,
+}
+
+impl CanBitrate {
+    fn protocol(self) -> Protocol {
+        match self {
+            Self::K250 => Protocol::Can11Bit250,
+            Self::K500 => Protocol::Can11Bit500,
+        }
+    }
 }
 
 pub enum Run {
     Read {
+        can_bitrate: Option<CanBitrate>,
         did: u16,
         target: UdsTarget,
         overlay: Option<(Overlay, String)>,
     },
     Recipe {
+        can_bitrate: Option<CanBitrate>,
         overlay: Overlay,
         name: String,
         samples: u16,
@@ -76,6 +98,7 @@ impl Run {
             response_id,
             bus,
         } = action;
+        let can_bitrate = overlay.can_bitrate;
         let (target, overlay) = if let Some(selector) = &overlay.overlay {
             let overlay = oem::load_overlay(selector, sim)
                 .map_err(|err| -> Box<dyn std::error::Error> { err })?;
@@ -98,11 +121,13 @@ impl Run {
                     response_id: u32::from(
                         response_id.ok_or("provide --response-id or select --overlay and --ecu")?,
                     ),
+                    addressing: Default::default(),
                 },
                 None,
             )
         };
         Ok(Self::Read {
+            can_bitrate,
             did: *did,
             target,
             overlay,
@@ -116,6 +141,7 @@ impl Run {
             samples,
             interval_ms,
         } = action;
+        let can_bitrate = overlay.can_bitrate;
         let selector = overlay
             .overlay
             .as_deref()
@@ -134,6 +160,7 @@ impl Run {
         oem::select_recipe(&overlay, name, sim)
             .map_err(|err| -> Box<dyn std::error::Error> { err })?;
         Ok(Self::Recipe {
+            can_bitrate,
             overlay,
             name: name.clone(),
             samples: *samples,
@@ -142,8 +169,15 @@ impl Run {
     }
 
     pub fn execute<T: Transport>(self, adapter: &mut Adapter<T>) -> Result<()> {
+        let can_bitrate = match &self {
+            Self::Read { can_bitrate, .. } | Self::Recipe { can_bitrate, .. } => *can_bitrate,
+        };
+        if let Some(bitrate) = can_bitrate {
+            adapter.select_standard_protocol(bitrate.protocol())?;
+        }
         match self {
             Self::Read {
+                can_bitrate: _,
                 did,
                 target,
                 overlay,
@@ -170,6 +204,7 @@ impl Run {
                 Ok(())
             }
             Self::Recipe {
+                can_bitrate: _,
                 overlay,
                 name,
                 samples,
@@ -297,6 +332,7 @@ mod tests {
         let mut adapter = Adapter::new(transport, Duration::from_millis(250));
         adapter.initialize().unwrap();
         Run::Recipe {
+            can_bitrate: None,
             overlay: Overlay::load_bundled("toyota-land-cruiser-2013").unwrap(),
             name: "transmission".into(),
             samples: 1,

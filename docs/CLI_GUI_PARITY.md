@@ -16,6 +16,7 @@ Each row maps public CLI commands and arguments to the corresponding desktop con
 | `live`, `live pids`, `live --samples`, `live --interval-ms`, `live --speed-log` | Live PIDs → select and poll multiple PIDs, or use Batch sampling and speed CSV for arbitrary hexadecimal PIDs, count, interval and optional speed CSV. Per-PID displays and PID JSONL recording/import are desktop features. |
 | `uds`, `uds read`, `uds read did`, `uds read --overlay`, `uds read --ecu`, `uds read --request-id`, `uds read --response-id`, `uds read --bus` | OEM → Read overlay DID or Read direct DID. An explicit ECU or request bus takes precedence over the connection-wide STN default. |
 | `recipe`, `recipe run`, `recipe run name`, `recipe run --overlay`, `recipe run --samples`, `recipe run --interval-ms` | OEM → choose overlay and recipe, count, interval, Run recipe. |
+| `uds read --can-bitrate`, `recipe run --can-bitrate` | Connection → Manual → choose an ELM CAN protocol at 250 or 500 kbit/s. OEM reads use that HS-CAN bitrate. |
 | `coding`, `coding list` | Coding → Procedure selector. |
 | `coding init`, `coding init --state` | Coding → Simulator state path → Initialize new state. |
 | `coding read`, `coding read procedure`, `coding read --overlay`, `coding read --state` | Coding → Procedure, optional state, Read current value. |

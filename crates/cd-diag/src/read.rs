@@ -58,6 +58,7 @@ impl<'a> EcuTarget<'a> {
             },
             request_id: self.request_id,
             response_id: self.response_id,
+            addressing: Default::default(),
         }
     }
 }
