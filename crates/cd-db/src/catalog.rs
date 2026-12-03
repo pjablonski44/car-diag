@@ -3304,6 +3304,136 @@ mod tests {
     }
 
     #[test]
+    fn mazda_engine_variants_cover_every_catalog_year() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/mazda.json");
+        let catalog = Catalog::load(path).unwrap();
+        for entry in &catalog.entries {
+            let engines = entry.engines.as_ref().unwrap();
+            for year in entry.years.start..=entry.years.end {
+                assert!(
+                    engines
+                        .iter()
+                        .any(|engine| (engine.years.start..=engine.years.end).contains(&year)),
+                    "{} {} {:?} {year}",
+                    entry.model,
+                    entry.generation,
+                    entry.fuel
+                );
+            }
+        }
+
+        let engines = |market, model, generation, fuel, year| {
+            catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.markets.contains(&market)
+                        && entry.model == model
+                        && entry.generation == generation
+                        && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .collect::<Vec<_>>()
+        };
+        let powers = |market, model, generation, fuel, year| {
+            let mut powers: Vec<_> = engines(market, model, generation, fuel, year)
+                .iter()
+                .map(|engine| engine.power_kw.unwrap())
+                .collect();
+            powers.sort_by(f64::total_cmp);
+            powers
+        };
+
+        let diesel = |year| engines(Market::Us, "CX-5", "KF", Fuel::Diesel, year);
+        assert!(diesel(2018).is_empty());
+        assert!(diesel(2020).is_empty());
+        assert_eq!(diesel(2019).len(), 1);
+        assert_eq!(diesel(2019)[0].displacement_l, Some(2.2));
+        assert_eq!(diesel(2019)[0].power_kw, Some(125.0));
+        let cx5 = |generation, year| powers(Market::Us, "CX-5", generation, Fuel::Petrol, year);
+        assert_eq!(cx5("KE", 2016), [116.0, 137.0]);
+        assert!(cx5("KE", 2017).is_empty());
+        assert_eq!(cx5("KF", 2017), [139.0]);
+        assert_eq!(cx5("KF", 2019), [139.0, 169.0, 186.0]);
+        assert_eq!(cx5("KF", 2022), [139.0, 169.0, 191.0]);
+
+        let mazda3 =
+            |generation, year| engines(Market::Us, "Mazda3", generation, Fuel::Petrol, year);
+        let two_litre_codes = |generation, year| {
+            mazda3(generation, year)
+                .into_iter()
+                .filter(|engine| engine.displacement_l == Some(2.0))
+                .map(|engine| engine.code.as_deref().unwrap())
+                .collect::<Vec<_>>()
+        };
+        assert_eq!(two_litre_codes("BL", 2011), ["MZR 2.0"]);
+        assert_eq!(two_litre_codes("BL", 2012), ["MZR 2.0", "Skyactiv-G 2.0"]);
+        assert_eq!(two_litre_codes("BP", 2022), ["Skyactiv-G 2.0"]);
+        assert!(two_litre_codes("BP", 2023).is_empty());
+
+        use Fuel::{Electric, PetrolHybrid, PetrolPlugInHybrid};
+        use Market::{Eu, Us};
+        for (market, model, generation, fuel, year, expected) in [
+            (Eu, "Mazda6e", "GN", Electric, 2025, &[180.0, 190.0][..]),
+            (Eu, "MX-30", "DR", Electric, 2020, &[107.0]),
+            (Us, "MX-30", "DR", Electric, 2023, &[107.0]),
+            (Us, "MX-30", "DR", Electric, 2024, &[]),
+            (Eu, "MX-30", "DR", PetrolPlugInHybrid, 2023, &[125.0]),
+            (Eu, "CX-60", "KH", PetrolPlugInHybrid, 2022, &[241.0]),
+            (
+                Us,
+                "CX-50",
+                "First generation",
+                PetrolHybrid,
+                2025,
+                &[163.0],
+            ),
+            (
+                Us,
+                "CX-70",
+                "First generation",
+                PetrolPlugInHybrid,
+                2025,
+                &[241.0],
+            ),
+            (
+                Us,
+                "CX-90",
+                "First generation",
+                PetrolPlugInHybrid,
+                2024,
+                &[241.0],
+            ),
+            (
+                Us,
+                "Tribute",
+                "Second generation",
+                PetrolHybrid,
+                2008,
+                &[116.0],
+            ),
+            (
+                Us,
+                "Tribute",
+                "Second generation",
+                PetrolHybrid,
+                2011,
+                &[132.0],
+            ),
+        ] {
+            assert_eq!(powers(market, model, generation, fuel, year), expected);
+        }
+        let turbo = engines(Us, "CX-90", "First generation", PetrolHybrid, 2025);
+        assert_eq!(turbo.len(), 2);
+        assert!(turbo.iter().all(|engine| engine
+            .code
+            .as_deref()
+            .unwrap()
+            .contains("engine rating")));
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
