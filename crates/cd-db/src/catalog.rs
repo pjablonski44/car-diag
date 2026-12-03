@@ -603,6 +603,42 @@ mod tests {
     }
 
     #[test]
+    fn chevrolet_eu_cruze_combines_dated_evidence_for_each_variant() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/chevrolet.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (fuel, displacement, power, code, first, last) in [
+            (Fuel::Diesel, 1.7, 96.0, Some("A17DTS"), 2012, 2014),
+            (Fuel::Diesel, 2.0, 120.0, Some("Z20D1"), 2011, 2014),
+            (Fuel::Petrol, 1.8, 104.0, None, 2009, 2012),
+        ] {
+            let variants: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == "Cruze"
+                        && entry.generation == "1. Generation"
+                        && entry.markets == [Market::Eu]
+                        && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| {
+                    engine.displacement_l == Some(displacement)
+                        && (engine.power_kw.is_none() || engine.power_kw == Some(power))
+                })
+                .map(|engine| {
+                    (
+                        engine.code.as_deref(),
+                        engine.power_kw,
+                        engine.years.start,
+                        engine.years.end,
+                    )
+                })
+                .collect();
+            assert_eq!(variants, [(code, Some(power), first, last)]);
+        }
+    }
+
+    #[test]
     fn chevrolet_powertrain_variants_cover_every_catalog_year() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/chevrolet.json");
         let catalog = Catalog::load(path).unwrap();
