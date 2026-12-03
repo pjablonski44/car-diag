@@ -8,12 +8,12 @@
       "years": {"start": 2016, "end": 2019},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 1.6, "fuel": "petrol", "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/37192.shtml", "note": "EPA model year 2016 Cascada lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/40229.shtml", "note": "EPA model year 2019 Cascada lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Cascada)."},
         {"url": "https://www.cars.com/research/buick-cascada/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.6, "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/cascada/2019/_jcr_content/iconrow/textfile/file.res/2019-Buick-Cascada-Product-Guide.pdf", "note": "Buick MY2019 Cascada, retaining the MY2016 launch rating: 1598 cc, 200 hp."}, {"url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10112296-9999.pdf", "note": "GM identifies the 200 hp Cascada launch engine as RPO LWC."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37192.shtml", "note": "EPA model year 2016 Cascada lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/40229.shtml", "note": "EPA model year 2019 Cascada lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 149, "code": "LWC"}
       ]
     },
     {
@@ -22,27 +22,29 @@
       "years": {"start": 1996, "end": 1996},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 2.2, "fuel": "petrol", "years": {"start": 1996, "end": 1996}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12802.shtml", "note": "EPA model year 1996 Century lists 2.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 3.1, "fuel": "petrol", "years": {"start": 1996, "end": 1996}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12803.shtml", "note": "EPA model year 1996 Century lists 3.1 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Century, Century Wagon)."},
         {"url": "https://www.cars.com/research/buick-century/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 2.2, "years": {"start": 1996, "end": 1996}, "source": [{"url": "https://www.edmunds.com/buick/century/1996/features-specs/", "note": "1996 Century four-cylinder retail trim specification: 2190 cc, 120 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/12802.shtml", "note": "EPA model year 1996 Century lists 2.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 89},
+        {"fuel": "petrol", "displacement_l": 3.1, "years": {"start": 1996, "end": 1996}, "source": [{"url": "https://rpoarchive.com/code/buick/l82/", "note": "Factory RPO references identify the 3100 V6 in the A-body Century: 3135 cc, 160 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/12803.shtml", "note": "EPA model year 1996 Century lists 3.1 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 119, "code": "L82"}
       ]
     },
     {
       "model": "Century",
       "generation": "Sixth generation",
-      "years": {"start": 1998, "end": 2005},
+      "years": {"start": 1997, "end": 2005},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 3.1, "fuel": "petrol", "years": {"start": 1998, "end": 2005}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/14286.shtml", "note": "EPA model year 1998 Century lists 3.1 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20846.shtml", "note": "EPA model year 2005 Century lists 3.1 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Century)."},
-        {"url": "https://www.cars.com/research/buick-century/", "note": "US nameplate and series history."}
+        {"url": "https://www.cars.com/research/buick-century/", "note": "US nameplate and series history."},
+        {"url": "https://www.theautochannel.com/vehicles/new/1997info/presskits/buick/cent_eng.html", "note": "Buick’s MY1997 Century launch specification identifies the 3.1 V6 independently of EPA’s combined Regal/Century name."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 3.1, "years": {"start": 1997, "end": 1999}, "source": [{"url": "https://motogallery.com/blogs/automotive-resource-guide/1997-2005-buick-century", "note": "US Century guide identifies the early 3100 V6: 3135 cc, 160 hp."}, {"url": "https://www.theautochannel.com/vehicles/new/1997info/presskits/buick/cent_eng.html", "note": "Buick documents the 160 hp 3100 at the 1997 launch."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14286.shtml", "note": "EPA model year 1998 Century lists 3.1 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20846.shtml", "note": "EPA model year 2005 Century lists 3.1 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 119, "code": "L82"},
+        {"fuel": "petrol", "displacement_l": 3.1, "years": {"start": 2000, "end": 2005}, "source": [{"url": "https://motogallery.com/blogs/automotive-resource-guide/1997-2005-buick-century", "note": "US Century guide identifies the later 3100 V6: 3135 cc, 175 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14286.shtml", "note": "EPA model year 1998 Century lists 3.1 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20846.shtml", "note": "EPA model year 2005 Century lists 3.1 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 130, "code": "LG8"}
       ]
     },
     {
@@ -51,12 +53,13 @@
       "years": {"start": 2008, "end": 2017},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 3.6, "fuel": "petrol", "years": {"start": 2008, "end": 2017}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/24081.shtml", "note": "EPA model year 2008 Enclave FWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37508.shtml", "note": "EPA model year 2017 Enclave FWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Enclave AWD, Enclave FWD)."},
         {"url": "https://www.cars.com/research/buick-enclave/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 3.6, "years": {"start": 2008, "end": 2008}, "source": [{"url": "https://engine-build.com/vehicles/buick/enclave", "note": "First-year Enclave port-injected V6: 3564 cc, 275 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24081.shtml", "note": "EPA model year 2008 Enclave FWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37508.shtml", "note": "EPA model year 2017 Enclave FWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 205, "code": "LY7"},
+        {"fuel": "petrol", "displacement_l": 3.6, "years": {"start": 2009, "end": 2017}, "source": [{"url": "https://engine-build.com/vehicles/buick/enclave", "note": "First-generation Enclave direct-injection V6: 3564 cc, 288 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24081.shtml", "note": "EPA model year 2008 Enclave FWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37508.shtml", "note": "EPA model year 2017 Enclave FWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 215, "code": "LLT"}
       ]
     },
     {
@@ -65,12 +68,12 @@
       "years": {"start": 2018, "end": 2024},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 3.6, "fuel": "petrol", "years": {"start": 2018, "end": 2024}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/39476.shtml", "note": "EPA model year 2018 Enclave FWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/46740.shtml", "note": "EPA model year 2024 Enclave FWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Enclave AWD, Enclave FWD)."},
         {"url": "https://www.cars.com/research/buick-enclave/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 3.6, "years": {"start": 2018, "end": 2024}, "source": [{"url": "https://engine-build.com/vehicles/buick/enclave", "note": "Second-generation Enclave direct-injection V6: 3564 cc, 310 hp."}, {"url": "https://techlink.mynetworkcontent.com/wp-content/uploads/2017/11/GM_TechLink_20_Mid-October_2017.pdf", "note": "GM TechLink describes the MY2018 Enclave launch powertrain."}, {"url": "https://www.fueleconomy.gov/feg/noframes/39476.shtml", "note": "EPA model year 2018 Enclave FWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/46740.shtml", "note": "EPA model year 2024 Enclave FWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 231, "code": "LFY"}
       ]
     },
     {
@@ -79,12 +82,12 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 2.5, "fuel": "petrol", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/48109.shtml", "note": "EPA model year 2025 Enclave FWD lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Enclave AWD, Enclave FWD)."},
         {"url": "https://www.cars.com/research/buick-enclave/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 2.5, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.caranddriver.com/buick/enclave-2025", "note": "MY2025 Enclave turbo engine: 2494 cc, 328 hp."}, {"url": "https://gmauthority.com/blog/gm/buick/enclave/2025-buick-enclave/", "note": "GM Authority identifies this engine as LK0."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48109.shtml", "note": "EPA model year 2025 Enclave FWD lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 245, "code": "LK0"}
       ]
     },
     {
@@ -93,12 +96,14 @@
       "years": {"start": 2013, "end": 2022},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 1.4, "fuel": "petrol", "years": {"start": 2013, "end": 2022}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/33226.shtml", "note": "EPA model year 2013 Encore lists 1.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/43810.shtml", "note": "EPA model year 2022 Encore FWD lists 1.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Encore, Encore AWD, Encore FWD)."},
         {"url": "https://www.cars.com/research/buick-encore/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.4, "years": {"start": 2013, "end": 2021}, "source": [{"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/encore/2019/_jcr_content/iconrow/textfile/file.res/2019-Buick-Encore-Product-Guide.pdf", "note": "Base Encore 1.4 turbo: 1364 cc, 138 hp."}, {"url": "https://autocatalogarchive.com/wp-content/uploads/2024/01/Buick-Encore-2013-USA-.pdf", "note": "The US launch brochure lists the 138 hp base 1.4."}, {"url": "https://gmauthority.com/blog/2021/12/2022-buick-encore-gets-engine-block-heater-instead-of-oil-pan-heater/", "note": "GM Authority distinguishes the 138 hp LUV still used on MY2021 from the newer engine."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33226.shtml", "note": "EPA model year 2013 Encore lists 1.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/43810.shtml", "note": "EPA model year 2022 Encore FWD lists 1.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 103, "code": "LUV"},
+        {"fuel": "petrol", "displacement_l": 1.4, "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/encore/2016/_jcr_content/iconrow/textfile/file.res/16-PG-Buick-Encore-071615.pdf", "note": "Direct-injected 1.4 turbo introduced on Sport Touring: 1399 cc, 153 hp."}, {"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/encore/2019/_jcr_content/iconrow/textfile/file.res/2019-Buick-Encore-Product-Guide.pdf", "note": "The 2019 Buick guide retains the higher-output option."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33226.shtml", "note": "EPA model year 2013 Encore lists 1.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/43810.shtml", "note": "EPA model year 2022 Encore FWD lists 1.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 114, "code": "LE2"},
+        {"fuel": "petrol", "displacement_l": 1.4, "years": {"start": 2021, "end": 2022}, "source": [{"url": "https://gmauthority.com/blog/2021/12/2022-buick-encore-gets-engine-block-heater-instead-of-oil-pan-heater/", "note": "Updated direct-injected 1.4 turbo: 1399 cc, 155 hp."}, {"url": "https://gmauthority.com/blog/gm/buick/encore/2021-buick-encore/2021-buick-encore-changes-updates-new-features/", "note": "GM Authority reports the updated 155 hp rating during MY2021; initial reporting gave 153 hp for the same engine, not a separate option."}, {"url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10212550-9999.pdf", "note": "GM service bulletin confirms MY2021–2022 LE2 production and distinguishes the MY2020 absence."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33226.shtml", "note": "EPA model year 2013 Encore lists 1.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/43810.shtml", "note": "EPA model year 2022 Encore FWD lists 1.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 116, "code": "LE2"}
       ]
     },
     {
@@ -107,13 +112,13 @@
       "years": {"start": 2020, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 1.2, "fuel": "petrol", "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/42441.shtml", "note": "EPA model year 2020 Encore GX FWD lists 1.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/46581.shtml", "note": "EPA model year 2024 Encore GX FWD lists 1.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 1.3, "fuel": "petrol", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/42403.shtml", "note": "EPA model year 2020 Encore GX FWD lists 1.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/47785.shtml", "note": "EPA model year 2025 Encore GX FWD lists 1.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Encore GX AWD, Encore GX FWD)."},
         {"url": "https://www.cars.com/research/buick-encore_gx/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.2, "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/encore-gx/2020/_jcr_content/iconrow/textfile/file.res/051420_Buick_Encore_GX.pdf", "note": "Original Encore GX front-drive 1.2 turbo: 1199 cc, 137 hp."}, {"url": "https://gmauthority.com/blog/2025/05/2025-buick-encore-gx-heres-what-changed-compared-to-2024/", "note": "MY2025 changes the 1.2 to the E85-compatible engine."}, {"url": "https://www.fueleconomy.gov/feg/noframes/42441.shtml", "note": "EPA model year 2020 Encore GX FWD lists 1.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/46581.shtml", "note": "EPA model year 2024 Encore GX FWD lists 1.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 102, "code": "LIH"},
+        {"fuel": "petrol", "displacement_l": 1.3, "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/encore-gx/2020/_jcr_content/iconrow/textfile/file.res/051420_Buick_Encore_GX.pdf", "note": "Encore GX 1.3 turbo: 1341 cc, 155 hp."}, {"url": "https://gmauthority.com/blog/2025/05/2025-buick-encore-gx-heres-what-changed-compared-to-2024/", "note": "The 1.3 carries over for MY2025."}, {"url": "https://www.fueleconomy.gov/feg/noframes/42403.shtml", "note": "EPA model year 2020 Encore GX FWD lists 1.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/47785.shtml", "note": "EPA model year 2025 Encore GX FWD lists 1.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 116, "code": "L3T"}
       ]
     },
     {
@@ -122,12 +127,12 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["us"],
       "fuel": "flex-fuel",
-      "engines": [
-        {"displacement_l": 1.2, "fuel": "flex-fuel", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/47786.shtml", "note": "EPA model year 2025 Encore GX FWD lists 1.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Encore GX FWD)."},
         {"url": "https://www.cars.com/research/buick-encore_gx/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "flex-fuel", "displacement_l": 1.2, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://gmauthority.com/blog/2025/05/2025-buick-encore-gx-heres-what-changed-compared-to-2024/", "note": "MY2025 E85-capable Encore GX 1.2 turbo: 1199 cc, 137 hp."}, {"url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=47786", "note": "EPA lists the 1.2 FWD as Gasoline or E85."}, {"url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/buick/encore/25_BUI_Encore_GX_OM_en_US_U_85602505C_2025NOV20_3P.pdf", "note": "Buick requires the designated FlexFuel cap or label for E85 use."}, {"url": "https://www.fueleconomy.gov/feg/noframes/47786.shtml", "note": "EPA model year 2025 Encore GX FWD lists 1.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 102, "code": "LBP"}
       ]
     },
     {
@@ -136,13 +141,13 @@
       "years": {"start": 2016, "end": 2020},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/37400.shtml", "note": "EPA model year 2016 Envision AWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/41442.shtml", "note": "EPA model year 2020 Envision AWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 2.5, "fuel": "petrol", "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/37671.shtml", "note": "EPA model year 2017 Envision AWD lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/41438.shtml", "note": "EPA model year 2020 Envision FWD lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Envision AWD, Envision FWD)."},
         {"url": "https://www.cars.com/research/buick-envision/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 2.0, "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/envision/2019/_jcr_content/iconrow/textfile/file.res/2019-Buick-Envision-Product-Guide.pdf", "note": "First-generation Envision 2.0 turbo: 1998 cc, 252 hp."}, {"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/envision/2016/_jcr_content/iconrow/textfile/file.res/011016-Buick-Envision.pdf", "note": "Buick specifies 252 hp on the first US Envision."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37400.shtml", "note": "EPA model year 2016 Envision AWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/41442.shtml", "note": "EPA model year 2020 Envision AWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 188, "code": "LTG"},
+        {"fuel": "petrol", "displacement_l": 2.5, "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://gmauthority.com/blog/gm/buick/envision/2020-buick-envision/", "note": "First-generation Envision naturally aspirated 2.5: 2457 cc, 197 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37671.shtml", "note": "EPA model year 2017 Envision AWD lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/41438.shtml", "note": "EPA model year 2020 Envision FWD lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 147, "code": "LCV"}
       ]
     },
     {
@@ -151,26 +156,25 @@
       "years": {"start": 2021, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/43201.shtml", "note": "EPA model year 2021 Envision AWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48083.shtml", "note": "EPA model year 2025 Envision AWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Envision AWD, Envision FWD)."},
         {"url": "https://www.cars.com/research/buick-envision/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 2.0, "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://media.buick.com/content/dam/Media/images/US/Vehicles/Buick/Envision/2021/Product/2021-Buick-Envision-Briefing-Deck-021821.pdf", "note": "Second-generation Envision 2.0 turbo: 1998 cc, 228 hp."}, {"url": "https://www.caranddriver.com/buick/envision/specs/2025/buick_envision_buick-envision_2025", "note": "MY2025 US specifications retain the 228 hp turbo."}, {"url": "https://www.fueleconomy.gov/feg/noframes/43201.shtml", "note": "EPA model year 2021 Envision AWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48083.shtml", "note": "EPA model year 2025 Envision AWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 170, "code": "LSY"}
       ]
     },
     {
       "model": "Envista",
       "generation": "First generation",
-      "years": {"start": 2024, "end": 2025},
+      "years": {"start": 2024, "end": 2024},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 1.2, "fuel": "petrol", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/46679.shtml", "note": "EPA model year 2024 Envista lists 1.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/47780.shtml", "note": "EPA model year 2025 Envista lists 1.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
-        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Envista)."},
-        {"url": "https://www.cars.com/research/buick-envista/", "note": "US nameplate and series history."}
+        {"url": "https://gmauthority.com/blog/gm/buick/envista/2025-buick-envista/2025-buick-envista-updates-changes-new-features/", "note": "GM Authority identifies conventional LIH for MY2024 and its replacement by flex-fuel LBP for MY2025."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.2, "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://gmauthority.com/blog/gm/buick/envista/2025-buick-envista/2025-buick-envista-updates-changes-new-features/", "note": "MY2024 conventional Envista 1.2 turbo: 1199 cc, 137 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/46679.shtml", "note": "EPA model year 2024 Envista lists 1.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/47780.shtml", "note": "EPA model year 2025 Envista lists 1.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 102, "code": "LIH"}
       ]
     },
     {
@@ -179,12 +183,12 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["us"],
       "fuel": "flex-fuel",
-      "engines": [
-        {"displacement_l": 1.2, "fuel": "flex-fuel", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/47941.shtml", "note": "EPA model year 2025 Envista lists 1.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Envista)."},
         {"url": "https://www.cars.com/research/buick-envista/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "flex-fuel", "displacement_l": 1.2, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://gmauthority.com/blog/gm/buick/envista/2025-buick-envista/2025-buick-envista-updates-changes-new-features/", "note": "MY2025 E85-capable Envista 1.2 turbo: 1199 cc, 137 hp."}, {"url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=47941", "note": "EPA lists the flex-fuel 1.2 alongside an earlier gasoline listing."}, {"url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/buick/envista/25_BUI_Envista_OM_en_US_U_85602525C_2025NOV20_3P.pdf", "note": "Buick identifies E85-capable vehicles by the yellow fuel-door sticker."}, {"url": "https://www.fueleconomy.gov/feg/noframes/47941.shtml", "note": "EPA model year 2025 Envista lists 1.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 102, "code": "LBP"}
       ]
     },
     {
@@ -193,14 +197,14 @@
       "years": {"start": 2005, "end": 2009},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 3.6, "fuel": "petrol", "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/20847.shtml", "note": "EPA model year 2005 Lacrosse/Allure lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24356.shtml", "note": "EPA model year 2008 Lacrosse/Allure lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 3.8, "fuel": "petrol", "years": {"start": 2005, "end": 2009}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/20848.shtml", "note": "EPA model year 2005 Lacrosse/Allure lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/25469.shtml", "note": "EPA model year 2009 Lacrosse/Allure lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 5.3, "fuel": "petrol", "years": {"start": 2008, "end": 2009}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/24039.shtml", "note": "EPA model year 2008 Lacrosse/Allure lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/25470.shtml", "note": "EPA model year 2009 Lacrosse/Allure lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Lacrosse/Allure)."},
         {"url": "https://www.cars.com/research/buick-lacrosse/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 3.6, "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://wbodytech.com/vehicles/buick/buick-lacrosse-allure-2005-2009/", "note": "LaCrosse CXS DOHC V6: 3564 cc, 240 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20847.shtml", "note": "EPA model year 2005 Lacrosse/Allure lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24356.shtml", "note": "EPA model year 2008 Lacrosse/Allure lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 179, "code": "LY7"},
+        {"fuel": "petrol", "displacement_l": 3.8, "years": {"start": 2005, "end": 2009}, "source": [{"url": "https://wbodytech.com/vehicles/buick/buick-lacrosse-allure-2005-2009/", "note": "LaCrosse CX and CXL 3800 Series III V6: 3791 cc, 200 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20848.shtml", "note": "EPA model year 2005 Lacrosse/Allure lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/25469.shtml", "note": "EPA model year 2009 Lacrosse/Allure lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 149, "code": "L26"},
+        {"fuel": "petrol", "displacement_l": 5.3, "years": {"start": 2008, "end": 2009}, "source": [{"url": "https://wbodytech.com/vehicles/buick/buick-lacrosse-allure-2005-2009/", "note": "LaCrosse Super V8: 5328 cc, 300 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24039.shtml", "note": "EPA model year 2008 Lacrosse/Allure lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/25470.shtml", "note": "EPA model year 2009 Lacrosse/Allure lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 224, "code": "LS4"}
       ]
     },
     {
@@ -209,14 +213,14 @@
       "years": {"start": 2010, "end": 2011},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2010, "end": 2011}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/29919.shtml", "note": "EPA model year 2010 Lacrosse/Allure lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30377.shtml", "note": "EPA model year 2011 LaCrosse lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 2010, "end": 2010}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/29315.shtml", "note": "EPA model year 2010 Lacrosse/Allure lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 3.6, "fuel": "petrol", "years": {"start": 2010, "end": 2011}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/29500.shtml", "note": "EPA model year 2010 Lacrosse/Allure lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30381.shtml", "note": "EPA model year 2011 LaCrosse lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LaCrosse, LaCrosse AWD, Lacrosse/Allure)."},
         {"url": "https://www.cars.com/research/buick-lacrosse/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 2.4, "years": {"start": 2010, "end": 2011}, "source": [{"url": "https://consumerguide.com/used/2010-14-buick-lacrosse/", "note": "Conventional LaCrosse 2.4: 2384 cc, 182 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/29919.shtml", "note": "EPA model year 2010 Lacrosse/Allure lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30377.shtml", "note": "EPA model year 2011 LaCrosse lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 136, "code": "LAF"},
+        {"fuel": "petrol", "displacement_l": 3.0, "years": {"start": 2010, "end": 2010}, "source": [{"url": "https://consumerguide.com/used/2010-14-buick-lacrosse/", "note": "First-year LaCrosse 3.0 direct injection: 2994 cc, 255 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/29315.shtml", "note": "EPA model year 2010 Lacrosse/Allure lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 190, "code": "LF1"},
+        {"fuel": "petrol", "displacement_l": 3.6, "years": {"start": 2010, "end": 2011}, "source": [{"url": "https://consumerguide.com/used/2010-14-buick-lacrosse/", "note": "Early second-generation LaCrosse 3.6: 3564 cc, 280 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/29500.shtml", "note": "EPA model year 2010 Lacrosse/Allure lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30381.shtml", "note": "EPA model year 2011 LaCrosse lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 209, "code": "LLT"}
       ]
     },
     {
@@ -225,12 +229,13 @@
       "years": {"start": 2012, "end": 2016},
       "markets": ["us"],
       "fuel": "flex-fuel",
-      "engines": [
-        {"displacement_l": 3.6, "fuel": "flex-fuel", "years": {"start": 2012, "end": 2016}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/31361.shtml", "note": "EPA model year 2012 LaCrosse lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/36453.shtml", "note": "EPA model year 2016 LaCrosse AWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LaCrosse, LaCrosse AWD)."},
         {"url": "https://www.cars.com/research/buick-lacrosse/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "flex-fuel", "displacement_l": 3.6, "years": {"start": 2012, "end": 2013}, "source": [{"url": "https://www.prnewswire.com/news-releases/new-v-6-delivers-horsepower-boost-to-2012-buick-lacrosse-124345074.html", "note": "Buick’s initial LFX rating: 3564 cc, 303 hp."}, {"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/lacrosse/2013/_jcr_content/iconrow/textfile/file.res/13_Buick_LaCrosse.pdf", "note": "The MY2013 product guide continues the 303 hp rating."}, {"url": "https://www.fueleconomy.gov/feg/noframes/31361.shtml", "note": "EPA model year 2012 LaCrosse lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/36453.shtml", "note": "EPA model year 2016 LaCrosse AWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 226, "code": "LFX"},
+        {"fuel": "flex-fuel", "displacement_l": 3.6, "years": {"start": 2014, "end": 2016}, "source": [{"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/lacrosse/2016/_jcr_content/iconrow/textfile/file.res/16-PG-Buick-LaCrosse.pdf", "note": "Later LFX rating on the 3.6 available as a flex-fuel configuration: 3564 cc, 304 hp."}, {"url": "https://www.kbb.com/buick/lacrosse/2014/specs/", "note": "MY2014 US specifications list 304 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/31361.shtml", "note": "EPA model year 2012 LaCrosse lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/36453.shtml", "note": "EPA model year 2016 LaCrosse AWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 227, "code": "LFX"}
       ]
     },
     {
@@ -239,12 +244,12 @@
       "years": {"start": 2012, "end": 2016},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
-      "engines": [
-        {"displacement_l": 2.4, "fuel": "petrol-hybrid", "years": {"start": 2012, "end": 2016}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/31364.shtml", "note": "EPA model year 2012 LaCrosse eAssist lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/36460.shtml", "note": "EPA model year 2016 LaCrosse eAssist lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LaCrosse eAssist)."},
         {"url": "https://www.cars.com/research/buick-lacrosse/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol-hybrid", "displacement_l": 2.4, "years": {"start": 2012, "end": 2016}, "source": [{"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/lacrosse/2016/_jcr_content/iconrow/textfile/file.res/16-PG-Buick-LaCrosse.pdf", "note": "eAssist combustion-engine rating, not the sum of engine and assist motor outputs: 2384 cc, 182 hp."}, {"url": "https://www.prnewswire.com/news-releases/2012-lacrosse-comes-standard-with-new-eassist-fuel-saving-technology-for-37-mpg-highway-fuel-economy-in-a-full-size-sedan-108121269.html", "note": "Buick separately describes the electrical assistance."}, {"url": "https://www.fueleconomy.gov/feg/noframes/31364.shtml", "note": "EPA model year 2012 LaCrosse eAssist lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/36460.shtml", "note": "EPA model year 2016 LaCrosse eAssist lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 136, "code": "LUK"}
       ]
     },
     {
@@ -253,12 +258,13 @@
       "years": {"start": 2013, "end": 2016},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 3.6, "fuel": "petrol", "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/32490.shtml", "note": "EPA model year 2013 LaCrosse lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/36458.shtml", "note": "EPA model year 2016 LaCrosse lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LaCrosse)."},
         {"url": "https://www.cars.com/research/buick-lacrosse/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 3.6, "years": {"start": 2013, "end": 2013}, "source": [{"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/lacrosse/2013/_jcr_content/iconrow/textfile/file.res/13_Buick_LaCrosse.pdf", "note": "MY2013 V6 gasoline rating: 3564 cc, 303 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/32490.shtml", "note": "EPA model year 2013 LaCrosse lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/36458.shtml", "note": "EPA model year 2016 LaCrosse lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 226, "code": "LFX"},
+        {"fuel": "petrol", "displacement_l": 3.6, "years": {"start": 2014, "end": 2016}, "source": [{"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/lacrosse/2016/_jcr_content/iconrow/textfile/file.res/16-PG-Buick-LaCrosse.pdf", "note": "Later V6 gasoline rating: 3564 cc, 304 hp."}, {"url": "https://www.kbb.com/buick/lacrosse/2014/specs/", "note": "MY2014 US specifications list 304 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/32490.shtml", "note": "EPA model year 2013 LaCrosse lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/36458.shtml", "note": "EPA model year 2016 LaCrosse lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 227, "code": "LFX"}
       ]
     },
     {
@@ -267,12 +273,12 @@
       "years": {"start": 2017, "end": 2019},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 3.6, "fuel": "petrol", "years": {"start": 2017, "end": 2019}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/37921.shtml", "note": "EPA model year 2017 LaCrosse lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/40238.shtml", "note": "EPA model year 2019 LaCrosse lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LaCrosse, LaCrosse AWD)."},
         {"url": "https://www.cars.com/research/buick-lacrosse/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 3.6, "years": {"start": 2017, "end": 2019}, "source": [{"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/lacrosse/2017/_jcr_content/iconrow/textfile/file.res/2017-Product-Facts-Buick-LaCrosse-110916.pdf", "note": "Third-generation LaCrosse 3.6: 3649 cc, 310 hp."}, {"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/lacrosse/2018/_jcr_content/iconrow/textfile/file.res/2018-Buick-LaCrosse-Product-Guide.pdf", "note": "Buick retains the 310 hp 3.6 alongside the later eAssist."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37921.shtml", "note": "EPA model year 2017 LaCrosse lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/40238.shtml", "note": "EPA model year 2019 LaCrosse lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 231, "code": "LGX"}
       ]
     },
     {
@@ -281,12 +287,12 @@
       "years": {"start": 2018, "end": 2019},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
-      "engines": [
-        {"displacement_l": 2.5, "fuel": "petrol-hybrid", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/39292.shtml", "note": "EPA model year 2018 LaCrosse eAssist lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/40237.shtml", "note": "EPA model year 2019 LaCrosse eAssist lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LaCrosse eAssist)."},
         {"url": "https://www.cars.com/research/buick-lacrosse/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol-hybrid", "displacement_l": 2.5, "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/lacrosse/2018/_jcr_content/iconrow/textfile/file.res/2018-Buick-LaCrosse-Product-Guide.pdf", "note": "Buick published combined rating for the 2.5 eAssist system: 2457 cc, 194 hp."}, {"url": "https://www.cars.com/articles/2018-buick-lacrosse-gets-mild-hybrid-lower-base-price-1420695605758/", "note": "A Buick spokesperson confirmed 194 hp combined."}, {"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/lacrosse/2019/_jcr_content/iconrow/textfile/file.res/2019-Buick-LaCrosse-Product-Guide.pdf", "note": "The MY2019 Buick product guide retains the eAssist rating."}, {"url": "https://gmauthority.com/blog/gm/gm-engines/lhn/", "note": "GM Authority identifies the RPO as LHN."}, {"url": "https://www.fueleconomy.gov/feg/noframes/39292.shtml", "note": "EPA model year 2018 LaCrosse eAssist lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/40237.shtml", "note": "EPA model year 2019 LaCrosse eAssist lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 145, "code": "LHN"}
       ]
     },
     {
@@ -295,12 +301,12 @@
       "years": {"start": 1996, "end": 1999},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 3.8, "fuel": "petrol", "years": {"start": 1996, "end": 1999}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/25180.shtml", "note": "EPA model year 1996 LeSabre lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/15176.shtml", "note": "EPA model year 1999 LeSabre lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LeSabre)."},
         {"url": "https://www.cars.com/research/buick-lesabre/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 3.8, "years": {"start": 1996, "end": 1999}, "source": [{"url": "https://www.theautochannel.com/vehicles/new/1997info/presskits/buick/overview.html", "note": "LeSabre naturally aspirated 3800 Series II: 3791 cc, 205 hp."}, {"url": "https://www.kbb.com/buick/lesabre/1999/specs/", "note": "MY1999 US specification confirms 205 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/25180.shtml", "note": "EPA model year 1996 LeSabre lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/15176.shtml", "note": "EPA model year 1999 LeSabre lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 153, "code": "L36"}
       ]
     },
     {
@@ -309,12 +315,12 @@
       "years": {"start": 2000, "end": 2005},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 3.8, "fuel": "petrol", "years": {"start": 2000, "end": 2005}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/15984.shtml", "note": "EPA model year 2000 LeSabre lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20950.shtml", "note": "EPA model year 2005 LeSabre lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LeSabre)."},
         {"url": "https://www.cars.com/research/buick-lesabre/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 3.8, "years": {"start": 2000, "end": 2005}, "source": [{"url": "https://engine-build.com/engines/buick/3800-v6", "note": "LeSabre naturally aspirated 3800 Series II application: 3791 cc, 205 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/15984.shtml", "note": "EPA model year 2000 LeSabre lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20950.shtml", "note": "EPA model year 2005 LeSabre lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 153, "code": "L36"}
       ]
     },
     {
@@ -323,14 +329,15 @@
       "years": {"start": 2006, "end": 2011},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 3.8, "fuel": "petrol", "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22030.shtml", "note": "EPA model year 2006 Lucerne lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24415.shtml", "note": "EPA model year 2008 Lucerne lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 3.9, "fuel": "petrol", "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/25518.shtml", "note": "EPA model year 2009 Lucerne lists 3.9 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/28654.shtml", "note": "EPA model year 2010 Lucerne lists 3.9 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 4.6, "fuel": "petrol", "years": {"start": 2006, "end": 2011}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22031.shtml", "note": "EPA model year 2006 Lucerne lists 4.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30409.shtml", "note": "EPA model year 2011 Lucerne lists 4.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Lucerne)."},
         {"url": "https://www.cars.com/research/buick-lucerne/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 3.8, "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://consumerguide.com/used/2006-11-buick-lucerne/", "note": "Lucerne 3800 Series III base V6: 3791 cc, 197 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22030.shtml", "note": "EPA model year 2006 Lucerne lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24415.shtml", "note": "EPA model year 2008 Lucerne lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 147, "code": "L26"},
+        {"fuel": "petrol", "displacement_l": 4.6, "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://consumerguide.com/used/2006-11-buick-lucerne/", "note": "Lucerne standard-output Northstar V8: 4565 cc, 275 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22031.shtml", "note": "EPA model year 2006 Lucerne lists 4.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30409.shtml", "note": "EPA model year 2011 Lucerne lists 4.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 205, "code": "LD8"},
+        {"fuel": "petrol", "displacement_l": 4.6, "years": {"start": 2008, "end": 2011}, "source": [{"url": "https://consumerguide.com/used/2006-11-buick-lucerne/", "note": "Lucerne Super higher-output Northstar V8: 4565 cc, 292 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22031.shtml", "note": "EPA model year 2006 Lucerne lists 4.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30409.shtml", "note": "EPA model year 2011 Lucerne lists 4.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 218, "code": "L37"},
+        {"fuel": "petrol", "displacement_l": 3.9, "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.edmunds.com/buick/lucerne/2009/review/", "note": "Lucerne 3.9 V6 gasoline configuration: 3880 cc, 227 hp."}, {"url": "https://doi.org/10.4271/cpgm2_09lgdlz9b", "note": "GM’s SAE certification identifies the two Lucerne 3.9 RPOs."}, {"url": "https://www.fueleconomy.gov/feg/noframes/25518.shtml", "note": "EPA model year 2009 Lucerne lists 3.9 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/28654.shtml", "note": "EPA model year 2010 Lucerne lists 3.9 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 169, "code": "LZ9"}
       ]
     },
     {
@@ -339,12 +346,12 @@
       "years": {"start": 2009, "end": 2011},
       "markets": ["us"],
       "fuel": "flex-fuel",
-      "engines": [
-        {"displacement_l": 3.9, "fuel": "flex-fuel", "years": {"start": 2009, "end": 2011}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/25730.shtml", "note": "EPA model year 2009 Lucerne lists 3.9 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30406.shtml", "note": "EPA model year 2011 Lucerne lists 3.9 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Lucerne)."},
         {"url": "https://www.cars.com/research/buick-lucerne/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "flex-fuel", "displacement_l": 3.9, "years": {"start": 2009, "end": 2011}, "source": [{"url": "https://consumerguide.com/used/2006-11-buick-lucerne/", "note": "Lucerne 3.9 flex-fuel V6, gasoline rating: 3880 cc, 227 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/25730.shtml", "note": "EPA model year 2009 Lucerne lists 3.9 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30406.shtml", "note": "EPA model year 2011 Lucerne lists 3.9 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 169, "code": "LGD"}
       ]
     },
     {
@@ -353,12 +360,13 @@
       "years": {"start": 1996, "end": 1996},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 3.8, "fuel": "petrol", "years": {"start": 1996, "end": 1996}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/29124.shtml", "note": "EPA model year 1996 Park Avenue lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Park Avenue)."},
         {"url": "https://www.cars.com/research/buick-park_avenue/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 3.8, "years": {"start": 1996, "end": 1996}, "source": [{"url": "https://www.hagerty.com/media/opinion/klockau-classics/1996-buick-park-avenue-ultra-unapologetic-american-luxury/", "note": "Park Avenue normally aspirated 3800: 3791 cc, 205 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/29124.shtml", "note": "EPA model year 1996 Park Avenue lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 153, "code": "L36"},
+        {"fuel": "petrol", "displacement_l": 3.8, "years": {"start": 1996, "end": 1996}, "source": [{"url": "https://consumerguide.com/used/1991-96-buick-park-avenue/", "note": "Park Avenue Ultra supercharged Series II 3800: 3791 cc, 240 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/29124.shtml", "note": "EPA model year 1996 Park Avenue lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 179, "code": "L67"}
       ]
     },
     {
@@ -367,12 +375,13 @@
       "years": {"start": 1997, "end": 2005},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 3.8, "fuel": "petrol", "years": {"start": 1997, "end": 2005}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13619.shtml", "note": "EPA model year 1997 Park Avenue lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20951.shtml", "note": "EPA model year 2005 Park Avenue lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Park Avenue)."},
         {"url": "https://www.cars.com/research/buick-park_avenue/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 3.8, "years": {"start": 1997, "end": 2005}, "source": [{"url": "https://www.theautochannel.com/vehicles/new/1997info/presskits/buick/overview.html", "note": "Second-generation Park Avenue base 3800: 3791 cc, 205 hp."}, {"url": "https://www.jdpower.com/cars/history/buick/park-avenue", "note": "US model history identifies the normally aspirated Series II V6."}, {"url": "https://www.fueleconomy.gov/feg/noframes/13619.shtml", "note": "EPA model year 1997 Park Avenue lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20951.shtml", "note": "EPA model year 2005 Park Avenue lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 153, "code": "L36"},
+        {"fuel": "petrol", "displacement_l": 3.8, "years": {"start": 1997, "end": 2005}, "source": [{"url": "https://www.theautochannel.com/vehicles/new/1997info/presskits/buick/overview.html", "note": "Second-generation Park Avenue Ultra supercharged 3800: 3791 cc, 240 hp."}, {"url": "https://www.jdpower.com/cars/history/buick/park-avenue", "note": "US model history distinguishes the supercharged Ultra."}, {"url": "https://www.fueleconomy.gov/feg/noframes/13619.shtml", "note": "EPA model year 1997 Park Avenue lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20951.shtml", "note": "EPA model year 2005 Park Avenue lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 179, "code": "L67"}
       ]
     },
     {
@@ -381,13 +390,16 @@
       "years": {"start": 2004, "end": 2007},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 4.2, "fuel": "petrol", "years": {"start": 2004, "end": 2007}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/20146.shtml", "note": "EPA model year 2004 Rainier 2WD lists 4.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22936.shtml", "note": "EPA model year 2007 Rainier AWD lists 4.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 5.3, "fuel": "petrol", "years": {"start": 2004, "end": 2007}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/20147.shtml", "note": "EPA model year 2004 Rainier 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23383.shtml", "note": "EPA model year 2007 Rainier 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Rainier 2WD, Rainier AWD)."},
         {"url": "https://www.cars.com/research/buick-rainier/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 4.2, "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.cars.com/research/buick-rainier/", "note": "Early Rainier 4.2 inline-six: 4160 cc, 275 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20146.shtml", "note": "EPA model year 2004 Rainier 2WD lists 4.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22936.shtml", "note": "EPA model year 2007 Rainier AWD lists 4.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 205, "code": "LL8"},
+        {"fuel": "petrol", "displacement_l": 4.2, "years": {"start": 2006, "end": 2007}, "source": [{"url": "https://www.cars.com/research/buick-rainier/", "note": "Later Rainier 4.2 inline-six: 4160 cc, 291 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20146.shtml", "note": "EPA model year 2004 Rainier 2WD lists 4.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22936.shtml", "note": "EPA model year 2007 Rainier AWD lists 4.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 217, "code": "LL8"},
+        {"fuel": "petrol", "displacement_l": 5.3, "years": {"start": 2004, "end": 2004}, "source": [{"url": "https://www.cars.com/research/buick-rainier/", "note": "Initial Rainier 5.3 V8: 5328 cc, 290 hp."}, {"url": "https://rpoarchive.com/archive/buick/rainier-gmt360/", "note": "Factory RPO archive separates the early and later V8."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20147.shtml", "note": "EPA model year 2004 Rainier 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23383.shtml", "note": "EPA model year 2007 Rainier 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 216, "code": "LM4"},
+        {"fuel": "petrol", "displacement_l": 5.3, "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://www.cars.com/research/buick-rainier/", "note": "Rainier 5.3 after the V8 update: 5328 cc, 300 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20147.shtml", "note": "EPA model year 2004 Rainier 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23383.shtml", "note": "EPA model year 2007 Rainier 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 224, "code": "LH6"},
+        {"fuel": "petrol", "displacement_l": 5.3, "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://www.cars.com/research/buick-rainier/", "note": "MY2007 Rainier 5.3 V8: 5328 cc, 302 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20147.shtml", "note": "EPA model year 2004 Rainier 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23383.shtml", "note": "EPA model year 2007 Rainier 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 225, "code": "LH6"}
       ]
     },
     {
@@ -396,13 +408,13 @@
       "years": {"start": 1996, "end": 1996},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 3.1, "fuel": "petrol", "years": {"start": 1996, "end": 1996}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12804.shtml", "note": "EPA model year 1996 Regal lists 3.1 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 3.8, "fuel": "petrol", "years": {"start": 1996, "end": 1996}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/29116.shtml", "note": "EPA model year 1996 Regal lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Regal)."},
         {"url": "https://www.cars.com/research/buick-regal/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 3.1, "years": {"start": 1996, "end": 1996}, "source": [{"url": "https://www.edmunds.com/buick/regal/1996/features-specs/", "note": "Outgoing Regal 3100 V6 specification: 3135 cc, 160 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/12804.shtml", "note": "EPA model year 1996 Regal lists 3.1 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 119, "code": "L82"},
+        {"fuel": "petrol", "displacement_l": 3.8, "years": {"start": 1996, "end": 1996}, "source": [{"url": "https://www.theautochannel.com/vehicles/new/reviews/wk9639.html", "note": "Regal Gran Sport 3800 Series II, naturally aspirated: 3791 cc, 205 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/29116.shtml", "note": "EPA model year 1996 Regal lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 153, "code": "L36"}
       ]
     },
     {
@@ -411,14 +423,15 @@
       "years": {"start": 1997, "end": 2004},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 3.8, "fuel": "petrol", "years": {"start": 1997, "end": 1997}, "source": [{"url": "https://www.theautochannel.com/news/date/19961205/news02705.html", "note": "GM identifies the naturally aspirated and supercharged 3.8 L 3800 Series II engines in the 1997 1/2 US Regal."}]},
-        {"displacement_l": 3.8, "fuel": "petrol", "years": {"start": 1998, "end": 2004}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/14287.shtml", "note": "EPA model year 1998 Regal lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/19728.shtml", "note": "EPA model year 2004 Regal lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.theautochannel.com/news/date/19961205/news02705.html", "note": "GM confirms the US launch of the redesigned Regal in model year 1997."},
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Regal)."},
         {"url": "https://www.cars.com/research/buick-regal/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 3.8, "years": {"start": 1997, "end": 1998}, "source": [{"url": "https://consumerguide.com/used/1997-04-buick-regal/", "note": "Early fourth-generation Regal LS naturally aspirated V6: 3791 cc, 195 hp."}, {"url": "https://www.theautochannel.com/news/date/19961205/news02705.html", "note": "GM identifies the naturally aspirated and supercharged 3.8 L 3800 Series II engines in the 1997 1/2 US Regal."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14287.shtml", "note": "EPA model year 1998 Regal lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/19728.shtml", "note": "EPA model year 2004 Regal lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 145, "code": "L36"},
+        {"fuel": "petrol", "displacement_l": 3.8, "years": {"start": 1999, "end": 2004}, "source": [{"url": "https://consumerguide.com/used/1997-04-buick-regal/", "note": "Regal LS gained 5 hp from MY1999: 3791 cc, 200 hp."}, {"url": "https://xr793.com/wp-content/uploads/2021/11/2004-Buick-Regal-Spec-Sheet.pdf", "note": "The MY2004 Buick specifications retain 200 hp for LS."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14287.shtml", "note": "EPA model year 1998 Regal lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/19728.shtml", "note": "EPA model year 2004 Regal lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 149, "code": "L36"},
+        {"fuel": "petrol", "displacement_l": 3.8, "years": {"start": 1997, "end": 2004}, "source": [{"url": "https://wbodytech.com/vehicles/buick/buick-regal-1997-2004/", "note": "Fourth-generation Regal GS supercharged V6: 3791 cc, 240 hp."}, {"url": "https://www.theautochannel.com/news/date/19961205/news02705.html", "note": "GM identifies the naturally aspirated and supercharged 3.8 L 3800 Series II engines in the 1997 1/2 US Regal."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14287.shtml", "note": "EPA model year 1998 Regal lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/19728.shtml", "note": "EPA model year 2004 Regal lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 179, "code": "L67"}
       ]
     },
     {
@@ -427,13 +440,13 @@
       "years": {"start": 2011, "end": 2013},
       "markets": ["us"],
       "fuel": "flex-fuel",
-      "engines": [
-        {"displacement_l": 2.0, "fuel": "flex-fuel", "years": {"start": 2011, "end": 2013}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/31008.shtml", "note": "EPA model year 2011 Regal lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/32536.shtml", "note": "EPA model year 2013 Regal lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 2.4, "fuel": "flex-fuel", "years": {"start": 2012, "end": 2013}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/31740.shtml", "note": "EPA model year 2012 Regal lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/32706.shtml", "note": "EPA model year 2013 Regal lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Regal)."},
         {"url": "https://www.cars.com/research/buick-regal/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "flex-fuel", "displacement_l": 2.0, "years": {"start": 2011, "end": 2013}, "source": [{"url": "https://www.prnewswire.com/news-releases/buick-regal-turbo-gets-industry-first-turbo-direct-injected-engine-with-flex-fuel-capability-116592993.html", "note": "Buick documents the flex-capable Regal Turbo, gasoline rating: 1998 cc, 220 hp."}, {"url": "https://consumerguide.com/used/2011-14-buick-regal/", "note": "Retail history distinguishes the Regal Turbo from the higher-output GS."}, {"url": "https://www.fueleconomy.gov/feg/noframes/31008.shtml", "note": "EPA model year 2011 Regal lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/32536.shtml", "note": "EPA model year 2013 Regal lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 164, "code": "LHU"},
+        {"fuel": "flex-fuel", "displacement_l": 2.4, "years": {"start": 2012, "end": 2013}, "source": [{"url": "https://gmauthority.com/blog/2011/06/rpo-central-buick-issues-rpo-codes-for-2012-regal/", "note": "Conventional 2.4 output, not eAssist: 2384 cc, 182 hp."}, {"url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=31740", "note": "EPA specifically lists the MY2012 conventional 2.4 flex-fuel configuration."}, {"url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=32706", "note": "EPA carries the conventional 2.4 flex-fuel configuration into MY2013."}, {"url": "https://www.fueleconomy.gov/feg/noframes/31740.shtml", "note": "EPA model year 2012 Regal lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/32706.shtml", "note": "EPA model year 2013 Regal lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 136, "code": "LEA"}
       ]
     },
     {
@@ -442,13 +455,19 @@
       "years": {"start": 2011, "end": 2017},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2012, "end": 2017}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/31739.shtml", "note": "EPA model year 2012 Regal lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37487.shtml", "note": "EPA model year 2017 Regal lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2011, "end": 2017}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/30075.shtml", "note": "EPA model year 2011 Regal lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37488.shtml", "note": "EPA model year 2017 Regal lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Regal, Regal AWD)."},
-        {"url": "https://www.cars.com/research/buick-regal/", "note": "US nameplate and series history."}
+        {"url": "https://www.cars.com/research/buick-regal/", "note": "US nameplate and series history."},
+        {"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/regal/2016/_jcr_content/iconrow/textfile/file.res/16-PG-Buick-Regal-070715.pdf", "note": "Buick lists a distinct conventional 2.4 petrol engine alongside the eAssist and 2.0 turbo variants."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 2.4, "years": {"start": 2011, "end": 2011}, "source": [{"url": "https://consumerguide.com/used/2011-14-buick-regal/", "note": "Launch Regal conventional 2.4: 2384 cc, 182 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30075.shtml", "note": "EPA model year 2011 Regal lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37488.shtml", "note": "EPA model year 2017 Regal lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 136, "code": "LAF"},
+        {"fuel": "petrol", "displacement_l": 2.4, "years": {"start": 2012, "end": 2012}, "source": [{"url": "https://gmauthority.com/blog/2011/06/rpo-central-buick-issues-rpo-codes-for-2012-regal/", "note": "Regal conventional gasoline 2.4; the E85 LEA and the eAssist LUK are separate RPOs: 2384 cc, 182 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30075.shtml", "note": "EPA model year 2011 Regal lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37488.shtml", "note": "EPA model year 2017 Regal lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 136, "code": "LAF"},
+        {"fuel": "petrol", "displacement_l": 2.4, "years": {"start": 2013, "end": 2015}, "source": [{"url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=32707", "note": "EPA lists conventional 2.4 gasoline separately from flex-fuel and eAssist: 2384 cc, 182 hp."}, {"url": "https://www.auto-brochures.com/makes/Buick/Regal/Buick_US%20Regal_2015.pdf", "note": "The US brochure documents the 182 hp 2.4 rating; early conventional RPO coverage was not independently verified."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30075.shtml", "note": "EPA model year 2011 Regal lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37488.shtml", "note": "EPA model year 2017 Regal lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 136},
+        {"fuel": "petrol", "displacement_l": 2.4, "years": {"start": 2016, "end": 2017}, "source": [{"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/regal/2016/_jcr_content/iconrow/textfile/file.res/16-PG-Buick-Regal-070715.pdf", "note": "Regal conventional 2.4, distinct from eAssist: 2384 cc, 182 hp."}, {"url": "https://gmauthority.com/blog/gm/buick/regal/2016-regal/", "note": "GM Authority identifies the conventional 2.4 as LEA for MY2016."}, {"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/regal/2017/_jcr_content/iconrow/textfile/file.res/2017-Product-Facts-Buick-Regal-042017.pdf", "note": "Buick’s MY2017 product facts retain the 182 hp conventional engine."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30075.shtml", "note": "EPA model year 2011 Regal lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37488.shtml", "note": "EPA model year 2017 Regal lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 136, "code": "LEA"},
+        {"fuel": "petrol", "displacement_l": 2.0, "years": {"start": 2012, "end": 2013}, "source": [{"url": "https://consumerguide.com/used/2011-14-buick-regal/", "note": "Regal GS higher-output turbo: 1998 cc, 270 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/31739.shtml", "note": "EPA model year 2012 Regal lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37487.shtml", "note": "EPA model year 2017 Regal lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 201, "code": "LHU"},
+        {"fuel": "petrol", "displacement_l": 2.0, "years": {"start": 2012, "end": 2013}, "source": [{"url": "https://www.auto-brochures.com/makes/Buick/Regal/Buick_US%20Regal_2012.pdf", "note": "Buick lists the 220 hp Regal Turbo alongside the 270 hp GS: 1998 cc, 220 hp."}, {"url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=31739", "note": "EPA separately lists conventional 2.0 gasoline; no RPO inferred for this certification."}, {"url": "https://www.fueleconomy.gov/feg/noframes/31739.shtml", "note": "EPA model year 2012 Regal lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37487.shtml", "note": "EPA model year 2017 Regal lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 164},
+        {"fuel": "petrol", "displacement_l": 2.0, "years": {"start": 2014, "end": 2017}, "source": [{"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/regal/2016/_jcr_content/iconrow/textfile/file.res/16-PG-Buick-Regal-070715.pdf", "note": "Updated fifth-generation Regal 2.0 turbo: 1998 cc, 259 hp."}, {"url": "https://consumerguide.com/used/2011-14-buick-regal/", "note": "Retail model history dates the 259 hp update to MY2014."}, {"url": "https://www.fueleconomy.gov/feg/noframes/31739.shtml", "note": "EPA model year 2012 Regal lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37487.shtml", "note": "EPA model year 2017 Regal lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 193, "code": "LTG"}
       ]
     },
     {
@@ -457,12 +476,12 @@
       "years": {"start": 2012, "end": 2016},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
-      "engines": [
-        {"displacement_l": 2.4, "fuel": "petrol-hybrid", "years": {"start": 2012, "end": 2016}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/31363.shtml", "note": "EPA model year 2012 Regal eAssist lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/36459.shtml", "note": "EPA model year 2016 Regal eAssist lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Regal eAssist)."},
         {"url": "https://www.cars.com/research/buick-regal/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol-hybrid", "displacement_l": 2.4, "years": {"start": 2012, "end": 2016}, "source": [{"url": "https://pressroom.gmc.com/content/media/us/en/buick/vehicles/regal/2016/_jcr_content/iconrow/textfile/file.res/16-PG-Buick-Regal-070715.pdf", "note": "Regal eAssist combustion-engine rating: 2384 cc, 182 hp."}, {"url": "https://consumerguide.com/used/2011-14-buick-regal/", "note": "Retail model history dates the first eAssist to MY2012."}, {"url": "https://www.fueleconomy.gov/feg/noframes/31363.shtml", "note": "EPA model year 2012 Regal eAssist lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/36459.shtml", "note": "EPA model year 2016 Regal eAssist lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 136, "code": "LUK"}
       ]
     },
     {
@@ -471,13 +490,13 @@
       "years": {"start": 2018, "end": 2020},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/39506.shtml", "note": "EPA model year 2018 Regal lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/41557.shtml", "note": "EPA model year 2020 Regal lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 3.6, "fuel": "petrol", "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/39593.shtml", "note": "EPA model year 2018 Regal AWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/41647.shtml", "note": "EPA model year 2020 Regal AWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Regal, Regal AWD)."},
         {"url": "https://www.cars.com/research/buick-regal/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 2.0, "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://gmauthority.com/blog/gm/buick/regal/2018-buick-regal/2018-buick-regal-specifications/", "note": "Regal Sportback turbo: 1998 cc, 250 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/39506.shtml", "note": "EPA model year 2018 Regal lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/41557.shtml", "note": "EPA model year 2020 Regal lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 186, "code": "LTG"},
+        {"fuel": "petrol", "displacement_l": 3.6, "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://techlink.mynetworkcontent.com/wp-content/uploads/2017/12/GM_TechLink_21_November_2017.pdf", "note": "GM TechLink identifies the Regal GS V6: 3649 cc, 310 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/39593.shtml", "note": "EPA model year 2018 Regal AWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/41647.shtml", "note": "EPA model year 2020 Regal AWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 231, "code": "LGX"}
       ]
     },
     {
@@ -486,12 +505,12 @@
       "years": {"start": 2018, "end": 2020},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/39508.shtml", "note": "EPA model year 2018 Regal TourX AWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/41564.shtml", "note": "EPA model year 2020 Regal TourX AWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Regal TourX AWD)."},
         {"url": "https://www.cars.com/research/buick-regal_tourx/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 2.0, "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://gmauthority.com/blog/gm/buick/regal/2019-buick-regal/2019-buick-regal-tourx/", "note": "Regal TourX turbo AWD: 1998 cc, 250 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/39508.shtml", "note": "EPA model year 2018 Regal TourX AWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/41564.shtml", "note": "EPA model year 2020 Regal TourX AWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 186, "code": "LTG"}
       ]
     },
     {
@@ -500,14 +519,16 @@
       "years": {"start": 2002, "end": 2007},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 3.4, "fuel": "petrol", "years": {"start": 2002, "end": 2005}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/18043.shtml", "note": "EPA model year 2002 Rendezvous FWD lists 3.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/21253.shtml", "note": "EPA model year 2005 Rendezvous FWD lists 3.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 2006, "end": 2007}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22351.shtml", "note": "EPA model year 2006 Rendezvous FWD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23384.shtml", "note": "EPA model year 2007 Rendezvous FWD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 3.6, "fuel": "petrol", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/20257.shtml", "note": "EPA model year 2004 Rendezvous AWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22352.shtml", "note": "EPA model year 2006 Rendezvous FWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Rendezvous AWD, Rendezvous FWD)."},
         {"url": "https://www.cars.com/research/buick-rendezvous/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 3.4, "years": {"start": 2002, "end": 2005}, "source": [{"url": "https://www.jdpower.com/cars/history/buick/rendezvous", "note": "Early Rendezvous 3.4 V6: 3350 cc, 185 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/18043.shtml", "note": "EPA model year 2002 Rendezvous FWD lists 3.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/21253.shtml", "note": "EPA model year 2005 Rendezvous FWD lists 3.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 138, "code": "LA1"},
+        {"fuel": "petrol", "displacement_l": 3.5, "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://www.auto-brochures.com/makes/Buick/Rendezvous/Buick_US%20Rendezvous_2006.pdf", "note": "Buick 2006 Rendezvous 3.5 V6: 3498 cc, 195 hp."}, {"url": "https://gm.saturn.team/Buick/Rendezvous___AWD/2006/59/99/5149/47981", "note": "GM service information identifies the 3.5 as LX9."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22351.shtml", "note": "EPA model year 2006 Rendezvous FWD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23384.shtml", "note": "EPA model year 2007 Rendezvous FWD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 145, "code": "LX9"},
+        {"fuel": "petrol", "displacement_l": 3.5, "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://www.worldsbestoil.ca/cross-reference/buick/rendezvous/2007-3.5L-9/", "note": "MY2007 Rendezvous 3.5 V6: 3498 cc, 196 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22351.shtml", "note": "EPA model year 2006 Rendezvous FWD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23384.shtml", "note": "EPA model year 2007 Rendezvous FWD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 146, "code": "LX9"},
+        {"fuel": "petrol", "displacement_l": 3.6, "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.auto-brochures.com/makes/Buick/Rendezvous/Buick_US%20Rendezvous_2005.pdf", "note": "Original high-feature Rendezvous 3.6 rating: 3564 cc, 245 hp."}, {"url": "https://www.caranddriver.com/reviews/a15132248/buick-rendezvous-ultra-short-take-road-test/", "note": "Period test confirms the 3.6 offering in MY2004."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20257.shtml", "note": "EPA model year 2004 Rendezvous AWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22352.shtml", "note": "EPA model year 2006 Rendezvous FWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 183, "code": "LY7"},
+        {"fuel": "petrol", "displacement_l": 3.6, "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://www.auto-brochures.com/makes/Buick/Rendezvous/Buick_US%20Rendezvous_2006.pdf", "note": "Updated high-feature Rendezvous 3.6 rating: 3564 cc, 242 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20257.shtml", "note": "EPA model year 2004 Rendezvous AWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22352.shtml", "note": "EPA model year 2006 Rendezvous FWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 180, "code": "LY7"}
       ]
     },
     {
@@ -516,12 +537,13 @@
       "years": {"start": 1996, "end": 1999},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 3.8, "fuel": "petrol", "years": {"start": 1996, "end": 1999}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/29117.shtml", "note": "EPA model year 1996 Riviera lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/15082.shtml", "note": "EPA model year 1999 Riviera lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Riviera)."},
         {"url": "https://www.cars.com/research/buick-riviera/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 3.8, "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.rivowners.org/features/evolution/evpt96_99.html", "note": "Riviera naturally aspirated Series II V6; deleted for MY1998: 3791 cc, 205 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/29117.shtml", "note": "EPA model year 1996 Riviera lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/15082.shtml", "note": "EPA model year 1999 Riviera lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 153, "code": "L36"},
+        {"fuel": "petrol", "displacement_l": 3.8, "years": {"start": 1996, "end": 1999}, "source": [{"url": "https://www.rivowners.org/features/evolution/evpt96_99.html", "note": "Riviera supercharged Series II V6: 3791 cc, 240 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/29117.shtml", "note": "EPA model year 1996 Riviera lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/15082.shtml", "note": "EPA model year 1999 Riviera lists 3.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 179, "code": "L67"}
       ]
     },
     {
@@ -530,12 +552,12 @@
       "years": {"start": 1996, "end": 1996},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 5.7, "fuel": "petrol", "years": {"start": 1996, "end": 1996}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12870.shtml", "note": "EPA model year 1996 Roadmaster lists 5.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Roadmaster, Roadmaster Wagon)."},
         {"url": "https://www.cars.com/research/buick-roadmaster/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 5.7, "years": {"start": 1996, "end": 1996}, "source": [{"url": "https://www.cars.com/research/buick-roadmaster-1996/specs/", "note": "Final-year Roadmaster V8: 5733 cc, 260 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/12870.shtml", "note": "EPA model year 1996 Roadmaster lists 5.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 194, "code": "LT1"}
       ]
     },
     {
@@ -544,13 +566,13 @@
       "years": {"start": 1996, "end": 1998},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 1996, "end": 1998}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12683.shtml", "note": "EPA model year 1996 Skylark lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14180.shtml", "note": "EPA model year 1998 Skylark lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 3.1, "fuel": "petrol", "years": {"start": 1996, "end": 1998}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12684.shtml", "note": "EPA model year 1996 Skylark lists 3.1 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14181.shtml", "note": "EPA model year 1998 Skylark lists 3.1 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Skylark)."},
         {"url": "https://www.cars.com/research/buick-skylark/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 2.4, "years": {"start": 1996, "end": 1998}, "source": [{"url": "https://www.autoworld.com/news/archive-skylark", "note": "Skylark 2.4 Twin Cam four-cylinder: 2392 cc, 150 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/12683.shtml", "note": "EPA model year 1996 Skylark lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14180.shtml", "note": "EPA model year 1998 Skylark lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 112, "code": "LD9"},
+        {"fuel": "petrol", "displacement_l": 3.1, "years": {"start": 1996, "end": 1998}, "source": [{"url": "https://www.autoworld.com/news/archive-skylark", "note": "Skylark 3100 V6: 3135 cc, 155 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/12684.shtml", "note": "EPA model year 1996 Skylark lists 3.1 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14181.shtml", "note": "EPA model year 1998 Skylark lists 3.1 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 116, "code": "L82"}
       ]
     },
     {
@@ -559,13 +581,15 @@
       "years": {"start": 2005, "end": 2007},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/21223.shtml", "note": "EPA model year 2005 Terraza FWD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22319.shtml", "note": "EPA model year 2006 Terraza FWD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 3.9, "fuel": "petrol", "years": {"start": 2006, "end": 2007}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22320.shtml", "note": "EPA model year 2006 Terraza FWD lists 3.9 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23380.shtml", "note": "EPA model year 2007 Terraza FWD lists 3.9 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Terraza AWD, Terraza FWD)."},
         {"url": "https://www.cars.com/research/buick-terraza/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 3.5, "years": {"start": 2005, "end": 2005}, "source": [{"url": "https://www.cars.com/research/buick-terraza-2005/specs/", "note": "Terraza 3.5 V6 launch rating: 3498 cc, 200 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/21223.shtml", "note": "EPA model year 2005 Terraza FWD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22319.shtml", "note": "EPA model year 2006 Terraza FWD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 149, "code": "LX9"},
+        {"fuel": "petrol", "displacement_l": 3.5, "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://xr793.com/wp-content/uploads/2020/04/2006-Buick-Terraza-Spec-Sheet.pdf", "note": "Buick lists the 196 hp Terraza 3.5 AWD separately: 3498 cc, 196 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/21223.shtml", "note": "EPA model year 2005 Terraza FWD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22319.shtml", "note": "EPA model year 2006 Terraza FWD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 146, "code": "LX9"},
+        {"fuel": "petrol", "displacement_l": 3.5, "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://xr793.com/wp-content/uploads/2020/04/2006-Buick-Terraza-Spec-Sheet.pdf", "note": "Buick lists the 201 hp Terraza 3.5 FWD separately: 3498 cc, 201 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/21223.shtml", "note": "EPA model year 2005 Terraza FWD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22319.shtml", "note": "EPA model year 2006 Terraza FWD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 150, "code": "LX9"},
+        {"fuel": "petrol", "displacement_l": 3.9, "years": {"start": 2006, "end": 2007}, "source": [{"url": "https://xr793.com/wp-content/uploads/2021/11/2007-Buick-Terraza-Spec-Sheet.pdf", "note": "Terraza conventional 3.9 V6: 3880 cc, 240 hp."}, {"url": "https://gsi.ext.gm.com/dealerworld/vincards/pdf/vincard07.pdf", "note": "GM’s MY2007 VIN card distinguishes LZ9 and LGD."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22320.shtml", "note": "EPA model year 2006 Terraza FWD lists 3.9 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23380.shtml", "note": "EPA model year 2007 Terraza FWD lists 3.9 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 179, "code": "LZ9"}
       ]
     },
     {
@@ -574,12 +598,12 @@
       "years": {"start": 2007, "end": 2007},
       "markets": ["us"],
       "fuel": "flex-fuel",
-      "engines": [
-        {"displacement_l": 3.9, "fuel": "flex-fuel", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23896.shtml", "note": "EPA model year 2007 Terraza FWD lists 3.9 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Terraza FWD)."},
         {"url": "https://www.cars.com/research/buick-terraza/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "flex-fuel", "displacement_l": 3.9, "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://xr793.com/wp-content/uploads/2021/11/2007-Buick-Terraza-Spec-Sheet.pdf", "note": "Terraza 3.9 V6 gasoline rating with separate E85 certification: 3880 cc, 240 hp."}, {"url": "https://gsi.ext.gm.com/dealerworld/vincards/pdf/vincard07.pdf", "note": "GM’s MY2007 VIN card lists the separate 3.9 RPO."}, {"url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=23896", "note": "EPA identifies the MY2007 FWD gasoline/E85 option."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23896.shtml", "note": "EPA model year 2007 Terraza FWD lists 3.9 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 179, "code": "LGD"}
       ]
     },
     {
@@ -588,12 +612,12 @@
       "years": {"start": 2012, "end": 2013},
       "markets": ["us"],
       "fuel": "flex-fuel",
-      "engines": [
-        {"displacement_l": 2.4, "fuel": "flex-fuel", "years": {"start": 2012, "end": 2013}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/32160.shtml", "note": "EPA model year 2012 Verano lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/32528.shtml", "note": "EPA model year 2013 Verano lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Verano)."},
         {"url": "https://www.cars.com/research/buick-verano/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "flex-fuel", "displacement_l": 2.4, "years": {"start": 2012, "end": 2013}, "source": [{"url": "https://www.auto-brochures.com/makes/Buick/Verano/Buick_US%20Verano_2012.pdf", "note": "Verano direct-injected 2.4, gasoline rating; EPA dates the separately classified E85 option: 2384 cc, 180 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/32160.shtml", "note": "EPA model year 2012 Verano lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/32528.shtml", "note": "EPA model year 2013 Verano lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 134, "code": "LEA"}
       ]
     },
     {
@@ -602,13 +626,13 @@
       "years": {"start": 2013, "end": 2017},
       "markets": ["us"],
       "fuel": "petrol",
-      "engines": [
-        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/32689.shtml", "note": "EPA model year 2013 Verano lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/36444.shtml", "note": "EPA model year 2016 Verano lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
-        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2014, "end": 2017}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/33802.shtml", "note": "EPA model year 2014 Verano lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37764.shtml", "note": "EPA model year 2017 Verano lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
-      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Verano)."},
         {"url": "https://www.cars.com/research/buick-verano/", "note": "US nameplate and series history."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 2.0, "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://www.auto-brochures.com/makes/Buick/Verano/Buick_US%20Verano_2013.pdf", "note": "Verano 2.0 turbo: 1998 cc, 250 hp."}, {"url": "https://www.auto-brochures.com/makes/Buick/Verano/Buick_US%20Verano_2016.pdf", "note": "MY2016 US brochure retains the 250 hp turbo."}, {"url": "https://www.fueleconomy.gov/feg/noframes/32689.shtml", "note": "EPA model year 2013 Verano lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/36444.shtml", "note": "EPA model year 2016 Verano lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 186, "code": "LHU"},
+        {"fuel": "petrol", "displacement_l": 2.4, "years": {"start": 2014, "end": 2017}, "source": [{"url": "https://www.auto-brochures.com/makes/Buick/Verano/Buick_US%20Verano_2017.pdf", "note": "Verano naturally aspirated direct-injection 2.4: 2384 cc, 180 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33802.shtml", "note": "EPA model year 2014 Verano lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37764.shtml", "note": "EPA model year 2017 Verano lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "power_kw": 134, "code": "LEA"}
       ]
     }
   ]
