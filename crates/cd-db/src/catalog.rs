@@ -2888,6 +2888,96 @@ mod tests {
     }
 
     #[test]
+    fn renault_engine_variants_cover_every_catalog_year() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/renault.json");
+        let catalog = Catalog::load(path).unwrap();
+        for entry in &catalog.entries {
+            let engines = entry.engines.as_ref().unwrap();
+            for year in entry.years.start..=entry.years.end {
+                assert!(
+                    engines
+                        .iter()
+                        .any(|engine| (engine.years.start..=engine.years.end).contains(&year)),
+                    "{} {} {:?} {year}",
+                    entry.model,
+                    entry.generation,
+                    entry.fuel
+                );
+            }
+        }
+        let engines = |model: &str, generation: &str, fuel: Fuel, year| {
+            catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model && entry.generation == generation && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .collect::<Vec<_>>()
+        };
+        let outputs = |model, generation, fuel, year| {
+            let mut values: Vec<_> = engines(model, generation, fuel, year)
+                .iter()
+                .map(|engine| engine.power_kw.unwrap())
+                .collect();
+            values.sort_by(f64::total_cmp);
+            values
+        };
+        for (model, generation, year, expected) in [
+            ("R5", "III", 2024, &[90.0, 110.0][..]),
+            ("R5", "III", 2025, &[70.0, 90.0, 110.0][..]),
+            ("R4", "2. Generation", 2025, &[90.0, 110.0][..]),
+            ("Master", "IV", 2025, &[96.0, 105.0][..]),
+            ("Scénic", "V", 2024, &[125.0, 160.0][..]),
+            ("Zoe", "1. Generation", 2024, &[80.0, 100.0][..]),
+        ] {
+            assert_eq!(
+                outputs(model, generation, Fuel::Electric, year),
+                expected,
+                "{model} {year}"
+            );
+        }
+        for year in 2021..=2022 {
+            assert!(engines("Arkana", "1. Generation", Fuel::Petrol, year).is_empty());
+            assert!(engines("Arkana", "1. Generation", Fuel::PetrolHybrid, year)
+                .iter()
+                .any(|engine| engine.code.as_deref() == Some("H5H E4")
+                    && engine.displacement_l == Some(1.3)
+                    && engine.power_kw == Some(103.0)));
+        }
+        assert_eq!(outputs("Captur", "II", Fuel::PetrolHybrid, 2020), [103.0]);
+        assert!(!outputs("Captur", "II", Fuel::Petrol, 2020).contains(&103.0));
+        for (model, generation) in [("Captur", "II"), ("Symbioz", "1. Generation")] {
+            assert!(engines(model, generation, Fuel::PetrolHybrid, 2025)
+                .iter()
+                .any(|engine| engine.code.as_deref() == Some("H5P A2")
+                    && engine.displacement_l == Some(1.8)
+                    && engine.power_kw == Some(116.0)));
+        }
+        assert_eq!(
+            outputs("Rafale", "1. Generation", Fuel::PetrolPlugInHybrid, 2025),
+            [221.0]
+        );
+        assert_eq!(outputs("Scénic", "IV", Fuel::DieselHybrid, 2017), [81.0]);
+        let mut scenic_diesel: Vec<_> = engines("Scénic", "IV", Fuel::Diesel, 2020)
+            .into_iter()
+            .filter(|engine| engine.code.as_deref() == Some("R9N A4"))
+            .map(|engine| (engine.displacement_l, engine.power_kw.unwrap()))
+            .collect();
+        scenic_diesel.sort_by(|a, b| a.1.total_cmp(&b.1));
+        assert_eq!(scenic_diesel, [(Some(1.7), 88.0), (Some(1.7), 110.0)]);
+        assert_eq!(outputs("Thalia", "II", Fuel::Petrol, 2008), [55.0, 77.0]);
+        assert!(engines("Thalia", "II", Fuel::Petrol, 2008)
+            .iter()
+            .any(|engine| engine.displacement_l == Some(1.1) && engine.power_kw == Some(55.0)));
+        assert_eq!(
+            outputs("Thalia", "II", Fuel::Petrol, 2009),
+            [55.0, 72.0, 77.0]
+        );
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
