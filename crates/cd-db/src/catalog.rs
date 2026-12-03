@@ -3674,6 +3674,13 @@ mod tests {
         let fourth = "Fourth generation";
         let fifth = "Fifth generation";
         let us = Market::Us;
+        for year in 2013..=2018 {
+            let variants = engines(us, "2500", fourth, Fuel::Cng, year);
+            assert_eq!(variants.len(), 1);
+            assert_eq!(variants[0].code.as_deref(), Some("EZF"));
+            assert_eq!(variants[0].power_kw, Some(286.0));
+        }
+        assert!(engines(us, "2500", fifth, Fuel::Cng, 2019).is_empty());
         assert_eq!(
             powers(us, "2500", fourth, Fuel::Diesel, 2018),
             [261.0, 276.0]
