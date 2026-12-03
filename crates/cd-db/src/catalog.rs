@@ -1370,6 +1370,29 @@ mod tests {
     }
 
     #[test]
+    fn hyundai_eu_ioniq_uses_documented_motor_codes() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/hyundai.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (fuel, power, code) in [
+            (Fuel::Electric, 88.0, "EM10"),
+            (Fuel::PetrolHybrid, 104.0, "G4LE"),
+            (Fuel::PetrolPlugInHybrid, 104.0, "G4LE"),
+        ] {
+            assert!(
+                catalog.entries.iter().any(|entry| {
+                    entry.model == "IONIQ"
+                        && entry.markets == [Market::Eu]
+                        && entry.fuel == fuel
+                        && entry.engines.iter().flatten().any(|engine| {
+                            engine.power_kw == Some(power) && engine.code.as_deref() == Some(code)
+                        })
+                }),
+                "{fuel:?} {power} kW {code}"
+            );
+        }
+    }
+
+    #[test]
     fn loads_hyundai_catalog() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/hyundai.json");
         let catalog = Catalog::load(path).unwrap();
