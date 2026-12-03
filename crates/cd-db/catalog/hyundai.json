@@ -938,6 +938,10 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"code": "EM08", "fuel": "electric", "power_kw": 71, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/inster/1generation/337913/", "note": "ADAC dates the German 71 kW EM08 version from January 2025."}]},
+        {"code": "EM08", "fuel": "electric", "power_kw": 85, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/inster/1generation/337917/", "note": "ADAC dates the German 85 kW EM08 version from January 2025."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/inster/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -948,6 +952,10 @@
       "years": {"start": 2016, "end": 2022},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 88, "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://www.hyundai.news/uk/press-kit-archive/ioniq-2019/hyundai-motor-uk-announces-new-ioniq-pricing-and-specifications.html", "note": "Hyundai identifies the original IONIQ Electric traction motor as 88 kW before the 2019 redesign."}]},
+        {"fuel": "electric", "power_kw": 100, "years": {"start": 2019, "end": 2022}, "source": [{"url": "https://www.hyundai.news/uk/press-kit-archive/ioniq-2019/hyundai-motor-uk-announces-new-ioniq-pricing-and-specifications.html", "note": "Hyundai identifies the revised 2019 IONIQ Electric traction motor as 100 kW; production end is cited in the parent entry."}]}
+      ],
       "source": [
         {"url": "https://www.hyundai.news/de/articles/press-releases/hyundai-ioniq-hybrid-und-elektro-kommen-in-drei-ausstattungslinien.html", "note": "Hyundai Germany identifies 2016 IONIQ Electric market availability."},
         {"url": "https://www.hyundai.news/eu/articles/press-releases/hyundai-announces-end-of-production-for-first-ioniq-series.html", "note": "Hyundai Europe documents the first IONIQ Electric production run ending in 2022."}
@@ -959,6 +967,9 @@
       "years": {"start": 2016, "end": 2022},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "petrol-hybrid", "power_kw": 104, "years": {"start": 2016, "end": 2022}, "source": [{"url": "https://www.hyundai.news/uk/articles/press-releases/new-ioniq-hyundais-revolutionary-eco-friendly-model.html", "note": "Hyundai gives the IONIQ Hybrid a 104 kW combined propulsion rating with a 1580 cc combustion engine."}, {"url": "https://www.hyundai.news/eu/articles/press-releases/hyundai-announces-end-of-production-for-first-ioniq-series.html", "note": "Hyundai dates the end of original IONIQ production to July 2022."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -970,6 +981,9 @@
       "years": {"start": 2017, "end": 2022},
       "markets": ["eu"],
       "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "petrol-plug-in-hybrid", "power_kw": 104, "years": {"start": 2017, "end": 2022}, "source": [{"url": "https://www.hyundai.news/uk/articles/press-releases/new-ioniq-hyundais-revolutionary-eco-friendly-model.html", "note": "Hyundai gives the IONIQ Plug-in Hybrid a 104 kW combined propulsion rating with a 1580 cc combustion engine."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq/1generation-facelift/324079/", "note": "ADAC dates the facelift series through July 2022."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -1024,6 +1038,15 @@
       "years": {"start": 2021, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 160, "years": {"start": 2021, "end": 2022}, "source": [{"url": "https://www.hyundai.news/newsroom/dam/eu/models/20210630_ioniq_5_press_kit/hyundai-ioniq-5-technical-data-0621.pdf", "note": "Hyundai's launch sheet gives the four RWD/AWD system outputs; the initial long-range battery was replaced in 2022."}]},
+        {"fuel": "electric", "power_kw": 173, "years": {"start": 2021, "end": 2022}, "source": [{"url": "https://www.hyundai.news/newsroom/dam/eu/models/20210630_ioniq_5_press_kit/hyundai-ioniq-5-technical-data-0621.pdf", "note": "Hyundai's launch sheet gives the four RWD/AWD system outputs; the initial long-range battery was replaced in 2022."}]},
+        {"fuel": "electric", "power_kw": 225, "years": {"start": 2021, "end": 2022}, "source": [{"url": "https://www.hyundai.news/newsroom/dam/eu/models/20210630_ioniq_5_press_kit/hyundai-ioniq-5-technical-data-0621.pdf", "note": "Hyundai's launch sheet gives the four RWD/AWD system outputs; the initial long-range battery was replaced in 2022."}]},
+        {"fuel": "electric", "power_kw": 125, "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-5/1generation/320364/", "note": "ADAC dates the original 125 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-5/1generation-facelift/336712/", "note": "ADAC continues the same system rating in the facelift range."}]},
+        {"fuel": "electric", "power_kw": 168, "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-5/1generation/325610/", "note": "ADAC dates the original 168 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-5/1generation-facelift/336714/", "note": "ADAC continues the same system rating in the facelift range."}]},
+        {"fuel": "electric", "power_kw": 239, "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-5/1generation/325614/", "note": "ADAC dates the original 239 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-5/1generation-facelift/336716/", "note": "ADAC continues the same system rating in the facelift range."}]},
+        {"fuel": "electric", "power_kw": 448, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-5/1generation-facelift/331077/", "note": "ADAC dates the German IONIQ 5 N from March 2024."}, {"url": "https://www.hyundai.com/worldwide/en/brand-journal/performance/ioniq-5-n", "note": "Hyundai specifies 448 kW without N Grin Boost."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-5/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-5/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -1053,6 +1076,11 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 111, "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-6/1generation/326986/", "note": "ADAC gives 111 kW system output for the original IONIQ 6 variant, offered from December 2022."}]},
+        {"fuel": "electric", "power_kw": 168, "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-6/1generation/326988/", "note": "ADAC gives 168 kW system output for the original IONIQ 6 variant, offered from December 2022."}]},
+        {"fuel": "electric", "power_kw": 239, "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-6/1generation/326989/", "note": "ADAC gives 239 kW system output for the original IONIQ 6 variant, offered from December 2022."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-6/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1079,6 +1107,11 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 160, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-9/1generation/337751/", "note": "ADAC dates the 160 kW IONIQ 9 system output to the German 2025 range."}]},
+        {"fuel": "electric", "power_kw": 226, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-9/1generation/337752/", "note": "ADAC dates the 226 kW IONIQ 9 system output to the German 2025 range."}]},
+        {"fuel": "electric", "power_kw": 315, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-9/1generation/351917/", "note": "ADAC dates the 315 kW IONIQ 9 system output to the German 2025 range."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/ioniq-9/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1149,6 +1182,9 @@
       "years": {"start": 2015, "end": 2018},
       "markets": ["eu"],
       "fuel": "hydrogen-fuel-cell",
+      "engines": [
+        {"fuel": "hydrogen-fuel-cell", "power_kw": 100, "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.hyundai.news/newsroom/dam/de/Pressemappen/ix35_Fuel_Cell/ix35_FuelCell_2015_Techn_Daten.pdf", "note": "Hyundai gives 100 kW for the ix35 Fuel Cell traction motor, not the fuel-cell stack."}, {"url": "https://www.hyundai.news/newsroom/dam/de/Pressemappen/ix35_Fuel_Cell/2018/ix35_Fuel_Cell_2018_3_Technische_Daten.pdf", "note": "Hyundai's 2018 German technical sheet confirms the same traction rating."}]}
+      ],
       "source": [
         {"url": "https://www.presseportal.de/pm/40743/3112390", "note": "Hyundai Germany documents ix35 Fuel Cell availability to private buyers in 2015."},
         {"url": "https://www.hyundai.news/newsroom/dam/de/Pressemappen/ix35_Fuel_Cell/2018/ix35_Fuel_Cell_2018_2_Ausstattung.pdf", "note": "Hyundai's German 2018 ix35 Fuel Cell specification."}
@@ -1201,6 +1237,10 @@
       "years": {"start": 2018, "end": 2023},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 100, "years": {"start": 2018, "end": 2023}, "source": [{"url": "https://www.hyundai.news/newsroom/dam/de/Pressemappen/Kona_Elektro/hyundai-kona-elektro-juli2018-technische-daten.pdf", "note": "Hyundai specifies 100 and 150 kW for the original Kona Electric; the parent documents the 2023 successor."}, {"url": "https://www.hyundai.news/newsroom/dam/de/Pressemappen/Kona_Elektro/hyundai-kona-elektro-ausstattung-und-preise-0721.pdf", "note": "Hyundai Germany retains both traction outputs in the facelift price list."}]},
+        {"fuel": "electric", "power_kw": 150, "years": {"start": 2018, "end": 2023}, "source": [{"url": "https://www.hyundai.news/newsroom/dam/de/Pressemappen/Kona_Elektro/hyundai-kona-elektro-juli2018-technische-daten.pdf", "note": "Hyundai specifies 100 and 150 kW for the original Kona Electric; the parent documents the 2023 successor."}, {"url": "https://www.hyundai.news/newsroom/dam/de/Pressemappen/Kona_Elektro/hyundai-kona-elektro-ausstattung-und-preise-0721.pdf", "note": "Hyundai Germany retains both traction outputs in the facelift price list."}]}
+      ],
       "source": [
         {"url": "https://www.hyundai.news/de/articles/press-releases/neuer-hyundai-kona-elektro-startet-ab-attraktiven-41990-euro.html", "note": "Hyundai Germany describes the second-generation launch and the electric model's 2018 predecessor."}
       ]
@@ -1239,6 +1279,10 @@
       "years": {"start": 2023, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 114.6, "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.hyundai.news/newsroom/dam/eu/models/20230907_kona_electric_driving_experience/hyundai-kona-electric-press-information-0923-v2.pdf", "note": "Hyundai's second-generation launch specifications give 114.6 and 160 kW traction ratings."}]},
+        {"fuel": "electric", "power_kw": 160, "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.hyundai.news/newsroom/dam/eu/models/20230907_kona_electric_driving_experience/hyundai-kona-electric-press-information-0923-v2.pdf", "note": "Hyundai's second-generation launch specifications give 114.6 and 160 kW traction ratings."}]}
+      ],
       "source": [
         {"url": "https://www.hyundai.news/de/articles/press-releases/neuer-hyundai-kona-elektro-startet-ab-attraktiven-41990-euro.html", "note": "German second-generation Kona Electric launch in 2023."},
         {"url": "https://www.hyundai.com/de/de/modelle/kona-elektro.html", "note": "German second-generation electric model listing."}
@@ -1367,6 +1411,9 @@
       "years": {"start": 2018, "end": 2024},
       "markets": ["eu"],
       "fuel": "hydrogen-fuel-cell",
+      "engines": [
+        {"code": "FM12", "fuel": "hydrogen-fuel-cell", "power_kw": 120, "years": {"start": 2018, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/nexo/1generation/288843/", "note": "ADAC lists the FM12 traction motor at 120 kW from August 2018 to August 2024."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/nexo/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -2357,7 +2404,8 @@
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
-        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/xg/1generation/108114/", "note": "ADAC dates the German variant and identifies its nominal displacement: Hyundai XG 3.0 V6 Decada Automatik (09/01 - 02/03)."}]}
+        {"displacement_l": 3, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/xg/1generation/108114/", "note": "ADAC dates the German variant and identifies its nominal displacement: Hyundai XG 3.0 V6 Decada Automatik (09/01 - 02/03)."}]},
+        {"displacement_l": 3.5, "fuel": "petrol", "power_kw": 145, "years": {"start": 2003, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/xg/1generation-facelift/995470/", "note": "ADAC dates the 3497 cc 145 kW facelift XG to February 2003–October 2005."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/hyundai/xg/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},

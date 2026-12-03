@@ -1325,6 +1325,49 @@ mod tests {
     }
 
     #[test]
+    fn hyundai_powertrain_variants_cover_every_catalog_year() {
+        let catalog =
+            Catalog::load(Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/hyundai.json"))
+                .unwrap();
+        for entry in &catalog.entries {
+            for year in entry.years.start..=entry.years.end {
+                assert!(
+                    entry
+                        .engines
+                        .iter()
+                        .flatten()
+                        .any(|engine| { (engine.years.start..=engine.years.end).contains(&year) }),
+                    "{} {} {:?} {:?} {year}",
+                    entry.model,
+                    entry.generation,
+                    entry.markets,
+                    entry.fuel
+                );
+            }
+        }
+        for (model, fuel, year, power) in [
+            ("IONIQ", Fuel::PetrolPlugInHybrid, 2022, 104.0),
+            ("IONIQ 5", Fuel::Electric, 2025, 239.0),
+            ("IONIQ 9", Fuel::Electric, 2025, 315.0),
+            ("ix35 Fuel Cell", Fuel::HydrogenFuelCell, 2015, 100.0),
+            ("Nexo", Fuel::HydrogenFuelCell, 2024, 120.0),
+        ] {
+            assert!(
+                catalog.entries.iter().any(|entry| {
+                    entry.model == model
+                        && entry.markets == [Market::Eu]
+                        && entry.fuel == fuel
+                        && entry.engines.iter().flatten().any(|engine| {
+                            engine.power_kw == Some(power)
+                                && (engine.years.start..=engine.years.end).contains(&year)
+                        })
+                }),
+                "{model} {year} {power} kW"
+            );
+        }
+    }
+
+    #[test]
     fn loads_hyundai_catalog() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/hyundai.json");
         let catalog = Catalog::load(path).unwrap();
