@@ -21,7 +21,7 @@ pub struct Entry {
     pub fuel: Fuel,
     pub obd2_from: Option<u16>,
     pub source: Vec<Source>,
-    pub engines: Option<Vec<Engine>>,
+    pub engines: Vec<Engine>,
 }
 
 #[derive(Debug, Deserialize)]
@@ -149,11 +149,9 @@ impl Catalog {
 
 impl Entry {
     fn validate_engines(&self) -> Result<(), &'static str> {
-        let Some(engines) = &self.engines else {
-            return Ok(());
-        };
+        let engines = &self.engines;
         if engines.is_empty() {
-            return Err("engine list must not be empty when present");
+            return Err("engine list must not be empty");
         }
         for (index, engine) in engines.iter().enumerate() {
             let code = engine.code.as_deref().map(normalized);
@@ -198,6 +196,13 @@ impl Entry {
             }) {
                 return Err("duplicate engine or overlapping engine year range");
             }
+        }
+        if !(self.years.start..=self.years.end).all(|year| {
+            engines
+                .iter()
+                .any(|engine| (engine.years.start..=engine.years.end).contains(&year))
+        }) {
+            return Err("engine list must cover every entry year");
         }
         Ok(())
     }
@@ -247,6 +252,7 @@ mod tests {
                 "model": "Model One", "generation": "First",
                 "years": {"start": 2004, "end": 2007},
                 "markets": ["eu"], "fuel": "petrol-hybrid",
+                "engines": [example_engine()],
                 "source": [{"url": "https://example.com/model", "note": "Market and model years"}]
             }]
         })
@@ -308,7 +314,7 @@ mod tests {
             let catalog =
                 Catalog::load(&path).unwrap_or_else(|error| panic!("{}: {error}", path.display()));
             for entry in catalog.entries {
-                for engine in entry.engines.into_iter().flatten() {
+                for engine in entry.engines {
                     if let Some(code) = engine.code {
                         assert!(
                             !label_like(&code),
@@ -334,7 +340,7 @@ mod tests {
                 .filter(move |entry| {
                     entry.model == model && entry.markets == [Market::Us] && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(move |engine| (engine.years.start..=engine.years.end).contains(&year))
         };
         for (model, year, outgoing, retained) in [
@@ -372,7 +378,7 @@ mod tests {
                 entry.model == model
                     && entry.markets.contains(&Market::Eu)
                     && entry.fuel == Fuel::PetrolHybrid
-                    && entry.engines.iter().flatten().any(|engine| {
+                    && entry.engines.iter().any(|engine| {
                         engine.displacement_l == Some(displacement)
                             && engine.code.as_deref() == Some(code)
                             && engine.power_kw == Some(power)
@@ -400,7 +406,6 @@ mod tests {
                     entry
                         .engines
                         .iter()
-                        .flatten()
                         .any(|engine| (engine.years.start..=engine.years.end).contains(&year)),
                     "{} {} {:?} {:?} {year}",
                     entry.model,
@@ -417,7 +422,7 @@ mod tests {
                 .filter(|entry| {
                     entry.model == model && entry.markets.contains(&market) && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .filter_map(|engine| engine.power_kw)
                 .collect();
@@ -459,7 +464,7 @@ mod tests {
                     && entry.markets == [Market::Eu]
                     && entry.fuel == Fuel::Petrol
             })
-            .flat_map(|entry| entry.engines.iter().flatten())
+            .flat_map(|entry| entry.engines.iter())
             .filter(|engine| (engine.years.start..=engine.years.end).contains(&2020))
             .map(|engine| (engine.code.as_deref(), engine.power_kw))
             .collect();
@@ -488,7 +493,7 @@ mod tests {
                 .filter(|entry| {
                     entry.model == "E-Series" && entry.markets == [Market::Us] && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .map(|engine| engine.power_kw.unwrap())
                 .collect();
@@ -515,7 +520,7 @@ mod tests {
                         && entry.fuel == Fuel::Diesel
                 })
                 .unwrap();
-            let engines = entry.engines.as_ref().unwrap();
+            let engines = &entry.engines;
             let mut outputs: Vec<_> = engines
                 .iter()
                 .filter(|engine| {
@@ -547,7 +552,6 @@ mod tests {
                     entry
                         .engines
                         .iter()
-                        .flatten()
                         .any(|engine| (engine.years.start..=engine.years.end).contains(&year)),
                     "{} {} {:?} {:?} {year}",
                     entry.model,
@@ -565,7 +569,7 @@ mod tests {
                 .filter(|entry| {
                     entry.model == model && entry.markets.contains(&market) && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .filter_map(|engine| engine.power_kw)
                 .collect();
@@ -623,7 +627,7 @@ mod tests {
                     && entry.markets == [Market::Us]
                     && entry.fuel == Fuel::Petrol
             })
-            .flat_map(|entry| entry.engines.iter().flatten())
+            .flat_map(|entry| entry.engines.iter())
             .filter(|engine| (engine.years.start..=engine.years.end).contains(&2005))
             .filter_map(|engine| engine.displacement_l)
             .collect();
@@ -644,7 +648,7 @@ mod tests {
                     && entry.markets == [Market::Eu]
                     && entry.fuel == Fuel::Petrol
             })
-            .flat_map(|entry| entry.engines.iter().flatten())
+            .flat_map(|entry| entry.engines.iter())
             .filter(|engine| engine.displacement_l == Some(1.4))
             .map(|engine| (engine.years.start, engine.years.end))
             .collect();
@@ -664,7 +668,7 @@ mod tests {
                     && entry.markets == [Market::Us]
                     && entry.fuel == Fuel::PetrolPlugInHybrid
             })
-            .flat_map(|entry| entry.engines.iter().flatten())
+            .flat_map(|entry| entry.engines.iter())
             .filter(|engine| (engine.years.start..=engine.years.end).contains(&2024))
             .filter_map(|engine| engine.displacement_l)
             .collect();
@@ -684,7 +688,7 @@ mod tests {
                     && entry.markets == [Market::Us]
                     && entry.fuel == Fuel::Electric
             })
-            .flat_map(|entry| entry.engines.iter().flatten())
+            .flat_map(|entry| entry.engines.iter())
             .filter(|engine| (engine.years.start..=engine.years.end).contains(&2025))
             .filter_map(|engine| engine.power_kw)
             .collect();
@@ -695,7 +699,7 @@ mod tests {
                 entry.model == "Ranger"
                     && entry.markets.contains(&Market::Us)
                     && entry.fuel == Fuel::Petrol
-                    && entry.engines.iter().flatten().any(|engine| {
+                    && entry.engines.iter().any(|engine| {
                         engine.displacement_l == Some(displacement) && engine.years.end == 2025
                     })
             }));
@@ -761,7 +765,7 @@ mod tests {
                         && entry.markets == [Market::Eu]
                         && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| {
                     engine.displacement_l == Some(displacement)
                         && (engine.power_kw.is_none() || engine.power_kw == Some(power))
@@ -789,7 +793,6 @@ mod tests {
                     entry
                         .engines
                         .iter()
-                        .flatten()
                         .any(|engine| (engine.years.start..=engine.years.end).contains(&year)),
                     "{} {} {:?} {:?} {year}",
                     entry.model,
@@ -843,7 +846,7 @@ mod tests {
                 .filter(|entry| {
                     entry.model == model && entry.markets == [market] && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .filter_map(|engine| engine.power_kw)
                 .collect();
@@ -866,7 +869,7 @@ mod tests {
                         && entry.markets == [Market::Us]
                         && entry.fuel == Fuel::Petrol
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&2000))
                 .filter_map(|engine| engine.displacement_l)
                 .collect();
@@ -882,7 +885,7 @@ mod tests {
                         && entry.markets == [Market::Us]
                         && entry.fuel == Fuel::FlexFuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&2010))
                 .filter_map(|engine| engine.displacement_l)
                 .collect();
@@ -901,7 +904,7 @@ mod tests {
                         && entry.markets == [Market::Us]
                         && entry.fuel == Fuel::Electric
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .filter_map(|engine| engine.power_kw)
                 .collect();
@@ -917,7 +920,7 @@ mod tests {
                 entry.model == "Silverado 1500"
                     && entry.markets.contains(&Market::Us)
                     && entry.fuel == fuel
-                    && entry.engines.iter().flatten().any(|engine| {
+                    && entry.engines.iter().any(|engine| {
                         engine.displacement_l == Some(displacement) && engine.years.end == 2025
                     })
             }));
@@ -945,7 +948,6 @@ mod tests {
                     entry
                         .engines
                         .iter()
-                        .flatten()
                         .any(|engine| (engine.years.start..=engine.years.end).contains(&year)),
                     "{} {} {:?} {:?} {year}",
                     entry.model,
@@ -979,7 +981,7 @@ mod tests {
                 .filter(|entry| {
                     entry.model == model && entry.markets == [Market::Eu] && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .filter_map(|engine| engine.power_kw)
                 .collect();
@@ -1011,7 +1013,7 @@ mod tests {
                 .filter(move |entry| {
                     entry.model == model && entry.markets == [Market::Us] && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(move |engine| (engine.years.start..=engine.years.end).contains(&year))
         };
         assert!(
@@ -1039,7 +1041,7 @@ mod tests {
         assert!(catalog.entries.iter().any(|entry| {
             entry.model == "Jetta GLI"
                 && entry.markets.contains(&Market::Us)
-                && entry.engines.iter().flatten().any(|engine| {
+                && entry.engines.iter().any(|engine| {
                     engine.displacement_l == Some(2.0)
                         && (engine.years.start..=engine.years.end).contains(&2020)
                 })
@@ -1128,7 +1130,6 @@ mod tests {
             let mut outputs: Vec<_> = prelude
                 .engines
                 .iter()
-                .flatten()
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .map(|engine| engine.power_kw.unwrap())
                 .collect();
@@ -1232,7 +1233,7 @@ mod tests {
                         && entry.markets == [Market::Eu]
                         && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .collect::<Vec<_>>();
             assert!(
                 displacement != 1.3
@@ -1267,7 +1268,6 @@ mod tests {
                     entry
                         .engines
                         .iter()
-                        .flatten()
                         .any(|engine| (engine.years.start..=engine.years.end).contains(&year)),
                     "{} {} {:?} {:?} {year}",
                     entry.model,
@@ -1289,7 +1289,7 @@ mod tests {
                     entry.model == model
                         && entry.markets == [Market::Eu]
                         && entry.fuel == fuel
-                        && entry.engines.iter().flatten().any(|engine| {
+                        && entry.engines.iter().any(|engine| {
                             engine.power_kw == Some(power)
                                 && (engine.years.start..=engine.years.end).contains(&year)
                         })
@@ -1321,7 +1321,7 @@ mod tests {
                 .filter(|entry| {
                     entry.model == model && entry.markets == [Market::Us] && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .filter_map(|engine| engine.power_kw)
                 .collect();
@@ -1336,7 +1336,6 @@ mod tests {
                 && entry
                     .engines
                     .iter()
-                    .flatten()
                     .any(|engine| engine.displacement_l == Some(2.0) && engine.years.start == 2023)
         }));
         for (market, model, fuel) in [
@@ -1431,7 +1430,7 @@ mod tests {
                         && entry.fuel == fuel
                 })
                 .unwrap();
-            let engines = entry.engines.as_ref().unwrap();
+            let engines = &entry.engines;
             for applicable_year in entry.years.start..=entry.years.end {
                 assert!(
                     engines
@@ -1462,7 +1461,6 @@ mod tests {
                     entry
                         .engines
                         .iter()
-                        .flatten()
                         .any(|engine| { (engine.years.start..=engine.years.end).contains(&year) }),
                     "{} {} {:?} {:?} {year}",
                     entry.model,
@@ -1486,7 +1484,7 @@ mod tests {
                     entry.model == model
                         && entry.markets == [Market::Eu]
                         && entry.fuel == fuel
-                        && entry.engines.iter().flatten().any(|engine| {
+                        && entry.engines.iter().any(|engine| {
                             engine.power_kw == Some(power)
                                 && (engine.years.start..=engine.years.end).contains(&year)
                         })
@@ -1510,7 +1508,7 @@ mod tests {
                     entry.model == "IONIQ"
                         && entry.markets == [Market::Eu]
                         && entry.fuel == fuel
-                        && entry.engines.iter().flatten().any(|engine| {
+                        && entry.engines.iter().any(|engine| {
                             engine.power_kw == Some(power) && engine.code.as_deref() == Some(code)
                         })
                 }),
@@ -1529,7 +1527,7 @@ mod tests {
                 && entry.generation == "3. Generation"
                 && entry.markets == [Market::Eu]
                 && entry.fuel == Fuel::Petrol
-                && entry.engines.iter().flatten().any(|engine| {
+                && entry.engines.iter().any(|engine| {
                     engine.displacement_l == Some(1.0)
                         && (engine.years.start..=engine.years.end).contains(&2021)
                 })
@@ -1561,7 +1559,7 @@ mod tests {
                 .filter(|entry| {
                     entry.model == model && entry.markets == [Market::Us] && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .filter_map(|engine| engine.power_kw)
                 .collect();
@@ -1574,7 +1572,7 @@ mod tests {
                     && entry.generation == "TL"
                     && entry.markets.contains(&Market::Eu)
                     && entry.fuel == Fuel::DieselHybrid
-                    && entry.engines.iter().flatten().any(|engine| {
+                    && entry.engines.iter().any(|engine| {
                         engine.displacement_l == Some(displacement)
                             && engine.years.start == start
                             && engine.years.end == 2020
@@ -1624,17 +1622,18 @@ mod tests {
     }
 
     #[test]
-    fn accepts_optional_engines_and_distinct_power_variants() {
-        assert!(parse(&example()).unwrap().entries[0].engines.is_none());
+    fn accepts_engines_with_distinct_power_variants_and_adjacent_ranges() {
+        assert_eq!(parse(&example()).unwrap().entries[0].engines.len(), 1);
         let mut catalog = example();
-        let engine = example_engine();
+        let mut engine = example_engine();
+        engine["years"]["end"] = json!(2006);
         let mut higher_power = engine.clone();
         higher_power["power_kw"] = json!(110);
         let mut non_overlapping = engine.clone();
         non_overlapping["years"] = json!({"start": 2007, "end": 2007});
-        catalog["entries"][0]["engines"] = json!([engine, higher_power, non_overlapping]);
+        catalog["entries"][0]["engines"] = json!([non_overlapping, higher_power, engine]);
         let parsed = parse(&catalog).unwrap();
-        assert_eq!(parsed.entries[0].engines.as_ref().unwrap().len(), 3);
+        assert_eq!(parsed.entries[0].engines.len(), 3);
 
         catalog["entries"][0]["fuel"] = json!("electric");
         let mut motor = example_engine();
@@ -1643,16 +1642,60 @@ mod tests {
         motor.as_object_mut().unwrap().remove("displacement_l");
         catalog["entries"][0]["engines"] = json!([motor]);
         let parsed = parse(&catalog).unwrap();
+        assert_eq!(parsed.entries[0].engines[0].power_kw, Some(73.5));
+    }
+
+    #[test]
+    fn requires_a_nonempty_engine_list_for_each_entry() {
+        let mut catalog = example();
+        let mut second = catalog["entries"][0].clone();
+        second["model"] = json!("Model Two");
+        second.as_object_mut().unwrap().remove("engines");
+        catalog["entries"].as_array_mut().unwrap().push(second);
+        assert!(parse(&catalog)
+            .unwrap_err()
+            .to_string()
+            .contains("missing field `engines`"));
+
+        catalog["entries"][1]["engines"] = Value::Null;
+        assert!(parse(&catalog).is_err());
+
+        catalog["entries"][1]["engines"] = json!([]);
         assert_eq!(
-            parsed.entries[0].engines.as_ref().unwrap()[0].power_kw,
-            Some(73.5)
+            parse(&catalog).unwrap_err().to_string(),
+            "catalog entry 2: engine list must not be empty"
         );
+    }
+
+    #[test]
+    fn rejects_engine_coverage_gaps_at_both_ends_and_between_ranges() {
+        for ranges in [
+            &[(2005, 2007)][..],
+            &[(2004, 2006)],
+            &[(2004, 2004), (2006, 2007)],
+        ] {
+            let mut catalog = example();
+            let engines: Vec<_> = ranges
+                .iter()
+                .map(|&(start, end)| {
+                    let mut engine = example_engine();
+                    engine["years"] = json!({"start": start, "end": end});
+                    engine
+                })
+                .collect();
+            catalog["entries"][0]["engines"] = json!(engines);
+            assert_eq!(
+                parse(&catalog).unwrap_err().to_string(),
+                "catalog entry 1: engine list must cover every entry year",
+                "{ranges:?}"
+            );
+        }
     }
 
     fn example_engine() -> Value {
         json!({
             "code": "EX 1", "displacement_l": 1.8, "fuel": "petrol-hybrid",
-            "power_kw": 100, "years": {"start": 2004, "end": 2006},
+            "power_kw": 100, "years": {"start": 2004, "end": 2007},
             "source": [{"url": "https://example.com/engine", "note": "Engine and model years"}]
         })
     }
@@ -1846,7 +1889,7 @@ mod tests {
                         && entry.generation == generation
                         && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .map(|engine| engine.power_kw.unwrap())
                 .collect();
@@ -1860,7 +1903,6 @@ mod tests {
                     entry
                         .engines
                         .iter()
-                        .flatten()
                         .any(|engine| { (engine.years.start..=engine.years.end).contains(&year) }),
                     "no Kia engine for {:?} {} {} {:?} {year}",
                     entry.markets,
@@ -1884,7 +1926,7 @@ mod tests {
                         && entry.model == model
                         && entry.generation == generation
                         && entry.fuel == fuel
-                        && entry.engines.iter().flatten().any(|engine| {
+                        && entry.engines.iter().any(|engine| {
                             engine.power_kw == Some(power)
                                 && (engine.years.start..=engine.years.end).contains(&year)
                         })
@@ -1922,7 +1964,7 @@ mod tests {
                     && entry.model == "Sorento"
                     && entry.generation == "BL"
             })
-            .flat_map(|entry| entry.engines.iter().flatten())
+            .flat_map(|entry| entry.engines.iter())
             .filter(|engine| (engine.years.start..=engine.years.end).contains(&2007))
             .map(|engine| engine.displacement_l.unwrap())
             .collect();
@@ -1940,7 +1982,6 @@ mod tests {
                     entry
                         .engines
                         .iter()
-                        .flatten()
                         .any(|engine| { (engine.years.start..=engine.years.end).contains(&year) }),
                     "no Nissan engine for {:?} {} {} {:?} {year}",
                     entry.markets,
@@ -1961,7 +2002,7 @@ mod tests {
                         && entry.generation == generation
                         && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .map(|engine| (engine.displacement_l, engine.power_kw))
                 .collect();
@@ -2118,7 +2159,6 @@ mod tests {
                     entry
                         .engines
                         .iter()
-                        .flatten()
                         .any(|engine| { (engine.years.start..=engine.years.end).contains(&year) }),
                     "{} {} {:?} {:?}: no engine for {year}",
                     entry.model,
@@ -2146,7 +2186,7 @@ mod tests {
                         && entry.markets == [Market::Us]
                         && entry.fuel == Fuel::Electric
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .map(|engine| engine.power_kw.unwrap())
                 .collect();
@@ -2260,7 +2300,7 @@ mod tests {
                         && entry.markets == [market]
                         && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| {
                     engine.displacement_l == displacement
                         && (engine.years.start..=engine.years.end).contains(&year)
@@ -2275,7 +2315,7 @@ mod tests {
             .iter()
             .find(|entry| entry.model == "Z8" && entry.markets == [Market::Eu])
             .unwrap();
-        let [engine] = z8.engines.as_deref().unwrap() else {
+        let [engine] = z8.engines.as_slice() else {
             panic!("expected one EU Z8 engine");
         };
         assert_eq!(engine.displacement_l, Some(4.9));
@@ -2291,7 +2331,7 @@ mod tests {
             .entries
             .iter()
             .filter(|entry| entry.model == "i4" && entry.markets == [Market::Us])
-            .flat_map(|entry| entry.engines.iter().flatten())
+            .flat_map(|entry| entry.engines.iter())
             .filter(|engine| (engine.years.start..=engine.years.end).contains(&2022))
             .filter_map(|engine| engine.power_kw)
             .collect();
@@ -2314,7 +2354,7 @@ mod tests {
                     && entry.generation == generation
                     && entry.markets == [Market::Eu]
                     && entry.fuel == fuel
-                    && entry.engines.iter().flatten().any(|engine| {
+                    && entry.engines.iter().any(|engine| {
                         engine.code.as_deref() == Some(code)
                             && engine.power_kw == Some(kw)
                             && engine.years.start == start
@@ -2326,7 +2366,7 @@ mod tests {
                 && entry.generation == "G90/G99"
                 && entry.markets == [Market::Us]
                 && entry.fuel == Fuel::PetrolPlugInHybrid
-                && entry.engines.iter().flatten().any(|engine| {
+                && entry.engines.iter().any(|engine| {
                     engine.code.as_deref() == Some("S68B44T0")
                         && engine.displacement_l == Some(4.4)
                         && engine.years.start == 2025
@@ -2408,7 +2448,7 @@ mod tests {
                 .unwrap();
             for year in first..=last {
                 assert!(
-                    entry.engines.iter().flatten().any(|engine| {
+                    entry.engines.iter().any(|engine| {
                         engine.displacement_l == Some(litres)
                             && (engine.years.start..=engine.years.end).contains(&year)
                     }),
@@ -2456,7 +2496,7 @@ mod tests {
                         && entry.generation == generation
                         && entry.fuel == Fuel::Petrol
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
             {
                 if let Some(displacement @ (5.4 | 5.5 | 6.0)) = engine
                     .displacement_l
@@ -2477,7 +2517,7 @@ mod tests {
         let engines: Vec<_> = catalog
             .entries
             .iter()
-            .flat_map(|entry| entry.engines.iter().flatten())
+            .flat_map(|entry| entry.engines.iter())
             .filter(|engine| engine.source.iter().any(|s| s.note.contains("1950 cc")))
             .collect();
         assert!(!engines.is_empty());
@@ -2496,7 +2536,6 @@ mod tests {
                     entry
                         .engines
                         .iter()
-                        .flatten()
                         .any(|engine| { (engine.years.start..=engine.years.end).contains(&year) }),
                     "no Mercedes-Benz engine for {:?} {} {} {:?} {year}",
                     entry.markets,
@@ -2565,7 +2604,7 @@ mod tests {
                         && entry.generation == generation
                         && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .map(|engine| engine.power_kw.unwrap())
                 .collect();
@@ -2585,7 +2624,7 @@ mod tests {
                         && entry.generation == generation
                         && entry.fuel == Fuel::Petrol
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .filter_map(|engine| engine.displacement_l)
                 .collect();
@@ -2600,7 +2639,7 @@ mod tests {
             .iter()
             .filter(|entry| entry.markets == [Market::Us] && entry.model == "CLK-Class")
             .filter(|entry| {
-                entry.engines.iter().flatten().any(|engine| {
+                entry.engines.iter().any(|engine| {
                     engine.displacement_l == Some(4.3)
                         && (engine.years.start..=engine.years.end).contains(&2003)
                 })
@@ -2639,7 +2678,7 @@ mod tests {
         for entry in &catalog.entries {
             for year in entry.years.start..=entry.years.end {
                 assert!(
-                    entry.engines.iter().flatten().any(|engine| {
+                    entry.engines.iter().any(|engine| {
                         engine.displacement_l.is_none()
                             && (engine.years.start..=engine.years.end).contains(&year)
                     }),
@@ -2667,7 +2706,7 @@ mod tests {
                 .entries
                 .iter()
                 .filter(|entry| entry.markets == [market] && entry.model == model)
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .filter_map(|engine| engine.power_kw)
                 .collect();
@@ -2700,7 +2739,7 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/audi.json");
         let catalog = Catalog::load(path).unwrap();
         for entry in &catalog.entries {
-            let engines = entry.engines.as_ref().unwrap();
+            let engines = &entry.engines;
             for year in entry.years.start..=entry.years.end {
                 assert!(
                     engines
@@ -2759,7 +2798,7 @@ mod tests {
                         && entry.model == model
                         && entry.generation == generation
                         && entry.fuel == fuel
-                        && entry.engines.iter().flatten().any(|engine| {
+                        && entry.engines.iter().any(|engine| {
                             engine.displacement_l == displacement
                                 && engine.power_kw == Some(power)
                                 && engine.code.as_deref() == code
@@ -2801,7 +2840,7 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/jeep.json");
         let catalog = Catalog::load(path).unwrap();
         for entry in &catalog.entries {
-            let engines = entry.engines.as_ref().unwrap();
+            let engines = &entry.engines;
             for year in entry.years.start..=entry.years.end {
                 assert!(
                     engines
@@ -2826,7 +2865,7 @@ mod tests {
                         && entry.generation == generation
                         && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .collect::<Vec<_>>()
         };
@@ -3070,7 +3109,7 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/subaru.json");
         let catalog = Catalog::load(path).unwrap();
         for entry in &catalog.entries {
-            let engines = entry.engines.as_ref().unwrap();
+            let engines = &entry.engines;
             for year in entry.years.start..=entry.years.end {
                 assert!(
                     engines
@@ -3095,7 +3134,7 @@ mod tests {
                         && entry.generation == generation
                         && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|e| (e.years.start..=e.years.end).contains(&year))
                 .collect::<Vec<_>>()
         };
@@ -3315,7 +3354,7 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/skoda.json");
         let catalog = Catalog::load(path).unwrap();
         for entry in &catalog.entries {
-            let engines = entry.engines.as_ref().unwrap();
+            let engines = &entry.engines;
             for year in entry.years.start..=entry.years.end {
                 assert!(
                     engines
@@ -3336,7 +3375,7 @@ mod tests {
                 .filter(|entry| {
                     entry.model == model && entry.generation == generation && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .collect::<Vec<_>>()
         };
@@ -3529,7 +3568,7 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/renault.json");
         let catalog = Catalog::load(path).unwrap();
         for entry in &catalog.entries {
-            let engines = entry.engines.as_ref().unwrap();
+            let engines = &entry.engines;
             for year in entry.years.start..=entry.years.end {
                 assert!(
                     engines
@@ -3549,7 +3588,7 @@ mod tests {
                 .filter(|entry| {
                     entry.model == model && entry.generation == generation && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .collect::<Vec<_>>()
         };
@@ -3658,7 +3697,7 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/gmc.json");
         let catalog = Catalog::load(path).unwrap();
         for entry in &catalog.entries {
-            let engines = entry.engines.as_ref().unwrap();
+            let engines = &entry.engines;
             for year in entry.years.start..=entry.years.end {
                 assert!(
                     engines
@@ -3682,7 +3721,7 @@ mod tests {
                         && entry.fuel == fuel
                         && entry.markets.contains(&Market::Us)
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .collect::<Vec<_>>()
         };
@@ -3851,7 +3890,7 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/peugeot.json");
         let catalog = Catalog::load(path).unwrap();
         for entry in &catalog.entries {
-            let engines = entry.engines.as_ref().unwrap();
+            let engines = &entry.engines;
             for year in entry.years.start..=entry.years.end {
                 assert!(
                     engines
@@ -3872,7 +3911,7 @@ mod tests {
                 .filter(|entry| {
                     entry.model == model && entry.generation == generation && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .collect::<Vec<_>>()
         };
@@ -3958,7 +3997,7 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/mazda.json");
         let catalog = Catalog::load(path).unwrap();
         for entry in &catalog.entries {
-            let engines = entry.engines.as_ref().unwrap();
+            let engines = &entry.engines;
             for year in entry.years.start..=entry.years.end {
                 assert!(
                     engines
@@ -3982,7 +4021,7 @@ mod tests {
                         && entry.generation == generation
                         && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .collect::<Vec<_>>()
         };
@@ -4123,7 +4162,7 @@ mod tests {
         assert!(catalog
             .entries
             .iter()
-            .flat_map(|entry| entry.engines.iter().flatten())
+            .flat_map(|entry| entry.engines.iter())
             .all(|engine| engine
                 .code
                 .as_deref()
@@ -4159,7 +4198,7 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/dacia.json");
         let catalog = Catalog::load(path).unwrap();
         for entry in &catalog.entries {
-            let engines = entry.engines.as_ref().unwrap();
+            let engines = &entry.engines;
             for year in entry.years.start..=entry.years.end {
                 assert!(
                     engines
@@ -4180,7 +4219,7 @@ mod tests {
                 .filter(|entry| {
                     entry.model == model && entry.generation == generation && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .collect::<Vec<_>>()
         };
@@ -4240,7 +4279,6 @@ mod tests {
             for code in entry
                 .engines
                 .iter()
-                .flatten()
                 .filter_map(|engine| engine.code.as_deref())
             {
                 let code_id = code.replace(' ', "");
@@ -4264,7 +4302,7 @@ mod tests {
                 .entries
                 .iter()
                 .filter(|entry| entry.model == model && entry.fuel == Fuel::PetrolHybrid)
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .map(|engine| engine.code.as_deref().unwrap())
                 .collect::<Vec<_>>();
             assert_eq!(codes, expected);
@@ -4302,7 +4340,6 @@ mod tests {
                     entry
                         .engines
                         .iter()
-                        .flatten()
                         .any(|engine| { (engine.years.start..=engine.years.end).contains(&year) }),
                     "{} {} {:?} {year}",
                     entry.model,
@@ -4321,7 +4358,7 @@ mod tests {
                         && entry.markets.contains(&market)
                         && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .collect::<Vec<_>>()
         };
@@ -4403,7 +4440,7 @@ mod tests {
             }
             if entry.model == "ProMaster EV" {
                 assert_eq!(entry.obd2_from, None);
-                assert!(entry.engines.iter().flatten().all(|engine| {
+                assert!(entry.engines.iter().all(|engine| {
                     engine.displacement_l.is_none() && engine.power_kw == Some(200.0)
                 }));
             }
@@ -4416,7 +4453,7 @@ mod tests {
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "Volvo");
         for entry in &catalog.entries {
-            let engines = entry.engines.as_ref().unwrap();
+            let engines = &entry.engines;
             for year in entry.years.start..=entry.years.end {
                 assert!(
                     engines
@@ -4451,7 +4488,7 @@ mod tests {
                 .filter(|entry| {
                     entry.model == model && entry.markets.contains(&market) && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .filter_map(|engine| engine.power_kw)
                 .collect::<Vec<_>>()
@@ -4490,7 +4527,7 @@ mod tests {
                         && entry.markets.contains(&Market::Eu)
                         && entry.fuel == Fuel::Diesel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| {
                     engine.power_kw == Some(110.0)
                         && (engine.years.start..=engine.years.end).contains(&year)
@@ -4518,7 +4555,7 @@ mod tests {
                         && entry.markets.contains(&Market::Eu)
                         && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| {
                     engine.power_kw == Some(kw)
                         && (engine.years.start..=engine.years.end).contains(&year)
@@ -4540,7 +4577,6 @@ mod tests {
                     entry
                         .engines
                         .iter()
-                        .flatten()
                         .any(|engine| { (engine.years.start..=engine.years.end).contains(&year) }),
                     "{} {:?} {:?} {year}",
                     entry.model,
@@ -4575,7 +4611,7 @@ mod tests {
                 .filter(|entry| {
                     entry.model == model && entry.markets.contains(&market) && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .collect::<Vec<_>>()
         };
@@ -4631,7 +4667,6 @@ mod tests {
                     entry
                         .engines
                         .iter()
-                        .flatten()
                         .any(|engine| { (engine.years.start..=engine.years.end).contains(&year) }),
                     "{} {} {:?} {year}",
                     entry.model,
@@ -4643,7 +4678,6 @@ mod tests {
                 assert!(entry
                     .engines
                     .iter()
-                    .flatten()
                     .flat_map(|engine| &engine.source)
                     .all(|source| !["LPG", "E85", "Autogas", "Benzinbetrieb", "CNG"]
                         .iter()
@@ -4672,7 +4706,7 @@ mod tests {
                 .filter(|entry| {
                     entry.model == model && entry.generation == generation && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .filter_map(|engine| engine.power_kw)
                 .collect();
@@ -4713,7 +4747,7 @@ mod tests {
                         && entry.generation == generation
                         && entry.fuel == Fuel::Electric
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| {
                     engine.power_kw == Some(100.0)
                         && (engine.years.start..=engine.years.end).contains(&year)
@@ -4726,7 +4760,7 @@ mod tests {
             entry.model == "Corsa"
                 && entry.generation == "D"
                 && entry.fuel == Fuel::Diesel
-                && entry.engines.iter().flatten().any(|engine| {
+                && entry.engines.iter().any(|engine| {
                     engine.code.as_deref() == Some("Z13DTJ")
                         && engine.power_kw == Some(55.0)
                         && (engine.years.start..=engine.years.end).contains(&2010)
@@ -4763,7 +4797,7 @@ mod tests {
                     entry.model == model
                         && entry.generation == generation
                         && entry.fuel == fuel
-                        && entry.engines.iter().flatten().any(|engine| {
+                        && entry.engines.iter().any(|engine| {
                             engine.code.as_deref() == code
                                 && engine.displacement_l == Some(litres)
                                 && engine.power_kw == Some(kw)
@@ -4811,7 +4845,6 @@ mod tests {
                     entry
                         .engines
                         .iter()
-                        .flatten()
                         .any(|engine| { (engine.years.start..=engine.years.end).contains(&year) }),
                     "{} {} {:?} {year}",
                     entry.model,
@@ -4826,7 +4859,7 @@ mod tests {
                 .entries
                 .iter()
                 .filter(|entry| entry.model == model && entry.fuel == fuel)
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .filter_map(|engine| engine.power_kw)
                 .collect();
@@ -4919,7 +4952,6 @@ mod tests {
                     entry
                         .engines
                         .iter()
-                        .flatten()
                         .any(|engine| { (engine.years.start..=engine.years.end).contains(&year) }),
                     "{} {} {:?} {:?} {year}",
                     entry.model,
@@ -4937,7 +4969,7 @@ mod tests {
                 .filter(|entry| {
                     entry.model == model && entry.markets.contains(&market) && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .filter_map(|engine| engine.power_kw)
                 .collect();
@@ -5007,7 +5039,7 @@ mod tests {
                     && entry.generation == generation
                     && entry.markets == [market]
                     && entry.fuel == Petrol
-                    && entry.engines.iter().flatten().any(|engine| {
+                    && entry.engines.iter().any(|engine| {
                         engine.power_kw == Some(kw)
                             && engine.displacement_l == Some(displacement)
                             && (engine.years.start..=engine.years.end).contains(&year)
@@ -5046,7 +5078,7 @@ mod tests {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/seat.json");
         let catalog = Catalog::load(path).unwrap();
         for entry in &catalog.entries {
-            let engines = entry.engines.as_ref().unwrap();
+            let engines = &entry.engines;
             for year in entry.years.start..=entry.years.end {
                 assert!(
                     engines
@@ -5067,7 +5099,7 @@ mod tests {
                 .filter(|entry| {
                     entry.model == model && entry.generation == generation && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .map(|engine| (engine.displacement_l, engine.power_kw.unwrap()))
                 .collect();
@@ -5158,7 +5190,6 @@ mod tests {
                     entry
                         .engines
                         .iter()
-                        .flatten()
                         .any(|engine| { (engine.years.start..=engine.years.end).contains(&year) }),
                     "{} {:?} {year}",
                     entry.model,
@@ -5172,7 +5203,7 @@ mod tests {
                 .entries
                 .iter()
                 .filter(|entry| entry.model == model && entry.fuel == fuel)
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .map(|engine| {
                     (
@@ -5247,7 +5278,7 @@ mod tests {
                 entry.model == model
                     && entry.markets == [Market::Us]
                     && entry.fuel == fuel
-                    && entry.engines.iter().flatten().any(|engine| {
+                    && entry.engines.iter().any(|engine| {
                         engine.displacement_l == Some(displacement)
                             && (engine.years.start..=engine.years.end).contains(&year)
                     })
@@ -5266,7 +5297,6 @@ mod tests {
                     entry
                         .engines
                         .iter()
-                        .flatten()
                         .any(|engine| (engine.years.start..=engine.years.end).contains(&year)),
                     "{} {} {:?} {year}",
                     entry.model,
@@ -5281,7 +5311,7 @@ mod tests {
                 .entries
                 .iter()
                 .filter(|entry| entry.model == model && entry.fuel == fuel)
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .map(|engine| {
                     (
@@ -5382,14 +5412,13 @@ mod tests {
                     && entry
                         .engines
                         .iter()
-                        .flatten()
                         .any(|engine| engine.power_kw == Some(power) && engine.years.start == 2025)
             }));
         }
         assert!(catalog.entries.iter().any(|entry| {
             entry.model == "Swift"
                 && entry.markets == [Market::Us]
-                && entry.engines.iter().flatten().any(|engine| {
+                && entry.engines.iter().any(|engine| {
                     engine.displacement_l == Some(1.3)
                         && (engine.years.start..=engine.years.end).contains(&1999)
                 })
@@ -5408,7 +5437,6 @@ mod tests {
                     entry
                         .engines
                         .iter()
-                        .flatten()
                         .any(|engine| { (engine.years.start..=engine.years.end).contains(&year) }),
                     "{} {} {:?} {:?} {year}",
                     entry.model,
@@ -5426,7 +5454,7 @@ mod tests {
                 .filter(|entry| {
                     entry.model == model && entry.markets == [market] && entry.fuel == fuel
                 })
-                .flat_map(|entry| entry.engines.iter().flatten())
+                .flat_map(|entry| entry.engines.iter())
                 .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
                 .map(|engine| {
                     (
@@ -5583,8 +5611,17 @@ mod tests {
             entry["fuel"] = json!(fuel);
             entry["markets"] = json!([market]);
             entry["years"] = json!({"start": first_year, "end": 2025});
+            entry["engines"][0]["years"] = entry["years"].clone();
+            entry["engines"][0]["fuel"] = json!(fuel);
+            if matches!(fuel, "electric" | "hydrogen-fuel-cell") {
+                entry["engines"][0]
+                    .as_object_mut()
+                    .unwrap()
+                    .remove("displacement_l");
+            }
             assert!(parse(&catalog).is_ok(), "{market} {fuel}");
             catalog["entries"][0]["years"]["start"] = json!(first_year - 1);
+            catalog["entries"][0]["engines"][0]["years"]["start"] = json!(first_year - 1);
             assert!(parse(&catalog).is_err(), "{market} {fuel}");
         }
         let mut catalog = example();
@@ -5594,6 +5631,7 @@ mod tests {
         catalog["entries"][0]["years"]["end"] = json!(2003);
         assert!(parse(&catalog).is_err());
         catalog["entries"][0]["years"] = json!({"start": 2000, "end": 2025});
+        catalog["entries"][0]["engines"][0]["years"] = catalog["entries"][0]["years"].clone();
         catalog["entries"][0]["markets"] = json!(["us", "eu"]);
         assert!(parse(&catalog).is_err());
     }
@@ -5607,6 +5645,11 @@ mod tests {
         assert!(parse(&catalog).is_err());
         catalog["entries"][0]["obd2_from"] = json!(2003);
         catalog["entries"][0]["fuel"] = json!("electric");
+        catalog["entries"][0]["engines"][0]["fuel"] = json!("electric");
+        catalog["entries"][0]["engines"][0]
+            .as_object_mut()
+            .unwrap()
+            .remove("displacement_l");
         assert!(parse(&catalog).is_err());
         catalog["entries"][0]["obd2_from"] = Value::Null;
         let parsed = parse(&catalog).unwrap();
@@ -5626,17 +5669,21 @@ mod tests {
         second["model"] = json!(" MODEL   ONE ");
         second["generation"] = json!(" FIRST ");
         second["years"] = json!({"start": 2007, "end": 2010});
+        second["engines"][0]["years"] = second["years"].clone();
         catalog["entries"][1] = second;
         assert!(parse(&catalog).is_err());
         catalog["entries"][1]["years"]["start"] = json!(2008);
+        catalog["entries"][1]["engines"][0]["years"]["start"] = json!(2008);
         assert!(parse(&catalog).is_ok());
 
         catalog["entries"][1]["years"]["start"] = json!(2007);
+        catalog["entries"][1]["engines"][0]["years"]["start"] = json!(2007);
         catalog["entries"][1]["markets"] = json!(["us"]);
         assert!(parse(&catalog).is_ok());
         catalog["entries"][1]["markets"] = json!(["us", "eu"]);
         assert!(parse(&catalog).is_err());
         catalog["entries"][1]["fuel"] = json!("petrol");
+        catalog["entries"][1]["engines"][0]["fuel"] = json!("petrol");
         assert!(parse(&catalog).is_ok());
 
         catalog["entries"][0]["markets"] = json!(["eu", "eu"]);
