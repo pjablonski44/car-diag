@@ -2675,6 +2675,167 @@ mod tests {
     }
 
     #[test]
+    fn skoda_engine_variants_cover_every_catalog_year() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/skoda.json");
+        let catalog = Catalog::load(path).unwrap();
+        for entry in &catalog.entries {
+            let engines = entry.engines.as_ref().unwrap();
+            for year in entry.years.start..=entry.years.end {
+                assert!(
+                    engines
+                        .iter()
+                        .any(|engine| (engine.years.start..=engine.years.end).contains(&year)),
+                    "{} {} {:?} {year}",
+                    entry.model,
+                    entry.generation,
+                    entry.fuel
+                );
+            }
+        }
+
+        let engines = |model: &str, generation: &str, fuel, year| {
+            catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model && entry.generation == generation && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .collect::<Vec<_>>()
+        };
+        let outputs = |model: &str, generation: &str, fuel, year| {
+            let mut outputs: Vec<_> = engines(model, generation, fuel, year)
+                .iter()
+                .filter_map(|engine| engine.power_kw)
+                .collect();
+            outputs.sort_by(f64::total_cmp);
+            outputs.dedup();
+            outputs
+        };
+
+        for (model, generation, fuel, year, expected) in [
+            ("Citigo", "1. Generation", Fuel::Electric, 2020, &[61.0][..]),
+            ("Rapid", "2. Generation", Fuel::Diesel, 2012, &[77.0][..]),
+            (
+                "Rapid",
+                "2. Generation",
+                Fuel::Petrol,
+                2012,
+                &[55.0, 63.0, 77.0, 90.0][..],
+            ),
+            (
+                "Octavia",
+                "2. Generation",
+                Fuel::FlexFuel,
+                2007,
+                &[75.0][..],
+            ),
+            (
+                "Octavia",
+                "4. Generation",
+                Fuel::PetrolPlugInHybrid,
+                2020,
+                &[150.0, 180.0][..],
+            ),
+            (
+                "Superb",
+                "4. Generation",
+                Fuel::PetrolPlugInHybrid,
+                2024,
+                &[150.0][..],
+            ),
+            (
+                "Enyaq",
+                "1. Generation",
+                Fuel::Electric,
+                2022,
+                &[109.0, 132.0, 150.0, 195.0, 220.0][..],
+            ),
+            (
+                "Enyaq",
+                "1. Generation",
+                Fuel::Electric,
+                2024,
+                &[132.0, 210.0, 250.0][..],
+            ),
+            (
+                "Enyaq",
+                "1. Generation",
+                Fuel::Electric,
+                2025,
+                &[150.0, 210.0, 250.0][..],
+            ),
+            (
+                "Elroq",
+                "1. Generation",
+                Fuel::Electric,
+                2025,
+                &[125.0, 150.0, 210.0, 250.0][..],
+            ),
+        ] {
+            assert_eq!(
+                outputs(model, generation, fuel, year),
+                expected,
+                "{model} {year}"
+            );
+        }
+
+        for (year, code, displacement, power) in [
+            (2012, "*CBZ*", 1.2, 77.0),
+            (2015, "*CJZ*", 1.2, 81.0),
+            (2017, "*DKR*", 1.0, 81.0),
+        ] {
+            assert!(
+                engines("Rapid", "2. Generation", Fuel::Petrol, year)
+                    .iter()
+                    .any(|engine| engine.code.as_deref() == Some(code)
+                        && engine.displacement_l == Some(displacement)
+                        && engine.power_kw == Some(power)),
+                "Rapid {year} {code}"
+            );
+        }
+        for drive in ["Enyaq 85 RWD", "Enyaq 85x AWD"] {
+            assert!(
+                engines("Enyaq", "1. Generation", Fuel::Electric, 2025)
+                    .iter()
+                    .any(|engine| engine.code.as_deref() == Some(drive)
+                        && engine.displacement_l.is_none()
+                        && engine.power_kw == Some(210.0)),
+                "{drive}"
+            );
+        }
+        for (model, generation, year, displacement, power, expected) in [
+            (
+                "Fabia",
+                "1. Generation",
+                2005,
+                1.9,
+                74.0,
+                &["ATD", "AXR"][..],
+            ),
+            (
+                "Karoq",
+                "1. Generation",
+                2021,
+                2.0,
+                85.0,
+                &["DTRB", "DTRD"][..],
+            ),
+        ] {
+            let mut codes: Vec<_> = engines(model, generation, Fuel::Diesel, year)
+                .iter()
+                .filter(|engine| {
+                    engine.displacement_l == Some(displacement) && engine.power_kw == Some(power)
+                })
+                .filter_map(|engine| engine.code.as_deref())
+                .collect();
+            codes.sort_unstable();
+            assert_eq!(codes, expected, "{model} {year}");
+        }
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
