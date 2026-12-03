@@ -445,6 +445,13 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 150, "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://newsroom.toyota.eu/the-all-new-toyota-bz4x", "note": "Toyota Europe's original bZ4X: 150 kW FWD and 218 DIN hp (160 kW) combined AWD traction output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/bz4x/eam1/333889/", "note": "German original bZ4X FWD carried into 2025."}]},
+        {"fuel": "electric", "power_kw": 160, "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://newsroom.toyota.eu/the-all-new-toyota-bz4x", "note": "Toyota Europe's original bZ4X: 150 kW FWD and 218 DIN hp (160 kW) combined AWD traction output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/bz4x/eam1/333893/", "note": "German original bZ4X AWD carried into 2025."}]},
+        {"fuel": "electric", "power_kw": 123, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://newsroom.toyota.eu/the-new-toyota-bz4x-more-power-more-efficiency-and-more-comfort/", "note": "Toyota Europe lists facelift peak system output: 123 and 165 kW FWD, and 252 kW AWD."}, {"url": "https://www.toyota.nl/ontdek-toyota/nieuws/toyota-bz4x-vernieuwd-grote-updates", "note": "Toyota Netherlands confirms facelift availability from early December 2025."}]},
+        {"fuel": "electric", "power_kw": 165, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://newsroom.toyota.eu/the-new-toyota-bz4x-more-power-more-efficiency-and-more-comfort/", "note": "Toyota Europe lists facelift peak system output: 123 and 165 kW FWD, and 252 kW AWD."}, {"url": "https://www.toyota.nl/ontdek-toyota/nieuws/toyota-bz4x-vernieuwd-grote-updates", "note": "Toyota Netherlands confirms facelift availability from early December 2025."}]},
+        {"fuel": "electric", "power_kw": 252, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://newsroom.toyota.eu/the-new-toyota-bz4x-more-power-more-efficiency-and-more-comfort/", "note": "Toyota Europe lists facelift peak system output: 123 and 165 kW FWD, and 252 kW AWD."}, {"url": "https://www.toyota.nl/ontdek-toyota/nieuws/toyota-bz4x-vernieuwd-grote-updates", "note": "Toyota Netherlands confirms facelift availability from early December 2025."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/bz4x/eam1-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/bz4x/eam1/", "note": "ADAC German-market generation and dated fuel/variant listings."}
@@ -583,6 +590,9 @@
       "years": {"start": 2022, "end": 2023},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "A25A-FXS", "displacement_l": 2.5, "fuel": "petrol-hybrid", "power_kw": 160, "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/camry/xv70-facelift/320265/", "note": "Facelift technical specifications: code A25A-FXS, 2487 cc and 160 kW total system output."}, {"url": "https://newsroom.toyota.eu/toyota-motor-europes-market-share-increases-to-a-record-73-in-2022-09-points-year-on-year", "note": "Toyota Motor Europe reports 2022 Camry Hybrid sales."}, {"url": "https://www.toyotanews.eu/pl/aktualnosci/2970-item-toyota-camry-wraca-do-salonow-specjalna-oferta-dla-wersji-prestige-z-szybkim-odbiorem-atrakcyjne-raty-w-programie-kinto-one-juz-od-1634-zl-netto-miesiecznie", "note": "Toyota Central Europe confirms the 218 DIN hp (160 kW) hybrid in Poland in 2023."}]}
+      ],
       "source": [
         {"url": "https://newsroom.toyota.eu/toyota-motor-europes-market-share-increases-to-a-record-73-in-2022-09-points-year-on-year", "note": "Toyota Motor Europe reports 2022 Camry Hybrid sales."},
         {"url": "https://www.toyotanews.eu/pl/aktualnosci/2970-item-toyota-camry-wraca-do-salonow-specjalna-oferta-dla-wersji-prestige-z-szybkim-odbiorem-atrakcyjne-raty-w-programie-kinto-one-juz-od-1634-zl-netto-miesiecznie", "note": "Toyota Central Europe confirms 2023 Camry hybrid availability in Poland."},
@@ -595,6 +605,9 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 2.5, "fuel": "petrol-hybrid", "power_kw": 169, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.toyotapl.com/swiat-toyoty/nowosci/nowa-toyota-camry-komfortowa-limuzyna-z-wydajna-hybryda-piatej-generacji", "note": "Toyota Poland gives 169 kW combined for the fifth-generation hybrid."}, {"url": "https://www.toyota.pl/nowe-samochody/camry/specyfikacja", "note": "Toyota Poland gives 2487 cc and 169 kW combined."}, {"url": "https://www.toyotapl.com/swiat-toyoty/nowosci/ponad-2000-zamowien-nowej-toyoty-camry", "note": "Toyota Poland dates first deliveries to 2024."}, {"url": "https://www.toyota.pl/swiat-toyoty/nowosci/polacy-kupili-ponad-81-tys-hybryd-toyoty-w-2025-roku", "note": "Toyota Poland reports 2025 Camry hybrid sales."}]}
+      ],
       "source": [
         {"url": "https://www.toyotapl.com/swiat-toyoty/nowosci/ponad-2000-zamowien-nowej-toyoty-camry", "note": "Toyota reports first deliveries of the new hybrid Camry in Poland in 2024."},
         {"url": "https://www.toyota.pl/swiat-toyoty/nowosci/polacy-kupili-ponad-81-tys-hybryd-toyoty-w-2025-roku", "note": "Toyota Poland reports 2025 Camry hybrid sales."},
@@ -887,6 +900,10 @@
       "years": {"start": 2007, "end": 2007},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.4, "fuel": "diesel", "power_kw": 66, "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://newsroom.toyota.eu/all-new-corolla-setting-new-standards-in-its-class/", "note": "Toyota Europe identifies the two VVT-i petrol and two D-4D diesel engines for the 2007 Corolla sedan launch."}, {"url": "https://www.autocity.eu/en/types/2/1/17967/0/toyota-corolla-sedan-(e15_)", "note": "European E15 sedan catalog lists 1398 cc/71 kW and 1598 cc/91 kW petrol, and 1364 cc/66 kW and 1998 cc/93 kW diesel from January 2007."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 93, "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://newsroom.toyota.eu/all-new-corolla-setting-new-standards-in-its-class/", "note": "Toyota Europe identifies the two VVT-i petrol and two D-4D diesel engines for the 2007 Corolla sedan launch."}, {"url": "https://toyotasverigebroschyr.com/webbroschyr/produktblad_arkiv/Corolla_Sedan/cor_sedan_pf_web_0705-1.pdf", "note": "Toyota's 2007 Swedish Corolla sedan brochure lists the 91 kW 1.6 petrol and 93 kW 2.0 diesel."}, {"url": "https://www.autocity.eu/en/types/2/1/17967/0/toyota-corolla-sedan-(e15_)", "note": "European E15 sedan catalog lists 1398 cc/71 kW and 1598 cc/91 kW petrol, and 1364 cc/66 kW and 1998 cc/93 kW diesel from January 2007."}]}
+      ],
       "source": [
         {"url": "https://newsroom.toyota.eu/all-new-corolla-setting-new-standards-in-its-class/", "note": "Toyota Europe's first-quarter 2007 launch lists petrol and diesel engines for the tenth-generation sedan."},
         {"url": "https://global.toyota/en/download/25167140/", "note": "Toyota's retrospective identifies the European tenth-generation Corolla."}
@@ -898,6 +915,10 @@
       "years": {"start": 2007, "end": 2007},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 71, "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://newsroom.toyota.eu/all-new-corolla-setting-new-standards-in-its-class/", "note": "Toyota Europe identifies the two VVT-i petrol and two D-4D diesel engines for the 2007 Corolla sedan launch."}, {"url": "https://www.autocity.eu/en/types/2/1/17967/0/toyota-corolla-sedan-(e15_)", "note": "European E15 sedan catalog lists 1398 cc/71 kW and 1598 cc/91 kW petrol, and 1364 cc/66 kW and 1998 cc/93 kW diesel from January 2007."}]},
+        {"displacement_l": 1.6, "fuel": "petrol", "power_kw": 91, "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://newsroom.toyota.eu/all-new-corolla-setting-new-standards-in-its-class/", "note": "Toyota Europe identifies the two VVT-i petrol and two D-4D diesel engines for the 2007 Corolla sedan launch."}, {"url": "https://toyotasverigebroschyr.com/webbroschyr/produktblad_arkiv/Corolla_Sedan/cor_sedan_pf_web_0705-1.pdf", "note": "Toyota's 2007 Swedish Corolla sedan brochure lists the 91 kW 1.6 petrol and 93 kW 2.0 diesel."}, {"url": "https://www.autocity.eu/en/types/2/1/17967/0/toyota-corolla-sedan-(e15_)", "note": "European E15 sedan catalog lists 1398 cc/71 kW and 1598 cc/91 kW petrol, and 1364 cc/66 kW and 1998 cc/93 kW diesel from January 2007."}]}
+      ],
       "source": [
         {"url": "https://newsroom.toyota.eu/all-new-corolla-setting-new-standards-in-its-class/", "note": "Toyota Europe's first-quarter 2007 launch lists petrol and diesel engines for the tenth-generation sedan."},
         {"url": "https://global.toyota/en/download/25167140/", "note": "Toyota's retrospective identifies the European tenth-generation Corolla."}
@@ -936,6 +957,11 @@
       "years": {"start": 2019, "end": 2021},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "8NR-FTS", "displacement_l": 1.2, "fuel": "petrol", "power_kw": 85, "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla/e21/297530/", "note": "German Corolla 1.2T from April 2019 to September 2020: 1197 cc, 85 kW, 8NR-FTS."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla/e21/315537/", "note": "German Corolla 1.2T from September 2020 to October 2021: 1197 cc, 85 kW, 8NR-FTS."}]},
+        {"displacement_l": 1.6, "fuel": "petrol", "power_kw": 97, "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://newsroom.toyota.eu/new-sedan-joins-toyota-corolla-hybrid-family/", "note": "Toyota Europe lists the 97 kW Corolla 1.6 petrol sedan from 2019."}, {"url": "https://www.auto-swiat.pl/katalog-samochodow/toyota-corolla-e210-comfort-mdrs-16-132km-97kw/kdepyn9", "note": "Polish retail specification: 1598 cc and 97 kW."}, {"url": "https://autokult.pl/toyota-corolla-na-rok-2021-ceny-modelu-w-polsce,6809451586672769a", "note": "Polish 2021 range reporting identifies the sedan's outgoing 1.6 and incoming 1.5."}]},
+        {"code": "M15A-FKS", "displacement_l": 1.5, "fuel": "petrol", "power_kw": 92, "years": {"start": 2021, "end": 2021}, "source": [{"url": "https://wyprzedaz-toyota.pl/wp-content/uploads/2021/11/spec_corolla_sedan_2021.pdf", "note": "Toyota's Polish 2021 price list includes the 125 DIN hp 1.5 petrol sedan."}, {"url": "https://www.motobenzyna.pl/samochody/toyota-corolla-e21-sedan-1-5-12v-dynamic-force-125km-m15a-fks.html", "note": "Polish sedan technical data: 1490 cc, 92 kW, M15A-FKS."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla/e21/", "note": "ADAC German-market generation and dated fuel/variant listings."}
       ]
@@ -1277,6 +1303,10 @@
       "years": {"start": 2020, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "G16E-GTS", "displacement_l": 1.6, "fuel": "petrol", "power_kw": 192, "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://newsroom.toyota.eu/new-toyota-gr-yaris--forged-in-the-heat-of-world-rally-competition-0/", "note": "Toyota Europe specifies 1618 cc and 192 kW for the original European GR Yaris."}, {"url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2021/03/1605890857201029MGRYarisTechSpec.pdf", "note": "Toyota technical sheet identifies engine code G16E-GTS."}, {"url": "https://www.autoweek.nl/auto/106373/toyota-gr-yaris-1-6-turbo-performance/", "note": "Dutch deliveries corroborate the 192 kW rating through December 2023."}]},
+        {"code": "G16E-GTS", "displacement_l": 1.6, "fuel": "petrol", "power_kw": 206, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://newsroom.toyota.eu/new-toyota-gr-yaris-dpl-press-kit/", "note": "Toyota Europe lists 206 kW for the 2024 update to the 1618 cc GR Yaris engine."}, {"url": "https://newsroom.toyota.eu/download/1014f073-5b59-4560-951e-077644ac214f/gryaris2025inclaeroperf_specssheet.pdf", "note": "Toyota's 2025 specifications retain the 1.6 turbo and 206 kW output, including Aero Performance."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/yaris/xp21/", "note": "The GR Yaris submodel is listed separately within the XP21 series, starting in 2020."},
         {"url": "https://newsroom.toyota.eu/gr-yaris-production-has-started/", "note": "Toyota Europe's original petrol GR Yaris launch."},
@@ -1601,6 +1631,9 @@
       "years": {"start": 2001, "end": 2003},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.4, "fuel": "petrol", "power_kw": 131, "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/land-cruiser-j7-j9-j12-j15-j25/j9-facelift/990315/", "note": "German Land Cruiser 90 V6: 3378 cc and 131 kW from August 1999 to March 2003."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/land-cruiser-j7-j9-j12-j15-j25/j9-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."}
       ]
@@ -1818,6 +1851,9 @@
       "years": {"start": 2015, "end": 2020},
       "markets": ["eu"],
       "fuel": "hydrogen-fuel-cell",
+      "engines": [
+        {"code": "4JM", "fuel": "hydrogen-fuel-cell", "power_kw": 113, "years": {"start": 2015, "end": 2020}, "source": [{"url": "https://newsroom.toyota.eu/2019-mirai--fuel-cell-sedan/", "note": "Toyota Europe rates the traction motor at 113 kW; 114 kW is the fuel-cell stack rating."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/mirai/ad1/251604/", "note": "German first-generation Mirai dates December 2015–December 2020 and lists the motor code 4JM."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/mirai/ad1/", "note": "ADAC German-market generation and dated fuel/variant listings."}
       ]
@@ -1828,6 +1864,9 @@
       "years": {"start": 2021, "end": 2025},
       "markets": ["eu"],
       "fuel": "hydrogen-fuel-cell",
+      "engines": [
+        {"code": "3KM", "fuel": "hydrogen-fuel-cell", "power_kw": 134, "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://newsroom.toyota.eu/the-new-toyota-mirai/", "note": "Toyota Europe's second-generation Mirai uses a 134 kW traction motor, distinct from the fuel-cell stack."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/mirai/ad2/317105/", "note": "German Mirai from April 2021: 3KM, 134 kW traction motor."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/mirai/ad2/", "note": "ADAC German-market generation and dated fuel/variant listings."}
       ]
@@ -1866,6 +1905,9 @@
       "years": {"start": 2001, "end": 2005},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.8, "fuel": "petrol", "power_kw": 103, "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/mr2/w3/990509/", "note": "German MR2 Roadster, April 2000–March 2003: 1794 cc, 103 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/mr2/w3-facelift/111472/", "note": "German MR2 Roadster, March 2003–August 2005: 1794 cc, 103 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/mr2/w3-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/mr2/w3/", "note": "ADAC German-market generation and dated fuel/variant listings."}
@@ -1999,6 +2041,9 @@
       "years": {"start": 2012, "end": 2016},
       "markets": ["eu"],
       "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"code": "2ZR-FXE", "displacement_l": 1.8, "fuel": "petrol-plug-in-hybrid", "power_kw": 100, "years": {"start": 2012, "end": 2016}, "source": [{"url": "https://newsroom.toyota.eu/2019-prius-plug-in-hybrid-2012-dpl-plug-in-hybrid-powertrain-based-on-hsd-technology/", "note": "Toyota Europe gives 1798 cc and 136 DIN hp (100 kW) total hybrid system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/prius/zvw30-zvw35-facelift/233817/", "note": "German Prius Plug-in lists 2ZR-FXE and 100 kW combined."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/prius/zvw30-zvw35-facelift/233817/", "note": "German plug-in Prius dates and third-generation series."}
       ]
@@ -2022,6 +2067,9 @@
       "years": {"start": 2017, "end": 2022},
       "markets": ["eu"],
       "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"code": "2ZR-FXE", "displacement_l": 1.8, "fuel": "petrol-plug-in-hybrid", "power_kw": 90, "years": {"start": 2017, "end": 2022}, "source": [{"url": "https://newsroom.toyota.eu/toyota-prius-plug-in-hybrid/", "note": "Toyota Europe rates the second plug-in Prius at 90 kW combined."}, {"url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/220203M-Prius-Plug-in-Tech-Spec.pdf", "note": "Toyota's 2022 technical sheet gives 1798 cc, 2ZR-FXE and 90 kW combined."}, {"url": "https://www.autobild.de/marken-modelle/toyota/prius/4/", "note": "German trim table dates fourth-generation Prius plug-in sales to 2017–2022."}]}
+      ],
       "source": [
         {"url": "https://www.autobild.de/marken-modelle/toyota/prius/4/", "note": "Fourth-generation Prius trim table dates the German plug-in models to 2017–2022."}
       ]
@@ -2213,6 +2261,11 @@
       "years": {"start": 2013, "end": 2016},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "diesel", "power_kw": 66, "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://newsroom.toyota.eu/2012-proace-toyota-new-light-commercial-vehicle/", "note": "Toyota Europe dates first-generation deliveries to 2013 and lists the 66, 94 and 120 kW diesels."}, {"url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/2021/05/1454951597160208MProacetechnicalspec.pdf", "note": "Toyota technical specifications: 1560 cc/66 kW and 1997 cc/94 or 120 kW."}, {"url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/Proace-archive-timeline.pdf", "note": "Toyota's timeline dates the handover to the second generation in 2016."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 94, "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://newsroom.toyota.eu/2012-proace-toyota-new-light-commercial-vehicle/", "note": "Toyota Europe dates first-generation deliveries to 2013 and lists the 66, 94 and 120 kW diesels."}, {"url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/2021/05/1454951597160208MProacetechnicalspec.pdf", "note": "Toyota technical specifications: 1560 cc/66 kW and 1997 cc/94 or 120 kW."}, {"url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/Proace-archive-timeline.pdf", "note": "Toyota's timeline dates the handover to the second generation in 2016."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 120, "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://newsroom.toyota.eu/2012-proace-toyota-new-light-commercial-vehicle/", "note": "Toyota Europe dates first-generation deliveries to 2013 and lists the 66, 94 and 120 kW diesels."}, {"url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/2021/05/1454951597160208MProacetechnicalspec.pdf", "note": "Toyota technical specifications: 1560 cc/66 kW and 1997 cc/94 or 120 kW."}, {"url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/Proace-archive-timeline.pdf", "note": "Toyota's timeline dates the handover to the second generation in 2016."}]}
+      ],
       "source": [
         {"url": "https://newsroom.toyota.eu/2012-proace-toyota-new-light-commercial-vehicle/", "note": "Original diesel Proace, European sale and delivery starting in 2013."},
         {"url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/Proace-archive-timeline.pdf", "note": "Toyota's generation transition timeline shows the replacement in 2016."}
@@ -2224,6 +2277,19 @@
       "years": {"start": 2016, "end": 2025},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "diesel", "power_kw": 70, "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://newsroom.toyota.eu/the-new-proace-2016/", "note": "Toyota Europe's 2016 panel van launch lists 70 and 85 kW 1.6 diesels and 90, 110 and 130 kW 2.0 diesels."}, {"url": "https://www.autoweek.nl/auto/90429/toyota-proace-worker-1-6-d-4d-95pk-cool-comfort/", "note": "Dutch van delivered January 2017–September 2019 at 1560 cc and 70 kW."}]},
+        {"displacement_l": 1.6, "fuel": "diesel", "power_kw": 85, "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://newsroom.toyota.eu/the-new-proace-2016/", "note": "Toyota Europe's 2016 panel van launch lists 70 and 85 kW 1.6 diesels and 90, 110 and 130 kW 2.0 diesels."}, {"url": "https://www.autoweek.nl/auto/90431/toyota-proace-worker-1-6-d-4d-115pk-cool-comfort/", "note": "Dutch van delivered January 2017–September 2019 at 1560 cc and 85 kW."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 90, "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://newsroom.toyota.eu/the-new-proace-2016/", "note": "Toyota Europe's 2016 panel van launch lists 70 and 85 kW 1.6 diesels and 90, 110 and 130 kW 2.0 diesels."}, {"url": "https://www.autoweek.nl/auto/90433/toyota-proace-worker-2-0-d-4d-122pk-cool-comfort/", "note": "Dutch van delivered January 2017–June 2021 at 1997 cc and 90 kW."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 110, "years": {"start": 2016, "end": 2021}, "source": [{"url": "https://newsroom.toyota.eu/the-new-proace-2016/", "note": "Toyota Europe's 2016 panel van launch lists 70 and 85 kW 1.6 diesels and 90, 110 and 130 kW 2.0 diesels."}, {"url": "https://www.autoweek.nl/auto/90442/toyota-proace-long-worker-2-0-d-4d-150pk-professional/", "note": "Dutch van delivered January 2017–January 2021 at 1997 cc and 110 kW."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 130, "years": {"start": 2016, "end": 2022}, "source": [{"url": "https://newsroom.toyota.eu/the-new-proace-2016/", "note": "Toyota Europe's 2016 panel van launch lists 70 and 85 kW 1.6 diesels and 90, 110 and 130 kW 2.0 diesels."}, {"url": "https://www.autoweek.nl/auto/90437/toyota-proace-worker-2-0-d-4d-177pk-professional/", "note": "Dutch van delivered January 2017–January 2022 at 1997 cc and 130 kW."}]},
+        {"displacement_l": 1.5, "fuel": "diesel", "power_kw": 88, "years": {"start": 2019, "end": 2023}, "source": [{"url": "https://www.autoweek.nl/auto/98915/toyota-proace-worker-1-5-d-4d-120pk-cool/", "note": "Dutch van delivered September 2019–January 2022 at 1499 cc and 88 kW."}, {"url": "https://www.autoweek.nl/auto/106124/toyota-proace-worker-1-5-d-4d-120pk-live/", "note": "Dutch 88 kW 1.5 van delivers from January 2022 through December 2023."}]},
+        {"code": "AH01", "displacement_l": 2, "fuel": "diesel", "power_kw": 90, "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace/v/306094/", "note": "German panel van October 2019–October 2021: 1997 cc, 90 kW, AH01."}]},
+        {"code": "AH01", "displacement_l": 2, "fuel": "diesel", "power_kw": 106, "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace/v/321777/", "note": "German van October 2021–April 2024: 1997 cc, 106 kW, AH01."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace/v-facelift/334021/", "note": "German facelift van April 2024–September 2025: 1997 cc, 106 kW, AH01."}]},
+        {"displacement_l": 1.5, "fuel": "diesel", "power_kw": 88, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://newsroom.toyota.eu/toyota-proace-and-proace-city-raise-their-game-with-all-round-enhancements/", "note": "Toyota Europe lists the facelift Proace van with 88 kW 1.5 and 106 or 132 kW 2.0 diesel engines, and the 100 kW electric version."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace/v-facelift/344938/", "note": "German 2025 panel van confirms 1499 cc and 88 kW."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 132, "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://newsroom.toyota.eu/toyota-proace-and-proace-city-raise-their-game-with-all-round-enhancements/", "note": "Toyota Europe lists the facelift Proace van with 88 kW 1.5 and 106 or 132 kW 2.0 diesel engines, and the 100 kW electric version."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace/v-facelift/334021/", "note": "Facelift 2.0 family displacement is 1997 cc."}, {"url": "https://www.toyotaliffeyvalley.ie/content/dam/toyota/tme/cars/proace/mc2024/layout/PROACE_MC_2024.pdf", "note": "Toyota’s 2024 Irish brochure lists the 180 DIN hp 2.0 D-4D panel van."}]},
+        {"code": "46359066", "displacement_l": 2.2, "fuel": "diesel", "power_kw": 110, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace/v-facelift/344946/", "note": "German panel van from September 2025: 2184 cc, 110 kW, 46359066."}]}
+      ],
       "source": [
         {"url": "https://newsroom.toyota.eu/the-new-proace-2016/", "note": "European 2016 launch of the second-generation diesel van."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace/v/", "note": "German-market second-generation van and diesel variants."},
@@ -2236,6 +2302,9 @@
       "years": {"start": 2021, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 100, "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://newsroom.toyota.eu/toyota-further-expands-electric-line-up-choice-with-new-proace-and-proace-verso-electric/", "note": "Toyota Europe lists the Proace panel van and Verso with 100 kW peak traction output for both battery sizes."}, {"url": "https://newsroom.toyota.eu/toyota-proace-and-proace-city-raise-their-game-with-all-round-enhancements/", "note": "Toyota Europe lists the facelift Proace van with 88 kW 1.5 and 106 or 132 kW 2.0 diesel engines, and the 100 kW electric version."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace/v-facelift/344968/", "note": "Dated 2025 German panel van confirms 100 kW peak motor power."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace/v/", "note": "ADAC lists the Electric Kastenwagen from 2021."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace/v-facelift/344968/", "note": "German-market electric van listed in 2025."}
@@ -2247,6 +2316,11 @@
       "years": {"start": 2020, "end": 2025},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "diesel", "power_kw": 55, "years": {"start": 2020, "end": 2020}, "source": [{"url": "https://newsroom.toyota.eu/the-new-toyota-proace-city-1/", "note": "Toyota Europe lists 1499 cc diesels at 55, 75 and 96 kW in the 2020 panel van, with two transmissions at 96 kW."}]},
+        {"displacement_l": 1.5, "fuel": "diesel", "power_kw": 75, "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://newsroom.toyota.eu/the-new-toyota-proace-city-1/", "note": "Toyota Europe lists 1499 cc diesels at 55, 75 and 96 kW in the 2020 panel van, with two transmissions at 96 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-city/e/318603/", "note": "German 1499 cc, 75 kW panel van runs December 2020–May 2024."}, {"url": "https://prensa.toyota.es/download/2f8d14ae-9ff5-4160-9d16-816af413be64/catalogotoyotaproacecity-2025.pdf", "note": "Toyota Spain's 2025 Proace City van brochure lists the 75 kW diesel."}]},
+        {"displacement_l": 1.5, "fuel": "diesel", "power_kw": 96, "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://newsroom.toyota.eu/the-new-toyota-proace-city-1/", "note": "Toyota Europe lists 1499 cc diesels at 55, 75 and 96 kW in the 2020 panel van, with two transmissions at 96 kW."}, {"url": "https://www.autoweek.nl/auto/103917/toyota-proace-city-1-5-d-4d-130pk-live/", "note": "Dutch 1499 cc, 96 kW van deliveries from July 2021 through June 2024."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-city/e/318603/", "note": "German diesel van in 2020–2024."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-city/e-facelift/", "note": "German facelift generation, including the Kastenwagen submodel."},
@@ -2259,6 +2333,10 @@
       "years": {"start": 2020, "end": 2020},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "petrol", "power_kw": 81, "years": {"start": 2020, "end": 2020}, "source": [{"url": "https://newsroom.toyota.eu/the-new-toyota-proace-city-1/", "note": "Toyota Europe lists both 1199 cc turbo petrol engines (81 and 96 kW) in the 2020 Proace City van lineup."}]},
+        {"displacement_l": 1.2, "fuel": "petrol", "power_kw": 96, "years": {"start": 2020, "end": 2020}, "source": [{"url": "https://newsroom.toyota.eu/the-new-toyota-proace-city-1/", "note": "Toyota Europe lists both 1199 cc turbo petrol engines (81 and 96 kW) in the 2020 Proace City van lineup."}]}
+      ],
       "source": [
         {"url": "https://newsroom.toyota.eu/the-new-toyota-proace-city/", "note": "Toyota Europe dates the petrol and diesel launch to early 2020."}
       ]
@@ -2269,6 +2347,9 @@
       "years": {"start": 2021, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 100, "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://newsroom.toyota.eu/toyota-proace-city-electric-delivers-practicality-with-zero-emissions", "note": "Toyota Europe lists 100 kW drive-motor power for the panel van and passenger models, distinct from charger power."}, {"url": "https://www.autoweek.nl/autonieuws/artikel/elektrische-toyota-proace-city-electric-vanaf-e25-995/", "note": "Dutch commercial van deliveries announced for 2021."}, {"url": "https://newsroom.toyota.eu/toyota-proace-and-proace-city-raise-their-game-with-all-round-enhancements/", "note": "Toyota Europe lists the facelift Proace van with 88 kW 1.5 and 106 or 132 kW 2.0 diesel engines, and the 100 kW electric version."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-city/e-facelift/349038/", "note": "German panel van from August 2025 confirms 100 kW peak motor power."}]}
+      ],
       "source": [
         {"url": "https://www.autoweek.nl/autonieuws/artikel/elektrische-toyota-proace-city-electric-vanaf-e25-995/", "note": "Netherlands commercial electric van orders and deliveries in 2021."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-city/e-facelift/349038/", "note": "German-market electric van variant in 2025."}
@@ -2308,6 +2389,9 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"code": "ZK01", "fuel": "electric", "power_kw": 100, "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://newsroom.toyota.eu/toyota-proace-city-electric-delivers-practicality-with-zero-emissions", "note": "Toyota Europe lists 100 kW drive-motor power for the panel van and passenger models, distinct from charger power."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-city/e/324443/", "note": "German passenger model April 2022–May 2024: 100 kW, ZK01."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-city/e-facelift/333918/", "note": "German facelift passenger model April 2024–February 2026: 100 kW, ZK01."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-city/e/324443/", "note": "German-market electric passenger variant from 2022 to 2024."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-city/e-facelift/333918/", "note": "German-market facelift electric passenger variant through 2025."}
@@ -2332,6 +2416,10 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 200, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://newsroom.toyota.eu/the-all-new-toyota-proace-max-delivers-great-choice-and-versatility/", "note": "Toyota Europe publishes 200 kW full traction-system power."}, {"url": "https://newsroom.toyota.it/download/4e6df396-5759-450b-9872-9d508c00ad18/listinoespecificheproacemaxelectric-settembre2024.pdf", "note": "Toyota Italy's September 2024 electric van price list confirms the launch configuration."}]},
+        {"code": "46358157", "fuel": "electric", "power_kw": 205, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-max/t/338840/", "note": "German L4H3 42 Heavy Select, from January 2025: listed traction rating 205 kW, code 46358157."}]}
+      ],
       "source": [
         {"url": "https://newsroom.toyota.it/toyota-completa-la-gamma-dei-veicoli-commerciali-con-il-nuovo-proace-max/", "note": "Toyota Italy lists the electric Max van and pricing in June 2024."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace-max/t/", "note": "ADAC identifies the Proace Max T series."},
@@ -2361,6 +2449,10 @@
       "years": {"start": 2021, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 100, "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://newsroom.toyota.eu/toyota-further-expands-electric-line-up-choice-with-new-proace-and-proace-verso-electric/", "note": "Toyota Europe lists the Proace panel van and Verso with 100 kW peak traction output for both battery sizes."}]},
+        {"code": "ZK01", "fuel": "electric", "power_kw": 100, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://newsroom.toyota.eu/toyota-further-expands-electric-line-up-choice-with-new-proace-and-proace-verso-electric/", "note": "Toyota Europe lists the Proace panel van and Verso with 100 kW peak traction output for both battery sizes."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace/v-facelift/334002/", "note": "German facelift electric Verso from April 2024: 100 kW peak and ZK01."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace/v/", "note": "ADAC lists the Electric Verso from 2021."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/proace/v-facelift/334002/", "note": "German-market Electric Verso listed from 2024."}
@@ -2498,6 +2590,9 @@
       "years": {"start": 2020, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"code": "A25A-FXS", "displacement_l": 2.5, "fuel": "petrol-plug-in-hybrid", "power_kw": 225, "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://newsroom.toyota.eu/the-new-toyota-rav4-plug-in-hybrid/", "note": "Toyota Europe gives 2487 cc and 225 kW total powertrain output, not a component rating."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa5/316439/", "note": "German 2020–2023 variant confirms A25A-FXS and 225 kW combined."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa5/338119/", "note": "German 2024–2026 variant confirms A25A-FXS and 225 kW combined."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa5/316439/", "note": "German-market first XA5 plug-in variant in 2020."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/rav4/xa5/327140/", "note": "German-market XA5 plug-in listing for 2023–2024."},
@@ -2611,6 +2706,9 @@
       "years": {"start": 1998, "end": 1999},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 50, "years": {"start": 1998, "end": 1999}, "source": [{"url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/1324550080rav4_ev_whole.pdf", "note": "Toyota's contemporary release documents the US fleet program and rates the five-door RAV4 EV's drive motor at 50 kW."}, {"url": "https://avt.inl.gov/sites/default/files/pdf/fsev/toyrav98.pdf", "note": "US fleet evaluation documents a 1998 RAV4 EV; use Toyota's motor rating, not the test's measured maximum."}, {"url": "https://avt.inl.gov/sites/default/files/pdf/fsev/rav499condreport.pdf", "note": "US Department of Energy fleet evaluation documents a 1999 RAV4 EV."}, {"url": "https://www.theautochannel.com/news/press/date/19980122/press009348.html", "note": "Toyota US reports delivery of the first four MY1998 fleet vehicles to PG&E in January 1998."}]}
+      ],
       "source": [
         {"url": "https://pressroom.toyota.com/2010-los-angeles-auto-show-toyota-rav4-ev-reveal/", "note": "Toyota US history dates the first-generation California market launch to 1997."},
         {"url": "https://www.theautochannel.com/news/press/date/19970703/press003916.html", "note": "Toyota's 1997 pricing release documents California fleet availability."},
@@ -2623,6 +2721,9 @@
       "years": {"start": 2000, "end": 2003},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 50, "years": {"start": 2000, "end": 2003}, "source": [{"url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/1324550080rav4_ev_whole.pdf", "note": "Toyota's contemporary release documents the US fleet program and rates the five-door RAV4 EV's drive motor at 50 kW."}, {"url": "https://www.theautochannel.com/news/2001/12/12/033441.html", "note": "Toyota US release confirms the 50 kW permanent-magnet drive motor and the fleet-to-retail transition."}, {"url": "https://pressroom.toyota.com/album/2008-sustainable-mobility-seminar-portland-2002-2003-toyota-rav4-ev/", "note": "Toyota US archive identifies the 2002–2003 RAV4 EV fleet vehicles."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA model years and fuel: RAV4 EV."},
         {"url": "https://www.cars.com/research/toyota-rav4_ev/", "note": "US generation or nameplate history."}
@@ -3011,6 +3112,10 @@
       "years": {"start": 2009, "end": 2014},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "1NR-FE", "displacement_l": 1.3, "fuel": "petrol", "power_kw": 74, "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/urban-cruiser/xp11/217828/", "note": "German 1NR-FE variant, April 2009–October 2010: 1329 cc and 74 kW."}]},
+        {"code": "1NR-FE", "displacement_l": 1.3, "fuel": "petrol", "power_kw": 73, "years": {"start": 2010, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/urban-cruiser/xp11/225997/", "note": "German 1NR-FE variant, October 2010–June 2014: 1329 cc and 73 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/urban-cruiser/xp11/", "note": "ADAC German-market generation and dated fuel/variant listings."}
       ]
@@ -3021,6 +3126,11 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 106, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://newsroom.toyota.eu/the-all-new-toyota-urban-cruiser/", "note": "Toyota Europe lists 106 and 128 kW FWD and 135 kW AWD traction-system ratings."}, {"url": "https://newsroom.toyota.eu/toyota-motor-europe-posts-all-time-record-sales-of-1229000-vehicles-in-2025/", "note": "Toyota Motor Europe reports 2025 retail volume for the electric Urban Cruiser."}]},
+        {"fuel": "electric", "power_kw": 128, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://newsroom.toyota.eu/the-all-new-toyota-urban-cruiser/", "note": "Toyota Europe lists 106 and 128 kW FWD and 135 kW AWD traction-system ratings."}, {"url": "https://newsroom.toyota.eu/toyota-motor-europe-posts-all-time-record-sales-of-1229000-vehicles-in-2025/", "note": "Toyota Motor Europe reports 2025 retail volume for the electric Urban Cruiser."}]},
+        {"fuel": "electric", "power_kw": 135, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://newsroom.toyota.eu/the-all-new-toyota-urban-cruiser/", "note": "Toyota Europe lists 106 and 128 kW FWD and 135 kW AWD traction-system ratings."}, {"url": "https://newsroom.toyota.eu/toyota-motor-europe-posts-all-time-record-sales-of-1229000-vehicles-in-2025/", "note": "Toyota Motor Europe reports 2025 retail volume for the electric Urban Cruiser."}]}
+      ],
       "source": [
         {"url": "https://newsroom.toyota.eu/the-all-new-toyota-urban-cruiser/", "note": "Toyota Europe introduces the battery-electric model distinct from XP11."},
         {"url": "https://newsroom.toyota.eu/toyota-motor-europe-posts-all-time-record-sales-of-1229000-vehicles-in-2025/", "note": "Toyota Motor Europe reports 2025 Urban Cruiser BEV sales."},
@@ -3107,6 +3217,9 @@
       "years": {"start": 2011, "end": 2015},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "1NR-FE", "displacement_l": 1.3, "fuel": "petrol", "power_kw": 73, "years": {"start": 2011, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/verso-s/xp12/226886/", "note": "German Verso-S, March 2011–July 2014: 1329 cc, 73 kW, 1NR-FE."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/verso-s/xp12-facelift/242466/", "note": "German facelift, July 2014–December 2015: 1329 cc, 73 kW, 1NR-FE."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/verso-s/xp12-facelift/", "note": "ADAC German-market generation and dated fuel/variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/verso-s/xp12/", "note": "ADAC German-market generation and dated fuel/variant listings."}
