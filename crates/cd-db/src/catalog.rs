@@ -4453,6 +4453,11 @@ mod tests {
             specs("Toledo", "NH", Fuel::Diesel, 2012),
             [(Some(1.6), 77.0)]
         );
+        assert_eq!(
+            specs("Toledo", "NH", Fuel::Petrol, 2019),
+            [(Some(1.0), 70.0), (Some(1.0), 81.0)]
+        );
+        assert!(specs("Toledo", "NH", Fuel::Petrol, 2020).is_empty());
     }
 
     #[test]

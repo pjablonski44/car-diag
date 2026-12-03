@@ -919,16 +919,17 @@
     {
       "model": "Toledo",
       "generation": "NH",
-      "years": {"start": 2012, "end": 2018},
+      "years": {"start": 2012, "end": 2019},
       "markets": ["eu"],
       "fuel": "petrol",
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/", "note": "ADAC German-market series and dated fuel-variant listings."},
-        {"url": "https://www.km77.com/coches/seat/toledo/2013/5-puertas/informacion", "note": "km77 documents the Spanish rollout in 2012 before the German listings."}
+        {"url": "https://www.km77.com/coches/seat/toledo/2013/5-puertas/informacion", "note": "km77 documents the Spanish rollout in 2012 before the German listings."},
+        {"url": "https://www.km77.com/coches/seat/toledo/2013/5-puertas/reference-edition/toledo-reference-edition-10-tsi-70-kw-95-cv-startstop2/datos", "note": "km77 dates the Spanish retail Reference Edition through 2019."}
       ],
       "engines": [
-        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 70, "years": {"start": 2017, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/282315/", "note": "ADAC technical data for SEAT Toledo 1.0 TSI Start&Stop FR-Line (05/17–08/18): 999 cc, 70 kW."}]},
-        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 81, "years": {"start": 2017, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/282319/", "note": "ADAC technical data for SEAT Toledo 1.0 TSI Start&Stop FR-Line (05/17–08/18): 999 cc, 81 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 70, "years": {"start": 2017, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/282315/", "note": "ADAC technical data for SEAT Toledo 1.0 TSI Start&Stop FR-Line (05/17–08/18): 999 cc, 70 kW."}, {"url": "https://www.km77.com/coches/seat/toledo/2013/5-puertas/reference-edition/toledo-reference-edition-10-tsi-70-kw-95-cv-startstop2/datos", "note": "km77 Spanish retail data lists the 999 cc, 70 kW Reference Edition for 2018–2019."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 81, "years": {"start": 2017, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/282319/", "note": "ADAC technical data for SEAT Toledo 1.0 TSI Start&Stop FR-Line (05/17–08/18): 999 cc, 81 kW."}, {"url": "https://www.km77.com/coches/seat/toledo/2013/5-puertas/style-edition/toledo-style-edition-10-tsi-81-kw-110-cv-startstop2/datos", "note": "km77 Spanish retail data lists the 999 cc, 81 kW Style Edition for 2018–2019."}]},
         {"fuel": "petrol", "displacement_l": 1.2, "power_kw": 55, "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://mundoseat.seat.com/mediacenter_netstor/seat-media-center/global_site/documents/Toledo/en/Toledo-full-tech-spec-July-12-PR-EN.pdf", "note": "SEAT’s launch technical sheet lists 1198 cc and 55 kW; km77 documents the Spanish introduction in 2012."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/235317/", "note": "ADAC technical data for SEAT Toledo 1.2 (03/13–05/15): 1198 cc, 55 kW."}]},
         {"fuel": "petrol", "displacement_l": 1.2, "power_kw": 63, "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://mundoseat.seat.com/mediacenter_netstor/seat-media-center/global_site/documents/Toledo/en/Toledo-full-tech-spec-July-12-PR-EN.pdf", "note": "SEAT’s launch technical sheet lists 1197 cc and 63 kW; km77 documents the Spanish introduction in 2012."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/238325/", "note": "ADAC technical data for SEAT Toledo 1.2 TSI Style (08/13–05/15): 1197 cc, 63 kW."}]},
         {"fuel": "petrol", "displacement_l": 1.2, "power_kw": 66, "years": {"start": 2015, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/247420/", "note": "ADAC technical data for SEAT Toledo 1.2 TSI Style (05/15–08/17): 1197 cc, 66 kW."}]},
