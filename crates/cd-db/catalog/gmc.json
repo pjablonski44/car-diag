@@ -427,7 +427,7 @@
       "markets": ["us"],
       "fuel": "petrol-hybrid",
       "engines": [
-        {"code": "Two-mode Hybrid", "displacement_l": 6.0, "power_kw": 248, "fuel": "petrol-hybrid", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.centuryu.com/uploads/1/4/4/6/144698822/2009_sierra_hybrid.pdf", "note": "US Sierra Hybrid brochure specifies the 6.0 two-mode system rating. 5967 cc. 332 hp."}]}
+        {"code": "Two-mode Hybrid (gasoline V8 rating)", "displacement_l": 6.0, "power_kw": 248, "fuel": "petrol-hybrid", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.centuryu.com/uploads/1/4/4/6/144698822/2009_sierra_hybrid.pdf", "note": "The US Sierra Hybrid brochure rates the 5967 cc gasoline V8 at 332 hp, not the combined system."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 15 Hybrid 2WD, Sierra 15 Hybrid 4WD)."},
@@ -891,7 +891,7 @@
       "markets": ["us"],
       "fuel": "petrol-hybrid",
       "engines": [
-        {"code": "Two-mode Hybrid", "displacement_l": 6.0, "power_kw": 248, "fuel": "petrol-hybrid", "years": {"start": 2008, "end": 2013}, "source": [{"url": "https://cdn.dealereprocess.org/cdn/brochures/gmc/2013-yukon.pdf", "note": "US Yukon brochure specifies the 6.0 two-mode system rating. 5967 cc. 332 hp."}, {"url": "https://www.auto-brochures.com/makes/GMC/Yukon/GMC_US%20Yukon_2009.pdf", "note": "Earlier US brochure documents the same two-mode powertrain."}]}
+        {"code": "Two-mode Hybrid (gasoline V8 rating)", "displacement_l": 6.0, "power_kw": 248, "fuel": "petrol-hybrid", "years": {"start": 2008, "end": 2013}, "source": [{"url": "https://cdn.dealereprocess.org/cdn/brochures/gmc/2013-yukon.pdf", "note": "The US Yukon brochure lists the 5967 cc gasoline V8 at 332 hp, not the combined system."}, {"url": "https://www.allcarcentral.com/GMC-pdf/GMC_Yukon_hyb_2008_specs.pdf", "note": "GMC's MY2008 Yukon Hybrid specification lists 332 hp under the Vortec 6.0 V8 engine rating."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon 1500 Hybrid 2WD, Yukon 1500 Hybrid 4WD, Yukon Denali 1500 Hybrid 4WD)."},

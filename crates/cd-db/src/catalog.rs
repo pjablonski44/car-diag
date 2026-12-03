@@ -3134,10 +3134,17 @@ mod tests {
             powers.sort_by(f64::total_cmp);
             assert_eq!(powers, expected, "{model} {year}");
         }
-        assert_eq!(
-            engines("Yukon", "GMT900", Fuel::PetrolHybrid, 2013)[0].power_kw,
-            Some(248.0)
-        );
+        for (model, first_year) in [("Sierra 1500", 2009), ("Yukon", 2008)] {
+            for year in first_year..=2013 {
+                let variants = engines(model, "GMT900", Fuel::PetrolHybrid, year);
+                assert_eq!(variants.len(), 1, "{model} {year}");
+                assert_eq!(
+                    variants[0].code.as_deref(),
+                    Some("Two-mode Hybrid (gasoline V8 rating)")
+                );
+                assert_eq!(variants[0].power_kw, Some(248.0));
+            }
+        }
         let eassist = engines("Sierra 1500", "K2XX", Fuel::PetrolHybrid, 2018);
         assert_eq!(eassist[0].code.as_deref(), Some("L8B eAssist"));
         assert_eq!(eassist[0].power_kw, None);
