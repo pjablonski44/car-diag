@@ -1580,6 +1580,20 @@
     },
     {
       "model": "Jumpy",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "RFN", "displacement_l": 2.0, "fuel": "petrol", "power_kw": 100, "years": {"start": 2001, "end": 2006}, "source": [{"url": "https://www.meyermotoren.de/fahrzeuge/2000001542/citroa_n/jumpy_1_u6u_", "note": "Meyer Motoren dates the first-generation 1997 cc, 100 kW RFN petrol engine from April 2000 to December 2006."}]},
+        {"displacement_l": 2.0, "fuel": "petrol", "power_kw": 103, "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://www.largus.fr/fiche-technique/Citroen/Jumpy/I/2006/Combi/20+16v+143ch+Combi+Confort+6+places-887215.html", "note": "The 2006 French retail listing reports 1997 cc and 103 kW for the petrol Combi through December; the exact engine identifier is not documented there."}]}
+      ],
+      "source": [
+        {"url": "https://www.largus.fr/Citroen_Jumpy_I.html", "note": "L’argus identifies first-generation French retail availability through December 2006."}
+      ]
+    },
+    {
+      "model": "Jumpy",
       "generation": "2. Generation",
       "years": {"start": 2007, "end": 2016},
       "markets": ["eu"],

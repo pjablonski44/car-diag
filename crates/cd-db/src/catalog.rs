@@ -4193,11 +4193,20 @@ mod tests {
             ("Jumper", Fuel::Cng, 2004, &[71.0]),
             ("Jumper", Fuel::Electric, 2024, &[90.0, 100.0, 205.0]),
             ("Jumper", Fuel::Electric, 2025, &[205.0]),
+            ("Jumpy", Fuel::Petrol, 2001, &[100.0]),
+            ("Jumpy", Fuel::Petrol, 2006, &[100.0, 103.0]),
+            ("Jumpy", Fuel::Petrol, 2007, &[103.0]),
             ("Jumpy", Fuel::HydrogenFuelCell, 2021, &[100.0]),
             ("Saxo", Fuel::Electric, 2003, &[20.0]),
         ] {
             assert_eq!(powers(model, fuel, year), expected, "{model} {year}");
         }
+        assert!(catalog.entries.iter().any(|entry| {
+            entry.model == "Jumpy"
+                && entry.generation == "1. Generation"
+                && entry.fuel == Fuel::Petrol
+                && entry.years.end == 2006
+        }));
         assert!(!catalog
             .entries
             .iter()
