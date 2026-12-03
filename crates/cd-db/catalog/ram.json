@@ -51,6 +51,34 @@
     {
       "model": "1500",
       "generation": "DS",
+      "years": {"start": 2015, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 5.7, "power_kw": 295, "fuel": "petrol", "years": {"start": 2015, "end": 2016}, "source": [{"url": "https://www.aecsolutions.com/press/aec-offers-the-all-new-2016-ram-1500-rebel-in-europe-2/", "note": "AEC offered the DS Rebel with the 5.7 L HEMI in November 2015."}, {"url": "https://www.aecsolutions.com/press/aec-offers-the-2017-ram-1500-sport-with-black-package-2/", "note": "AEC offered the MY2017 DS Sport with the conventional HEMI in November 2016; LPG was an optional conversion."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=12166&mid=1", "note": "Ram's specification for this DS HEMI is 395 hp; 5654 cc; 295 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.aecsolutions.com/press/aec-offers-the-all-new-2016-ram-1500-rebel-in-europe-2/", "note": "AEC's European petrol DS Rebel offering predates the Classic name."},
+        {"url": "https://www.aecsolutions.com/press/aec-offers-the-2017-ram-1500-sport-with-black-package-2/", "note": "AEC announces the DS Sport HEMI in Europe in November 2016."}
+      ]
+    },
+    {
+      "model": "1500",
+      "generation": "DS",
+      "years": {"start": 2015, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 3.0, "power_kw": 179, "fuel": "diesel", "years": {"start": 2015, "end": 2016}, "source": [{"url": "https://www.americar.de/magazin/news/aec-liefert-den-v6-diesel-jetzt-auch-nach-europa-ram-1500-ecodiesel-edel-sparsam-und-jetzt-auf-deutschen-strassen.2648", "note": "April 2015 reporting confirms AEC deliveries of the 3.0 L V6 diesel in Germany."}, {"url": "https://www.aecsolutions.com/press/2016-ram-1500-laramie-eco-diesel-available-at-aec-2/", "note": "AEC's April 2016 release confirms the DS Laramie EcoDiesel offering."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=14497&fIId=14486", "note": "Ram's specification for the DS VM Motori EcoDiesel V6 is 240 hp; 2988 cc; 179 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.americar.de/magazin/news/aec-liefert-den-v6-diesel-jetzt-auch-nach-europa-ram-1500-ecodiesel-edel-sparsam-und-jetzt-auf-deutschen-strassen.2648", "note": "AEC's German diesel imports were reported in 2015."},
+        {"url": "https://www.aecsolutions.com/press/2016-ram-1500-laramie-eco-diesel-available-at-aec-2/", "note": "AEC confirms the European DS EcoDiesel in April 2016."}
+      ]
+    },
+    {
+      "model": "1500",
+      "generation": "DS",
       "years": {"start": 2010, "end": 2018},
       "markets": ["us"],
       "fuel": "flex-fuel",

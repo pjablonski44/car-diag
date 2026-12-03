@@ -3693,6 +3693,16 @@ mod tests {
         assert_eq!(powers(us, "2500", fifth, Fuel::Diesel, 2025), [321.0]);
         assert!(engines(us, "3500", fourth, Fuel::Diesel, 2019).is_empty());
         assert_eq!(powers(us, "1500", "DS", Fuel::Diesel, 2017), [179.0]);
+        for year in 2015..=2016 {
+            assert_eq!(
+                powers(Market::Eu, "1500", "DS", Fuel::Petrol, year),
+                [295.0]
+            );
+            assert_eq!(
+                powers(Market::Eu, "1500", "DS", Fuel::Diesel, year),
+                [179.0]
+            );
+        }
         assert!(engines(us, "1500", "DT", Fuel::Diesel, 2019).is_empty());
         assert_eq!(
             powers(us, "1500 Classic", "DS", Fuel::Diesel, 2019),
