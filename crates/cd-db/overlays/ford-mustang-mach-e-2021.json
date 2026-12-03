@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "ford-mustang-mach-e-2021",
+  "vehicle": {
+    "make": "Ford",
+    "model": "Mustang Mach-E",
+    "year": 2021,
+    "engine": "Battery electric"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb 2021 Ford Mustang Mach-E captured replies: https://github.com/OBDb/Ford-Mustang-Mach-E/tree/3377d8f31b68484701b60db49e8889ba47ab3a24/tests/test_cases/2021. Market, pack variant, and ECU calibration are unverified.",
+  "ecus": [
+    {
+      "id": "becm",
+      "name": "Battery energy control module",
+      "bus": "hs-can",
+      "request_id": 2020,
+      "response_id": 2028,
+      "dids": [
+        {
+          "did": 18433,
+          "description": "High-resolution battery state of charge",
+          "hints": ["Pack state of charge is distinct from the dashboard value in DID 4845."],
+          "source": "OBDb MY2021 capture: https://github.com/OBDb/Ford-Mustang-Mach-E/blob/3377d8f31b68484701b60db49e8889ba47ab3a24/tests/test_cases/2021/commands/7E4.7EC.224801.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Pack state of charge", "unit": "%", "offset": 0, "width": 2, "scale": 0.002, "bias": 0}
+          ]
+        },
+        {
+          "did": 18501,
+          "description": "Dashboard battery state of charge",
+          "hints": ["Displayed charge is distinct from pack state of charge in DID 4801."],
+          "source": "OBDb MY2021 capture: https://github.com/OBDb/Ford-Mustang-Mach-E/blob/3377d8f31b68484701b60db49e8889ba47ab3a24/tests/test_cases/2021/commands/7E4.7EC.224845.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Displayed state of charge", "unit": "%", "offset": 0, "width": 1, "scale": 0.5, "bias": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}

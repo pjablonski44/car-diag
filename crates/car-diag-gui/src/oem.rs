@@ -476,6 +476,7 @@ mod tests {
         for (selector, ecu, did, expected) in [
             ("hyundai-ioniq-5-2022", "bms", 0x0105, 72.0),
             ("chevrolet-bolt-ev-2017", "hpcm2", 0x8334, 80.0),
+            ("ford-mustang-mach-e-2021", "becm", 0x4845, 62.0),
         ] {
             let (rows, result) = execute(
                 &mut adapter,

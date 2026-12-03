@@ -104,6 +104,15 @@ Evidence is specific to the captured model and model year, but the captures do n
 - **CLI:** `car-diag-cli --sim uds read 43AF --overlay chevrolet-bolt-ev-2017 --ecu hpcm2`. Read `8334` for displayed charge.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `chevrolet-bolt-ev-2017`, `hpcm2`, and `43AF` or `8334`.
 
+## Third bundled overlay: 2021 Ford Mustang Mach-E
+
+The [2021 Mach-E overlay](../../crates/cd-db/overlays/ford-mustang-mach-e-2021.json) uses the battery energy control module (BECM) at physical CAN `0x7E4 → 0x7EC` with normal 11-bit ISO-TP and UDS `0x22` only. DID `4801` reports high-resolution pack state of charge (unsigned 16-bit big-endian ÷ 500), and `4845` reports dashboard state of charge (unsigned byte ÷ 2). The [pinned OBDb signalset](https://github.com/OBDb/Ford-Mustang-Mach-E/blob/3377d8f31b68484701b60db49e8889ba47ab3a24/signalsets/v3/default.json) provides the formulas, and the [2021 fixtures](https://github.com/OBDb/Ford-Mustang-Mach-E/tree/3377d8f31b68484701b60db49e8889ba47ab3a24/tests/test_cases/2021) provide the wire replies and expected values. The Mach-E Record/Playback project corroborates the [BECM request address](https://github.com/sillygoose/mme-record/blob/3bfad3763d598132b7b4db8bf7425794d3826f76/source/json/module/modules.json) and the [DIDs and field widths](https://github.com/sillygoose/mme-record/blob/3bfad3763d598132b7b4db8bf7425794d3826f76/source/json/did/dids.json), not the model year of these captures.
+
+Four pinned single-frame replies are replayed in the shared EV integration test, separately from the simulator's synthetic replies. The captures are model-year-specific, but do not establish market, pack variant, ECU software or all DLC access conditions. No hardware was tested by this project. The overlay is blocked outside simulation and does not imply support for other Mach-E model years or other Ford EVs.
+
+- **CLI:** `car-diag-cli --sim uds read 4801 --overlay ford-mustang-mach-e-2021 --ecu becm`. Read `4845` for displayed charge.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `ford-mustang-mach-e-2021`, `becm`, and `4801` or `4845`.
+
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
 [gts]: https://www.techdoc-toyota.com/api/diagnostic-tools/resource/td4-assets/diagnostic-tools/software-file/7/GTS+%20Independent%20User%20Guide.pdf

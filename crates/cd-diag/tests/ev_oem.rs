@@ -5,6 +5,7 @@ use std::time::Duration;
 
 const IONIQ5: &str = "hyundai-ioniq-5-2022";
 const BOLT: &str = "chevrolet-bolt-ev-2017";
+const MACH_E: &str = "ford-mustang-mach-e-2021";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -79,6 +80,38 @@ fn bolt_hpcm2_decodes_pinned_2017_replies() {
     }
 }
 
+#[test]
+fn mach_e_becm_decodes_pinned_2021_replies() {
+    for (did, response, label, value) in [
+        (
+            0x4801,
+            &b"7EC056248010C7D\r>"[..],
+            "Pack state of charge",
+            6.394,
+        ),
+        (
+            0x4801,
+            &b"7EC05624801A22E\r>"[..],
+            "Pack state of charge",
+            83.036,
+        ),
+        (
+            0x4845,
+            &b"7EC0462484511\r>"[..],
+            "Displayed state of charge",
+            8.5,
+        ),
+        (
+            0x4845,
+            &b"7EC04624845C8\r>"[..],
+            "Displayed state of charge",
+            100.0,
+        ),
+    ] {
+        assert_capture(MACH_E, "becm", did, response, &[(label, value, "%")]);
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -113,7 +146,7 @@ fn assert_capture(
 
 #[test]
 fn ev_overlays_reject_live_use_at_lookup_and_target_selection() {
-    for selector in [IONIQ5, BOLT] {
+    for selector in [IONIQ5, BOLT, MACH_E] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error
             .to_string()
