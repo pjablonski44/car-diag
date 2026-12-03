@@ -3364,6 +3364,17 @@ mod tests {
 
         let mazda3 =
             |generation, year| engines(Market::Us, "Mazda3", generation, Fuel::Petrol, year);
+        for (year, expected) in [(2005, 110.0), (2006, 112.0), (2007, 110.0)] {
+            let federal = mazda3("BK", year)
+                .into_iter()
+                .filter(|engine| engine.code.as_deref() == Some("MZR 2.0"))
+                .map(|engine| engine.power_kw.unwrap())
+                .collect::<Vec<_>>();
+            assert_eq!(federal, [expected]);
+        }
+        assert!(mazda3("BK", 2006).iter().any(|engine| {
+            engine.code.as_deref() == Some("MZR 2.0 PZEV") && engine.power_kw == Some(108.0)
+        }));
         let two_litre_codes = |generation, year| {
             mazda3(generation, year)
                 .into_iter()
