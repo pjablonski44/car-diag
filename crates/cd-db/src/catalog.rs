@@ -4380,6 +4380,77 @@ mod tests {
     }
 
     #[test]
+    fn seat_powertrain_variants_cover_every_catalog_year() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/seat.json");
+        let catalog = Catalog::load(path).unwrap();
+        for entry in &catalog.entries {
+            let engines = entry.engines.as_ref().unwrap();
+            for year in entry.years.start..=entry.years.end {
+                assert!(
+                    engines
+                        .iter()
+                        .any(|engine| (engine.years.start..=engine.years.end).contains(&year)),
+                    "{} {} {:?} {year}",
+                    entry.model,
+                    entry.generation,
+                    entry.fuel
+                );
+            }
+        }
+
+        let specs = |model: &str, generation: &str, fuel, year| {
+            let mut specs: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model && entry.generation == generation && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .map(|engine| (engine.displacement_l, engine.power_kw.unwrap()))
+                .collect();
+            specs.sort_by(|a, b| {
+                a.0.unwrap_or_default()
+                    .total_cmp(&b.0.unwrap_or_default())
+                    .then_with(|| a.1.total_cmp(&b.1))
+            });
+            specs.dedup();
+            specs
+        };
+
+        assert_eq!(specs("Mii", "AA", Fuel::Electric, 2021), [(None, 61.0)]);
+        assert!(specs("Mii", "AA", Fuel::Electric, 2019).is_empty());
+        assert!(specs("Mii", "AA", Fuel::Petrol, 2021).is_empty());
+        assert_eq!(specs("Mii", "AA", Fuel::Cng, 2019), [(Some(1.0), 50.0)]);
+        assert_eq!(specs("León", "5F", Fuel::Cng, 2017), [(Some(1.4), 81.0)]);
+        assert_eq!(specs("León", "5F", Fuel::Cng, 2020), [(Some(1.5), 96.0)]);
+        assert!(specs("León", "5F", Fuel::Petrol, 2020).contains(&(Some(2.0), 213.0)));
+        assert_eq!(
+            specs("León", "KL", Fuel::PetrolPlugInHybrid, 2023),
+            [(Some(1.4), 150.0)]
+        );
+        assert_eq!(
+            specs("León", "KL", Fuel::PetrolPlugInHybrid, 2024),
+            [(Some(1.4), 150.0), (Some(1.5), 150.0)]
+        );
+        assert_eq!(
+            specs("León", "KL", Fuel::PetrolPlugInHybrid, 2025),
+            [(Some(1.5), 150.0)]
+        );
+        assert_eq!(
+            specs("Tarraco", "KN", Fuel::PetrolPlugInHybrid, 2021),
+            [(Some(1.4), 180.0)]
+        );
+        assert_eq!(specs("Inca", "9K", Fuel::Diesel, 2004), [(Some(1.9), 47.0)]);
+        assert!(specs("Inca", "9K", Fuel::Diesel, 2003).is_empty());
+        assert!(specs("Inca", "9K", Fuel::Diesel, 2005).is_empty());
+        assert_eq!(
+            specs("Toledo", "NH", Fuel::Diesel, 2012),
+            [(Some(1.6), 77.0)]
+        );
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
