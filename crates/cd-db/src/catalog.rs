@@ -4708,7 +4708,6 @@ mod tests {
     }
 
     #[test]
-    #[test]
     fn loads_suzuki_catalog() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/suzuki.json");
         let catalog = Catalog::load(path).unwrap();
