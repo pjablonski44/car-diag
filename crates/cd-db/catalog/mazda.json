@@ -1,0 +1,1714 @@
+{
+  "version": 1,
+  "make": "Mazda",
+  "entries": [
+    {
+      "model": "121",
+      "generation": "SM",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.3, "power_kw": 37.0, "fuel": "petrol", "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/121/sm-facelift/263645/", "note": "ADAC technical data for Mazda 121 1.3 Comfort (5-Türer) (02/00 - 12/02); 1299 cc; 37 kW."}]},
+        {"displacement_l": 1.2, "power_kw": 55.0, "fuel": "petrol", "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/121/sm-facelift/263646/", "note": "ADAC technical data for Mazda 121 1.25i 16V Sportive (3-Türer) (02/00 - 12/02); 1242 cc; 55 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/121/sm-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "323",
+      "generation": "BJ",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "power_kw": 96.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/323/bj-facelift/103706/", "note": "ADAC technical data for Mazda 323F 2.0 Sportive (10/00 - 09/03); 1991 cc; 96 kW."}]},
+        {"displacement_l": 1.6, "power_kw": 72.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/323/bj-facelift/994374/", "note": "ADAC technical data for Mazda 323F 1.6 Sportive (10/00 - 09/03); 1598 cc; 72 kW."}]},
+        {"displacement_l": 1.6, "power_kw": 70.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/323/bj-facelift/103703/", "note": "ADAC technical data for Mazda 323F 1.6 Exclusive Automatik (10/00 - 06/02); 1598 cc; 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/323/bj-facelift/110290/", "note": "ADAC technical data for Mazda 323F 1.6 Dynamic Automatik (07/02 - 09/03); 1598 cc; 70 kW."}]},
+        {"displacement_l": 1.3, "power_kw": 53.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/323/bj-facelift/988028/", "note": "ADAC technical data for Mazda 323F 1.4 Comfort (10/00 - 09/03); 1324 cc; 53 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/323/bj-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "626",
+      "generation": "GF/GW",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "power_kw": 100.0, "fuel": "petrol", "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/626/gf-gw-facelift/991020/", "note": "ADAC technical data for Mazda 626 2.0 Exclusive Automatik (11/99 - 06/02); 1991 cc; 100 kW."}]},
+        {"displacement_l": 2.0, "power_kw": 85.0, "fuel": "petrol", "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/626/gf-gw-facelift/991019/", "note": "ADAC technical data for Mazda 626 2.0 Exclusive Automatik (11/99 - 06/02); 1991 cc; 85 kW."}]},
+        {"displacement_l": 1.8, "power_kw": 74.0, "fuel": "petrol", "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/626/gf-gw-facelift/991005/", "note": "ADAC technical data for Mazda 626 1.9 Exclusive (11/99 - 06/02); 1840 cc; 74 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/626/gf-gw-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "626",
+      "generation": "GE",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12840.shtml", "note": "EPA model year 1996 626 lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/13578.shtml", "note": "EPA model year 1997 626 lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.5, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12842.shtml", "note": "EPA model year 1996 626 lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/13580.shtml", "note": "EPA model year 1997 626 lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 626)."},
+        {"url": "https://www.cars.com/research/mazda-626/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "626",
+      "generation": "GF",
+      "years": {"start": 1998, "end": 2002},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 1998, "end": 2002}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/14332.shtml", "note": "EPA model year 1998 626 lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17722.shtml", "note": "EPA model year 2002 626 lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.5, "fuel": "petrol", "years": {"start": 1998, "end": 2002}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/14334.shtml", "note": "EPA model year 1998 626 lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17724.shtml", "note": "EPA model year 2002 626 lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 626)."},
+        {"url": "https://www.cars.com/research/mazda-626/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "B-Series",
+      "generation": "II",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 2.5, "power_kw": 80.0, "fuel": "diesel", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/b-serie/ii-facelift/113120/", "note": "ADAC technical data for Mazda B-Serie XL-Cab 2500 Toplands (03/03 - 11/06); 2500 cc; 80 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 62.0, "fuel": "diesel", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/b-serie/ii-facelift/113117/", "note": "ADAC technical data for Mazda B-Serie M-Cab 2500 Midlands (03/03 - 11/06); 2500 cc; 62 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/b-serie/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "B-Series",
+      "generation": "Second US Ford-based update (1993–1997)",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "Lima 2.3", "displacement_l": 2.3, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.cars.com/research/mazda-b2300-1997/specs/", "note": "US B-Series model-specific retail specification; 2301 cc."}]},
+        {"code": "Vulcan 3.0", "displacement_l": 3.0, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.cars.com/research/mazda-b3000-1997/specs/", "note": "US B-Series model-specific retail specification; 2986 cc."}]},
+        {"code": "Cologne 4.0 OHV", "displacement_l": 4.0, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.cars.com/research/mazda-b4000-1997/specs/", "note": "US B-Series model-specific retail specification; 4015 cc."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. B2300/B3000/B4000 Pickup 2WD, B2300/B3000/B4000 Pickup 4WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Mazda_B_series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "B-Series",
+      "generation": "Third US Ford-based update (1998–2009)",
+      "years": {"start": 1998, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "Lima 2.5", "displacement_l": 2.5, "fuel": "petrol", "years": {"start": 1998, "end": 2001}, "source": [{"url": "https://www.cars.com/research/mazda-b2500-2001/specs/", "note": "The B2500 remained in the early 2001 lineup; 2507 cc."}]},
+        {"code": "Duratec 2.3", "displacement_l": 2.3, "fuel": "petrol", "years": {"start": 2001, "end": 2009}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/04/Mazda-B-Series-2002-USA.pdf", "note": "B2300 2.3 DOHC replaces the older 2.5; 2261 cc."}]},
+        {"code": "Vulcan 3.0", "displacement_l": 3.0, "fuel": "petrol", "years": {"start": 1998, "end": 2008}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/04/Mazda-B-Series-2002-USA.pdf", "note": "Dedicated B3000 conventional-gasoline trim; E85 is documented separately; 2986 cc."}]},
+        {"code": "Cologne 4.0 OHV", "displacement_l": 4.0, "fuel": "petrol", "years": {"start": 1998, "end": 2000}, "source": [{"url": "https://www.cars.com/research/mazda-b4000-2000/specs/", "note": "The early B4000 uses the pushrod V6; 4015 cc."}]},
+        {"code": "Cologne 4.0 SOHC", "displacement_l": 4.0, "fuel": "petrol", "years": {"start": 2001, "end": 2009}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/04/Mazda-B-Series-2002-USA.pdf", "note": "The later B4000 uses the SOHC V6; 4015 cc."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 2500 2WD, B2300 2WD, B2500)."},
+        {"url": "https://en.wikipedia.org/wiki/Mazda_B_series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "B-Series",
+      "generation": "Third US Ford-based update (1998–2009)",
+      "years": {"start": 2000, "end": 2003},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "engines": [
+        {"code": "Vulcan 3.0 FFV", "displacement_l": 3.0, "fuel": "flex-fuel", "years": {"start": 2000, "end": 2003}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/19265.shtml", "note": "EPA identifies the B3000 FFV and explicit E85 use; 2986 cc."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. B3000 (FFV) Ethanol 2WD, B3000 2WD FFV, B3000 FFV 2WD)."},
+        {"url": "https://en.wikipedia.org/wiki/Mazda_B_series", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "BT-50",
+      "generation": "UN",
+      "years": {"start": 2007, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "WL", "displacement_l": 2.5, "power_kw": 105.0, "fuel": "diesel", "years": {"start": 2008, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/bt-50/un-facelift/215945/", "note": "ADAC technical data for Mazda BT-50 Toplands (10/08 - 07/12); 2499 cc; 105 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 105.0, "fuel": "diesel", "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/bt-50/un/208445/", "note": "ADAC technical data for Mazda BT-50 XL-Cab Toplands (01/07 - 10/08); 2499 cc; 105 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/bt-50/un-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/bt-50/un/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CX-3",
+      "generation": "DJ1",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "S8", "displacement_l": 1.8, "power_kw": 85.0, "fuel": "diesel", "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-3/dj1-facelift/290470/", "note": "ADAC technical data for Mazda CX-3 SKYACTIV-D 115 Sports-Line AWD (07/18 - 06/19); 1759 cc; 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-3/dj1-facelift/301391/", "note": "ADAC technical data for Mazda CX-3 SKYACTIV-D 115 Sports-Line AWD (06/19 - 07/20); 1759 cc; 85 kW."}]},
+        {"code": "S5", "displacement_l": 1.5, "power_kw": 77.0, "fuel": "diesel", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-3/dj1/245848/", "note": "ADAC technical data for Mazda CX-3 SKYACTIV-D 105 Sports-Line AWD SKYACTIV-Drive (06/15 - 06/18); 1499 cc; 77 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-3/dj1-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-3/dj1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CX-3",
+      "generation": "DJ1",
+      "years": {"start": 2015, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "PE", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2015, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-3/dj1/245854/", "note": "ADAC technical data for Mazda CX-3 SKYACTIV-G 150 i-ELOOP Sports-Line AWD SKYACTIV-Drive (06/15 - 06/18); 1998 cc; 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-3/dj1-facelift/301385/", "note": "ADAC technical data for Mazda CX-3 SKYACTIV-G 150 Kangei AWD SKYACTIV-Drive (06/19 - 07/20); 1998 cc; 110 kW."}]},
+        {"code": "PE", "displacement_l": 2.0, "power_kw": 89.0, "fuel": "petrol", "years": {"start": 2018, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-3/dj1-facelift/290462/", "note": "ADAC technical data for Mazda CX-3 SKYACTIV-G 121 Sports-Line SKYACTIV-Drive (07/18 - 06/19); 1998 cc; 89 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-3/dj1-facelift/316989/", "note": "ADAC technical data for Mazda CX-3 SKYACTIV-G 121 Homura SKYACTIV-Drive (10/20 - 01/22); 1998 cc; 89 kW."}]},
+        {"code": "PE", "displacement_l": 2.0, "power_kw": 88.0, "fuel": "petrol", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-3/dj1/245852/", "note": "ADAC technical data for Mazda CX-3 SKYACTIV-G 120 Sports-Line SKYACTIV-Drive (06/15 - 06/18); 1998 cc; 88 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-3/dj1-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-3/dj1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CX-3",
+      "generation": "First generation",
+      "years": {"start": 2016, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "Skyactiv-G 2.0", "displacement_l": 2.0, "power_kw": 109, "fuel": "petrol", "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://news.mazdausa.com/vehicles-2016-cx-3", "note": "US launch CX-3 Skyactiv-G 2.0 (146 hp); 1998 cc; 109 kW."}]},
+        {"code": "Skyactiv-G 2.0", "displacement_l": 2.0, "power_kw": 110, "fuel": "petrol", "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/vehicles-2021-cx-3", "note": "Refreshed US CX-3 output (148 hp); 1998 cc; 110 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-3 2WD, CX-3 4WD)."},
+        {"url": "https://www.cars.com/research/mazda-cx_3/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CX-30",
+      "generation": "DM",
+      "years": {"start": 2019, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "S8", "displacement_l": 1.8, "power_kw": 85.0, "fuel": "diesel", "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-30/dm/302552/", "note": "ADAC technical data for Mazda CX-30 1.8 SKYACTIV-D Selection SKYACTIV-Drive (09/19 - 04/21); 1759 cc; 85 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-30/dm/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CX-30",
+      "generation": "DM",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "HF", "displacement_l": 2.0, "power_kw": 137.0, "fuel": "petrol-hybrid", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-30/dm/320100/", "note": "ADAC technical data for Mazda CX-30 2.0 e-SKYACTIV-X 186 Selection AWD SKYACTIV-Drive (04/21 - 06/23); 1998 cc; 137 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-30/dm/335992/", "note": "ADAC technical data for Mazda CX-30 2.0 e-SKYACTIV-X 186 Takumi AWD Automatik (06/24 - 04/25); 1998 cc; 137 kW."}]},
+        {"code": "HF", "displacement_l": 2.0, "power_kw": 132.0, "fuel": "petrol-hybrid", "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-30/dm/302550/", "note": "ADAC technical data for Mazda CX-30 2.0 e-SKYACTIV-X 180 Selection AWD SKYACTIV-Drive (09/19 - 04/21); 1998 cc; 132 kW."}]},
+        {"code": "PE", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "petrol-hybrid", "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-30/dm/309991/", "note": "ADAC technical data for Mazda CX-30 2.0 e-SKYACTIV-G 150 Selection AWD SKYACTIV-Drive (04/20 - 06/23); 1998 cc; 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-30/dm/323318/", "note": "ADAC technical data for Mazda CX-30 2.0 e-SKYACTIV-G 150 Homura SKYACTIV-Drive (02/22 - 06/24); 1998 cc; 110 kW."}]},
+        {"code": "PY", "displacement_l": 2.5, "power_kw": 103.0, "fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-30/dm/335986/", "note": "ADAC technical data for Mazda CX-30 2.5 e-SKYACTIV-G 140 Takumi Automatik (06/24 - 04/25); 2488 cc; 103 kW."}]},
+        {"code": "PE", "displacement_l": 2.0, "power_kw": 90.0, "fuel": "petrol-hybrid", "years": {"start": 2019, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-30/dm/302544/", "note": "ADAC technical data for Mazda CX-30 2.0 e-SKYACTIV-G 122 Selection SKYACTIV-Drive (09/19 - 06/23); 1998 cc; 90 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-30/dm/323316/", "note": "ADAC technical data for Mazda CX-30 2.0 e-SKYACTIV-G 122 Homura SKYACTIV-Drive (02/22 - 06/24); 1998 cc; 90 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-30/dm/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CX-30",
+      "generation": "First generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 139, "fuel": "petrol", "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://news.mazdausa.com/2022-01-04-2022-Mazda-CX-30-Pricing-and-Packaging", "note": "Naturally aspirated CX-30 (186 hp); 2488 cc; 139 kW."}]},
+        {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 142, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-10-18-2023-Mazda-CX-30-Pricing-and-Packaging", "note": "Revised naturally aspirated CX-30 output from MY2023 (191 hp); 2488 cc; 142 kW."}]},
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://filecache.mediaroom.com/mr5mr_mazdausa2/219460/download/2021-Mazda-CX-30-2.5-Turbo-Press-Kit.pdf", "note": "Turbo CX-30 on 93 AKI premium gasoline (250 hp); 2488 cc; 186 kW."}]},
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-08-12-2025-Mazda-CX-30-Pricing-and-Packaging", "note": "Turbo CX-30 on 87 AKI regular gasoline (227 hp); 2488 cc; 169 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-30 2WD, CX-30 4WD)."},
+        {"url": "https://www.cars.com/research/mazda-cx_30/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CX-5",
+      "generation": "KE",
+      "years": {"start": 2012, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "SH", "displacement_l": 2.2, "power_kw": 129.0, "fuel": "diesel", "years": {"start": 2012, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/gh/230369/", "note": "ADAC technical data for Mazda CX-5 2.2 SKYACTIV-D 175 Sports-Line AWD Automatik (04/12 - 02/15); 2191 cc; 129 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/gh-facelift/245330/", "note": "ADAC technical data for Mazda CX-5 SKYACTIV-D 175 Sports-Line AWD SKYACTIV-Drive (02/15 - 03/17); 2191 cc; 129 kW."}]},
+        {"code": "SH", "displacement_l": 2.2, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2012, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/gh/230368/", "note": "ADAC technical data for Mazda CX-5 2.2 SKYACTIV-D 150 Sports-Line AWD (04/12 - 02/15); 2191 cc; 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/gh-facelift/245328/", "note": "ADAC technical data for Mazda CX-5 SKYACTIV-D 150 Exclusive-Line AWD SKYACTIV-Drive (02/15 - 03/17); 2191 cc; 110 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/gh-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/gh/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CX-5",
+      "generation": "KE",
+      "years": {"start": 2012, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "PY", "displacement_l": 2.5, "power_kw": 141.0, "fuel": "petrol", "years": {"start": 2015, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/gh-facelift/245322/", "note": "ADAC technical data for Mazda CX-5 SKYACTIV-G 192 i-ELOOP Sports-Line AWD SKYACTIV-Drive (02/15 - 03/17); 2488 cc; 141 kW."}]},
+        {"code": "PE", "displacement_l": 2.0, "power_kw": 121.0, "fuel": "petrol", "years": {"start": 2012, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/gh/230364/", "note": "ADAC technical data for Mazda CX-5 2.0 SKYACTIV-G 165 Center-Line (04/12 - 02/15); 1997 cc; 121 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/gh-facelift/245321/", "note": "ADAC technical data for Mazda CX-5 SKYACTIV-G 165 Exclusive-Line (02/15 - 03/17); 1997 cc; 121 kW."}]},
+        {"code": "PE", "displacement_l": 2.0, "power_kw": 118.0, "fuel": "petrol", "years": {"start": 2012, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/gh/230373/", "note": "ADAC technical data for Mazda CX-5 2.0 SKYACTIV-G 160 Sports-Line AWD Automatik (04/12 - 02/15); 1997 cc; 118 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/gh-facelift/245318/", "note": "ADAC technical data for Mazda CX-5 SKYACTIV-G 160 Sports-Line AWD (02/15 - 03/17); 1997 cc; 118 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/gh-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/gh/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CX-5",
+      "generation": "KF",
+      "years": {"start": 2017, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "SH", "displacement_l": 2.2, "power_kw": 135.0, "fuel": "diesel", "years": {"start": 2018, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf/290488/", "note": "ADAC technical data for Mazda CX-5 SKYACTIV-D 184 Sports-Line AWD SKYACTIV-Drive (07/18 - 06/19); 2191 cc; 135 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf/301419/", "note": "ADAC technical data for Mazda CX-5 SKYACTIV-D 184 Sports-Line AWD SKYACTIV-Drive (06/19 - 01/21); 2191 cc; 135 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf-facelift/322224/", "note": "ADAC technical data for Mazda CX-5 2.2 SKYACTIV-D 184 Homura AWD SKYACTIV-Drive (10/21 - 12/24); 2191 cc; 135 kW."}]},
+        {"code": "SH", "displacement_l": 2.2, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2017, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf/270724/", "note": "ADAC technical data for Mazda CX-5 SKYACTIV-D 150 Exclusive-Line AWD SKYACTIV-Drive (05/17 - 05/18); 2191 cc; 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf/301413/", "note": "ADAC technical data for Mazda CX-5 SKYACTIV-D 150 Exclusive-Line AWD SKYACTIV-Drive (06/19 - 01/21); 2191 cc; 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf-facelift/322244/", "note": "ADAC technical data for Mazda CX-5 2.2 SKYACTIV-D 150 Newground AWD SKYACTIV-Drive (10/21 - 12/24); 2191 cc; 110 kW."}]},
+        {"code": "SH", "displacement_l": 2.2, "power_kw": 129.0, "fuel": "diesel", "years": {"start": 2017, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf/270726/", "note": "ADAC technical data for Mazda CX-5 SKYACTIV-D 175 Sports-Line AWD SKYACTIV-Drive (05/17 - 05/18); 2191 cc; 129 kW."}]},
+        {"displacement_l": 2.2, "power_kw": 110, "fuel": "diesel", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media-assets.mazda.eu/raw/upload/mazdaat/globalassets/01-global/downloads/preisliste/2025/01_25_nova/mazda_preisliste_01_2025_cx-5.pdf", "note": "Mazda Austria MY2025 Skyactiv-D 150; 2191 cc; 110 kW."}]},
+        {"displacement_l": 2.2, "power_kw": 135, "fuel": "diesel", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media-assets.mazda.eu/raw/upload/mazdaat/globalassets/01-global/downloads/preisliste/2025/01_25_nova/mazda_preisliste_01_2025_cx-5.pdf", "note": "Mazda Austria MY2025 Skyactiv-D 184; 2191 cc; 135 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://media-assets.mazda.eu/raw/upload/mazdaat/globalassets/01-global/downloads/preisliste/2025/01_25_nova/mazda_preisliste_01_2025_cx-5.pdf", "note": "Mazda Austria's January 2025 price list lists two outgoing CX-5 Skyactiv-D powertrains."}
+      ]
+    },
+    {
+      "model": "CX-5",
+      "generation": "KF",
+      "years": {"start": 2017, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "PY", "displacement_l": 2.5, "power_kw": 143.0, "fuel": "petrol", "years": {"start": 2017, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf/280111/", "note": "ADAC technical data for Mazda CX-5 SKYACTIV-G 194 Sports-Line AWD SKYACTIV-Drive (07/17 - 05/18); 2488 cc; 143 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf/301407/", "note": "ADAC technical data for Mazda CX-5 SKYACTIV-G 194 Sports-Line AWD SKYACTIV-Drive (06/19 - 07/20); 2488 cc; 143 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf-facelift/322238/", "note": "ADAC technical data for Mazda CX-5 2.5 SKYACTIV-G 194 Sports-Line Plus AWD SKYACTIV-Drive (10/21 - 11/22); 2488 cc; 143 kW."}]},
+        {"code": "PE", "displacement_l": 2.0, "power_kw": 121.0, "fuel": "petrol", "years": {"start": 2017, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf/270715/", "note": "ADAC technical data for Mazda CX-5 SKYACTIV-G 165 Exclusive-Line (05/17 - 05/18); 1998 cc; 121 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf/301401/", "note": "ADAC technical data for Mazda CX-5 SKYACTIV-G 165 Sports-Line AWD (06/19 - 07/20); 1998 cc; 121 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf-facelift/322209/", "note": "ADAC technical data for Mazda CX-5 2.0 SKYACTIV-G 165 Homura AWD SKYACTIV-Drive (10/21 - 11/22); 1998 cc; 121 kW."}]},
+        {"code": "PE", "displacement_l": 2.0, "power_kw": 118.0, "fuel": "petrol", "years": {"start": 2017, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf/270718/", "note": "ADAC technical data for Mazda CX-5 SKYACTIV-G 160 Sports-Line AWD (05/17 - 05/18); 1998 cc; 118 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CX-5",
+      "generation": "KF",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "PY", "displacement_l": 2.5, "power_kw": 143.0, "fuel": "petrol-hybrid", "years": {"start": 2022, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf-facelift/326758/", "note": "ADAC technical data for Mazda CX-5 2.5 e-SKYACTIV-G 194 Takumi AWD SKYACTIV-Drive (11/22 - 12/24); 2488 cc; 143 kW."}]},
+        {"code": "PE", "displacement_l": 2.0, "power_kw": 121.0, "fuel": "petrol-hybrid", "years": {"start": 2022, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf-facelift/326743/", "note": "ADAC technical data for Mazda CX-5 2.0 e-SKYACTIV-G 165 Homura AWD SKYACTIV-Drive (11/22 - 12/24); 1998 cc; 121 kW."}]},
+        {"displacement_l": 2.0, "power_kw": 121, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media-assets.mazda.eu/raw/upload/mazdaat/globalassets/01-global/downloads/preisliste/2025/01_25_nova/mazda_preisliste_01_2025_cx-5.pdf", "note": "Mazda Austria MY2025 e-Skyactiv G 165; 1998 cc; 121 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 143, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media-assets.mazda.eu/raw/upload/mazdaat/globalassets/01-global/downloads/preisliste/2025/01_25_nova/mazda_preisliste_01_2025_cx-5.pdf", "note": "Mazda Austria MY2025 e-Skyactiv G 194; 2488 cc; 143 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-5/kf-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://media-assets.mazda.eu/raw/upload/mazdaat/globalassets/01-global/downloads/preisliste/2025/01_25_nova/mazda_preisliste_01_2025_cx-5.pdf", "note": "Mazda Austria's January 2025 price list lists the outgoing CX-5 e-Skyactiv G powertrains."}
+      ]
+    },
+    {
+      "model": "CX-5",
+      "generation": "KE",
+      "years": {"start": 2013, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "Skyactiv-G 2.0", "displacement_l": 2.0, "power_kw": 116, "fuel": "petrol", "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://portal.mazdausa.com/m176/MusaWeb/musa2/pdf/specs/2016_CX-5_Features_Specs.pdf", "note": "First-generation CX-5 2.0 gasoline, still available with manual gearbox in MY2016 (155 hp); 1998 cc; 116 kW."}]},
+        {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 137, "fuel": "petrol", "years": {"start": 2014, "end": 2016}, "source": [{"url": "https://news.mazdausa.com/download/2014-CX-5-Overview-FINAL.pdf", "note": "First-generation CX-5 2.5 gasoline added for MY2014 (184 hp); 2488 cc; 137 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-5 2WD, CX-5 4WD)."},
+        {"url": "https://www.cars.com/research/mazda-cx_5/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CX-5",
+      "generation": "KF",
+      "years": {"start": 2017, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 139, "fuel": "petrol", "years": {"start": 2017, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/vehicles-2025-cx-5", "note": "Second-generation CX-5 naturally aspirated 2.5 (187 hp); 2488 cc; 139 kW."}]},
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/download/2019-Mazda-CX-5-Press-Kit-Spec-Deck.pdf", "note": "KF turbo introduced for MY2019, 93 AKI premium fuel rating (250 hp); 2488 cc; 186 kW."}]},
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 191, "fuel": "petrol", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/vehicles-2025-cx-5", "note": "Revised 93 AKI premium fuel rating (256 hp); 2488 cc; 191 kW."}]},
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/download/2019-Mazda-CX-5-Press-Kit-Spec-Deck.pdf", "note": "KF turbo 87 AKI regular fuel rating (227 hp); 2488 cc; 169 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-5 2WD, CX-5 4WD)."},
+        {"url": "https://www.cars.com/research/mazda-cx_5/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CX-5",
+      "generation": "KF",
+      "years": {"start": 2019, "end": 2019},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "Skyactiv-D 2.2", "displacement_l": 2.2, "power_kw": 125, "fuel": "diesel", "years": {"start": 2019, "end": 2019}, "source": [{"url": "https://news.mazdausa.com/download/2019-Mazda-CX5-Skyactiv_D-Vehicle-Press-Kit-071019.pdf", "note": "US Signature AWD diesel retail press kit; regular-market MY2019 only (168 hp); 2191 cc; 125 kW."}, {"url": "https://www.caranddriver.com/news/a35216165/mazda-cx-5-diesel-dead/", "note": "US retail reporting confirms the MY2019 CX-5 diesel and no later rollout."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-5 2WD, CX-5 4WD)."},
+        {"url": "https://www.cars.com/research/mazda-cx_5/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CX-50",
+      "generation": "First generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 139, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-02-22-Mazda-Announces-Pricing-and-Packaging-for-2023-CX-50", "note": "Naturally aspirated CX-50 (187 hp); 2488 cc; 139 kW."}]},
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 191, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-02-22-Mazda-Announces-Pricing-and-Packaging-for-2023-CX-50", "note": "CX-50 turbo on 93 AKI premium gasoline (256 hp); 2488 cc; 191 kW."}]},
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-02-22-Mazda-Announces-Pricing-and-Packaging-for-2023-CX-50", "note": "CX-50 turbo on 87 AKI regular gasoline (227 hp); 2488 cc; 169 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-50 4WD)."},
+        {"url": "https://www.cars.com/research/mazda-cx_50/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CX-50",
+      "generation": "First generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "Toyota Hybrid System", "displacement_l": 2.5, "power_kw": 163, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-07-09-2025-CX-50-Pricing-and-Packaging", "note": "Mazda US combined output for the 2.5 Toyota-based hybrid system (219 hp); 2487 cc; 163 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-50 4WD)."},
+        {"url": "https://www.cars.com/research/mazda-cx_50/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CX-60",
+      "generation": "KH",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"code": "PY", "displacement_l": 2.5, "power_kw": 241.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-60/kh/323932/", "note": "ADAC technical data for Mazda CX-60 2.5 e-Skyactiv PHEV Takumi AWD Automatik (06/22 - 02/24); 2488 cc; 241 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-60/kh/337834/", "note": "ADAC technical data for Mazda CX-60 2.5 e-Skyactiv PHEV Takumi Plus AWD Automatik (12/24 - 11/25); 2488 cc; 241 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-60/kh/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CX-60",
+      "generation": "KH",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "engines": [
+        {"code": "T3", "displacement_l": 3.3, "power_kw": 187.0, "fuel": "diesel-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-60/kh/325635/", "note": "ADAC technical data for Mazda CX-60 3.3 e-Skyactiv D 254 Takumi AWD Automatik (01/23 - 02/24); 3283 cc; 187 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-60/kh/337836/", "note": "ADAC technical data for Mazda CX-60 3.3 e-Skyactiv D 254 Takumi Plus AWD Automatik (12/24 - 11/25); 3283 cc; 187 kW."}]},
+        {"code": "T3", "displacement_l": 3.3, "power_kw": 147.0, "fuel": "diesel-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-60/kh/325632/", "note": "ADAC technical data for Mazda CX-60 3.3 e-Skyactiv D 200 Takumi Automatik (01/23 - 02/24); 3283 cc; 147 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-60/kh/337835/", "note": "ADAC technical data for Mazda CX-60 3.3 e-Skyactiv D 200 Takumi Plus Automatik (12/24 - 11/25); 3283 cc; 147 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-60/kh/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CX-7",
+      "generation": "ER",
+      "years": {"start": 2007, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "L3", "displacement_l": 2.3, "power_kw": 191.0, "fuel": "petrol", "years": {"start": 2007, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-7/er/210056/", "note": "ADAC technical data for Mazda CX-7 2.3 DISI Expression (10/07 - 09/09); 2261 cc; 191 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-7/er-facelift/225677/", "note": "ADAC technical data for Mazda CX-7 2.3 DISI Turbo Exclusive-Line (10/10 - 09/13); 2261 cc; 191 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-7/er-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-7/er/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CX-7",
+      "generation": "ER",
+      "years": {"start": 2009, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "R2", "displacement_l": 2.2, "power_kw": 127.0, "fuel": "diesel", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-7/er-facelift/220434/", "note": "ADAC technical data for Mazda CX-7 2.2 CD Center-Line (10/09 - 09/13); 2184 cc; 127 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-7/er-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CX-7",
+      "generation": "First generation",
+      "years": {"start": 2007, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "MZR 2.3 DISI Turbo", "displacement_l": 2.3, "power_kw": 182, "fuel": "petrol", "years": {"start": 2007, "end": 2012}, "source": [{"url": "https://news.mazdausa.com/download/2007-CX-7-Release.pdf", "note": "US CX-7 turbo gasoline engine (244 hp); 2261 cc; 182 kW."}]},
+        {"code": "MZR 2.5", "displacement_l": 2.5, "power_kw": 120, "fuel": "petrol", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://news.mazdausa.com/download/2010-CX-7-specs.pdf", "note": "Naturally aspirated CX-7 i gasoline engine from MY2010 (161 hp); 2488 cc; 120 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-7 2WD, CX-7 4WD)."},
+        {"url": "https://www.cars.com/research/mazda-cx_7/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CX-70",
+      "generation": "First generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "e-Skyactiv G 3.3 Turbo", "displacement_l": 3.3, "power_kw": 209, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-02-21-Mazda-Announces-Pricing-and-Packaging-For-All-New-2025-Mazda-CX-70", "note": "Mazda rating for the 3.3 Turbo gasoline engine with 48 V assist; not inferred combined output (280 hp); 3283 cc; 209 kW."}]},
+        {"code": "e-Skyactiv G 3.3 Turbo S", "displacement_l": 3.3, "power_kw": 254, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-02-21-Mazda-Announces-Pricing-and-Packaging-For-All-New-2025-Mazda-CX-70", "note": "Mazda premium-fuel rating for the high-output gasoline engine; not inferred combined output (340 hp); 3283 cc; 254 kW."}, {"url": "https://www.mazdausa.com/static/manuals/2025/cx-70/contents/65280300.html", "note": "Mazda specifies 91 AKI or higher for maximum output of the high-power engine."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-70 4WD)."},
+        {"url": "https://www.cars.com/research/mazda-cx_70/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CX-70",
+      "generation": "First generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"code": "e-Skyactiv PHEV", "displacement_l": 2.5, "power_kw": 241, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-02-21-Mazda-Announces-Pricing-and-Packaging-For-All-New-2025-Mazda-CX-70", "note": "Mazda combined plug-in hybrid output using 91 AKI fuel (323 hp); 2488 cc; 241 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-70 4WD PHEV)."},
+        {"url": "https://www.cars.com/research/mazda-cx_70/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CX-80",
+      "generation": "KL",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel-hybrid",
+      "engines": [
+        {"code": "T3", "displacement_l": 3.3, "power_kw": 187.0, "fuel": "diesel-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-80/kl/334518/", "note": "ADAC technical data for Mazda CX-80 3.3 e-Skyactiv D 254 Takumi Plus AWD Automatik (10/24 - 11/25); 3283 cc; 187 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-80/kl/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CX-80",
+      "generation": "KL",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"code": "PY", "displacement_l": 2.5, "power_kw": 241.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-80/kl/334514/", "note": "ADAC technical data for Mazda CX-80 2.5 e-Skyactiv PHEV Takumi Plus AWD Automatik (10/24 - 11/25); 2488 cc; 241 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/cx-80/kl/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CX-9",
+      "generation": "First generation",
+      "years": {"start": 2007, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "MZI 3.5", "displacement_l": 3.5, "power_kw": 196, "fuel": "petrol", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://news.mazdausa.com/download/2008-CX-9-Release.pdf", "note": "The initial CX-9 uses the 3.5 V6 (263 hp); 3496 cc; 196 kW."}]},
+        {"code": "MZI 3.7", "displacement_l": 3.7, "power_kw": 204, "fuel": "petrol", "years": {"start": 2008, "end": 2015}, "source": [{"url": "https://news.mazdausa.com/download/2008-CX-9-Release.pdf", "note": "MY2008 replaces the 3.5 with the 3.7 V6 (273 hp); 3726 cc; 204 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-9 2WD, CX-9 4WD)."},
+        {"url": "https://www.cars.com/research/mazda-cx_9/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CX-9",
+      "generation": "Second generation",
+      "years": {"start": 2016, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2016, "end": 2023}, "source": [{"url": "https://news.mazdausa.com/vehicles-2016-cx-9", "note": "Second generation changes to the 2.5 turbo; 93 AKI premium gasoline rating (250 hp); 2488 cc; 186 kW."}]},
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2016, "end": 2023}, "source": [{"url": "https://news.mazdausa.com/vehicles-2016-cx-9", "note": "Second-generation CX-9 on 87 AKI regular gasoline (227 hp); 2488 cc; 169 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-9 2WD, CX-9 4WD)."},
+        {"url": "https://www.cars.com/research/mazda-cx_9/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CX-90",
+      "generation": "First generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "e-Skyactiv G 3.3 Turbo", "displacement_l": 3.3, "power_kw": 209, "fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2023-02-07-Mazda-Announces-Pricing-and-Packaging-For-First-Ever-2024-Mazda-CX-90", "note": "Mazda rating for the 3.3 Turbo gasoline engine with 48 V assist; not inferred combined output (280 hp); 3283 cc; 209 kW."}, {"url": "https://news.mazdausa.com/2024-07-30-2025-Mazda-CX-90-Pricing-and-Packaging", "note": "Mazda rating for the 3.3 Turbo gasoline engine with 48 V assist; not inferred combined output (280 hp); 3283 cc; 209 kW."}]},
+        {"code": "e-Skyactiv G 3.3 Turbo S", "displacement_l": 3.3, "power_kw": 254, "fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2023-02-07-Mazda-Announces-Pricing-and-Packaging-For-First-Ever-2024-Mazda-CX-90", "note": "Mazda premium-fuel rating for the high-output gasoline engine; not inferred combined output (340 hp); 3283 cc; 254 kW."}, {"url": "https://news.mazdausa.com/2024-07-30-2025-Mazda-CX-90-Pricing-and-Packaging", "note": "Mazda 91 AKI premium-fuel rating for the high-output gasoline engine; not inferred combined output (340 hp); 3283 cc; 254 kW."}, {"url": "https://www.mazdausa.com/static/manuals/2024/cx-90/contents/65280300.html", "note": "Mazda specifies 91 AKI or higher for maximum output of the high-power engine."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-90 4WD)."},
+        {"url": "https://www.cars.com/research/mazda-cx_90/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "CX-90",
+      "generation": "First generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"code": "e-Skyactiv PHEV", "displacement_l": 2.5, "power_kw": 241, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2023-02-07-Mazda-Announces-Pricing-and-Packaging-For-First-Ever-2024-Mazda-CX-90", "note": "Mazda combined plug-in hybrid output using 91 AKI fuel (323 hp); 2488 cc; 241 kW."}, {"url": "https://news.mazdausa.com/2024-07-30-2025-Mazda-CX-90-Pricing-and-Packaging", "note": "Mazda combined plug-in hybrid output using 91 AKI fuel (323 hp); 2488 cc; 241 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-90 4WD, CX-90 4WD PHEV)."},
+        {"url": "https://www.cars.com/research/mazda-cx_90/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Demio",
+      "generation": "DW",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.5, "power_kw": 55.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/demio/dw-facelift/991841/", "note": "ADAC technical data for Mazda Demio 1.5 Exclusive Automatik (05/00 - 08/03); 1498 cc; 55 kW."}]},
+        {"displacement_l": 1.3, "power_kw": 46.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/demio/dw-facelift/991839/", "note": "ADAC technical data for Mazda Demio 1.4 Comfort (05/00 - 08/03); 1324 cc; 46 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/demio/dw-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda2",
+      "generation": "DY",
+      "years": {"start": 2003, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.6, "power_kw": 74.0, "fuel": "petrol", "years": {"start": 2003, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dy/112312/", "note": "ADAC technical data for Mazda 2 1.6 Top (04/03 - 09/05); 1596 cc; 74 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dy-facelift/204718/", "note": "ADAC technical data for Mazda 2 1.6 Top (09/05 - 10/07); 1596 cc; 74 kW."}]},
+        {"displacement_l": 1.4, "power_kw": 59.0, "fuel": "petrol", "years": {"start": 2003, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dy/997280/", "note": "ADAC technical data for Mazda 2 1.4 Exclusive Automatik (11/03 - 09/05); 1388 cc; 59 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dy-facelift/205729/", "note": "ADAC technical data for Mazda 2 1.4 Active Automatik (09/05 - 10/07); 1388 cc; 59 kW."}]},
+        {"displacement_l": 1.2, "power_kw": 55.0, "fuel": "petrol", "years": {"start": 2003, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dy/995409/", "note": "ADAC technical data for Mazda 2 1.25 Comfort (04/03 - 09/05); 1242 cc; 55 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dy-facelift/204715/", "note": "ADAC technical data for Mazda 2 1.25 Comfort (09/05 - 10/07); 1242 cc; 55 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dy-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dy/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda2",
+      "generation": "DY",
+      "years": {"start": 2004, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.4, "power_kw": 50.0, "fuel": "diesel", "years": {"start": 2004, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dy/997281/", "note": "ADAC technical data for Mazda 2 1.4 CD Exclusive Automatik (11/03 - 09/05); 1399 cc; 50 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dy-facelift/209013/", "note": "ADAC technical data for Mazda 2 1.4 CD DPF Active (09/05 - 10/07); 1399 cc; 50 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dy-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dy/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda2",
+      "generation": "DE",
+      "years": {"start": 2007, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "ZY", "displacement_l": 1.5, "power_kw": 75.0, "fuel": "petrol", "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/de-facelift/225663/", "note": "ADAC technical data for Mazda 2 1.5 Sports-Line (5-Türer) (10/10 - 02/15); 1498 cc; 75 kW."}]},
+        {"code": "ZJ", "displacement_l": 1.3, "power_kw": 62.0, "fuel": "petrol", "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/de-facelift/225660/", "note": "ADAC technical data for Mazda 2 1.3 Center-Line (5-Türer) (10/10 - 04/14); 1349 cc; 62 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/de-facelift/242798/", "note": "ADAC technical data for Mazda 2 1.3 Sendo (5-Türer) (08/14 - 02/15); 1349 cc; 62 kW."}]},
+        {"code": "ZJ", "displacement_l": 1.3, "power_kw": 55.0, "fuel": "petrol", "years": {"start": 2007, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/de/211219/", "note": "ADAC technical data for Mazda 2 1.3 Independence (10/07 - 01/09); 1349 cc; 55 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/de-facelift/225657/", "note": "ADAC technical data for Mazda 2 1.3 Prime-Line (5-Türer) (10/10 - 02/15); 1349 cc; 55 kW."}]},
+        {"code": "ZY", "displacement_l": 1.5, "power_kw": 76.0, "fuel": "petrol", "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/de/211221/", "note": "ADAC technical data for Mazda 2 1.5 Impression (10/07 - 01/09); 1498 cc; 76 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/de/217230/", "note": "ADAC technical data for Mazda 2 1.5 Dynamic (01/09 - 10/10); 1498 cc; 76 kW."}]},
+        {"code": "ZJ", "displacement_l": 1.3, "power_kw": 63.0, "fuel": "petrol", "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/de/211220/", "note": "ADAC technical data for Mazda 2 1.3 Impression (10/07 - 01/09); 1349 cc; 63 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/de/217946/", "note": "ADAC technical data for Mazda 2 1.3 Dynamic (03/09 - 10/10); 1349 cc; 63 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/de-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/de/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda2",
+      "generation": "DE",
+      "years": {"start": 2008, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "Y6", "displacement_l": 1.6, "power_kw": 70.0, "fuel": "diesel", "years": {"start": 2010, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/de-facelift/225665/", "note": "ADAC technical data for Mazda 2 1.6 CD Sports-Line (5-Türer) (10/10 - 04/14); 1560 cc; 70 kW."}]},
+        {"code": "Y6", "displacement_l": 1.6, "power_kw": 66.0, "fuel": "diesel", "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/de/218738/", "note": "ADAC technical data for Mazda 2 1.6 CD Dynamic (06/09 - 10/10); 1560 cc; 66 kW."}]},
+        {"code": "Y4", "displacement_l": 1.4, "power_kw": 50.0, "fuel": "diesel", "years": {"start": 2008, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/de/212379/", "note": "ADAC technical data for Mazda 2 1.4 CD Independence (02/08 - 01/09); 1399 cc; 50 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/de-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/de/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda2",
+      "generation": "DJ1",
+      "years": {"start": 2015, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "S5", "displacement_l": 1.5, "power_kw": 77.0, "fuel": "diesel", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1/243662/", "note": "ADAC technical data for Mazda 2 SKYACTIV-D 105 Sports-Line (06/15 - 05/18); 1499 cc; 77 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda2",
+      "generation": "DJ1",
+      "years": {"start": 2015, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "P5", "displacement_l": 1.5, "power_kw": 66.0, "fuel": "petrol", "years": {"start": 2015, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1/243659/", "note": "ADAC technical data for Mazda 2 SKYACTIV-G 90 Sports-Line SKYACTIV-Drive (02/15 - 05/18); 1496 cc; 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1/290422/", "note": "ADAC technical data for Mazda 2 SKYACTIV-G 90 Kizoku Intense SKYACTIV-Drive (07/18 - 06/19); 1496 cc; 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1-facelift/309723/", "note": "ADAC technical data for Mazda 2 SKYACTIV-G 90 M Exclusive-Line SKYACTIV-Drive (02/20 - 10/21); 1496 cc; 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1-facelift/321912/", "note": "ADAC technical data for Mazda 2 SKYACTIV-G 90 M Homura SKYACTIV-Drive (10/21 - 03/23); 1496 cc; 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1-facelift-2/327275/", "note": "ADAC technical data for Mazda 2 1.5 SKYACTIV-G 90 M Homura Aka SKYACTIV-Drive (04/23 - 12/24); 1496 cc; 66 kW."}]},
+        {"code": "P5", "displacement_l": 1.5, "power_kw": 55.0, "fuel": "petrol", "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1/243649/", "note": "ADAC technical data for Mazda 2 SKYACTIV-G 75 Exclusive-Line (02/15 - 05/18); 1496 cc; 55 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1/290419/", "note": "ADAC technical data for Mazda 2 SKYACTIV-G 75 Kizoku (07/18 - 06/19); 1496 cc; 55 kW."}]},
+        {"code": "P5", "displacement_l": 1.5, "power_kw": 55.0, "fuel": "petrol", "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1-facelift/321905/", "note": "ADAC technical data for Mazda 2 SKYACTIV-G 75 Exclusive-Line (10/21 - 03/23); 1496 cc; 55 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1-facelift-2/327266/", "note": "ADAC technical data for Mazda 2 1.5 SKYACTIV-G 75 Center-Line (04/23 - 12/24); 1496 cc; 55 kW."}]},
+        {"code": "P5", "displacement_l": 1.5, "power_kw": 85.0, "fuel": "petrol", "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1/243651/", "note": "ADAC technical data for Mazda 2 SKYACTIV-G 115 i-ELOOP Sports-Line (02/15 - 05/18); 1496 cc; 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1/290423/", "note": "ADAC technical data for Mazda 2 SKYACTIV-G 115 i-ELOOP Kizoku Intense (07/18 - 06/19); 1496 cc; 85 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda2",
+      "generation": "DJ1",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "P5", "displacement_l": 1.5, "power_kw": 85.0, "fuel": "petrol-hybrid", "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1-facelift/321910/", "note": "ADAC technical data for Mazda 2 e-SKYACTIV-G 115 M Hybrid Sports-Line (10/21 - 03/23); 1496 cc; 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1-facelift-2/327274/", "note": "ADAC technical data for Mazda 2 1.5 e-SKYACTIV-G 115 M Hybrid Homura Aka (04/23 - 12/24); 1496 cc; 85 kW."}]},
+        {"code": "P5", "displacement_l": 1.5, "power_kw": 66.0, "fuel": "petrol-hybrid", "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1-facelift/317349/", "note": "ADAC technical data for Mazda 2 SKYACTIV-G 90 M Hybrid 100th Anniversary (11/20 - 01/21); 1496 cc; 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1-facelift/321908/", "note": "ADAC technical data for Mazda 2 e-SKYACTIV-G 90 M Hybrid Sports-Line (10/21 - 03/23); 1496 cc; 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1-facelift-2/327276/", "note": "ADAC technical data for Mazda 2 1.5 e-SKYACTIV-G 90 M Hybrid Homura Aka (04/23 - 12/24); 1496 cc; 66 kW."}]},
+        {"code": "P5", "displacement_l": 1.5, "power_kw": 55.0, "fuel": "petrol-hybrid", "years": {"start": 2020, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1-facelift/309720/", "note": "ADAC technical data for Mazda 2 SKYACTIV-G 75 M Hybrid Exclusive-Line (02/20 - 10/21); 1496 cc; 55 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2/dj1-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda2",
+      "generation": "DE",
+      "years": {"start": 2011, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2011, "end": 2014}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/30336.shtml", "note": "EPA model year 2011 2 lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/34162.shtml", "note": "EPA model year 2014 2 lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 2)."},
+        {"url": "https://www.cars.com/research/mazda-mazda2/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Mazda2 Hybrid",
+      "generation": "ZV",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "M15A-FXE", "displacement_l": 1.5, "power_kw": 85.0, "fuel": "petrol-hybrid", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2-hybrid/zv/323958/", "note": "ADAC technical data for Mazda 2 Hybrid Select CVT (03/22 - 10/23); 1490 cc; 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2-hybrid/zv-facelift/330154/", "note": "ADAC technical data for Mazda 2 Hybrid Homura Plus CVT (03/24 - 02/25); 1490 cc; 85 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2-hybrid/zv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/2-hybrid/zv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda3",
+      "generation": "BK",
+      "years": {"start": 2003, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "LF", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2003, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bk/996197/", "note": "ADAC technical data for Mazda 3 Sport 2.0 Top (10/03 - 06/06); 1999 cc; 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bk-facelift/206921/", "note": "ADAC technical data for Mazda 3 Sport 2.0 Top (06/06 - 03/09); 1999 cc; 110 kW."}]},
+        {"code": "Z6", "displacement_l": 1.6, "power_kw": 77.0, "fuel": "petrol", "years": {"start": 2003, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bk/996783/", "note": "ADAC technical data for Mazda 3 Sport 1.6 Exclusive Activematic (10/03 - 03/06); 1598 cc; 77 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bk-facelift/206923/", "note": "ADAC technical data for Mazda 3 Sport 1.6 Active Activematic (08/06 - 03/09); 1598 cc; 77 kW."}]},
+        {"code": "ZJ", "displacement_l": 1.3, "power_kw": 62.0, "fuel": "petrol", "years": {"start": 2004, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bk/996247/", "note": "ADAC technical data for Mazda 3 Sport 1.4 Comfort (01/04 - 06/06); 1349 cc; 62 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bk-facelift/205871/", "note": "ADAC technical data for Mazda 3 Sport 1.4 Comfort (06/06 - 03/09); 1349 cc; 62 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bk-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bk/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda3",
+      "generation": "BK",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "RF", "displacement_l": 2.0, "power_kw": 105.0, "fuel": "diesel", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bk-facelift/278910/", "note": "ADAC technical data for Mazda 3 Sport 2.0 CD DPF Active Plus (10/07 - 03/09); 1998 cc; 105 kW."}]},
+        {"code": "Y6", "displacement_l": 1.6, "power_kw": 80.0, "fuel": "diesel", "years": {"start": 2004, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bk/998744/", "note": "ADAC technical data for Mazda 3 Sport 1.6 CD Top (03/04 - 05/05); 1560 cc; 80 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bk-facelift/206924/", "note": "ADAC technical data for Mazda 3 Sport 1.6 CD DPF Active (08/06 - 03/09); 1560 cc; 80 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bk-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bk/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda3",
+      "generation": "BL",
+      "years": {"start": 2009, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "R2", "displacement_l": 2.2, "power_kw": 136.0, "fuel": "diesel", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bl/216805/", "note": "ADAC technical data for Mazda 3 2.2 CD Sports-Line (05/09 - 09/11); 2184 cc; 136 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bl-facelift/229727/", "note": "ADAC technical data for Mazda 3 2.2 CD Sports-Line (09/11 - 09/13); 2184 cc; 136 kW."}]},
+        {"code": "R2", "displacement_l": 2.2, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bl/216804/", "note": "ADAC technical data for Mazda 3 2.2 CD High-Line (05/09 - 10/10); 2184 cc; 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bl-facelift/229726/", "note": "ADAC technical data for Mazda 3 2.2 CD Edition (09/11 - 09/13); 2184 cc; 110 kW."}]},
+        {"code": "Y6", "displacement_l": 1.6, "power_kw": 85.0, "fuel": "diesel", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bl/225668/", "note": "ADAC technical data for Mazda 3 1.6 CD Exclusive-Line (10/10 - 09/11); 1560 cc; 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bl-facelift/229725/", "note": "ADAC technical data for Mazda 3 1.6 CD Edition (09/11 - 09/13); 1560 cc; 85 kW."}]},
+        {"code": "Y6", "displacement_l": 1.6, "power_kw": 80.0, "fuel": "diesel", "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bl/217944/", "note": "ADAC technical data for Mazda 3 1.6 CD High-Line (05/09 - 10/10); 1560 cc; 80 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bl-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bl/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda3",
+      "generation": "BL",
+      "years": {"start": 2009, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "LF", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bl/217942/", "note": "ADAC technical data for Mazda 3 2.0 Sports-Line Automatik (05/09 - 09/11); 1999 cc; 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bl-facelift/229722/", "note": "ADAC technical data for Mazda 3 2.0 DISI i-stop Sports-Line (09/11 - 09/13); 1999 cc; 110 kW."}]},
+        {"code": "Z6", "displacement_l": 1.6, "power_kw": 77.0, "fuel": "petrol", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bl/217941/", "note": "ADAC technical data for Mazda 3 1.6 High-Line (05/09 - 10/10); 1598 cc; 77 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bl-facelift/229719/", "note": "ADAC technical data for Mazda 3 1.6 Edition (09/11 - 09/13); 1598 cc; 77 kW."}]},
+        {"code": "LF", "displacement_l": 2.0, "power_kw": 111.0, "fuel": "petrol", "years": {"start": 2009, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bl/219196/", "note": "ADAC technical data for Mazda 3 2.0 DISI i-stop Sports-Line (06/09 - 09/11); 1999 cc; 111 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bl-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bl/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda3",
+      "generation": "BM",
+      "years": {"start": 2013, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "SH", "displacement_l": 2.2, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2013, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bm/238055/", "note": "ADAC technical data for Mazda 3 SKYACTIV-D 150 Sports-Line SKYACTIV-Drive (10/13 - 01/17); 2191 cc; 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bm-facelift/266492/", "note": "ADAC technical data for Mazda 3 SKYACTIV-D 150 Sports-Line SKYACTIV-Drive (02/17 - 03/19); 2191 cc; 110 kW."}]},
+        {"code": "S5", "displacement_l": 1.5, "power_kw": 77.0, "fuel": "diesel", "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bm/253520/", "note": "ADAC technical data for Mazda 3 SKYACTIV-D 105 Sports-Line (02/16 - 01/17); 1498 cc; 77 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bm-facelift/266490/", "note": "ADAC technical data for Mazda 3 SKYACTIV-D 105 Sports-Line (02/17 - 03/19); 1498 cc; 77 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bm-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bm/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda3",
+      "generation": "BM",
+      "years": {"start": 2013, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "PE", "displacement_l": 2.0, "power_kw": 121.0, "fuel": "petrol", "years": {"start": 2013, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bm/238053/", "note": "ADAC technical data for Mazda 3 SKYACTIV-G 165 i-ELOOP Sports-Line (10/13 - 07/15); 1998 cc; 121 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bm/249901/", "note": "ADAC technical data for Mazda 3 SKYACTIV-G 165 i-ELOOP Sports-Line (07/15 - 01/17); 1998 cc; 121 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bm-facelift/266487/", "note": "ADAC technical data for Mazda 3 SKYACTIV-G 165 i-ELOOP Sports-Line (02/17 - 03/19); 1998 cc; 121 kW."}]},
+        {"code": "PE", "displacement_l": 2.0, "power_kw": 88.0, "fuel": "petrol", "years": {"start": 2013, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bm/238052/", "note": "ADAC technical data for Mazda 3 SKYACTIV-G 120 Sports-Line SKYACTIV-Drive (10/13 - 07/15); 1998 cc; 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bm/249899/", "note": "ADAC technical data for Mazda 3 SKYACTIV-G 120 Sports-Line SKYACTIV-Drive (07/15 - 01/17); 1998 cc; 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bm-facelift/266486/", "note": "ADAC technical data for Mazda 3 SKYACTIV-G 120 Sports-Line SKYACTIV-Drive (02/17 - 03/19); 1998 cc; 88 kW."}]},
+        {"code": "P5", "displacement_l": 1.5, "power_kw": 74.0, "fuel": "petrol", "years": {"start": 2013, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bm/238045/", "note": "ADAC technical data for Mazda 3 SKYACTIV-G 100 Prime-Line (10/13 - 07/15); 1496 cc; 74 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bm/249895/", "note": "ADAC technical data for Mazda 3 SKYACTIV-G 100 Prime-Line (07/15 - 01/17); 1496 cc; 74 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bm-facelift/266482/", "note": "ADAC technical data for Mazda 3 SKYACTIV-G 100 Prime-Line (02/17 - 03/19); 1496 cc; 74 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bm-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bm/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda3",
+      "generation": "BP",
+      "years": {"start": 2019, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "S8", "displacement_l": 1.8, "power_kw": 85.0, "fuel": "diesel", "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bp/301347/", "note": "ADAC technical data for Mazda 3 1.8 SKYACTIV-D Selection SKYACTIV-Drive (06/19 - 04/21); 1759 cc; 85 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bp/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda3",
+      "generation": "BP",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "HF", "displacement_l": 2.0, "power_kw": 137.0, "fuel": "petrol-hybrid", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bp/320090/", "note": "ADAC technical data for Mazda 3 2.0 e-SKYACTIV-X 186 M Hybrid Selection AWD SKYACTIV-Drive (04/21 - 02/22); 1998 cc; 137 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bp/328051/", "note": "ADAC technical data for Mazda 3 2.0 e-SKYACTIV-X 186 M Hybrid Exlusive-Line AWD SKYACTIV-Drive (04/23 - 06/24); 1998 cc; 137 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bp/335946/", "note": "ADAC technical data for Mazda 3 2.0 e-SKYACTIV-X 186 M Hybrid Takumi AWD Automatik (06/24 - 04/25); 1998 cc; 137 kW."}]},
+        {"code": "HF", "displacement_l": 2.0, "power_kw": 132.0, "fuel": "petrol-hybrid", "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bp/301307/", "note": "ADAC technical data for Mazda 3 2.0 e-SKYACTIV-X 180 M Hybrid Selection AWD SKYACTIV-Drive (09/19 - 04/21); 1998 cc; 132 kW."}]},
+        {"code": "PE", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "petrol-hybrid", "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bp/309969/", "note": "ADAC technical data for Mazda 3 2.0 e-SKYACTIV-G 150 M Hybrid Selection SKYACTIV-Drive (04/20 - 02/22); 1998 cc; 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bp/330462/", "note": "ADAC technical data for Mazda 3 2.0 e-SKYACTIV-G 150 M Hybrid Nagisa SKYACTIV-Drive (09/23 - 06/24); 1998 cc; 110 kW."}]},
+        {"code": "PY", "displacement_l": 2.5, "power_kw": 103.0, "fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bp/335943/", "note": "ADAC technical data for Mazda 3 2.5 e-SKYACTIV-G 140 Takumi Automatik (06/24 - 04/25); 2488 cc; 103 kW."}]},
+        {"code": "PE", "displacement_l": 2.0, "power_kw": 90.0, "fuel": "petrol-hybrid", "years": {"start": 2019, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bp/301343/", "note": "ADAC technical data for Mazda 3 2.0 e-SKYACTIV-G 122 M Hybrid Selection SKYACTIV-Drive (06/19 - 01/20); 1998 cc; 90 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bp/309973/", "note": "ADAC technical data for Mazda 3 2.0 e-SKYACTIV-G 122 M Hybrid Selection SKYACTIV-Drive (01/20 - 02/22); 1998 cc; 90 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bp/330460/", "note": "ADAC technical data for Mazda 3 2.0 e-SKYACTIV-G 122 M Hybrid Nagisa SKYACTIV-Drive (09/23 - 06/24); 1998 cc; 90 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/3/bp/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda3",
+      "generation": "BK",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "MZR 2.0", "displacement_l": 2.0, "power_kw": 110, "fuel": "petrol", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://news.mazdausa.com/download/2004-MAZDA3-Spec-Sheet-final.pdf", "note": "MY2004 US federal 2.0 (148 hp); 1999 cc; 110 kW."}, {"url": "https://news.mazdausa.com/download/2005_MAZDA3-Spec-Sheet-FINAL.pdf", "note": "MY2005 US federal 2.0 (148 hp); 1999 cc; 110 kW."}]},
+        {"code": "MZR 2.0", "displacement_l": 2.0, "power_kw": 112, "fuel": "petrol", "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://news.mazdausa.com/download/SPECS-MAZDA3-06.pdf", "note": "MY2006 US federal Type-LFD 2.0 SAE net rating (150 hp); 1999 cc; 112 kW."}]},
+        {"code": "MZR 2.0", "displacement_l": 2.0, "power_kw": 110, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://news.mazdausa.com/download/2007-MAZDA3-Release.pdf", "note": "MY2007 US federal 2.0 (148 hp); 1999 cc; 110 kW."}, {"url": "https://news.mazdausa.com/download/2009-MAZDA3-Release.pdf", "note": "MY2009 US federal 2.0 (148 hp); 1999 cc; 110 kW."}]},
+        {"code": "MZR 2.3", "displacement_l": 2.3, "power_kw": 119, "fuel": "petrol", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://news.mazdausa.com/download/SPECS-MAZDA3-06.pdf", "note": "First-generation US Mazda3 federal 2.3 before the revised SAE rating (160 hp); 2261 cc; 119 kW."}]},
+        {"code": "MZR 2.0 PZEV", "displacement_l": 2.0, "power_kw": 108, "fuel": "petrol", "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://news.mazdausa.com/download/SPECS-MAZDA3-06.pdf", "note": "US Mazda3 2.0 in PZEV trim (145 hp); 1999 cc; 108 kW."}]},
+        {"code": "MZR 2.3 PZEV", "displacement_l": 2.3, "power_kw": 114, "fuel": "petrol", "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://news.mazdausa.com/download/SPECS-MAZDA3-06.pdf", "note": "US Mazda3 2.3 in PZEV trim (153 hp); 2261 cc; 114 kW."}]},
+        {"code": "MZR 2.0 PZEV", "displacement_l": 2.0, "power_kw": 107, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://news.mazdausa.com/download/2007-MAZDA3-Release.pdf", "note": "Revised SAE rating for the PZEV 2.0 (144 hp); 1999 cc; 107 kW."}]},
+        {"code": "MZR 2.3 PZEV", "displacement_l": 2.3, "power_kw": 113, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://news.mazdausa.com/download/2007-MAZDA3-Release.pdf", "note": "Revised SAE rating for the PZEV 2.3 (151 hp); 2261 cc; 113 kW."}]},
+        {"code": "MZR 2.3", "displacement_l": 2.3, "power_kw": 116, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://news.mazdausa.com/download/2007-MAZDA3-Release.pdf", "note": "Revised SAE rating for the federal 2.3 (156 hp); 2261 cc; 116 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 3)."},
+        {"url": "https://www.cars.com/research/mazda-mazda3/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Mazda3",
+      "generation": "BL",
+      "years": {"start": 2010, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "MZR 2.0", "displacement_l": 2.0, "power_kw": 110, "fuel": "petrol", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://news.mazdausa.com/download/2012-Mazda3-Overview.pdf", "note": "BL Mazda3 retains the MZR in base models (148 hp); 1999 cc; 110 kW."}]},
+        {"code": "Skyactiv-G 2.0", "displacement_l": 2.0, "power_kw": 116, "fuel": "petrol", "years": {"start": 2012, "end": 2013}, "source": [{"url": "https://news.mazdausa.com/download/2012-Mazda3-Overview.pdf", "note": "MY2012 introduces Skyactiv-G alongside the older 2.0 MZR (155 hp); 1998 cc; 116 kW."}]},
+        {"code": "MZR 2.5", "displacement_l": 2.5, "power_kw": 125, "fuel": "petrol", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://news.mazdausa.com/download/2010-MAZDA3-Press-Release.pdf", "note": "Second-generation Mazda3 2.5 (167 hp); 2488 cc; 125 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 3, 3 DI 4-Door, 3 DI 5-Door)."},
+        {"url": "https://www.cars.com/research/mazda-mazda3/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Mazda3",
+      "generation": "BM/BN",
+      "years": {"start": 2014, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "Skyactiv-G 2.0", "displacement_l": 2.0, "power_kw": 116, "fuel": "petrol", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://news.mazdausa.com/vehicles-2018-mazda3", "note": "Third-generation Mazda3 2.0 (155 hp); 1998 cc; 116 kW."}]},
+        {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 137, "fuel": "petrol", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://news.mazdausa.com/vehicles-2018-mazda3", "note": "Third-generation Mazda3 2.5 (184 hp); 2488 cc; 137 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 3 4-Door, 3 5-Door)."},
+        {"url": "https://www.cars.com/research/mazda-mazda3/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Mazda3",
+      "generation": "BP",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "Skyactiv-G 2.0", "displacement_l": 2.0, "power_kw": 116, "fuel": "petrol", "years": {"start": 2021, "end": 2022}, "source": [{"url": "https://news.mazdausa.com/vehicles-2021-mazda3", "note": "The base 2.0 returned in MY2021; Mazda dropped it for MY2023 (155 hp); 1998 cc; 116 kW."}, {"url": "https://news.mazdausa.com/2022-08-16-2023-Mazda3-Pricing-and-Packaging", "note": "Mazda confirms the base engine changes to 2.5 L for MY2023."}]},
+        {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 139, "fuel": "petrol", "years": {"start": 2019, "end": 2022}, "source": [{"url": "https://news.mazdausa.com/vehicles-2021-mazda3", "note": "Early BP naturally aspirated 2.5 (186 hp); 2488 cc; 139 kW."}]},
+        {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 142, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-08-16-2023-Mazda3-Pricing-and-Packaging", "note": "Revised naturally aspirated output from MY2023 (191 hp); 2488 cc; 142 kW."}]},
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-06-06-2025-Mazda3-Pricing-and-Packaging", "note": "BP turbo on 93 AKI premium gasoline (250 hp); 2488 cc; 186 kW."}]},
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-06-06-2025-Mazda3-Pricing-and-Packaging", "note": "BP turbo on 87 AKI regular gasoline (227 hp); 2488 cc; 169 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 3 4-Door 2WD, 3 4-Door 4WD, 3 5-Door 2WD)."},
+        {"url": "https://www.cars.com/research/mazda-mazda3/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Mazda5",
+      "generation": "CR",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "RF", "displacement_l": 2.0, "power_kw": 105.0, "fuel": "diesel", "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cr/203134/", "note": "ADAC technical data for Mazda 5 2.0 CD DPF Top (09/05 - 04/08); 1998 cc; 105 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cr-facelift/213038/", "note": "ADAC technical data for Mazda 5 2.0 CD DPF Top (04/08 - 10/10); 1998 cc; 105 kW."}]},
+        {"code": "RF", "displacement_l": 2.0, "power_kw": 81.0, "fuel": "diesel", "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cr/203133/", "note": "ADAC technical data for Mazda 5 2.0 CD DPF Exclusive (09/05 - 04/08); 1998 cc; 81 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cr-facelift/213035/", "note": "ADAC technical data for Mazda 5 2.0 CD DPF Exclusive (04/08 - 10/10); 1998 cc; 81 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cr-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cr/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda5",
+      "generation": "CR",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "LF", "displacement_l": 2.0, "power_kw": 107.0, "fuel": "petrol", "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cr/202212/", "note": "ADAC technical data for Mazda 5 2.0 Top (06/05 - 04/08); 1999 cc; 107 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cr-facelift/213037/", "note": "ADAC technical data for Mazda 5 2.0 Top (04/08 - 10/10); 1999 cc; 107 kW."}]},
+        {"code": "L8", "displacement_l": 1.8, "power_kw": 85.0, "fuel": "petrol", "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cr/202211/", "note": "ADAC technical data for Mazda 5 1.8 Exclusive (06/05 - 04/08); 1798 cc; 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cr-facelift/213033/", "note": "ADAC technical data for Mazda 5 1.8 Exclusive (04/08 - 10/10); 1798 cc; 85 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cr-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cr/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda5",
+      "generation": "CW",
+      "years": {"start": 2010, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "Y6", "displacement_l": 1.6, "power_kw": 85.0, "fuel": "diesel", "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cw/290407/", "note": "ADAC technical data for Mazda 5 1.6 CD Sports-Line (10/10 - 02/13); 1560 cc; 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cw-facelift/225599/", "note": "ADAC technical data for Mazda 5 1.6 CD Sports-Line (02/13 - 08/15); 1560 cc; 85 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cw-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cw/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda5",
+      "generation": "CW",
+      "years": {"start": 2010, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "LF", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cw/290404/", "note": "ADAC technical data for Mazda 5 2.0 DISI i-stop Sports-Line (10/10 - 02/13); 1999 cc; 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cw-facelift/225597/", "note": "ADAC technical data for Mazda 5 2.0 DISI i-stop Sports-Line (02/13 - 08/15); 1999 cc; 110 kW."}]},
+        {"code": "LF", "displacement_l": 2.0, "power_kw": 106.0, "fuel": "petrol", "years": {"start": 2011, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cw/290402/", "note": "ADAC technical data for Mazda 5 2.0 Sports-Line Activematic (01/11 - 02/13); 1999 cc; 106 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cw-facelift/242801/", "note": "ADAC technical data for Mazda 5 2.0 Sendo Activematic (08/14 - 08/15); 1999 cc; 106 kW."}]},
+        {"code": "L8", "displacement_l": 1.8, "power_kw": 85.0, "fuel": "petrol", "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cw/290400/", "note": "ADAC technical data for Mazda 5 1.8 Center-Line (10/10 - 02/13); 1798 cc; 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cw-facelift/222636/", "note": "ADAC technical data for Mazda 5 1.8 Prime-Line (02/13 - 08/15); 1798 cc; 85 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cw-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/5/cw/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda5",
+      "generation": "CR",
+      "years": {"start": 2006, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.3, "fuel": "petrol", "years": {"start": 2006, "end": 2010}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22140.shtml", "note": "EPA model year 2006 5 lists 2.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/29741.shtml", "note": "EPA model year 2010 5 lists 2.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 5)."},
+        {"url": "https://www.cars.com/research/mazda-mazda5/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Mazda5",
+      "generation": "CW",
+      "years": {"start": 2012, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "MZR 2.5", "displacement_l": 2.5, "power_kw": 117, "fuel": "petrol", "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://news.mazdausa.com/download/2012-MAZDA5-Specifications.pdf", "note": "Second-generation US Mazda5 2.5 (157 hp); 2488 cc; 117 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 5)."},
+        {"url": "https://www.cars.com/research/mazda-mazda5/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Mazda6",
+      "generation": "GG/GY",
+      "years": {"start": 2002, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "L3", "displacement_l": 2.3, "power_kw": 122.0, "fuel": "petrol", "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gg-gy-facelift/203186/", "note": "ADAC technical data for Mazda 6 Sport 2.3 Top Activematic (06/05 - 02/08); 2261 cc; 122 kW."}]},
+        {"code": "LF", "displacement_l": 2.0, "power_kw": 108.0, "fuel": "petrol", "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gg-gy-facelift/203171/", "note": "ADAC technical data for Mazda 6 Sport 2.0 Exclusive Activematic (06/05 - 02/08); 1999 cc; 108 kW."}]},
+        {"code": "L8", "displacement_l": 1.8, "power_kw": 88.0, "fuel": "petrol", "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gg-gy-facelift/203169/", "note": "ADAC technical data for Mazda 6 Sport 1.8 Exclusive (06/05 - 02/08); 1798 cc; 88 kW."}]},
+        {"displacement_l": 2.3, "power_kw": 122.0, "fuel": "petrol", "years": {"start": 2002, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gg-gy/110242/", "note": "ADAC technical data for Mazda 6 Sport 2.3 Top (06/02 - 06/05); 2261 cc; 122 kW."}]},
+        {"displacement_l": 2.0, "power_kw": 104.0, "fuel": "petrol", "years": {"start": 2002, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gg-gy/110239/", "note": "ADAC technical data for Mazda 6 Sport 2.0 Exclusive Automatik (06/02 - 06/05); 1999 cc; 104 kW."}]},
+        {"displacement_l": 1.8, "power_kw": 88.0, "fuel": "petrol", "years": {"start": 2002, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gg-gy/110237/", "note": "ADAC technical data for Mazda 6 Sport 1.8 Exclusive (06/02 - 06/05); 1798 cc; 88 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gg-gy-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gg-gy/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda6",
+      "generation": "GG/GY",
+      "years": {"start": 2004, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "RF", "displacement_l": 2.0, "power_kw": 105.0, "fuel": "diesel", "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gg-gy-facelift/203176/", "note": "ADAC technical data for Mazda 6 Sport 2.0 CD DPF Top (10/05 - 02/08); 1998 cc; 105 kW."}]},
+        {"code": "RF", "displacement_l": 2.0, "power_kw": 89.0, "fuel": "diesel", "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gg-gy-facelift/203174/", "note": "ADAC technical data for Mazda 6 Sport 2.0 CD DPF Exclusive (10/05 - 02/08); 1998 cc; 89 kW."}]},
+        {"displacement_l": 2.0, "power_kw": 100.0, "fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gg-gy/110243/", "note": "ADAC technical data for Mazda 6 Sport 2.0 CD Top (06/02 - 06/05); 1998 cc; 100 kW."}]},
+        {"displacement_l": 2.0, "power_kw": 89.0, "fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gg-gy/110240/", "note": "ADAC technical data for Mazda 6 Sport 2.0 CD Exclusive (06/02 - 06/05); 1998 cc; 89 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gg-gy-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gg-gy/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda6",
+      "generation": "GH",
+      "years": {"start": 2008, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "R2", "displacement_l": 2.2, "power_kw": 132.0, "fuel": "diesel", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gh-facelift/222649/", "note": "ADAC technical data for Mazda 6 Sport 2.2 CD Sports-Line (05/10 - 02/13); 2184 cc; 132 kW."}]},
+        {"code": "R2", "displacement_l": 2.2, "power_kw": 120.0, "fuel": "diesel", "years": {"start": 2008, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gh/216247/", "note": "ADAC technical data for Mazda 6 Sport 2.2 CD Top (11/08 - 04/10); 2184 cc; 120 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gh-facelift/222929/", "note": "ADAC technical data for Mazda 6 Sport 2.2 CD Sports-Line (05/10 - 02/13); 2184 cc; 120 kW."}]},
+        {"code": "R2", "displacement_l": 2.2, "power_kw": 95.0, "fuel": "diesel", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gh-facelift/222927/", "note": "ADAC technical data for Mazda 6 Sport 2.2 CD Exclusive-Line (05/10 - 02/13); 2184 cc; 95 kW."}]},
+        {"code": "R2", "displacement_l": 2.2, "power_kw": 136.0, "fuel": "diesel", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gh/216248/", "note": "ADAC technical data for Mazda 6 Sport 2.2 CD Top (11/08 - 04/10); 2184 cc; 136 kW."}]},
+        {"code": "RF", "displacement_l": 2.0, "power_kw": 103.0, "fuel": "diesel", "years": {"start": 2008, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gh/212265/", "note": "ADAC technical data for Mazda 6 Sport 2.0 CD DPF Top (02/08 - 11/08); 1998 cc; 103 kW."}]},
+        {"code": "R2", "displacement_l": 2.2, "power_kw": 92.0, "fuel": "diesel", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gh/216235/", "note": "ADAC technical data for Mazda 6 Sport 2.2 CD Exclusive (11/08 - 04/10); 2184 cc; 92 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gh-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gh/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda6",
+      "generation": "GH",
+      "years": {"start": 2008, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "L5", "displacement_l": 2.5, "power_kw": 125.0, "fuel": "petrol", "years": {"start": 2008, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gh/212262/", "note": "ADAC technical data for Mazda 6 Sport 2.5 Top (02/08 - 04/10); 2488 cc; 125 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gh-facelift/222640/", "note": "ADAC technical data for Mazda 6 Sport 2.5 Sports-Line (05/10 - 02/13); 2488 cc; 125 kW."}]},
+        {"code": "LF", "displacement_l": 2.0, "power_kw": 114.0, "fuel": "petrol", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gh-facelift/222925/", "note": "ADAC technical data for Mazda 6 Sport 2.0 DISI Sports-Line Activematic (05/10 - 02/13); 1999 cc; 114 kW."}]},
+        {"code": "L8", "displacement_l": 1.8, "power_kw": 88.0, "fuel": "petrol", "years": {"start": 2008, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gh/212261/", "note": "ADAC technical data for Mazda 6 Sport 1.8 Exclusive (02/08 - 04/10); 1798 cc; 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gh-facelift/226869/", "note": "ADAC technical data for Mazda 6 Sport 1.8 Exclusive-Line (12/10 - 02/13); 1798 cc; 88 kW."}]},
+        {"code": "LF", "displacement_l": 2.0, "power_kw": 108.0, "fuel": "petrol", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gh/211517/", "note": "ADAC technical data for Mazda 6 Sport 2.0 Exclusive Automatik (02/08 - 04/10); 1999 cc; 108 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gh-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gh/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda6",
+      "generation": "GJ",
+      "years": {"start": 2013, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "SH", "displacement_l": 2.2, "power_kw": 135.0, "fuel": "diesel", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj-facelift-2/290439/", "note": "ADAC technical data for Mazda 6 2.2 SKYACTIV-D 184 Sports-Line SKYACTIV-Drive (07/18 - 04/19); 2191 cc; 135 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj-facelift-2/298738/", "note": "ADAC technical data for Mazda 6 2.2 SKYACTIV-D 184 Sports-Line SKYACTIV-Drive (04/19 - 02/21); 2191 cc; 135 kW."}]},
+        {"code": "SH", "displacement_l": 2.2, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2013, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj/234646/", "note": "ADAC technical data for Mazda 6 2.2 SKYACTIV-D 150 i-ELOOP Sports-Line (02/13 - 02/15); 2191 cc; 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj-facelift/245296/", "note": "ADAC technical data for Mazda 6 SKYACTIV-D 150 i-ELOOP Exclusive-Line (02/15 - 06/18); 2191 cc; 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj-facelift-2/298736/", "note": "ADAC technical data for Mazda 6 2.2 SKYACTIV-D 150 Exclusive-Line SKYACTIV-Drive (04/19 - 02/21); 2191 cc; 110 kW."}]},
+        {"code": "SH", "displacement_l": 2.2, "power_kw": 129.0, "fuel": "diesel", "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj/234651/", "note": "ADAC technical data for Mazda 6 2.2 SKYACTIV-D 175 i-ELOOP Sports-Line Automatik (02/13 - 02/15); 2191 cc; 129 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj-facelift/245299/", "note": "ADAC technical data for Mazda 6 SKYACTIV-D 175 i-ELOOP Sports-Line SKYACTIV-Drive (02/15 - 06/18); 2191 cc; 129 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda6",
+      "generation": "GJ",
+      "years": {"start": 2013, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "PY", "displacement_l": 2.5, "power_kw": 143.0, "fuel": "petrol", "years": {"start": 2018, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj-facelift-2/290433/", "note": "ADAC technical data for Mazda 6 2.5 SKYACTIV-G 194 Sports-Line SKYACTIV-Drive (07/18 - 04/19); 2488 cc; 143 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj-facelift-2/298733/", "note": "ADAC technical data for Mazda 6 2.5 SKYACTIV-G 194 Sports-Line SKYACTIV-Drive (04/19 - 02/21); 2488 cc; 143 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj-facelift-2/326975/", "note": "ADAC technical data for Mazda 6 2.5 SKYACTIV-G 194 20th Anniversary SKYACTIV-Drive (12/22 - 12/24); 2488 cc; 143 kW."}]},
+        {"code": "PE", "displacement_l": 2.0, "power_kw": 121.0, "fuel": "petrol", "years": {"start": 2013, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj/234642/", "note": "ADAC technical data for Mazda 6 2.0 SKYACTIV-G 165 i-ELOOP Sports-Line (02/13 - 02/15); 1998 cc; 121 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj-facelift/245293/", "note": "ADAC technical data for Mazda 6 SKYACTIV-G 165 i-ELOOP Sports-Line (02/15 - 06/18); 1998 cc; 121 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj-facelift-2/298732/", "note": "ADAC technical data for Mazda 6 2.0 SKYACTIV-G 165 Sports-Line (04/19 - 02/21); 1998 cc; 121 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj-facelift-2/319362/", "note": "ADAC technical data for Mazda 6 2.0 SKYACTIV-G 165 Exclusive-Line SKYACTIV-Drive (02/21 - 12/24); 1998 cc; 121 kW."}]},
+        {"code": "PE", "displacement_l": 2.0, "power_kw": 107.0, "fuel": "petrol", "years": {"start": 2013, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj/234640/", "note": "ADAC technical data for Mazda 6 2.0 SKYACTIV-G 145 Center-Line (02/13 - 02/15); 1998 cc; 107 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj-facelift/261884/", "note": "ADAC technical data for Mazda 6 SKYACTIV-G 145 i-ELOOP Prime-Line (10/16 - 06/18); 1998 cc; 107 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj-facelift-2/298729/", "note": "ADAC technical data for Mazda 6 2.0 SKYACTIV-G 145 Exclusive-Line (04/19 - 02/21); 1998 cc; 107 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj-facelift-2/326969/", "note": "ADAC technical data for Mazda 6 2.0 SKYACTIV-G 145 Center-Line (12/22 - 12/24); 1998 cc; 107 kW."}]},
+        {"code": "PY", "displacement_l": 2.5, "power_kw": 141.0, "fuel": "petrol", "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj/234644/", "note": "ADAC technical data for Mazda 6 2.5 SKYACTIV-G 192 i-ELOOP Sports-Line Automatik (02/13 - 02/15); 2488 cc; 141 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj-facelift/245294/", "note": "ADAC technical data for Mazda 6 SKYACTIV-G 192 i-ELOOP Sports-Line SKYACTIV-Drive (02/15 - 06/18); 2488 cc; 141 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gj/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Mazda6",
+      "generation": "GG/GY",
+      "years": {"start": 2003, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.3, "fuel": "petrol", "years": {"start": 2003, "end": 2008}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/18684.shtml", "note": "EPA model year 2003 6 lists 2.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24383.shtml", "note": "EPA model year 2008 6 lists 2.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 2003, "end": 2008}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/18686.shtml", "note": "EPA model year 2003 6 lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24385.shtml", "note": "EPA model year 2008 6 lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 6, 6 Sport Wagon)."},
+        {"url": "https://www.cars.com/research/mazda-mazda6/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Mazda6",
+      "generation": "GH",
+      "years": {"start": 2009, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.5, "fuel": "petrol", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/25500.shtml", "note": "EPA model year 2009 6 lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/32257.shtml", "note": "EPA model year 2013 6 lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.7, "fuel": "petrol", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/25502.shtml", "note": "EPA model year 2009 6 lists 3.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/32231.shtml", "note": "EPA model year 2013 6 lists 3.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 6)."},
+        {"url": "https://www.cars.com/research/mazda-mazda6/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Mazda6",
+      "generation": "GJ/GL",
+      "years": {"start": 2014, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 137, "fuel": "petrol", "years": {"start": 2014, "end": 2017}, "source": [{"url": "https://news.mazdausa.com/vehicles-2014-mazda6", "note": "Early third-generation Mazda6 naturally aspirated 2.5 (184 hp); 2488 cc; 137 kW."}]},
+        {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 139, "fuel": "petrol", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/download/2018-Mazda6-Fact-Sheet.pdf", "note": "Refreshed Mazda6 naturally aspirated 2.5 (187 hp); 2488 cc; 139 kW."}]},
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/download/2018-Mazda6-Fact-Sheet.pdf", "note": "MY2018 introduces the 2.5 turbo; 93 AKI premium rating (250 hp); 2488 cc; 186 kW."}]},
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/download/2018-Mazda6-Fact-Sheet.pdf", "note": "MY2018 Mazda6 turbo on 87 AKI regular gasoline (227 hp); 2488 cc; 169 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 6)."},
+        {"url": "https://www.cars.com/research/mazda-mazda6/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Mazda6e",
+      "generation": "GN",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "engines": [
+        {"code": "EV 68.8 kWh", "power_kw": 190, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://de.mazda-press.com/news/2025/der-neue-mazda6e--kodo-design-bringt-elektrisches-fahren-in-form/", "note": "Mazda traction-motor rating for EV 68.8 kWh; 190 kW."}]},
+        {"code": "EV Long Range 80 kWh", "power_kw": 180, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://de.mazda-press.com/news/2025/der-neue-mazda6e--kodo-design-bringt-elektrisches-fahren-in-form/", "note": "Mazda traction-motor rating for EV Long Range 80 kWh; 180 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gn/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://de.mazda-press.com/news/2025/mazda-technologiewochen-marktstart-fur-den-neuen--mazda6e-und-eine-option-gratis/", "note": "Mazda Germany announces the 2025 market launch of the electric Mazda6e."}
+      ]
+    },
+    {
+      "model": "Mazdaspeed MX-5",
+      "generation": "NB",
+      "years": {"start": 2004, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "1.8 Turbo", "displacement_l": 1.8, "power_kw": 133, "fuel": "petrol", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://news.mazdausa.com/download/LA-MAZDASPEED-MX-5-Miata-final.pdf", "note": "Mazdaspeed Miata turbo, not the naturally aspirated Miata engine (178 hp); 1839 cc; 133 kW."}]}
+      ],
+      "source": [
+        {"url": "https://news.mazdausa.com/download/LA-MAZDASPEED-MX-5-Miata-final.pdf", "note": "Mazda announces the 2004 Mazdaspeed MX-5 Miata."},
+        {"url": "https://news.mazdausa.com/download/05-MS-MX-5-Miata-release-FINAL.pdf", "note": "Mazda documents the 2005 turbocharged Mazdaspeed MX-5 Miata."}
+      ]
+    },
+    {
+      "model": "Mazdaspeed Protegé",
+      "generation": "BJ",
+      "years": {"start": 2003, "end": 2003},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FS 2.0 Turbo", "displacement_l": 2.0, "power_kw": 127, "fuel": "petrol", "years": {"start": 2003, "end": 2003}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2021/11/Mazda-Protege-Mazdaspeed-2003-USA-.pdf", "note": "US Mazdaspeed Protegé turbocharged 2.0 (170 hp); 1991 cc; 127 kW."}]}
+      ],
+      "source": [
+        {"url": "https://importarchive.com/brochure/mazdaprotege2003_03", "note": "Archived Mazda US brochure documents the 2003 Mazdaspeed Protegé."}
+      ]
+    },
+    {
+      "model": "Mazdaspeed3",
+      "generation": "BK",
+      "years": {"start": 2007, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "MZR 2.3 DISI Turbo", "displacement_l": 2.3, "power_kw": 196, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://news.mazdausa.com/download/2007-MAZDASPEED3.pdf", "note": "US BK Mazdaspeed3 2.3 direct injection turbo (263 hp); 2261 cc; 196 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Speed 3)."},
+        {"url": "https://www.cars.com/research/mazda-mazdaspeed3/", "note": "US nameplate and series history."},
+        {"url": "https://news.mazdausa.com/download/2007-MAZDASPEED3.pdf", "note": "Mazda's US 2007 press kit confirms the first Mazdaspeed3."}
+      ]
+    },
+    {
+      "model": "Mazdaspeed3",
+      "generation": "BL",
+      "years": {"start": 2010, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "MZR 2.3 DISI Turbo", "displacement_l": 2.3, "power_kw": 196, "fuel": "petrol", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://news.mazdausa.com/vehicles-2013-mazdaspeed3", "note": "US BL Mazdaspeed3 2.3 direct injection turbo (263 hp); 2261 cc; 196 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Speed 3)."},
+        {"url": "https://www.cars.com/research/mazda-mazdaspeed3/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Mazdaspeed6",
+      "generation": "GG",
+      "years": {"start": 2006, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "MZR 2.3 DISI Turbo", "displacement_l": 2.3, "power_kw": 204, "fuel": "petrol", "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://news.mazdausa.com/download/SPECS-MAZDASPEED6-06.pdf", "note": "Mazda's MY2006 SAE net engine rating (274 hp); 2260 cc; 204 kW."}]},
+        {"code": "MZR 2.3 DISI Turbo", "displacement_l": 2.3, "power_kw": 201, "fuel": "petrol", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://news.mazdausa.com/download/2007-MAZDASPEED6-Release.pdf", "note": "Mazda's MY2007 release states 270 hp (201 kW), consistent with the specification deck's SAE net table rather than its highlights."}]}
+      ],
+      "source": [
+        {"url": "https://news.mazdausa.com/vehicles-2006-MazdaSpeed6", "note": "Mazda US documents the 2006 Mazdaspeed6."},
+        {"url": "https://news.mazdausa.com/download/2007-MAZDASPEED6-Release.pdf", "note": "Mazda's period press release documents the 2007 Mazdaspeed6."}
+      ]
+    },
+    {
+      "model": "Millenia",
+      "generation": "TA",
+      "years": {"start": 1996, "end": 2002},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.3, "fuel": "petrol", "years": {"start": 1996, "end": 2002}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12747.shtml", "note": "EPA model year 1996 Millenia lists 2.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17581.shtml", "note": "EPA model year 2002 Millenia lists 2.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.5, "fuel": "petrol", "years": {"start": 1996, "end": 2002}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12748.shtml", "note": "EPA model year 1996 Millenia lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17582.shtml", "note": "EPA model year 2002 Millenia lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Millenia)."},
+        {"url": "https://www.cars.com/research/mazda-millenia/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "MPV",
+      "generation": "LW",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.3, "power_kw": 104.0, "fuel": "petrol", "years": {"start": 2002, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mpv/lw-facelift/110285/", "note": "ADAC technical data for Mazda MPV 2.3 Exclusive (05/02 - 10/03); 2261 cc; 104 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mpv/lw-facelift-2/997417/", "note": "ADAC technical data for Mazda MPV 2.3 Exclusive6-Karakuri (04/03 - 11/05); 2261 cc; 104 kW."}]},
+        {"displacement_l": 2.0, "power_kw": 90.0, "fuel": "petrol", "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mpv/lw/990372/", "note": "ADAC technical data for Mazda MPV 2.0 Exclusive (12/00 - 06/02); 1991 cc; 90 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mpv/lw-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mpv/lw-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mpv/lw/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "MPV",
+      "generation": "LW",
+      "years": {"start": 2004, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 2.0, "power_kw": 100.0, "fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mpv/lw-facelift-2/997420/", "note": "ADAC technical data for Mazda MPV 2.0 TD Exclusive6-Karakuri (04/03 - 11/05); 1998 cc; 100 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mpv/lw-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "MPV",
+      "generation": "LV",
+      "years": {"start": 1996, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 1996, "end": 1998}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13174.shtml", "note": "EPA model year 1996 MPV lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14672.shtml", "note": "EPA model year 1998 MPV lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. MPV, MPV 4x4)."},
+        {"url": "https://www.cars.com/research/mazda-mpv/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "MPV",
+      "generation": "LW",
+      "years": {"start": 2000, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.5, "fuel": "petrol", "years": {"start": 2000, "end": 2001}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/16228.shtml", "note": "EPA model year 2000 MPV lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17097.shtml", "note": "EPA model year 2001 MPV lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 2002, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/18030.shtml", "note": "EPA model year 2002 MPV lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22333.shtml", "note": "EPA model year 2006 MPV lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. MPV)."},
+        {"url": "https://www.cars.com/research/mazda-mpv/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "MX-3",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1996},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "petrol", "years": {"start": 1996, "end": 1996}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12621.shtml", "note": "EPA model year 1996 MX-3 lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. MX-3)."},
+        {"url": "https://en.wikipedia.org/wiki/Mazda_MX-3", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "MX-30",
+      "generation": "DR",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "engines": [
+        {"code": "e-Skyactiv EV", "power_kw": 107, "fuel": "electric", "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://fr.mazda-press.com/api/assets/download/1567bbf3-d541-463e-b8bc-78750d44aab5_Pdf?isDownload=false", "note": "Mazda traction-motor rating for e-Skyactiv EV; 107 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-30/dr/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "MX-30",
+      "generation": "DR",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"code": "e-Skyactiv R-EV (traction motor)", "displacement_l": 0.8, "power_kw": 125, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://media-assets.mazda.eu/raw/upload/mazdade/globalassets/pdfs/brochure/mx-30/21-07-2025_preisliste_2025_mazda-mx-30.pdf", "note": "Mazda rates the electric traction motor; the 830 cc rotary generates electricity and does not drive the wheels; 830 cc; 125 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-30/dr/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "MX-30",
+      "generation": "DR",
+      "years": {"start": 2022, "end": 2023},
+      "markets": ["us"],
+      "fuel": "electric",
+      "engines": [
+        {"code": "e-Skyactiv EV", "power_kw": 107, "fuel": "electric", "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://news.mazdausa.com/2021-04-14-All-New-Electrified-MX-30-Features-Mazdas-Great-Driving-Dynamics,1", "note": "Mazda traction-motor rating for e-Skyactiv EV; 107 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. MX-30)."},
+        {"url": "https://news.mazdausa.com/2023-07-28-Mazda-MX-30-Discontinuation", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "MX-5",
+      "generation": "NB",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.8, "power_kw": 107.0, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nb-facelift/994326/", "note": "ADAC technical data for Mazda MX-5 1.9 Sportive (12/00 - 08/05); 1840 cc; 107 kW."}]},
+        {"displacement_l": 1.8, "power_kw": 102.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nb-facelift/994325/", "note": "ADAC technical data for Mazda MX-5 1.9 Automatik (12/00 - 01/03); 1840 cc; 102 kW."}]},
+        {"displacement_l": 1.6, "power_kw": 81.0, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nb-facelift/985863/", "note": "ADAC technical data for Mazda MX-5 1.6 (12/00 - 08/05); 1598 cc; 81 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nb-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "MX-5",
+      "generation": "NC",
+      "years": {"start": 2005, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "LF", "displacement_l": 2.0, "power_kw": 118.0, "fuel": "petrol", "years": {"start": 2005, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nc/204005/", "note": "ADAC technical data for Mazda MX-5 2.0 Expression (10/05 - 02/09); 1999 cc; 118 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nc-facelift/226860/", "note": "ADAC technical data for Mazda MX-5 2.0 Sports-Line (6-Gang) (12/10 - 12/12); 1999 cc; 118 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nc-facelift-2/235594/", "note": "ADAC technical data for Mazda MX-5 2.0 Sports-Line (12/12 - 07/15); 1999 cc; 118 kW."}]},
+        {"code": "L8", "displacement_l": 1.8, "power_kw": 93.0, "fuel": "petrol", "years": {"start": 2005, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nc/204003/", "note": "ADAC technical data for Mazda MX-5 1.8 Energy (10/05 - 02/09); 1798 cc; 93 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nc-facelift/226858/", "note": "ADAC technical data for Mazda MX-5 1.8 Center-Line (12/10 - 12/12); 1798 cc; 93 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nc-facelift-2/235593/", "note": "ADAC technical data for Mazda MX-5 1.8 Center-Line (12/12 - 07/15); 1798 cc; 93 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nc-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nc-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nc/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "MX-5",
+      "generation": "ND",
+      "years": {"start": 2015, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "PE", "displacement_l": 2.0, "power_kw": 135.0, "fuel": "petrol", "years": {"start": 2018, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nd/293252/", "note": "ADAC technical data for Mazda MX-5 2.0 SKYACTIV-G 184 Sports-Line (08/18 - 06/19); 1998 cc; 135 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nd/310483/", "note": "ADAC technical data for Mazda MX-5 2.0 SKYACTIV-G 184 Selection (02/20 - 01/22); 1998 cc; 135 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nd-facelift/330350/", "note": "ADAC technical data for Mazda MX-5 2.0 SKYACTIV-G 184 Homura (10/23 - 08/24); 1998 cc; 135 kW."}]},
+        {"code": "P5", "displacement_l": 1.5, "power_kw": 97.0, "fuel": "petrol", "years": {"start": 2018, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nd/293250/", "note": "ADAC technical data for Mazda MX-5 1.5 SKYACTIV-G 132 Sports-Line (08/18 - 06/19); 1496 cc; 97 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nd/310481/", "note": "ADAC technical data for Mazda MX-5 1.5 SKYACTIV-G 132 Selection (02/20 - 01/22); 1496 cc; 97 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nd-facelift/330347/", "note": "ADAC technical data for Mazda MX-5 1.5 SKYACTIV-G 132 Homura (10/23 - 06/24); 1496 cc; 97 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nd-facelift/335956/", "note": "ADAC technical data for Mazda MX-5 1.5 SKYACTIV-G 132 Homura (06/24 - 09/25); 1496 cc; 97 kW."}]},
+        {"code": "PE", "displacement_l": 2.0, "power_kw": 118.0, "fuel": "petrol", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nd/246559/", "note": "ADAC technical data for Mazda MX-5 2.0 SKYACTIV-G 160 i-ELOOP Sports-Line (09/15 - 08/18); 1998 cc; 118 kW."}]},
+        {"code": "P5", "displacement_l": 1.5, "power_kw": 96.0, "fuel": "petrol", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nd/246561/", "note": "ADAC technical data for Mazda MX-5 1.5 SKYACTIV-G 131 Sports-Line (09/15 - 08/18); 1496 cc; 96 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nd-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-5/nd/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "MX-5",
+      "generation": "NA",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.8, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12525.shtml", "note": "EPA model year 1996 MX-5 Miata lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/13267.shtml", "note": "EPA model year 1997 MX-5 Miata lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. MX-5 Miata)."},
+        {"url": "https://www.cars.com/research/mazda-mx_5_miata/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "MX-5",
+      "generation": "NB",
+      "years": {"start": 1999, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.8, "fuel": "petrol", "years": {"start": 1999, "end": 2005}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/14805.shtml", "note": "EPA model year 1999 MX-5 Miata lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20488.shtml", "note": "EPA model year 2005 MX-5 Miata lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. MX-5 Miata)."},
+        {"url": "https://www.cars.com/research/mazda-mx_5_miata/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "MX-5",
+      "generation": "NC",
+      "years": {"start": 2006, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2006, "end": 2015}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/21640.shtml", "note": "EPA model year 2006 MX-5 lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/34888.shtml", "note": "EPA model year 2015 MX-5 lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. MX-5)."},
+        {"url": "https://www.cars.com/research/mazda-mx_5_miata/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "MX-5",
+      "generation": "ND",
+      "years": {"start": 2016, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "Skyactiv-G 2.0", "displacement_l": 2.0, "power_kw": 116, "fuel": "petrol", "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://portal.mazdausa.com/m176/MusaWeb/musa2/pdf/specs/2016_Mazda_MX5_Features_Specs.pdf", "note": "Early ND Miata 2.0 (155 hp); 1998 cc; 116 kW."}]},
+        {"code": "Skyactiv-G 2.0", "displacement_l": 2.0, "power_kw": 135, "fuel": "petrol", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-12-05-2025-Mazda-MX-5-Miata-Pricing-and-Packaging", "note": "Revised ND 2.0 from MY2019 (181 hp); 1998 cc; 135 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. MX-5)."},
+        {"url": "https://www.cars.com/research/mazda-mx_5_miata/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "MX-6",
+      "generation": "Second generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12625.shtml", "note": "EPA model year 1996 MX-6 lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/13368.shtml", "note": "EPA model year 1997 MX-6 lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.5, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12627.shtml", "note": "EPA model year 1996 MX-6 lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/13370.shtml", "note": "EPA model year 1997 MX-6 lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. MX-6)."},
+        {"url": "https://en.wikipedia.org/wiki/Mazda_MX-6", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Premacy",
+      "generation": "CP",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "power_kw": 96.0, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/premacy/cp-facelift/108566/", "note": "ADAC technical data for Mazda Premacy 2.0 Sportive (11/01 - 05/05); 1991 cc; 96 kW."}]},
+        {"displacement_l": 1.8, "power_kw": 74.0, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/premacy/cp-facelift/108567/", "note": "ADAC technical data for Mazda Premacy 1.9 Active (11/01 - 05/05); 1840 cc; 74 kW."}]},
+        {"displacement_l": 1.8, "power_kw": 84.0, "fuel": "petrol", "years": {"start": 2001, "end": 2001}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/premacy/cp/989814/", "note": "ADAC technical data for Mazda Premacy 1.9 Exclusive Automatik (06/99 - 11/01); 1839 cc; 84 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/premacy/cp-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/premacy/cp/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Premacy",
+      "generation": "CP",
+      "years": {"start": 2004, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 2.0, "power_kw": 74.0, "fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/premacy/cp-facelift/108568/", "note": "ADAC technical data for Mazda Premacy 2.0 TD Active (11/01 - 05/05); 1998 cc; 74 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/premacy/cp-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Protegé",
+      "generation": "BH",
+      "years": {"start": 1996, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 1996, "end": 1998}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12749.shtml", "note": "EPA model year 1996 Protege lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14233.shtml", "note": "EPA model year 1998 Protege lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 1.8, "fuel": "petrol", "years": {"start": 1996, "end": 1998}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12751.shtml", "note": "EPA model year 1996 Protege lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14235.shtml", "note": "EPA model year 1998 Protege lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Protege)."},
+        {"url": "https://en.wikipedia.org/wiki/Mazda_Familia", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Protegé",
+      "generation": "BJ",
+      "years": {"start": 1999, "end": 2003},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "petrol", "years": {"start": 1999, "end": 2001}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/15011.shtml", "note": "EPA model year 1999 Protege lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/16657.shtml", "note": "EPA model year 2001 Protege/Protege MPS lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 1.8, "fuel": "petrol", "years": {"start": 1999, "end": 2000}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/15013.shtml", "note": "EPA model year 1999 Protege lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/15813.shtml", "note": "EPA model year 2000 Protege lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/16659.shtml", "note": "EPA model year 2001 Protege/Protege MPS lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/18551.shtml", "note": "EPA model year 2003 Protege/Protege 5 lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Protege, Protege/Protege 5, Protege/Protege MPS)."},
+        {"url": "https://en.wikipedia.org/wiki/Mazda_Familia", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Protegé5",
+      "generation": "BJ",
+      "years": {"start": 2002, "end": 2003},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FS 2.0", "displacement_l": 2.0, "power_kw": 97, "fuel": "petrol", "years": {"start": 2002, "end": 2003}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/04/Mazda-Proteg%C3%A9-5-2003-USA.pdf", "note": "US Protegé5 hatchback naturally aspirated 2.0 (130 hp); 1991 cc; 97 kW."}]}
+      ],
+      "source": [
+        {"url": "https://importarchive.com/brochure/mazdaprotege52002_01", "note": "Archived Mazda US brochure documents the 2002 Protegé5 hatchback."},
+        {"url": "https://importarchive.com/brochure/mazdaprotege52003_01", "note": "Archived Mazda US brochure documents the 2003 Protegé5 hatchback."}
+      ]
+    },
+    {
+      "model": "RX-8",
+      "generation": "SE",
+      "years": {"start": 2003, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "13B", "displacement_l": 1.3, "power_kw": 170.0, "fuel": "petrol", "years": {"start": 2003, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/rx-8/se/997307/", "note": "ADAC technical data for Mazda RX-8 High-Power Revolution (04/03 - 07/09); 1308 cc; 170 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/rx-8/se-facelift/312311/", "note": "ADAC technical data for Mazda RX-8 High-Power Renesis (10/09 - 01/10); 1308 cc; 170 kW."}]},
+        {"code": "13B", "displacement_l": 1.3, "power_kw": 141.0, "fuel": "petrol", "years": {"start": 2003, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/rx-8/se/997306/", "note": "ADAC technical data for Mazda RX-8 STD-Power Revolution (04/03 - 07/09); 1308 cc; 141 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/rx-8/se-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/rx-8/se/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RX-8",
+      "generation": "SE",
+      "years": {"start": 2004, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "13B-MSP RENESIS (manual)", "displacement_l": 1.3, "power_kw": 177, "fuel": "petrol", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://news.mazdausa.com/download/2005cur_rx8_specs.pdf", "note": "Early US RX-8 six-speed manual rotary rating (238 hp); 1308 cc; 177 kW."}]},
+        {"code": "13B-MSP RENESIS (automatic)", "displacement_l": 1.3, "power_kw": 147, "fuel": "petrol", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://news.mazdausa.com/download/2005cur_rx8_specs.pdf", "note": "Early US RX-8 four-speed automatic rotary rating (197 hp); 1308 cc; 147 kW."}]},
+        {"code": "13B-MSP RENESIS (manual)", "displacement_l": 1.3, "power_kw": 173, "fuel": "petrol", "years": {"start": 2006, "end": 2011}, "source": [{"url": "https://news.mazdausa.com/download/2007-RX-8-Spec.pdf", "note": "Later US RX-8 manual rotary rating (232 hp); 1308 cc; 173 kW."}]},
+        {"code": "13B-MSP RENESIS (automatic)", "displacement_l": 1.3, "power_kw": 158, "fuel": "petrol", "years": {"start": 2006, "end": 2011}, "source": [{"url": "https://news.mazdausa.com/download/2007-RX-8-Spec.pdf", "note": "Later US RX-8 six-speed automatic rotary rating (212 hp); 1308 cc; 158 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX-8)."},
+        {"url": "https://www.cars.com/research/mazda-rx_8/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tribute",
+      "generation": "EP",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.0, "power_kw": 149.0, "fuel": "petrol", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/tribute/ep-facelift/998397/", "note": "ADAC technical data for Mazda Tribute 3.0 Exclusive AWD Automatik (03/04 - 11/05); 2967 cc; 149 kW."}]},
+        {"displacement_l": 2.3, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/tribute/ep-facelift/998395/", "note": "ADAC technical data for Mazda Tribute 2.3 Exclusive AWD (03/04 - 11/05); 2261 cc; 110 kW."}]},
+        {"displacement_l": 3.0, "power_kw": 145.0, "fuel": "petrol", "years": {"start": 2001, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/tribute/ep/993971/", "note": "ADAC technical data for Mazda Tribute 3.0 Exclusive 4x4 Automatik (09/00 - 03/04); 2967 cc; 145 kW."}]},
+        {"displacement_l": 2.0, "power_kw": 91.0, "fuel": "petrol", "years": {"start": 2001, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/tribute/ep/993972/", "note": "ADAC technical data for Mazda Tribute 2.0 Exclusive 4x4 (09/00 - 03/04); 1989 cc; 91 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/tribute/ep-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/tribute/ep/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tribute",
+      "generation": "First generation",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2001, "end": 2004}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/17159.shtml", "note": "EPA model year 2001 Tribute 2WD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20210.shtml", "note": "EPA model year 2004 Tribute 2WD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.3, "fuel": "petrol", "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/21322.shtml", "note": "EPA model year 2005 Tribute 2WD lists 2.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22433.shtml", "note": "EPA model year 2006 Tribute 2WD lists 2.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 2001, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/17160.shtml", "note": "EPA model year 2001 Tribute 2WD lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22435.shtml", "note": "EPA model year 2006 Tribute 2WD lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tribute 2WD, Tribute 4WD)."},
+        {"url": "https://www.cars.com/research/mazda-tribute/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tribute",
+      "generation": "Second generation",
+      "years": {"start": 2008, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.3, "fuel": "petrol", "years": {"start": 2008, "end": 2008}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/24091.shtml", "note": "EPA model year 2008 Tribute FWD lists 2.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.5, "fuel": "petrol", "years": {"start": 2009, "end": 2011}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/25640.shtml", "note": "EPA model year 2009 Tribute FWD lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30748.shtml", "note": "EPA model year 2011 Tribute FWD lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 2008, "end": 2009}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/24093.shtml", "note": "EPA model year 2008 Tribute FWD lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/25642.shtml", "note": "EPA model year 2009 Tribute FWD lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tribute 4WD, Tribute FWD)."},
+        {"url": "https://www.cars.com/research/mazda-tribute/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tribute",
+      "generation": "Second generation",
+      "years": {"start": 2008, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "2.3 Atkinson hybrid", "displacement_l": 2.3, "power_kw": 116, "fuel": "petrol-hybrid", "years": {"start": 2008, "end": 2008}, "source": [{"url": "https://www.wardsauto.com/news/archive-wards-mazda-tribute-hybrid-unveiled-in-detroit/769997/", "note": "Initial Tribute Hybrid combined rating; gasoline engine makes 133 hp (155 hp); 2261 cc; 116 kW."}]},
+        {"code": "2.5 Atkinson hybrid", "displacement_l": 2.5, "power_kw": 132, "fuel": "petrol-hybrid", "years": {"start": 2009, "end": 2011}, "source": [{"url": "https://news.mazdausa.com/download/2010-Mazda-Tribute-one-sheet_FINAL.pdf", "note": "Updated Tribute hybrid-electric powertrain rating (177 hp); 2488 cc; 132 kW."}, {"url": "https://news.mazdausa.com/download/2011-Mazda-Tribute-One-Sheet.pdf", "note": "Mazda US lists the 177 hp hybrid-electric powertrain in MY2011."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tribute Hybrid 2WD, Tribute Hybrid 4WD)."},
+        {"url": "https://www.cars.com/research/mazda-tribute/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Tribute",
+      "generation": "Second generation",
+      "years": {"start": 2010, "end": 2011},
+      "markets": ["us"],
+      "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 3.0, "fuel": "flex-fuel", "years": {"start": 2010, "end": 2011}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/29446.shtml", "note": "EPA model year 2010 Tribute FWD FFV lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30747.shtml", "note": "EPA model year 2011 Tribute FWD FFV lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tribute 4WD FFV, Tribute FWD FFV)."},
+        {"url": "https://www.cars.com/research/mazda-tribute/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Xedos 9",
+      "generation": "TA",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.5, "power_kw": 120.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/xedos-9/ta-facelift-2/994366/", "note": "ADAC technical data for Mazda Xedos 9 2.5 V6 Exclusive Automatik (11/00 - 01/03); 2497 cc; 120 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/xedos-9/ta-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    }
+  ]
+}
