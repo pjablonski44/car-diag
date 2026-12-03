@@ -53,6 +53,7 @@ const PEUGEOT_208: &str = "peugeot-208-2021";
 const ENCORE: &str = "buick-encore-2021";
 const V60: &str = "volvo-v60-2015";
 const CR_V_HYBRID: &str = "honda-cr-v-hybrid-2024";
+const FIAT_500E: &str = "fiat-500e-2022";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -782,6 +783,31 @@ fn cr_v_hybrid_decodes_pinned_2024_29_bit_engine_replies() {
     }
 }
 
+#[test]
+fn fiat_500e_decodes_pinned_2022_29_bit_bcm_replies() {
+    let overlay = load_overlay(FIAT_500E, true).unwrap();
+    let (target, _) = read_target(&overlay, "bcm", 0x1004, true).unwrap();
+    assert!(target.addressing.can_29bit);
+    assert_eq!(target.addressing.extended_address, None);
+
+    for (response, volts) in [
+        (&b"18DAF140046210047D\r>"[..], 12.5),
+        (&b"18DAF1400462100489\r>"[..], 13.7),
+        (&b"18DAF140046210048D\r>"[..], 14.1),
+        (&b"18DAF140046210048E\r>"[..], 14.2),
+        (&b"18DAF140046210048F\r>"[..], 14.3),
+    ] {
+        assert_capture(
+            FIAT_500E,
+            "bcm",
+            (0x18da_40f1, 0x18da_f140),
+            0x1004,
+            response,
+            &[("Low-voltage battery voltage", volts, "V")],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -840,6 +866,7 @@ fn capture_backed_overlays_reject_live_use_at_lookup_and_target_selection() {
         ENCORE,
         V60,
         CR_V_HYBRID,
+        FIAT_500E,
     ] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error

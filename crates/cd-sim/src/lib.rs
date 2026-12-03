@@ -366,6 +366,9 @@ impl Vehicle {
                     payload[49..51].copy_from_slice(&1200u16.to_be_bytes());
                     (0x18da_f110, None, "300000", payload)
                 }
+                (true, None, 0x18da_40f1, "221004") => {
+                    (0x18da_f140, None, "300000", vec![0x62, 0x10, 0x04, 0x87])
+                }
                 _ => return "NO DATA".into(),
             };
         if !self.headers

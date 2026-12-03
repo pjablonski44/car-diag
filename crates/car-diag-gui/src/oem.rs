@@ -673,6 +673,14 @@ mod tests {
                 " s",
                 1200.0,
             ),
+            (
+                "fiat-500e-2022",
+                "bcm",
+                0x1004,
+                "Low-voltage battery voltage: ",
+                " V",
+                13.5,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,
