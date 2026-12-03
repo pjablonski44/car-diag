@@ -3840,6 +3840,31 @@ mod tests {
         assert_eq!(v40_d3_codes(2015), ["D5204T6", "D4204T9"]);
         assert_eq!(v40_d3_codes(2018), ["D4204T9", "D4204T16"]);
         assert_eq!(v40_d3_codes(2019), ["D4204T16"]);
+        for (model, fuel, year, kw, code) in [
+            ("S60", Fuel::Petrol, 2006, 191.0, "B5244T5"),
+            ("S60", Fuel::Petrol, 2006, 220.0, "B5254T4"),
+            ("S80", Fuel::Diesel, 2009, 100.0, "D4204T"),
+            ("V70", Fuel::Diesel, 2009, 100.0, "D4204T"),
+            ("S80", Fuel::Diesel, 2013, 100.0, "D5204T7"),
+            ("V70", Fuel::Diesel, 2013, 100.0, "D5204T7"),
+        ] {
+            let codes: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model
+                        && entry.markets.contains(&Market::Eu)
+                        && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| {
+                    engine.power_kw == Some(kw)
+                        && (engine.years.start..=engine.years.end).contains(&year)
+                })
+                .map(|engine| engine.code.as_deref())
+                .collect();
+            assert_eq!(codes, [Some(code)], "{model} {year} {kw} kW");
+        }
     }
 
     #[test]
