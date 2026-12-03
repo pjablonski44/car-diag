@@ -391,6 +391,86 @@ mod tests {
     }
 
     #[test]
+    fn toyota_powertrain_variants_cover_every_catalog_year() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/toyota.json");
+        let catalog = Catalog::load(path).unwrap();
+        for entry in &catalog.entries {
+            for year in entry.years.start..=entry.years.end {
+                assert!(
+                    entry
+                        .engines
+                        .iter()
+                        .flatten()
+                        .any(|engine| (engine.years.start..=engine.years.end).contains(&year)),
+                    "{} {} {:?} {:?} {year}",
+                    entry.model,
+                    entry.generation,
+                    entry.markets,
+                    entry.fuel
+                );
+            }
+        }
+        let powers = |model, market, fuel, year| {
+            let mut ratings: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model && entry.markets.contains(&market) && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .filter_map(|engine| engine.power_kw)
+                .collect();
+            ratings.sort_by(f64::total_cmp);
+            ratings
+        };
+        assert_eq!(
+            powers("bZ4X", Market::Eu, Fuel::Electric, 2025),
+            [123.0, 150.0, 160.0, 165.0, 252.0]
+        );
+        assert_eq!(
+            powers("Camry", Market::Eu, Fuel::PetrolHybrid, 2023),
+            [160.0]
+        );
+        assert_eq!(
+            powers("Camry", Market::Eu, Fuel::PetrolHybrid, 2024),
+            [169.0]
+        );
+        assert_eq!(
+            powers("Mirai", Market::Eu, Fuel::HydrogenFuelCell, 2020),
+            [113.0]
+        );
+        assert_eq!(
+            powers("Mirai", Market::Eu, Fuel::HydrogenFuelCell, 2021),
+            [134.0]
+        );
+        assert_eq!(powers("RAV4 EV", Market::Us, Fuel::Electric, 1998), [50.0]);
+    }
+
+    #[test]
+    fn toyota_proace_city_2020_petrol_codes_match_the_launch_specs() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/toyota.json");
+        let catalog = Catalog::load(path).unwrap();
+        let mut variants: Vec<_> = catalog
+            .entries
+            .iter()
+            .filter(|entry| {
+                entry.model == "Proace City"
+                    && entry.markets == [Market::Eu]
+                    && entry.fuel == Fuel::Petrol
+            })
+            .flat_map(|entry| entry.engines.iter().flatten())
+            .filter(|engine| (engine.years.start..=engine.years.end).contains(&2020))
+            .map(|engine| (engine.code.as_deref(), engine.power_kw))
+            .collect();
+        variants.sort_by_key(|(code, _)| *code);
+        assert_eq!(
+            variants,
+            [(Some("EB2ADT"), Some(81.0)), (Some("EB2ADTS"), Some(96.0))]
+        );
+    }
+
+    #[test]
     fn ford_freestar_2005_matches_the_owner_guide() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
         let catalog = Catalog::load(path).unwrap();
