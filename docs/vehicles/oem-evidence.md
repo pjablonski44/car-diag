@@ -203,6 +203,15 @@ The replay tests reproduce four pinned MY2022 replies, including zero and nonzer
 - **CLI:** `car-diag-cli --sim uds read 069E --overlay ram-1500-2022 --ecu engine`; use `14B1` for temperature.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `ram-1500-2022`, `engine`, and `069E` or `14B1`.
 
+## Fourteenth bundled overlay: 2024 Audi Q4 e-tron
+
+The [2024 Audi Q4 e-tron overlay](../../crates/cd-db/overlays/audi-q4-e-tron-2024.json) uses only UDS `0x22` reads from the climate control module at physical CAN `0x746 → 0x7B0`. DID `2603` reports A/C compressor speed (unsigned byte × 100 rpm); DID `260A` reports outside temperature from the cabin sensor (unsigned byte ÷ 2 − 50 °C). The [pinned Audi OBDb signalset](https://github.com/OBDb/audi-Q4-e-tron/blob/ead0a66f6457db18dd34ae500a6632c3f05e3ea1/signalsets/v3/default.json) defines both layouts, and [MY2024 command support](https://github.com/OBDb/audi-Q4-e-tron/blob/ead0a66f6457db18dd34ae500a6632c3f05e3ea1/tests/test_cases/2024/command_support.yaml) lists both reads.
+
+The replay tests use four Audi MY2024 single-frame replies, which do not require ISO-TP flow-control frames. The source does not identify market, trim, powertrain variant, ECU software, or diagnostic-port access. This does not establish applicability to other MEB vehicles. Live use is blocked; no hardware was tested and no climate controls were added.
+
+- **CLI:** `car-diag-cli --sim uds read 2603 --overlay audi-q4-e-tron-2024 --ecu climate`; use `260A` for temperature.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `audi-q4-e-tron-2024`, `climate`, and `2603` or `260A`.
+
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
 [gts]: https://www.techdoc-toyota.com/api/diagnostic-tools/resource/td4-assets/diagnostic-tools/software-file/7/GTS+%20Independent%20User%20Guide.pdf

@@ -16,6 +16,7 @@ const CX5: &str = "mazda-cx5-2022";
 const WRANGLER: &str = "jeep-wrangler-2020";
 const SIERRA: &str = "gmc-sierra-1500-2022";
 const RAM: &str = "ram-1500-2022";
+const Q4: &str = "audi-q4-e-tron-2024";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -431,6 +432,36 @@ fn ram_decodes_pinned_2022_engine_replies() {
     }
 }
 
+#[test]
+fn q4_decodes_pinned_2024_climate_replies() {
+    for (response, expected) in [
+        (&b"7B00462260309\r>"[..], 900.0),
+        (&b"7B0046226030D\r>"[..], 1300.0),
+    ] {
+        assert_capture(
+            Q4,
+            "climate",
+            (0x746, 0x7b0),
+            0x2603,
+            response,
+            &[("A/C compressor speed", expected, "rpm")],
+        );
+    }
+    for (response, expected) in [
+        (&b"7B00462260A83\r>"[..], 15.5),
+        (&b"7B00462260A87\r>"[..], 17.5),
+    ] {
+        assert_capture(
+            Q4,
+            "climate",
+            (0x746, 0x7b0),
+            0x260a,
+            response,
+            &[("Outside temperature from cabin sensor", expected, "°C")],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -467,7 +498,7 @@ fn assert_capture(
 #[test]
 fn capture_backed_overlays_reject_live_use_at_lookup_and_target_selection() {
     for selector in [
-        IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF, ZOE, CORSA, OUTBACK, CX5, WRANGLER, SIERRA, RAM,
+        IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF, ZOE, CORSA, OUTBACK, CX5, WRANGLER, SIERRA, RAM, Q4,
     ] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error
