@@ -2951,6 +2951,15 @@ mod tests {
             assert_eq!(outputs("Clio", "II", Fuel::Petrol, year), [43.0, 55.0]);
             assert_eq!(outputs("Clio", "II", Fuel::Diesel, year), [48.0]);
         }
+        for year in 2011..=2012 {
+            assert!(engines("Latitude", "1. Generation", Fuel::Petrol, year).is_empty());
+            assert_eq!(
+                outputs("Latitude", "1. Generation", Fuel::FlexFuel, year),
+                [103.0]
+            );
+        }
+        assert_eq!(outputs("Laguna", "III", Fuel::Petrol, 2011), [125.0]);
+        assert_eq!(outputs("Laguna", "III", Fuel::FlexFuel, 2011), [103.0]);
         assert!(!outputs("Captur", "II", Fuel::Petrol, 2020).contains(&103.0));
         for (model, generation) in [("Captur", "II"), ("Symbioz", "1. Generation")] {
             assert!(engines(model, generation, Fuel::PetrolHybrid, 2025)

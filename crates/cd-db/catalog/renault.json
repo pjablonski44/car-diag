@@ -861,7 +861,8 @@
       "fuel": "petrol",
       "engines": [
         {"code": "K4M F8", "displacement_l": 1.6, "power_kw": 81.0, "fuel": "petrol", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/iii/211660/", "note": "ADAC technical data for Renault Laguna 1.6 16V 110 Expression (01/08 - 11/10); motor code K4M F8; 1598 cc; 81 kW maximum output."}]},
-        {"code": "M4R D7", "displacement_l": 2.0, "power_kw": 103.0, "fuel": "petrol", "years": {"start": 2007, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/iii/211659/", "note": "ADAC technical data for Renault Laguna 2.0 16V 140 Dynamique (10/07 - 05/10); motor code M4R D7; 1997 cc; 103 kW maximum output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/iii-facelift/234197/", "note": "ADAC technical data for Renault Laguna 2.0 16V 140 Expression (11/12 - 09/14); motor code M4R D7; 1997 cc; 103 kW maximum output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/iii-facelift/226296/", "note": "ADAC technical data for Renault Laguna 2.0 16V 140 E85 Dynamique (Benzin-Betrieb) (11/10 - 11/12); motor code M4R D7; 1997 cc; 103 kW maximum output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/iii-facelift/243220/", "note": "ADAC technical data for Renault Laguna 2.0 16V 140 Limited (09/14 - 08/15); motor code M4R D7; 1997 cc; 103 kW maximum output."}]},
+        {"code": "M4R D7", "displacement_l": 2, "power_kw": 103, "fuel": "petrol", "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/iii/211659/", "note": "ADAC technical data for Renault Laguna 2.0 16V 140 Dynamique (10/07 - 05/10); motor code M4R D7; 1997 cc; 103 kW maximum output."}]},
+        {"code": "M4R D7", "displacement_l": 2, "power_kw": 103, "fuel": "petrol", "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/iii-facelift/234197/", "note": "ADAC technical data for Renault Laguna 2.0 16V 140 Expression (11/12 - 09/14); motor code M4R D7; 1997 cc; 103 kW maximum output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/iii-facelift/243220/", "note": "ADAC technical data for Renault Laguna 2.0 16V 140 Limited (09/14 - 08/15); motor code M4R D7; 1997 cc; 103 kW maximum output."}]},
         {"code": "F4R J8", "displacement_l": 2.0, "power_kw": 125.0, "fuel": "petrol", "years": {"start": 2007, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/iii-facelift/226274/", "note": "ADAC technical data for Renault Laguna TCe 170 Initiale Automatik (11/10 - 12/13); motor code F4R J8; 1998 cc; 125 kW maximum output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/iii/210602/", "note": "ADAC technical data for Renault Laguna 2.0 16V Turbo Initiale Automatik (10/07 - 06/09); motor code F4R J8; 1998 cc; 125 kW maximum output."}]},
         {"code": "F4R K8", "displacement_l": 2.0, "power_kw": 150.0, "fuel": "petrol", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/iii/219217/", "note": "ADAC technical data for Renault Laguna TCe 205 GT (06/09 - 11/10); motor code F4R K8; 1998 cc; 150 kW maximum output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/laguna/iii/214267/", "note": "ADAC technical data for Renault Laguna 2.0 16V Turbo GT (05/08 - 06/09); motor code F4R K8; 1998 cc; 150 kW maximum output."}]}
       ],
@@ -906,19 +907,6 @@
       "fuel": "flex-fuel",
       "engines": [
         {"code": "M4R H7", "displacement_l": 2.0, "power_kw": 103.0, "fuel": "flex-fuel", "years": {"start": 2011, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/latitude/1generation/226300/", "note": "ADAC technical data for Renault Latitude 2.0 16V 140 E85 Initiale (Ethanol-Betrieb) (01/11 - 11/12); motor code M4R H7; 1997 cc; 103 kW maximum output."}]}
-      ],
-      "source": [
-        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/latitude/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
-      ]
-    },
-    {
-      "model": "Latitude",
-      "generation": "1. Generation",
-      "years": {"start": 2011, "end": 2012},
-      "markets": ["eu"],
-      "fuel": "petrol",
-      "engines": [
-        {"code": "M4R H7", "displacement_l": 2.0, "power_kw": 103.0, "fuel": "petrol", "years": {"start": 2011, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/latitude/1generation/226299/", "note": "ADAC technical data for Renault Latitude 2.0 16V 140 E85 Initiale (Benzin-Betrieb) (01/11 - 11/12); motor code M4R H7; 1997 cc; 103 kW maximum output."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/latitude/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}

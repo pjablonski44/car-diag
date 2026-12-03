@@ -12,6 +12,7 @@ Renault is [rank 16](brands.md). The [catalog](../../crates/cd-db/catalog/renaul
 ## Engine and motor coverage
 
 - French Clio Campus listings restore conventional petrol and diesel coverage to the second-generation Clio for 2006–2008. This is not a complete inventory of Campus trims or its later national sales.
+- ADAC lists separate petrol- and ethanol-mode pages for the same Latitude and Laguna E85 trims. These establish flex-fuel coverage, not conventional petrol. The 2011 Laguna retains the independently documented conventional TCe 170; the conventional 103 kW 2.0 resumes in 2012.
 
 - The EU catalog uses calendar years, so genuinely different engines can overlap in a transition year. Displacement uses actual cc, rounded to 0.1 L with halfway values rounded up. For the Scénic Blue dCi 120 and 150, the Renault handbook's 1,749 cc takes precedence over ADAC's 1,750 cc. ADAC motor codes are recorded as listed; a marketing powertrain name on an electric entry identifies a drive variant, not an OEM motor part number.
 - Renault's German launch material identifies the Arkana TCe 140 and TCe 160 as 12 V mild hybrids, even when the ADAC trim name omits that label. The catalog places them in the hybrid entry, not a second petrol entry. The Captur TCe 140 and TCe 160 micro-hybrids are also separate from the conventional petrol TCe variants; period French evidence places the 140 in 2020.
