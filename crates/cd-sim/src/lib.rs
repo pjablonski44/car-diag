@@ -11,6 +11,8 @@ const TPMS: u16 = 0x750;
 const MS_MODULE: u16 = 0x760;
 const EV_BATTERY_ECU: u16 = 0x7e4;
 const EQB_BATTERY_ECU: u16 = 0x7e5;
+const LEAF_METER_ECU: u16 = 0x743;
+const LEAF_METER_REPLY: u16 = 0x763;
 
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
 pub enum Personality {
@@ -230,12 +232,16 @@ impl Vehicle {
         }
         let count = lines.len();
         for id in targets {
-            if self.filter.is_some_and(|filter| filter != id + 8) {
+            let source = match id {
+                LEAF_METER_ECU => LEAF_METER_REPLY,
+                _ => id + 8,
+            };
+            if self.filter.is_some_and(|filter| filter != source) {
                 continue;
             }
             if let Some(data) = self.ecu(id, command) {
                 lines.extend(self.frame(
-                    id + 8,
+                    source,
                     &data,
                     command == "0902" && self.fault == Some(Fault::TruncatedVin),
                 ));
@@ -248,6 +254,18 @@ impl Vehicle {
     }
 
     fn ecu(&mut self, id: u16, command: &str) -> Option<Vec<u8>> {
+        if id == LEAF_METER_ECU && self.preset != 53 {
+            return match command {
+                "220E01" => Some(vec![0x62, 0x0e, 0x01, 0x00, 0xd4, 0x31]),
+                "220E2D" => {
+                    let mut reply = vec![0; 22];
+                    reply[..3].copy_from_slice(&[0x62, 0x0e, 0x2d]);
+                    reply[17] = 68;
+                    Some(reply)
+                }
+                _ => None,
+            };
+        }
         if id == EQB_BATTERY_ECU && self.preset != 53 {
             return match command {
                 "226050" => Some(vec![0x62, 0x60, 0x50, 0x19, 0x64]),

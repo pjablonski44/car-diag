@@ -8,6 +8,7 @@ const BOLT: &str = "chevrolet-bolt-ev-2017";
 const MACH_E: &str = "ford-mustang-mach-e-2021";
 const EV6: &str = "kia-ev6-2022";
 const EQB: &str = "mercedes-benz-eqb-2024";
+const LEAF: &str = "nissan-leaf-2022";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -206,6 +207,48 @@ fn eqb_decodes_pinned_2024_battery_replies() {
     }
 }
 
+#[test]
+fn leaf_decodes_pinned_2022_meter_replies() {
+    for (response, expected) in [
+        (&b"76306620E01007FBB\r>"[..], 32699.0),
+        (&b"76306620E0100A407\r>"[..], 41991.0),
+    ] {
+        assert_capture(
+            LEAF,
+            "meter",
+            (0x743, 0x763),
+            0x0e01,
+            response,
+            &[("Odometer", expected, "km")],
+        );
+    }
+    for (response, expected) in [
+        (
+            &b"7631016620E2D04240B\r\
+763210D643900000000\r\
+76322000000004C0000\r\
+763230000FFFFFFFFFF\r>"[..],
+            76.0,
+        ),
+        (
+            &b"7631016620E2D0C2412\r\
+763210D64640E000000\r\
+7632200000000640000\r\
+763230000FFFFFFFFFF\r>"[..],
+            100.0,
+        ),
+    ] {
+        assert_capture(
+            LEAF,
+            "meter",
+            (0x743, 0x763),
+            0x0e2d,
+            response,
+            &[("Displayed state of charge", expected, "%")],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -241,7 +284,7 @@ fn assert_capture(
 
 #[test]
 fn ev_overlays_reject_live_use_at_lookup_and_target_selection() {
-    for selector in [IONIQ5, BOLT, MACH_E, EV6, EQB] {
+    for selector in [IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error
             .to_string()

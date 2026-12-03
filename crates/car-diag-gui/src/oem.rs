@@ -508,6 +508,7 @@ mod tests {
                 " %",
                 65.0,
             ),
+            ("nissan-leaf-2022", "meter", 0x0e2d, charge, " %", 68.0),
         ] {
             let (rows, result) = execute(
                 &mut adapter,
