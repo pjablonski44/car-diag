@@ -440,15 +440,18 @@
     {
       "model": "Octavia",
       "generation": "1. Generation",
-      "years": {"start": 2004, "end": 2010},
+      "years": {"start": 2001, "end": 2010},
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
         {"code": "BCA", "displacement_l": 1.4, "power_kw": 55.0, "fuel": "petrol", "years": {"start": 2004, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/octavia/1generation-facelift/200253/", "note": "ADAC technical data for Skoda Octavia 1.4 Tour (09/04 - 07/10); motor code BCA; 1390 cc; 55 kW maximum output."}]},
-        {"code": "BFQ", "displacement_l": 1.6, "power_kw": 75.0, "fuel": "petrol", "years": {"start": 2004, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/octavia/1generation-facelift/200254/", "note": "ADAC technical data for Skoda Octavia 1.6 Tour (09/04 - 07/10); motor code BFQ; 1595 cc; 75 kW maximum output."}]}
+        {"code": "BFQ", "displacement_l": 1.6, "power_kw": 75.0, "fuel": "petrol", "years": {"start": 2004, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/octavia/1generation-facelift/200254/", "note": "ADAC technical data for Skoda Octavia 1.6 Tour (09/04 - 07/10); motor code BFQ; 1595 cc; 75 kW maximum output."}]},
+        {"code": "AUM", "displacement_l": 1.8, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2001, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/octavia/1generation-facelift/992997/", "note": "ADAC dates the Octavia 1.8 Turbo Combi from September 2000 to September 2004 and lists AUM, 1781 cc and 110 kW; clipped to the catalog window."}]},
+        {"code": "AUQ", "displacement_l": 1.8, "power_kw": 132.0, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.autobild.de/marken-modelle/skoda/octavia-rs/1/", "note": "Auto Bild dates German Octavia RS liftback production from June 2001 to October 2005 and lists 1781 cc."}, {"url": "https://workshop-manuals.com/skoda/octavia-mk1/drive_unit/1.8_ltr./132_kw_engine_mechanical_components/technical_data/technical_data/", "note": "Octavia workshop specifications identify the AUQ as 1781 cc and 132 kW."}]}
       ],
       "source": [
-        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/octavia/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/skoda/octavia/1generation-facelift/", "note": "ADAC German-market first-generation facelift and Tour listings, including the 2001 Octavia RS liftback."},
+        {"url": "https://www.autobild.de/marken-modelle/skoda/octavia-rs/1/", "note": "German model archive dates first-generation Octavia RS liftback production from 2001 through 2005."}
       ]
     },
     {

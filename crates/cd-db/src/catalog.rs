@@ -2714,6 +2714,21 @@ mod tests {
             outputs
         };
 
+        for year in 2001..=2003 {
+            let early = engines("Octavia", "1. Generation", Fuel::Petrol, year);
+            for (code, power) in [("AUM", 110.0), ("AUQ", 132.0)] {
+                assert!(
+                    early
+                        .iter()
+                        .any(|engine| engine.code.as_deref() == Some(code)
+                            && engine.displacement_l == Some(1.8)
+                            && engine.power_kw == Some(power)),
+                    "first-generation Octavia {year} {code}"
+                );
+            }
+        }
+        assert!(!outputs("Octavia", "1. Generation", Fuel::Petrol, 2006).contains(&132.0));
+
         for (model, generation, fuel, year, expected) in [
             ("Citigo", "1. Generation", Fuel::Electric, 2020, &[61.0][..]),
             ("Rapid", "2. Generation", Fuel::Diesel, 2012, &[77.0][..]),
