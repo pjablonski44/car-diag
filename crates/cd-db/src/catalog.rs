@@ -2458,37 +2458,16 @@ mod tests {
     }
 
     #[test]
-    fn tesla_motor_variants_and_vin_notes_cover_catalog_years() {
+    fn tesla_motor_variants_cover_every_catalog_year() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/tesla.json");
         let catalog = Catalog::load(path).unwrap();
         for entry in &catalog.entries {
             for year in entry.years.start..=entry.years.end {
-                let note_only = entry.markets == [Market::Us]
-                    && match entry.model.as_str() {
-                        "Model 3" => year == 2021,
-                        "Model S" => matches!(year, 2017 | 2018 | 2020),
-                        "Model X" => (2016..=2021).contains(&year),
-                        "Model Y" => matches!(year, 2023 | 2025),
-                        _ => false,
-                    };
                 assert!(
                     entry.engines.iter().flatten().any(|engine| {
                         engine.displacement_l.is_none()
                             && (engine.years.start..=engine.years.end).contains(&year)
-                    }) || note_only
-                        && entry.source.iter().any(|source| {
-                            let Some((range, note)) = source
-                                .note
-                                .strip_prefix("MY")
-                                .and_then(|note| note.split_once(": "))
-                            else {
-                                return false;
-                            };
-                            let (start, end) = range.split_once('–').unwrap_or((range, range));
-                            note.starts_with("Tesla identifies VIN position 8")
-                                && (start.parse::<u16>().unwrap()..=end.parse::<u16>().unwrap())
-                                    .contains(&year)
-                        }),
+                    }),
                     "{:?} {} {year}",
                     entry.markets,
                     entry.model
@@ -2501,11 +2480,13 @@ mod tests {
             (Market::Us, "Cybertruck", 2024, &[447.0, 630.0][..]),
             (Market::Us, "Cybertruck", 2025, &[235.0, 447.0, 630.0][..]),
             (Market::Us, "Model S", 2022, &[500.0, 761.0][..]),
-            (Market::Us, "Model X", 2021, &[][..]),
+            (Market::Us, "Model X", 2021, &[386.0][..]),
             (Market::Us, "Model X", 2022, &[500.0, 761.0][..]),
             (Market::Us, "Model 3", 2020, &[147.0, 188.0, 211.0][..]),
+            (Market::Us, "Model 3", 2021, &[211.0, 258.0, 336.0][..]),
             (Market::Us, "Model 3", 2024, &[192.0, 225.0, 380.0][..]),
             (Market::Us, "Model Y", 2020, &[286.0, 318.0][..]),
+            (Market::Us, "Model Y", 2025, &[220.0, 286.0, 340.0][..]),
         ] {
             let mut outputs: Vec<_> = catalog
                 .entries
