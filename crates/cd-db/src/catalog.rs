@@ -4140,6 +4140,65 @@ mod tests {
     }
 
     #[test]
+    fn citroen_powertrain_variants_cover_every_catalog_year() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/citroen.json");
+        let catalog = Catalog::load(path).unwrap();
+        for entry in &catalog.entries {
+            for year in entry.years.start..=entry.years.end {
+                assert!(
+                    entry
+                        .engines
+                        .iter()
+                        .flatten()
+                        .any(|engine| { (engine.years.start..=engine.years.end).contains(&year) }),
+                    "{} {} {:?} {year}",
+                    entry.model,
+                    entry.generation,
+                    entry.fuel,
+                );
+            }
+        }
+
+        let powers = |model: &str, fuel, year| {
+            let mut powers: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| entry.model == model && entry.fuel == fuel)
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .filter_map(|engine| engine.power_kw)
+                .collect();
+            powers.sort_by(f64::total_cmp);
+            powers.dedup();
+            powers
+        };
+        for (model, fuel, year, expected) in [
+            ("Berlingo", Fuel::Electric, 2013, &[49.0][..]),
+            ("Berlingo", Fuel::Electric, 2021, &[100.0]),
+            ("C-Elysee", Fuel::Diesel, 2012, &[68.0]),
+            ("C-Elysee", Fuel::Diesel, 2017, &[73.0]),
+            ("C4", Fuel::Electric, 2022, &[100.0]),
+            ("C4", Fuel::Electric, 2023, &[100.0, 115.0]),
+            ("C4 X", Fuel::Electric, 2023, &[100.0, 115.0]),
+            ("C4 X", Fuel::PetrolHybrid, 2024, &[100.0]),
+            ("C4 X", Fuel::PetrolHybrid, 2025, &[107.0]),
+            ("C5 Aircross", Fuel::PetrolPlugInHybrid, 2021, &[165.0]),
+            ("DS 5", Fuel::DieselHybrid, 2014, &[147.0]),
+            ("Jumper", Fuel::Cng, 2004, &[71.0]),
+            ("Jumper", Fuel::Electric, 2024, &[90.0, 100.0, 205.0]),
+            ("Jumper", Fuel::Electric, 2025, &[205.0]),
+            ("Jumpy", Fuel::HydrogenFuelCell, 2021, &[100.0]),
+            ("Saxo", Fuel::Electric, 2003, &[20.0]),
+        ] {
+            assert_eq!(powers(model, fuel, year), expected, "{model} {year}");
+        }
+        assert!(!catalog
+            .entries
+            .iter()
+            .any(|entry| entry.model == "Xantia" && entry.fuel == Fuel::Diesel));
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
