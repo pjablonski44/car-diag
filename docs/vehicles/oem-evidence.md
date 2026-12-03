@@ -212,6 +212,15 @@ The replay tests use four Audi MY2024 single-frame replies, which do not require
 - **CLI:** `car-diag-cli --sim uds read 2603 --overlay audi-q4-e-tron-2024 --ecu climate`; use `260A` for temperature.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `audi-q4-e-tron-2024`, `climate`, and `2603` or `260A`.
 
+## Fifteenth bundled overlay: 2021 Škoda Enyaq
+
+The [2021 Škoda Enyaq overlay](../../crates/cd-db/overlays/skoda-enyaq-2021.json) uses only UDS `0x22` reads from the climate control module at physical CAN `0x746 → 0x7B0`. DIDs `260C` and `260D` report the front left and front right deflector temperatures in °C. Each uses one unsigned byte multiplied by 0.333, as specified in the [pinned Enyaq OBDb signalset](https://github.com/OBDb/Skoda-Enyaq/blob/62294bb80cfe6c2bcac7eddc8096fdb0ac733824/signalsets/v3/default.json). [MY2021 command support](https://github.com/OBDb/Skoda-Enyaq/blob/62294bb80cfe6c2bcac7eddc8096fdb0ac733824/tests/test_cases/2021/command_support.yaml) lists both reads; the single-frame replies need no ISO-TP flow-control frames.
+
+The replay tests use four Enyaq MY2021 replies, not Audi fixtures. Sharing the simulator's climate CAN pair with the Q4 e-tron does not establish coverage across MEB models. The source does not identify market, trim, powertrain variant, ECU software, or diagnostic-port access. Live use is blocked, no hardware was tested, and no climate settings or controls were added.
+
+- **CLI:** `car-diag-cli --sim uds read 260C --overlay skoda-enyaq-2021 --ecu climate`; use `260D` for the right deflector.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `skoda-enyaq-2021`, `climate`, and `260C` or `260D`.
+
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
 [gts]: https://www.techdoc-toyota.com/api/diagnostic-tools/resource/td4-assets/diagnostic-tools/software-file/7/GTS+%20Independent%20User%20Guide.pdf

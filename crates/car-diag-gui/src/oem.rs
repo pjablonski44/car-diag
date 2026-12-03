@@ -573,6 +573,14 @@ mod tests {
                 " rpm",
                 1200.0,
             ),
+            (
+                "skoda-enyaq-2021",
+                "climate",
+                0x260c,
+                "Front left deflector temperature: ",
+                " °C",
+                33.3,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,
