@@ -19,6 +19,7 @@ const RAM: &str = "ram-1500-2022";
 const Q4: &str = "audi-q4-e-tron-2024";
 const ENYAQ: &str = "skoda-enyaq-2021";
 const BORN: &str = "cupra-born-2022";
+const LEON: &str = "seat-leon-2018";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -535,6 +536,36 @@ fn born_decodes_pinned_2022_climate_replies() {
     }
 }
 
+#[test]
+fn leon_decodes_pinned_2018_pedal_sensor_replies() {
+    for (response, expected) in [
+        (&b"7E80562102A0E98\r>"[..], 747.2),
+        (&b"7E80562102A0E9E\r>"[..], 748.4),
+    ] {
+        assert_capture(
+            LEON,
+            "engine",
+            (0x7e0, 0x7e8),
+            0x102a,
+            response,
+            &[("Accelerator pedal sensor 1 voltage", expected, "mV")],
+        );
+    }
+    for (response, expected) in [
+        (&b"7E80562102B0727\r>"[..], 366.2),
+        (&b"7E80562102B072D\r>"[..], 367.4),
+    ] {
+        assert_capture(
+            LEON,
+            "engine",
+            (0x7e0, 0x7e8),
+            0x102b,
+            response,
+            &[("Accelerator pedal sensor 2 voltage", expected, "mV")],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -572,7 +603,7 @@ fn assert_capture(
 fn capture_backed_overlays_reject_live_use_at_lookup_and_target_selection() {
     for selector in [
         IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF, ZOE, CORSA, OUTBACK, CX5, WRANGLER, SIERRA, RAM, Q4,
-        ENYAQ, BORN,
+        ENYAQ, BORN, LEON,
     ] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error
