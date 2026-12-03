@@ -17,6 +17,7 @@ const WRANGLER: &str = "jeep-wrangler-2020";
 const SIERRA: &str = "gmc-sierra-1500-2022";
 const RAM: &str = "ram-1500-2022";
 const Q4: &str = "audi-q4-e-tron-2024";
+const ENYAQ: &str = "skoda-enyaq-2021";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -462,6 +463,36 @@ fn q4_decodes_pinned_2024_climate_replies() {
     }
 }
 
+#[test]
+fn enyaq_decodes_pinned_2021_deflector_temperature_replies() {
+    for (response, expected) in [
+        (&b"7B00462260C86\r>"[..], 44.622),
+        (&b"7B00462260C92\r>"[..], 48.618),
+    ] {
+        assert_capture(
+            ENYAQ,
+            "climate",
+            (0x746, 0x7b0),
+            0x260c,
+            response,
+            &[("Front left deflector temperature", expected, "°C")],
+        );
+    }
+    for (response, expected) in [
+        (&b"7B00462260D82\r>"[..], 43.29),
+        (&b"7B00462260D84\r>"[..], 43.956),
+    ] {
+        assert_capture(
+            ENYAQ,
+            "climate",
+            (0x746, 0x7b0),
+            0x260d,
+            response,
+            &[("Front right deflector temperature", expected, "°C")],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -499,6 +530,7 @@ fn assert_capture(
 fn capture_backed_overlays_reject_live_use_at_lookup_and_target_selection() {
     for selector in [
         IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF, ZOE, CORSA, OUTBACK, CX5, WRANGLER, SIERRA, RAM, Q4,
+        ENYAQ,
     ] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error

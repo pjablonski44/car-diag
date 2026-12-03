@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "skoda-enyaq-2021",
+  "vehicle": {
+    "make": "Škoda",
+    "model": "Enyaq",
+    "year": 2021,
+    "engine": "Electric powertrain variant unverified"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb MY2021 Škoda Enyaq command support: https://github.com/OBDb/Skoda-Enyaq/blob/62294bb80cfe6c2bcac7eddc8096fdb0ac733824/tests/test_cases/2021/command_support.yaml. Market, trim, powertrain variant and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "climate",
+      "name": "Climate control module",
+      "bus": "hs-can",
+      "request_id": 1862,
+      "response_id": 1968,
+      "dids": [
+        {
+          "did": 9740,
+          "description": "Front left deflector temperature",
+          "hints": ["This is a climate control module reading, not the cabin temperature or setpoint."],
+          "source": "OBDb MY2021 capture: https://github.com/OBDb/Skoda-Enyaq/blob/62294bb80cfe6c2bcac7eddc8096fdb0ac733824/tests/test_cases/2021/commands/746.7B0.22260C%7Cfc%3D1.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Front left deflector temperature", "unit": "°C", "offset": 0, "width": 1, "scale": 0.333, "bias": 0}
+          ]
+        },
+        {
+          "did": 9741,
+          "description": "Front right deflector temperature",
+          "hints": ["This is a climate control module reading, not the cabin temperature or setpoint."],
+          "source": "OBDb MY2021 capture: https://github.com/OBDb/Skoda-Enyaq/blob/62294bb80cfe6c2bcac7eddc8096fdb0ac733824/tests/test_cases/2021/commands/746.7B0.22260D%7Cfc%3D1.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Front right deflector temperature", "unit": "°C", "offset": 0, "width": 1, "scale": 0.333, "bias": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}
