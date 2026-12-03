@@ -221,6 +221,15 @@ The replay tests use four Enyaq MY2021 replies, not Audi fixtures. Sharing the s
 - **CLI:** `car-diag-cli --sim uds read 260C --overlay skoda-enyaq-2021 --ecu climate`; use `260D` for the right deflector.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `skoda-enyaq-2021`, `climate`, and `260C` or `260D`.
 
+## Sixteenth bundled overlay: 2022 Cupra Born
+
+The [2022 Cupra Born overlay](../../crates/cd-db/overlays/cupra-born-2022.json) uses only UDS `0x22` reads at the climate control module's physical CAN pair `0x746 → 0x7B0`. DID `2607` reads the radiator fan's commanded duty (first data byte × 0.4%); it neither controls the fan nor reports actual fan speed. DID `27C4` reads windshield temperature (first data byte × 0.576 − 38.8 °C) and interior humidity (fifth data byte ÷ 2%). The [pinned Cupra OBDb signalset](https://github.com/OBDb/Cupra-Born/blob/f97307e1f6c55565c325df46f4a5dfe5303fa069/signalsets/v3/default.json) defines the decoders, and [MY2022 command support](https://github.com/OBDb/Cupra-Born/blob/f97307e1f6c55565c325df46f4a5dfe5303fa069/tests/test_cases/2022/command_support.yaml) lists both reads.
+
+The tests replay two single-frame duty replies and two multi-frame temperature/humidity replies from the MY2022 Born fixtures. The simulator shares the climate CAN pair with the Audi and Škoda overlays, but the source does not establish compatibility across MEB models or identify the captured vehicle's market, trim, powertrain variant, ECU software, or diagnostic-port access. Live use is blocked and no hardware was tested.
+
+- **CLI:** `car-diag-cli --sim uds read 27C4 --overlay cupra-born-2022 --ecu climate`; use `2607` for the duty readback.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `cupra-born-2022`, `climate`, and `2607` or `27C4`.
+
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
 [gts]: https://www.techdoc-toyota.com/api/diagnostic-tools/resource/td4-assets/diagnostic-tools/software-file/7/GTS+%20Independent%20User%20Guide.pdf
