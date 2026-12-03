@@ -94,6 +94,8 @@
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
+        {"displacement_l": 1.2, "fuel": "petrol", "power_kw": 53, "years": {"start": 2006, "end": 2007}, "source": [{"url": "https://www.netcarshow.com/chevrolet/2006-aveo_sedan/", "note": "Archived Chevrolet launch specifications for the 2006 European sedan distinguish its 53 and 69 kW petrol engines."}, {"url": "https://www.mz.de/leben/auto/chevrolet-aveo-stufenheck-fur-rechner-2676238", "note": "Contemporary German launch coverage of the 2006 Chevrolet-badged sedan."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 69, "years": {"start": 2006, "end": 2007}, "source": [{"url": "https://www.netcarshow.com/chevrolet/2006-aveo_sedan/", "note": "Archived Chevrolet launch specifications for the 2006 European sedan distinguish its 53 and 69 kW petrol engines."}, {"url": "https://www.mz.de/leben/auto/chevrolet-aveo-stufenheck-fur-rechner-2676238", "note": "Contemporary German launch coverage of the 2006 Chevrolet-badged sedan."}, {"url": "https://www.autokosten.net/chevrolet/aveo-stufenheck/aveo-1-4/aveo-stufenheck-03-06-06-11_14/technische-daten", "note": "Dated German sedan variant lists 1399 cc and 69 kW starting March 2006."}]},
         {"displacement_l": 1.2, "fuel": "petrol", "years": {"start": 2008, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/aveo/1generation/213726/", "note": "ADAC dates the German variant and identifies its nominal displacement: Chevrolet Aveo 1.2 LS (3-Türer) (06/08 - 01/11)."}]},
         {"displacement_l": 1.4, "fuel": "petrol", "years": {"start": 2008, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/aveo/1generation/213727/", "note": "ADAC dates the German variant and identifies its nominal displacement: Chevrolet Aveo 1.4 LT (3-Türer) (06/08 - 01/11)."}]}
       ],
@@ -208,6 +210,15 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 215, "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2022/jul/0718-blazerev.html", "note": "Chevrolet's first-generation launch release defines the drivetrain configurations; dated retail sources establish actual 2024 availability."}, {"url": "https://www.caranddriver.com/chevrolet/blazer-ev-2024", "note": "Dated 2024 retail lineup includes 288 hp AWD and 340 hp RWD; the planned first-year FWD and SS are not included."}]},
+        {"fuel": "electric", "power_kw": 254, "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2022/jul/0718-blazerev.html", "note": "Chevrolet's first-generation launch release defines the drivetrain configurations; dated retail sources establish actual 2024 availability."}, {"url": "https://www.caranddriver.com/chevrolet/blazer-ev-2024", "note": "Dated 2024 retail lineup includes 288 hp AWD and 340 hp RWD; the planned first-year FWD and SS are not included."}]},
+        {"fuel": "electric", "power_kw": 371, "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://www.gmupfitter.com/wp-content/uploads/2023/12/2024-BLAZER-EV-9C1-Municipal-Specification-Guide-V4-3.pdf", "note": "GM publishes a separate MY2024 Blazer EV police configuration."}, {"url": "https://gmauthority.com/blog/2024/08/2024-chevy-blazer-ev-ppv-now-shipping-to-police-departments-across-the-country/", "note": "Contemporary fleet shipment coverage documents the 498 hp AWD police powertrain."}]},
+        {"fuel": "electric", "power_kw": 164, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://gmauthority.com/blog/2024/09/2025-chevy-blazer-ev-rs-rwd-gets-output-and-range-increases/", "note": "MY2025 technical table distinguishes 220 hp FWD, 300 hp AWD and 365 hp RWD."}, {"url": "https://www.edmunds.com/chevrolet/blazer-ev/2025/trims/", "note": "MY2025 retail trim specifications distinguish FWD, AWD and RWD configurations."}]},
+        {"fuel": "electric", "power_kw": 224, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://gmauthority.com/blog/2024/09/2025-chevy-blazer-ev-rs-rwd-gets-output-and-range-increases/", "note": "MY2025 technical table distinguishes 220 hp FWD, 300 hp AWD and 365 hp RWD."}, {"url": "https://www.edmunds.com/chevrolet/blazer-ev/2025/trims/", "note": "MY2025 retail trim specifications distinguish FWD, AWD and RWD configurations."}]},
+        {"fuel": "electric", "power_kw": 272, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://gmauthority.com/blog/2024/09/2025-chevy-blazer-ev-rs-rwd-gets-output-and-range-increases/", "note": "MY2025 technical table distinguishes 220 hp FWD, 300 hp AWD and 365 hp RWD."}, {"url": "https://www.edmunds.com/chevrolet/blazer-ev/2025/trims/", "note": "MY2025 retail trim specifications distinguish FWD, AWD and RWD configurations."}]},
+        {"fuel": "electric", "power_kw": 459, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.gm.com/home.detail.html/Pages/topic/us/en/2025/apr/0422-history-chevy-ss.html", "note": "GM documents the 2025 Blazer EV SS and its peak Wide Open Watts output."}, {"url": "https://www.caranddriver.com/chevrolet/blazer-ev-2025", "note": "US road test specifies 615 hp combined peak output for the SS."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Blazer EV AWD, Blazer EV AWD SS, Blazer EV FWD)."},
         {"url": "https://www.cars.com/research/chevrolet-blazer_ev/", "note": "US nameplate and series history."}
@@ -220,6 +231,7 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
+        {"fuel": "electric", "power_kw": 150, "years": {"start": 2022, "end": 2022}, "source": [{"url": "https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2021/feb/0214-boltev-bolteuv-specifications.html", "note": "Chevrolet publishes 150 kW peak drive output for both MY2022 Bolt models."}]},
         {"power_kw": 150, "fuel": "electric", "years": {"start": 2023, "end": 2023}, "source": [{"url": "https://media.chevrolet.com/content/dam/Media/images/US/Vehicles/Chevrolet/Cars/BoltEUV/2023/2023-Chevrolet-Bolt-EUV-062422.pdf", "note": "Chevrolet's 2023 specifications rate the single drive motor at 150 kW."}]}
       ],
       "source": [
@@ -234,6 +246,7 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
+        {"fuel": "electric", "power_kw": 150, "years": {"start": 2017, "end": 2022}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/02/Chevrolet-Bolt-2017-USA.pdf", "note": "Chevrolet MY2017 US brochure rates the drive unit at 150 kW."}, {"url": "https://www.centuryu.com/uploads/1/4/4/6/144698822/2018_bolt_ev.pdf", "note": "Chevrolet MY2018 brochure documents the 200 hp electric drive."}, {"url": "https://gmauthority.com/blog/wp-content/uploads/2018/05/2019-Chevrolet-Bolt-EV-Order-Guide-May-4-2018.pdf", "note": "Chevrolet MY2019 order guide lists 150 kW and 200 hp."}, {"url": "https://filedn.com/l8OQOK51ql1J391d2ApmLb0/arq/bolt-ev/2020-boltev-brochure.pdf", "note": "Chevrolet MY2020 electric drive specifications."}, {"url": "https://cdn.dealereprocess.org/cdn/brochures/chevrolet/2021-boltev.pdf", "note": "Chevrolet MY2021 brochure confirms the 200 hp drive output."}, {"url": "https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2021/feb/0214-boltev-bolteuv-specifications.html", "note": "Chevrolet publishes 150 kW peak drive output for both MY2022 Bolt models."}]},
         {"power_kw": 150, "fuel": "electric", "years": {"start": 2023, "end": 2023}, "source": [{"url": "https://media.chevrolet.com/content/dam/Media/images/US/Vehicles/Chevrolet/Cars/BoltEV/2023/2023-Chevrolet-Bolt-EV-062422.pdf", "note": "Chevrolet's 2023 specifications rate the single drive motor at 150 kW."}]}
       ],
       "source": [
@@ -306,6 +319,10 @@
       "years": {"start": 2001, "end": 2002},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.8, "fuel": "petrol", "power_kw": 142, "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/camaro/4generation/100151/", "note": "German 3791 cc V6 at 142 kW, May 2001–April 2002."}]},
+        {"displacement_l": 5.7, "fuel": "petrol", "power_kw": 212, "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/camaro/4generation/100155/", "note": "German 5666 cc Z28 V8 at 212 kW, May 2001–April 2002."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/camaro/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -687,6 +704,9 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "LT2", "displacement_l": 6.2, "fuel": "petrol-hybrid", "power_kw": 473, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.chevroleteurope.com/en/chevrolet/newsroom.detail.html/Pages/news/eur/en/chevrolet/2025/06-06-Chevrolet-Corvette-E-Ray.html", "note": "Chevrolet documents the 2025 European E-Ray launch and the LT2 V8."}, {"url": "https://www.chevroleteurope.com/eu-en/corvette/e-ray/specifications", "note": "Chevrolet Europe rates combined E-Ray propulsion at 473 kW, not the 354 kW combustion engine or 119 kW front motor alone."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/corvette/c8/341298/", "note": "European E-Ray technical data confirm 6162 cc."}]}
+      ],
       "source": [
         {"url": "https://news.chevroleteurope.com/en/chevrolet/newsroom.detail.html/Pages/news/eur/en/chevrolet/2025/06-06-Chevrolet-Corvette-E-Ray.html", "note": "Chevrolet Europe's 2025 C8 E-Ray launch and non-plug-in hybrid powertrain."},
         {"url": "https://www.chevroleteurope.com/de-de/corvette/e-ray", "note": "German-market E-Ray listing."}
@@ -786,8 +806,11 @@
       "markets": ["eu"],
       "fuel": "diesel",
       "engines": [
-        {"displacement_l": 1.7, "fuel": "diesel", "years": {"start": 2012, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation-facelift/233599/", "note": "ADAC dates the German variant and identifies its nominal displacement: Chevrolet Cruze 1.7 D LT+ (09/12 - 10/13)."}]},
-        {"displacement_l": 2.0, "fuel": "diesel", "years": {"start": 2011, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation-facelift/233602/", "note": "ADAC dates the German variant and identifies its nominal displacement: Chevrolet Cruze 2.0 D LTZ (09/12 - 10/13)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation/229318/", "note": "ADAC dates the German variant and identifies its nominal displacement: Chevrolet Cruze 2.0 D LTZ (07/11 - 09/12)."}]}
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 92, "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://de.motor1.com/news/165583/chevrolet-gibt-die-preise-fur-den-cruze-bekannt/", "note": "Contemporary German Chevrolet Cruze launch coverage documents the 2009 lineup."}, {"url": "https://www.autoscout24.at/auto/technische-daten/chevrolet/cruze/cruze-2-0-vcdi-ls-limousine-diesel-17660/", "note": "Early European Cruze 2.0 VCDi LS, 1991 cc and 92 kW."}, {"url": "https://www.autoplenum.de/auto/chevrolet/cruze/limousine-2009/2-0-td-125-ps", "note": "German 125 PS version documents the early sedan diesel lineup."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 110, "years": {"start": 2009, "end": 2011}, "source": [{"url": "https://de.motor1.com/news/165583/chevrolet-gibt-die-preise-fur-den-cruze-bekannt/", "note": "Contemporary German Chevrolet Cruze launch coverage documents the 2009 lineup."}, {"url": "https://www.autokosten.net/chevrolet/cruze-stufenheck/cruze-2-0-d/cruze-stufenheck-05-09-09-12_12/technische-daten", "note": "German 150 PS sedan diesel technical data and sales dates, 1991 cc."}]},
+        {"code": "A17DTE", "displacement_l": 1.7, "fuel": "diesel", "power_kw": 81, "years": {"start": 2013, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation-facelift/238639/", "note": "German 1686 cc and 81 kW A17DTE, October 2013–August 2014."}]},
+        {"code": "A17DTS", "displacement_l": 1.7, "fuel": "diesel", "power_kw": 96, "years": {"start": 2012, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation-facelift/238640/", "note": "German 1686 cc and 96 kW A17DTS, October 2013–August 2014."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation-facelift/233599/", "note": "ADAC dates the German variant and identifies its nominal displacement: Chevrolet Cruze 1.7 D LT+ (09/12 - 10/13)."}]},
+        {"code": "Z20D1", "displacement_l": 2, "fuel": "diesel", "power_kw": 120, "years": {"start": 2011, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation-facelift/239747/", "note": "German 1998 cc and 120 kW Z20D1, December 2013–August 2014."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation-facelift/233602/", "note": "ADAC dates the German variant and identifies its nominal displacement: Chevrolet Cruze 2.0 D LTZ (09/12 - 10/13)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation/229318/", "note": "ADAC dates the German variant and identifies its nominal displacement: Chevrolet Cruze 2.0 D LTZ (07/11 - 09/12)."}]}
       ],
       "source": [
         {"url": "https://de.motor1.com/news/165583/chevrolet-gibt-die-preise-fur-den-cruze-bekannt/", "note": "Period German launch pricing confirms the 2.0 L diesel for May 2009."},
@@ -803,9 +826,10 @@
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
+        {"code": "F16D4", "displacement_l": 1.6, "fuel": "petrol", "power_kw": 83, "years": {"start": 2009, "end": 2011}, "source": [{"url": "https://de.motor1.com/news/165583/chevrolet-gibt-die-preise-fur-den-cruze-bekannt/", "note": "Contemporary German Chevrolet Cruze launch coverage documents the 2009 lineup."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation/217922/", "note": "German 1598 cc, 83 kW F16D4, May 2009–January 2011."}]},
+        {"displacement_l": 1.8, "fuel": "petrol", "power_kw": 104, "years": {"start": 2009, "end": 2012}, "source": [{"url": "https://de.motor1.com/news/165583/chevrolet-gibt-die-preise-fur-den-cruze-bekannt/", "note": "Contemporary German Chevrolet Cruze launch coverage documents the 2009 lineup."}, {"url": "https://www.autoweek.nl/auto/52267/chevrolet-cruze-1-8-ls/", "note": "Delivered in the Netherlands from 2009 to 2012; 1796 cc and 104 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation/229315/", "note": "ADAC dates the German variant and identifies its nominal displacement: Chevrolet Cruze 1.8 LT (07/11 - 09/12)."}]},
         {"displacement_l": 1.4, "fuel": "petrol", "years": {"start": 2013, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation-facelift/238636/", "note": "ADAC dates the German variant and identifies its nominal displacement: Chevrolet Cruze 1.4 S/S LS (10/13 - 08/14)."}]},
-        {"displacement_l": 1.6, "fuel": "petrol", "years": {"start": 2011, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation-facelift/233598/", "note": "ADAC dates the German variant and identifies its nominal displacement: Chevrolet Cruze 1.6 LS+ (09/12 - 10/13)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation/229313/", "note": "ADAC dates the German variant and identifies its nominal displacement: Chevrolet Cruze 1.6 LS (07/11 - 09/12)."}]},
-        {"displacement_l": 1.8, "fuel": "petrol", "years": {"start": 2011, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation/229315/", "note": "ADAC dates the German variant and identifies its nominal displacement: Chevrolet Cruze 1.8 LT (07/11 - 09/12)."}]}
+        {"displacement_l": 1.6, "fuel": "petrol", "years": {"start": 2011, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation-facelift/233598/", "note": "ADAC dates the German variant and identifies its nominal displacement: Chevrolet Cruze 1.6 LS+ (09/12 - 10/13)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation/229313/", "note": "ADAC dates the German variant and identifies its nominal displacement: Chevrolet Cruze 1.6 LS (07/11 - 09/12)."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/cruze/1generation/217922/", "note": "ADAC dates the German 1.6 L petrol sedan from May 2009 to January 2011."},
@@ -1008,6 +1032,12 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 159, "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2024/may/0514-equinoxev.html", "note": "Chevrolet documents MY2024 ratings of 213 hp FWD and 288 hp combined AWD."}]},
+        {"fuel": "electric", "power_kw": 215, "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2024/may/0514-equinoxev.html", "note": "Chevrolet documents MY2024 ratings of 213 hp FWD and 288 hp combined AWD."}]},
+        {"fuel": "electric", "power_kw": 164, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://insideevs.com/news/728457/2025-chevrolet-equinox-ev-pricing/", "note": "Quotes GM's MY2025 figures of 220 hp FWD and 300 hp combined AWD."}, {"url": "https://www.cars.com/research/chevrolet-equinox_ev/", "note": "Dated 2025 US trim overview corroborates both ratings."}]},
+        {"fuel": "electric", "power_kw": 224, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://insideevs.com/news/728457/2025-chevrolet-equinox-ev-pricing/", "note": "Quotes GM's MY2025 figures of 220 hp FWD and 300 hp combined AWD."}, {"url": "https://www.cars.com/research/chevrolet-equinox_ev/", "note": "Dated 2025 US trim overview corroborates both ratings."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Equinox EV AWD, Equinox EV AWD (11 kW Charger), Equinox EV AWD (19 kW Charger))."},
         {"url": "https://www.cars.com/research/chevrolet-equinox_ev/", "note": "US nameplate and series history."}
@@ -1139,6 +1169,9 @@
       "years": {"start": 1996, "end": 1996},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "LT1", "displacement_l": 5.7, "fuel": "petrol", "power_kw": 194, "years": {"start": 1996, "end": 1996}, "source": [{"url": "https://www.chevrolet.com/legacy/impala", "note": "Chevrolet identifies the 1996 model year as part of the LT1-powered Impala SS series."}, {"url": "https://www.capriceclassic.com/1996chevyinfo/impoverv.htm", "note": "Archived MY1996 Impala SS product overview gives 260 hp for the 5.7 L V8."}, {"url": "https://www.ultimatecarpage.com/spec/1079/Chevrolet-Impala-SS.html", "note": "Technical specifications corroborate the 5735 cc LT1 and 260 hp."}]}
+      ],
       "source": [
         {"url": "https://www.chevrolet.com/legacy/impala", "note": "Chevrolet's retrospective identifies the 1996 Impala SS."},
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA groups the 1996 gasoline sedan with Caprice."}
@@ -1573,6 +1606,11 @@
       "years": {"start": 1996, "end": 1999},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "L82", "displacement_l": 3.1, "fuel": "petrol", "power_kw": 119, "years": {"start": 1996, "end": 1999}, "source": [{"url": "https://service-info.gm.com/gsi/mode6/1997eparms.html", "note": "GM MY1997 W-body records include L82 and LQ1."}, {"url": "https://service-info.gm.com/gsi/mode6/1998eparms.html", "note": "GM MY1998 W-body records include L82 and L36."}, {"url": "https://wbodytech.com/vehicles/chevrolet/chevrolet-monte-carlo-1995-1999/", "note": "Model-year history separates the 160 hp LS from the 215 hp LQ1 and 200 hp L36 Z34 versions."}]},
+        {"code": "LQ1", "displacement_l": 3.4, "fuel": "petrol", "power_kw": 160, "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://service-info.gm.com/gsi/mode6/1997eparms.html", "note": "GM MY1997 W-body records include L82 and LQ1."}, {"url": "https://www.theautochannel.com/vehicles/new/reviews/1997/heilig97060505.html", "note": "Contemporary MY1997 Monte Carlo Z34 test specifies the 215 hp 3.4 L V6."}, {"url": "https://wbodytech.com/vehicles/chevrolet/chevrolet-monte-carlo-1995-1999/", "note": "Model-year history separates the 160 hp LS from the 215 hp LQ1 and 200 hp L36 Z34 versions."}]},
+        {"code": "L36", "displacement_l": 3.8, "fuel": "petrol", "power_kw": 149, "years": {"start": 1998, "end": 1999}, "source": [{"url": "https://service-info.gm.com/gsi/mode6/1998eparms.html", "note": "GM MY1998 W-body records include L82 and L36."}, {"url": "https://wbodytech.com/vehicles/chevrolet/chevrolet-monte-carlo-1995-1999/", "note": "Model-year history separates the 160 hp LS from the 215 hp LQ1 and 200 hp L36 Z34 versions."}]}
+      ],
       "source": [
         {"url": "https://en.wikipedia.org/wiki/Chevrolet_Monte_Carlo", "note": "Fifth-generation Monte Carlo model years."},
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA lists the gasoline Monte Carlo together with Lumina in this period."}
@@ -1617,6 +1655,8 @@
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
+        {"displacement_l": 1.6, "fuel": "petrol", "power_kw": 80, "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.autoweek.nl/auto/34916/chevrolet-nubira-station-wagon-1-6-spirit/", "note": "Dutch Chevrolet wagon deliveries January 2005–September 2010; 1598 cc and 80 kW."}]},
+        {"displacement_l": 1.8, "fuel": "petrol", "power_kw": 90, "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.autoweek.nl/auto/34918/chevrolet-nubira-station-wagon-1-8-class/", "note": "Dutch Chevrolet wagon deliveries January 2005–September 2010; 1799 cc and 90 kW."}]},
         {"displacement_l": 1.6, "fuel": "petrol", "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/nubira/1generation/200905/", "note": "ADAC dates the German variant and identifies its nominal displacement: Chevrolet Nubira 1.6 SE (01/05 - 09/06)."}]},
         {"displacement_l": 1.8, "fuel": "petrol", "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/nubira/1generation/204499/", "note": "ADAC dates the German variant and identifies its nominal displacement: Chevrolet Nubira 1.8 CDX (10/05 - 09/06)."}]}
       ],
@@ -1631,6 +1671,9 @@
       "years": {"start": 2007, "end": 2010},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "Z20S", "displacement_l": 2, "fuel": "diesel", "power_kw": 89, "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/nubira/1generation/209172/", "note": "German wagon from February 2007 through November 2010; 1991 cc, 89 kW and Z20S."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/nubira/1generation/209172/", "note": "ADAC dates the German 2.0 L diesel wagon from February 2007 to November 2010."}
       ]
@@ -1641,6 +1684,10 @@
       "years": {"start": 2011, "end": 2014},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "Z20D1", "displacement_l": 2, "fuel": "diesel", "power_kw": 96, "years": {"start": 2011, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/orlando/1generation/226555/", "note": "German launch 1998 cc Z20D1 rated at 96 kW, March 2011–October 2012."}]},
+        {"code": "Z20D1", "displacement_l": 2, "fuel": "diesel", "power_kw": 120, "years": {"start": 2011, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/orlando/1generation/226559/", "note": "German automatic from March 2011 to August 2014; 1998 cc, 120 kW and Z20D1."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/orlando/1generation/233761/", "note": "German manual also rated at 120 kW from October 2012."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/orlando/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1722,6 +1769,9 @@
       "years": {"start": 1998, "end": 1998},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 85, "years": {"start": 1998, "end": 1998}, "source": [{"url": "https://avt.inl.gov/sites/default/files/pdf/fsev/s10.pdf", "note": "Department of Energy tests a MY1998 Chevrolet S-10 Electric fleet vehicle; achieved test power is not substituted for the nameplate motor rating."}, {"url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=30977", "note": "The exact MY1998 S-10 Electric entry lists a single 85 kW traction motor."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S10 Electric)."},
         {"url": "https://en.wikipedia.org/wiki/Chevrolet_S-10_EV", "note": "US nameplate and series history."}
@@ -2059,6 +2109,8 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
+        {"fuel": "electric", "power_kw": 380, "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2024/may/0513-silveradoev.html", "note": "Chevrolet reports 510 hp for the MY2024 fleet WT and 754 hp in Wide Open Watts mode for the RST."}]},
+        {"fuel": "electric", "power_kw": 562, "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2024/may/0513-silveradoev.html", "note": "Chevrolet reports 510 hp for the MY2024 fleet WT and 754 hp in Wide Open Watts mode for the RST."}, {"url": "https://www.carscoops.com/2024/04/chevrolet-silverado-ev-rst-first-edition-gets-10k-price-cut-ahead-of-launch/", "note": "Production RST peak combined rating is 754 hp, or 562 kW."}]},
         {"power_kw": 380, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/oct/1007-silveradoev.html", "note": "GM rates the 2025 Silverado EV WT at 510 hp (approximately 380 kW)."}]},
         {"power_kw": 481, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/oct/1007-silveradoev.html", "note": "GM rates the 2025 Silverado EV LT and RST 2SP in Wide Open Watts mode at 645 hp (approximately 481 kW)."}]},
         {"power_kw": 567, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/oct/1007-silveradoev.html", "note": "GM rates the 2025 Silverado EV RST 3SP in Wide Open Watts mode at 760 hp (approximately 567 kW)."}]}
@@ -2132,6 +2184,10 @@
       "years": {"start": 2014, "end": 2016},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 104, "years": {"start": 2014, "end": 2014}, "source": [{"url": "https://www.motortrend.com/legacy/1309-2014-chevrolet-spark-ev-2lt-first-test/", "note": "Production MY2014 Spark EV test reports 140 hp at the drive motor."}, {"url": "https://docs.nlr.gov/docs/fy14osti/60448.pdf", "note": "Contemporary national-laboratory report lists the 104 kW Spark EV drive rating."}]},
+        {"fuel": "electric", "power_kw": 105, "years": {"start": 2015, "end": 2016}, "source": [{"url": "https://avt.inl.gov/sites/default/files/pdf/fsev/fact2015chevroletspark.pdf", "note": "DOE's MY2015 technical sheet lists 105 kW maximum motor power."}, {"url": "https://autocatalogarchive.com/wp-content/uploads/2016/07/Chevrolet-Spark-EV-2016.pdf", "note": "Chevrolet MY2016 brochure confirms the Spark EV drive specifications."}, {"url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=36996", "note": "The MY2016 record confirms the same 105 kW traction motor rating."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Spark EV)."},
         {"url": "https://www.cars.com/research/chevrolet-spark_ev/", "note": "US nameplate and series history."}
@@ -2318,6 +2374,7 @@
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
+        {"displacement_l": 5.3, "fuel": "petrol", "power_kw": 201, "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/tahoe/1generation/100568/", "note": "German 5327 cc 5.3 V8 at 201 kW, May 2001–February 2003."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/tahoe/1generation/991643/", "note": "Dated LT variant corroborates 5327 cc and 201 kW."}]},
         {"displacement_l": 5.3, "fuel": "petrol", "years": {"start": 2003, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/tahoe/1generation/200239/", "note": "ADAC dates the German variant and identifies its nominal displacement: Chevrolet Tahoe 5.3 V8 LT Automatik (5-Türer) (08/04 - 07/06)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/tahoe/1generation/112422/", "note": "ADAC dates the German variant and identifies its nominal displacement: Chevrolet Tahoe 5.3 V8 LT Automatik (5-Türer) (02/03 - 08/04)."}]}
       ],
       "source": [
@@ -2649,6 +2706,9 @@
       "years": {"start": 2013, "end": 2014},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "A17DTS", "displacement_l": 1.7, "fuel": "diesel", "power_kw": 96, "years": {"start": 2013, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/trax/1generation/235719/", "note": "German AWD 1686 cc, 96 kW A17DTS from May 2013 to August 2014."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/trax/1generation/235721/", "note": "Dated FWD automatic uses the same 96 kW A17DTS."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/trax/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -2757,6 +2817,9 @@
       "years": {"start": 2011, "end": 2014},
       "markets": ["eu"],
       "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"displacement_l": 1.4, "fuel": "petrol-plug-in-hybrid", "power_kw": 111, "years": {"start": 2011, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/volt/1generation/229326/", "note": "German Volt with 1398 cc petrol engine and 111 kW system output, November 2011–August 2014."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/volt/1generation/230648/", "note": "Dated German Exclusive has the same 111 kW system output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/chevrolet/volt/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]

@@ -744,6 +744,115 @@ mod tests {
     }
 
     #[test]
+    fn chevrolet_eu_cruze_combines_dated_evidence_for_each_variant() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/chevrolet.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (fuel, displacement, power, code, first, last) in [
+            (Fuel::Diesel, 1.7, 96.0, Some("A17DTS"), 2012, 2014),
+            (Fuel::Diesel, 2.0, 120.0, Some("Z20D1"), 2011, 2014),
+            (Fuel::Petrol, 1.8, 104.0, None, 2009, 2012),
+        ] {
+            let variants: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == "Cruze"
+                        && entry.generation == "1. Generation"
+                        && entry.markets == [Market::Eu]
+                        && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| {
+                    engine.displacement_l == Some(displacement)
+                        && (engine.power_kw.is_none() || engine.power_kw == Some(power))
+                })
+                .map(|engine| {
+                    (
+                        engine.code.as_deref(),
+                        engine.power_kw,
+                        engine.years.start,
+                        engine.years.end,
+                    )
+                })
+                .collect();
+            assert_eq!(variants, [(code, Some(power), first, last)]);
+        }
+    }
+
+    #[test]
+    fn chevrolet_powertrain_variants_cover_every_catalog_year() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/chevrolet.json");
+        let catalog = Catalog::load(path).unwrap();
+        for entry in &catalog.entries {
+            for year in entry.years.start..=entry.years.end {
+                assert!(
+                    entry
+                        .engines
+                        .iter()
+                        .flatten()
+                        .any(|engine| (engine.years.start..=engine.years.end).contains(&year)),
+                    "{} {} {:?} {:?} {year}",
+                    entry.model,
+                    entry.generation,
+                    entry.markets,
+                    entry.fuel
+                );
+            }
+        }
+
+        for (model, market, fuel, year, expected) in [
+            (
+                "Corvette",
+                Market::Eu,
+                Fuel::PetrolHybrid,
+                2025,
+                &[473.0][..],
+            ),
+            (
+                "Volt",
+                Market::Eu,
+                Fuel::PetrolPlugInHybrid,
+                2011,
+                &[111.0][..],
+            ),
+            (
+                "Monte Carlo",
+                Market::Us,
+                Fuel::Petrol,
+                1997,
+                &[119.0, 160.0][..],
+            ),
+            (
+                "Monte Carlo",
+                Market::Us,
+                Fuel::Petrol,
+                1998,
+                &[119.0, 149.0][..],
+            ),
+            (
+                "Silverado EV",
+                Market::Us,
+                Fuel::Electric,
+                2024,
+                &[380.0, 562.0][..],
+            ),
+        ] {
+            let mut power: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model && entry.markets == [market] && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .filter_map(|engine| engine.power_kw)
+                .collect();
+            power.sort_by(f64::total_cmp);
+            assert_eq!(power, expected, "{model} {year}");
+        }
+    }
+
+    #[test]
     fn loads_chevrolet_catalog() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/chevrolet.json");
         let catalog = Catalog::load(path).unwrap();
