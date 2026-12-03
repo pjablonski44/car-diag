@@ -382,6 +382,29 @@ mod tests {
     }
 
     #[test]
+    fn toyota_proace_city_2020_petrol_codes_match_the_launch_specs() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/toyota.json");
+        let catalog = Catalog::load(path).unwrap();
+        let mut variants: Vec<_> = catalog
+            .entries
+            .iter()
+            .filter(|entry| {
+                entry.model == "Proace City"
+                    && entry.markets == [Market::Eu]
+                    && entry.fuel == Fuel::Petrol
+            })
+            .flat_map(|entry| entry.engines.iter().flatten())
+            .filter(|engine| (engine.years.start..=engine.years.end).contains(&2020))
+            .map(|engine| (engine.code.as_deref(), engine.power_kw))
+            .collect();
+        variants.sort_by_key(|(code, _)| *code);
+        assert_eq!(
+            variants,
+            [(Some("EB2ADT"), Some(81.0)), (Some("EB2ADTS"), Some(96.0))]
+        );
+    }
+
+    #[test]
     fn ford_freestar_2005_matches_the_owner_guide() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
         let catalog = Catalog::load(path).unwrap();

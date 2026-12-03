@@ -2334,8 +2334,8 @@
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
-        {"displacement_l": 1.2, "fuel": "petrol", "power_kw": 81, "years": {"start": 2020, "end": 2020}, "source": [{"url": "https://newsroom.toyota.eu/the-new-toyota-proace-city-1/", "note": "Toyota Europe lists both 1199 cc turbo petrol engines (81 and 96 kW) in the 2020 Proace City van lineup."}]},
-        {"displacement_l": 1.2, "fuel": "petrol", "power_kw": 96, "years": {"start": 2020, "end": 2020}, "source": [{"url": "https://newsroom.toyota.eu/the-new-toyota-proace-city-1/", "note": "Toyota Europe lists both 1199 cc turbo petrol engines (81 and 96 kW) in the 2020 Proace City van lineup."}]}
+        {"code": "EB2ADT", "displacement_l": 1.2, "fuel": "petrol", "power_kw": 81, "years": {"start": 2020, "end": 2020}, "source": [{"url": "https://newsroom.toyota.eu/the-new-toyota-proace-city-1/", "note": "Toyota Europe's powertrain table lists the 1199 cc EB2ADT at 81 kW in the 2020 van lineup."}]},
+        {"code": "EB2ADTS", "displacement_l": 1.2, "fuel": "petrol", "power_kw": 96, "years": {"start": 2020, "end": 2020}, "source": [{"url": "https://newsroom.toyota.eu/the-new-toyota-proace-city-1/", "note": "Toyota Europe's powertrain table lists the 1199 cc EB2ADTS at 96 kW in the 2020 van lineup."}]}
       ],
       "source": [
         {"url": "https://newsroom.toyota.eu/the-new-toyota-proace-city/", "note": "Toyota Europe dates the petrol and diesel launch to early 2020."}
