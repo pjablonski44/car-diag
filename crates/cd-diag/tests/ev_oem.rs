@@ -12,6 +12,7 @@ const LEAF: &str = "nissan-leaf-2022";
 const ZOE: &str = "renault-zoe-2017";
 const CORSA: &str = "opel-corsa-e-2020";
 const OUTBACK: &str = "subaru-outback-2013";
+const CX5: &str = "mazda-cx5-2022";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -316,6 +317,27 @@ fn outback_decodes_pinned_2013_engine_replies() {
     }
 }
 
+#[test]
+fn cx5_decodes_pinned_2022_throttle_sensor_replies() {
+    let sensor1 = "Throttle position sensor 1 voltage";
+    let sensor2 = "Throttle position sensor 2 voltage";
+    for (did, response, label, value) in [
+        (0x0917, &b"7E8056209170201\r>"[..], sensor1, 0.513),
+        (0x0917, &b"7E80562091707E7\r>"[..], sensor1, 2.023),
+        (0x0918, &b"7E8056209180DE3\r>"[..], sensor2, 3.555),
+        (0x0918, &b"7E8056209181205\r>"[..], sensor2, 4.613),
+    ] {
+        assert_capture(
+            CX5,
+            "engine",
+            (0x7e0, 0x7e8),
+            did,
+            response,
+            &[(label, value, "V")],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -351,7 +373,9 @@ fn assert_capture(
 
 #[test]
 fn capture_backed_overlays_reject_live_use_at_lookup_and_target_selection() {
-    for selector in [IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF, ZOE, CORSA, OUTBACK] {
+    for selector in [
+        IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF, ZOE, CORSA, OUTBACK, CX5,
+    ] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error
             .to_string()
