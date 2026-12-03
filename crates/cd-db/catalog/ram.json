@@ -18,15 +18,16 @@
     {
       "model": "1500",
       "generation": "DT",
-      "years": {"start": 2019, "end": 2025},
+      "years": {"start": 2018, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
-        {"displacement_l": 5.7, "power_kw": 295, "fuel": "petrol", "years": {"start": 2019, "end": 2024}, "source": [{"url": "https://www.aeceurope.com/wp-content/uploads/2022/10/AEC-2022-Ram-1500-Brochure_EN.pdf", "note": "Official importer conventional HEMI V8 rating; 5654 cc; 295 kW."}, {"url": "https://www.newswire.com/news/ram-trucks-imported-by-aec-to-europe-are-all-wltp-compliant-and-are-20716524", "note": "AEC announces WLTP-approved MY2019 Ram 1500 imports."}]},
+        {"displacement_l": 5.7, "power_kw": 295, "fuel": "petrol", "years": {"start": 2018, "end": 2024}, "source": [{"url": "https://www.firmenpresse.de/pressinfo1666644-aec-auto-export-corporation-bietet-den-brandneuen-2019-ram-1500-in-europa-an.html", "note": "AEC offered the redesigned MY2019 5.7 L HEMI Ram 1500 in Europe in November 2018."}, {"url": "https://www.aeceurope.com/wp-content/uploads/2022/10/AEC-2022-Ram-1500-Brochure_EN.pdf", "note": "Official importer conventional HEMI V8 rating; 5654 cc; 295 kW."}, {"url": "https://www.newswire.com/news/ram-trucks-imported-by-aec-to-europe-are-all-wltp-compliant-and-are-20716524", "note": "AEC announces WLTP-approved MY2019 Ram 1500 imports."}]},
         {"displacement_l": 3.0, "power_kw": 313, "fuel": "petrol", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://kwauto.com/de/ram-1500/", "note": "Hurricane twin-turbo standard output petrol I6; 2993 cc; 313 kW."}, {"url": "https://kwauto.com/news/2025ram1500introduction/", "note": "KW Auto announced European ordering in July 2024."}, {"url": "https://www.media.stellantis.com/em-en/ram/press/ram-trucks-introduces-the-new-ram-1500-in-europe", "note": "Ram confirms the European launch of the two Hurricane variants in October 2024."}]},
         {"displacement_l": 3.0, "power_kw": 403, "fuel": "petrol", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://kwauto.com/de/ram-1500/", "note": "Hurricane twin-turbo high output petrol I6; 2993 cc; 403 kW."}, {"url": "https://kwauto.com/news/2025ram1500introduction/", "note": "KW Auto announced European ordering in July 2024."}, {"url": "https://www.media.stellantis.com/em-en/ram/press/ram-trucks-introduces-the-new-ram-1500-in-europe", "note": "Ram confirms the European launch of the two Hurricane variants in October 2024."}]}
       ],
       "source": [
+        {"url": "https://www.firmenpresse.de/pressinfo1666644-aec-auto-export-corporation-bietet-den-brandneuen-2019-ram-1500-in-europa-an.html", "note": "AEC's November 2018 release offers the MY2019 DT HEMI in Europe, where calendar years are used."},
         {"url": "https://www.aecsolutions.com/press/ram-trucks-imported-by-aec-to-europe-are-all-wltp-compliant-and-are-available-for-customers-2/", "note": "Official importer AEC documents the HEMI MY2019 Ram 1500 offered in Europe."},
         {"url": "https://www.aeceurope.com/wp-content/uploads/2022/10/AEC-2022-Ram-1500-Brochure_EN.pdf", "note": "AEC's European 2022 brochure documents petrol HEMI variants."},
         {"url": "https://www.media.stellantis.com/em-en/ram/press/ram-trucks-introduces-the-new-ram-1500-in-europe", "note": "Ram introduces the Hurricane petrol engines for the renewed European 1500 range."}

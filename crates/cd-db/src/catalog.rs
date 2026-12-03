@@ -3709,6 +3709,10 @@ mod tests {
             [179.0]
         );
         assert_eq!(powers(us, "1500", "DT", Fuel::Diesel, 2020), [194.0]);
+        assert_eq!(
+            powers(Market::Eu, "1500", "DT", Fuel::Petrol, 2018),
+            [295.0]
+        );
         assert_eq!(powers(us, "ProMaster", "VF", Fuel::Diesel, 2017), [130.0]);
         assert!(engines(us, "ProMaster", "VF", Fuel::Diesel, 2018).is_empty());
         assert_eq!(powers(us, "1500", "DT", Fuel::Petrol, 2025), [313.0, 403.0]);
