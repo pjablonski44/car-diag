@@ -8,6 +8,9 @@
       "years": {"start": 2016, "end": 2018},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "55253268", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 103, "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/124-spider/nf/263626/", "note": "ADAC technical data (11/16–08/18) for Fiat 124 Spider 1.4 Multiair Turbo Lusso Automatik list 1368 cc, code 55253268, 103 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/124-spider/nf/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -18,6 +21,10 @@
       "years": {"start": 2017, "end": 2020},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 119, "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.auto-brochures.com/makes/Fiat/124/Fiat_US-124-Spider_2020.pdf", "note": "US Fiat brochure lists 160 hp (119 kW) for the 1368 cc Classica and Lusso MultiAir Turbo."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 122, "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=18848", "note": "US Fiat launch specifications list 164 hp (122 kW) for the 1368 cc 124 Spider Abarth."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 124 Spider)."},
         {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=20890", "note": "US nameplate and series history."}
@@ -29,6 +36,10 @@
       "years": {"start": 2007, "end": 2018},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "169A1000", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 55, "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312/216553/", "note": "ADAC technical data (10/08–09/10) for Fiat 500 1.3 JTD Multijet 16V Sport list 1248 cc, code 169A1000, 55 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312/211682/", "note": "ADAC technical data (10/07–10/08) for Fiat 500 1.3 JTD Multijet 16V DPF Sport list 1248 cc, code 169A1000, 55 kW."}]},
+        {"code": "312B1000", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 70, "years": {"start": 2009, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312/221452/", "note": "ADAC technical data (12/09–07/15) for Fiat 500 1.3 JTD Multijet 16V Start&Stopp Lounge list 1248 cc, code 312B1000, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312-facelift/256931/", "note": "ADAC technical data (06/16–07/18) for Fiat 500 1.3 16V Multijet Start&Stopp S list 1248 cc, code 312B1000, 70 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -40,6 +51,12 @@
       "years": {"start": 2007, "end": 2020},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "312A2000", "displacement_l": 0.9, "fuel": "petrol", "power_kw": 63, "years": {"start": 2010, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312-facelift/249141/", "note": "ADAC technical data (07/15–07/18) for Fiat 500 0.9 8V TwinAir Start&Stopp Lounge Dualogic list 875 cc, code 312A2000, 63 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312/225298/", "note": "ADAC technical data (09/10–11/13) for Fiat 500 0.9 8V TwinAir Start&Stopp Lounge Dualogic list 875 cc, code 312A2000, 63 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312-facelift/293932/", "note": "ADAC technical data (09/18–05/19) for Fiat 500 0.9 8V TwinAir Start&Stopp Mirror list 875 cc, code 312A2000, 63 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312/278506/", "note": "ADAC technical data (08/13–03/15) for Fiat 500 0.9 8V TwinAir Start&Stopp GQ list 875 cc, code 312A2000, 63 kW."}]},
+        {"code": "199B6000", "displacement_l": 0.9, "fuel": "petrol", "power_kw": 77, "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312-facelift/249142/", "note": "ADAC technical data (07/15–07/18) for Fiat 500 0.9 8V TwinAir Turbo Start&Stopp Lounge list 875 cc, code 199B6000, 77 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312/239734/", "note": "ADAC technical data (12/13–07/15) for Fiat 500 0.9 8V TwinAir Turbo Start&Stopp S list 875 cc, code 199B6000, 77 kW."}]},
+        {"code": "169A4000", "displacement_l": 1.2, "fuel": "petrol", "power_kw": 51, "years": {"start": 2007, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312/216548/", "note": "ADAC technical data (10/08–11/13) for Fiat 500 1.2 8V Lounge Dualogic list 1242 cc, code 169A4000, 51 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312-facelift/249148/", "note": "ADAC technical data (07/15–05/18) for Fiat 500 1.2 8V Start&Stopp Lounge Dualogic list 1242 cc, code 169A4000, 51 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312-facelift/302129/", "note": "ADAC technical data (07/19–03/20) for Fiat 500 1.2 8V Start&Stopp Dolce Vita Dualogic list 1242 cc, code 169A4000, 51 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312/278505/", "note": "ADAC technical data (08/13–03/15) for Fiat 500 1.2 8V Start&Stopp GQ list 1242 cc, code 169A4000, 51 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312/211678/", "note": "ADAC technical data (10/07–10/08) for Fiat 500 1.2 8V Lounge list 1242 cc, code 169A4000, 51 kW."}]},
+        {"code": "169A3000", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 73, "years": {"start": 2007, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312/219894/", "note": "ADAC technical data (07/09–11/13) for Fiat 500 1.4 16V Start&Stopp Lounge Dualogic list 1368 cc, code 169A3000, 73 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312/211683/", "note": "ADAC technical data (10/07–01/09) for Fiat 500 1.4 16V Lounge list 1368 cc, code 169A3000, 73 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -51,6 +68,9 @@
       "years": {"start": 2020, "end": 2024},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "46341162", "displacement_l": 1.0, "fuel": "petrol-hybrid", "power_kw": 51, "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312-facelift/319321/", "note": "ADAC technical data (02/21–08/24) for Fiat 500 1.0 GSE Hybrid Dolcevita list 999 cc, code 46341162, 51 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312-facelift/310439/", "note": "ADAC technical data (02/20–12/20) for Fiat 500 1.0 GSE Hybrid Launch Edition list 999 cc, code 46341162, 51 kW system output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/312-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -61,8 +81,12 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "46341162", "displacement_l": 1.0, "fuel": "petrol-hybrid", "power_kw": 48, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/f1a/347006/", "note": "ADAC technical data (11/25–ongoing) for Fiat 500 Hybrid 1.0 Firefly La Prima list 999 cc, code 46341162, 48 kW system output."}]}
+      ],
       "source": [
-        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/f1a/", "note": "ADAC German-market series and dated fuel-variant listings."}
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/f1a/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://en.ilsole24ore.com/art/fiat-500-hybrid-dealer-debut-heres-how-much-it-costs-AHXYm3sD", "note": "November 2025 Italian dealer debut of the 65 PS Fiat 500 Hybrid."}
       ]
     },
     {
@@ -71,6 +95,11 @@
       "years": {"start": 2012, "end": 2019},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 75, "years": {"start": 2012, "end": 2017}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=12903", "note": "US Fiat specifications list the 1368 cc naturally aspirated MultiAir at 101 hp (75 kW)."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 101, "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://admin.media.stellantis.com/ie-en/fiat/press/fiat-500-turbo-debuts-at-pebble-beach", "note": "Fiat announces the US 1368 cc 500 Turbo at 135 hp (101 kW)."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 101, "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.prnewswire.com/news-releases/fiat-brand-introduces-all-turbo-500-lineup-for-2018-300595776.html", "note": "FIAT announces 135 hp (101 kW) for the 1368 cc Pop and Lounge in the all-turbo 2018 range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 500, 500 Cabrio)."},
         {"url": "https://www.cars.com/research/fiat-500/", "note": "US nameplate and series history."}
@@ -82,6 +111,10 @@
       "years": {"start": 2012, "end": 2019},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 117, "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=15742", "note": "Fiat rates the 1368 cc US Abarth with its MY2015-on automatic at 157 hp (117 kW)."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 119, "years": {"start": 2012, "end": 2019}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=12951", "note": "Fiat’s US 500 Abarth uses a 1368 cc turbocharged engine rated at 160 hp (119 kW) with the manual transmission."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 500 Abarth)."},
         {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=12951", "note": "US nameplate and series history."}
@@ -93,6 +126,13 @@
       "years": {"start": 2020, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 70, "years": {"start": 2023, "end": 2024}, "source": [{"url": "https://www.media.stellantis.com/em-en/fiat/press/olivier-franois-president-of-fiat-brand-presents-the-world-premiere-of-the-new-500-3-1-and-the-entire-new-500-line-up-at", "note": "Fiat identifies the 23.8 kWh Action with a 70 kW traction motor."}]},
+        {"code": "46348460", "fuel": "electric", "power_kw": 70, "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/f1a/316886/", "note": "ADAC technical data (11/20–05/22) for 500e list code 46348460, 70 kW system output."}]},
+        {"code": "46348460", "fuel": "electric", "power_kw": 70, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/f1a/344970/", "note": "ADAC technical data (09/25–11/25) for 500e list code 46348460, 70 kW system output."}]},
+        {"fuel": "electric", "power_kw": 87, "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.media.stellantis.com/it-it/fiat/press/esaurita-la-serie-speciale-la-prima-in-edizione-numerata-cabrio-oggi-debutta-la-nuova-500-la-prima-in-versione-berlina", "note": "Fiat lists the 42 kWh New 500’s 87 kW traction motor."}]},
+        {"code": "46348460", "fuel": "electric", "power_kw": 87, "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/f1a/316893/", "note": "ADAC technical data (11/20–08/22) for 500e list code 46348460, 87 kW system output."}]}
+      ],
       "source": [
         {"url": "https://www.media.stellantis.com/it-it/fiat/press/esaurita-la-serie-speciale-la-prima-in-edizione-numerata-cabrio-oggi-debutta-la-nuova-500-la-prima-in-versione-berlina", "note": "Fiat documents the Italian launch of the new battery-electric 500."},
         {"url": "https://www.media.stellantis.com/it-it/fiat/press/nuova-fiat-500-hybrid", "note": "Fiat identifies the battery-electric 500 alongside the new 2025 hybrid."}
@@ -104,6 +144,9 @@
       "years": {"start": 2013, "end": 2019},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 83, "years": {"start": 2013, "end": 2019}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=13571", "note": "Fiat rates the first US 500e traction motor at 111 hp (83 kW)."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 500e)."},
         {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=13571", "note": "US nameplate and series history."}
@@ -115,6 +158,9 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 87, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25535", "note": "Fiat rates the returning US 500e at 117 hp (87 kW); the quoted 85 kW is its DC charging limit."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 500e, 500e All Season)."},
         {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25535", "note": "US nameplate and series history."}
@@ -126,6 +172,12 @@
       "years": {"start": 2012, "end": 2019},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "199B4000", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 62, "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199/233471/", "note": "ADAC technical data (10/12–07/15) for Fiat 500L 1.3 Multijet 16V Start&Stopp Pop-Star list 1248 cc, code 199B4000, 62 kW."}]},
+        {"code": "55283775", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 70, "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199/249738/", "note": "ADAC technical data (07/15–07/17) for Fiat 500L 1.3 Multijet 16V Start&Stopp Lounge Dualogic list 1248 cc, code 55283775, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199-facelift/294239/", "note": "ADAC technical data (09/18–02/19) for Fiat 500L Urban 1.3 Multijet 16V Start&Stopp Dualogic list 1248 cc, code 55283775, 70 kW."}]},
+        {"code": "199B5000", "displacement_l": 1.6, "fuel": "diesel", "power_kw": 77, "years": {"start": 2013, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199/235297/", "note": "ADAC technical data (02/13–07/15) for Fiat 500L 1.6 Multijet 16V Start&Stopp Lounge list 1598 cc, code 199B5000, 77 kW."}]},
+        {"code": "955A3000", "displacement_l": 1.6, "fuel": "diesel", "power_kw": 88, "years": {"start": 2014, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199/249740/", "note": "ADAC technical data (07/15–07/17) for Fiat 500L 1.6 Multijet 16V Start&Stopp Lounge list 1598 cc, code 955A3000, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199-facelift/294240/", "note": "ADAC technical data (09/18–02/19) for Fiat 500L Urban 1.6 Multijet 16V Start&Stopp list 1598 cc, code 955A3000, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199/240337/", "note": "ADAC technical data (02/14–07/15) for Fiat 500L 1.6 Multijet 16V Start&Stopp Lounge list 1598 cc, code 955A3000, 88 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -137,6 +189,11 @@
       "years": {"start": 2012, "end": 2019},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "199B6000", "displacement_l": 0.9, "fuel": "petrol", "power_kw": 77, "years": {"start": 2012, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199/233470/", "note": "ADAC technical data (10/12–07/17) for Fiat 500L 0.9 TwinAir Start&Stopp Lounge list 875 cc, code 199B6000, 77 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199-facelift/282859/", "note": "ADAC technical data (07/17–08/18) for Fiat 500L Urban 0.9 TwinAir Start&Stopp Lounge list 875 cc, code 199B6000, 77 kW."}]},
+        {"code": "843A1000", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 70, "years": {"start": 2012, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199/233467/", "note": "ADAC technical data (10/12–07/17) for Fiat 500L 1.4 16V Lounge list 1368 cc, code 843A1000, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199-facelift/294238/", "note": "ADAC technical data (09/18–08/19) for Fiat 500L Urban 1.4 16V list 1368 cc, code 843A1000, 70 kW."}]},
+        {"code": "940B7000", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 88, "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199/240335/", "note": "ADAC technical data (02/14–07/17) for Fiat 500L 1.4 T-Jet 16V Lounge list 1368 cc, code 940B7000, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199-facelift/282861/", "note": "ADAC technical data (07/17–08/18) for Fiat 500L Urban 1.4 T-Jet 16V Lounge list 1368 cc, code 940B7000, 88 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -148,6 +205,9 @@
       "years": {"start": 2013, "end": 2018},
       "markets": ["eu"],
       "fuel": "cng",
+      "engines": [
+        {"code": "312A2000", "displacement_l": 0.9, "fuel": "cng", "power_kw": 59, "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199/238267/", "note": "ADAC technical data (08/13–07/17) for Fiat 500L 0.9 TwinAir Natural Power Lounge list 875 cc, code 312A2000, 59 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199-facelift/282870/", "note": "ADAC technical data (07/17–08/18) for Fiat 500L Urban 0.9 TwinAir Natural Power Lounge list 875 cc, code 312A2000, 59 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500l/199/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -159,6 +219,9 @@
       "years": {"start": 2014, "end": 2020},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 119, "years": {"start": 2014, "end": 2020}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2021/02/Fiat-500L-2020-USA.pdf", "note": "US 500L specifications list the 1368 cc MultiAir Turbo at 160 hp (119 kW)."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 500 L)."},
         {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=20891", "note": "US nameplate and series history."}
@@ -170,6 +233,12 @@
       "years": {"start": 2015, "end": 2022},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "55283775", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 70, "years": {"start": 2015, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334/250864/", "note": "ADAC technical data (10/15–08/18) for Fiat 500X 1.3 MultiJet Start&Stopp Pop Star 4x2 list 1248 cc, code 55283775, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334-facelift/305458/", "note": "ADAC technical data (10/19–02/21) for Fiat 500X 1.3 MultiJet Lounge list 1248 cc, code 55283775, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334-facelift/320516/", "note": "ADAC technical data (05/21–02/22) for Fiat 500X 1.3 MultiJet Hey Google list 1248 cc, code 55283775, 70 kW."}]},
+        {"code": "55280444", "displacement_l": 1.6, "fuel": "diesel", "power_kw": 88, "years": {"start": 2015, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334/244881/", "note": "ADAC technical data (01/15–01/18) for Fiat 500X 1.6 MultiJet Start&Stopp Cross Plus 4x2 list 1598 cc, code 55280444, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334-facelift/305463/", "note": "ADAC technical data (10/19–02/21) for Fiat 500X 1.6 MultiJet Sport DCT list 1598 cc, code 55280444, 88 kW."}]},
+        {"code": "46346020", "displacement_l": 1.6, "fuel": "diesel", "power_kw": 96, "years": {"start": 2021, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334-facelift/321968/", "note": "ADAC technical data (10/21–02/22) for Fiat 500X 1.6 MultiJet Yacht Club Capri Dolcevita list 1598 cc, code 46346020, 96 kW."}]},
+        {"code": "55263088", "displacement_l": 2.0, "fuel": "diesel", "power_kw": 103, "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334/244884/", "note": "ADAC technical data (01/15–01/18) for Fiat 500X 2.0 MultiJet Start&Stopp Cross Plus 4x4 Automatik list 1956 cc, code 55263088, 103 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -181,6 +250,14 @@
       "years": {"start": 2015, "end": 2022},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "55282151", "displacement_l": 1.0, "fuel": "petrol", "power_kw": 88, "years": {"start": 2018, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334-facelift/316198/", "note": "ADAC technical data (08/20–05/22) for Fiat 500X 1.0 Firefly Turbo Sport list 999 cc, code 55282151, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334-facelift/293382/", "note": "ADAC technical data (09/18–08/19) for Fiat 500X 1.0 Firefly Turbo Urban list 999 cc, code 55282151, 88 kW."}]},
+        {"code": "55282328", "displacement_l": 1.3, "fuel": "petrol", "power_kw": 110, "years": {"start": 2021, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334-facelift/321967/", "note": "ADAC technical data (10/21–02/22) for Fiat 500X 1.3 Firefly Turbo Yacht Club Capri Dolcevita DCT list 1332 cc, code 55282328, 110 kW."}]},
+        {"code": "55282328", "displacement_l": 1.3, "fuel": "petrol", "power_kw": 111, "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334-facelift/305456/", "note": "ADAC technical data (10/19–02/21) for Fiat 500X 1.3 Firefly Turbo Sport DCT list 1332 cc, code 55282328, 111 kW."}]},
+        {"code": "55263624", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 103, "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334/247622/", "note": "ADAC technical data (05/15–01/18) for Fiat 500X 1.4 MultiAir Start&Stopp Cross Plus 4x2 DCT list 1368 cc, code 55263624, 103 kW."}]},
+        {"code": "55263623", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 125, "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334/247624/", "note": "ADAC technical data (05/15–01/18) for Fiat 500X 1.4 MultiAir Start&Stopp Cross Plus 4x4 DCT list 1368 cc, code 55263623, 125 kW."}]},
+        {"code": "55263842", "displacement_l": 1.6, "fuel": "petrol", "power_kw": 81, "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334/244877/", "note": "ADAC technical data (01/15–08/18) for Fiat 500X 1.6 E-torQ Start&Stopp Pop Star 4x2 list 1598 cc, code 55263842, 81 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334-facelift/298572/", "note": "ADAC technical data (04/19–05/19) for Fiat 500X 1.6 E-torQ 120th Anniversary list 1598 cc, code 55263842, 81 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -192,6 +269,9 @@
       "years": {"start": 2022, "end": 2024},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "46347813", "displacement_l": 1.5, "fuel": "petrol-hybrid", "power_kw": 96, "years": {"start": 2022, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334-facelift-2/324824/", "note": "ADAC technical data (05/22–08/24) for Fiat 500X 1.5 GSE Hybrid Sport Dolcevita DCT list 1469 cc, code 46347813, 96 kW system output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500x/334-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -202,6 +282,11 @@
       "years": {"start": 2016, "end": 2023},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "petrol", "power_kw": 132, "years": {"start": 2019, "end": 2023}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=20463", "note": "Fiat replaces both earlier US engines with the 1332 cc 177 hp (132 kW) turbo."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 119, "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=16197", "note": "The US launch lists the 1368 cc MultiAir Turbo at 160 hp (119 kW) with the manual transmission."}]},
+        {"displacement_l": 2.4, "fuel": "petrol", "power_kw": 134, "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=16197", "note": "The US launch lists the 2360 cc Tigershark at 180 hp (134 kW)."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 500 X, 500 X AWD, 500X AWD)."},
         {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=24039", "note": "US nameplate and series history."}
@@ -213,6 +298,9 @@
       "years": {"start": 2023, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"code": "ZK02", "fuel": "electric", "power_kw": 115, "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/600/365/328873/", "note": "ADAC technical data (09/23–ongoing) for 600 list code ZK02, 115 kW system output."}]}
+      ],
       "source": [
         {"url": "https://www.media.stellantis.com/it-it/fiat/press/nuova-fiat-600e-il-ritorno-elettrico-di-fiat-nel-segmento-b", "note": "Fiat documents the 2023 launch of the battery-electric 600e."}
       ]
@@ -223,6 +311,12 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "petrol-hybrid", "power_kw": 81, "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://www.fiat.de/modelle/fiat-600-hybrid/technische-details", "note": "Fiat specifies 81 kW combined for the 1199 cc 600 Hybrid with a 74 kW combustion engine; earlier advertisements quoted the combustion rating."}]},
+        {"code": "HN09", "displacement_l": 1.2, "fuel": "petrol-hybrid", "power_kw": 81, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/600/365/339992/", "note": "ADAC technical data (04/25–09/25) for Fiat 600 1.2 T3 Hybrid Sonderedition DCT list 1199 cc, code HN09, 81 kW system output."}]},
+        {"displacement_l": 1.2, "fuel": "petrol-hybrid", "power_kw": 107, "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://www.fiat.de/modelle/fiat-600-hybrid/technische-details", "note": "Fiat specifies 107 kW combined for the 1199 cc 600 Hybrid with a 100 kW combustion engine; earlier advertisements quoted the combustion rating."}]},
+        {"code": "HN09", "displacement_l": 1.2, "fuel": "petrol-hybrid", "power_kw": 107, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/600/365/339995/", "note": "ADAC technical data (04/25–09/25) for Fiat 600 1.2 T3 Hybrid Sonderedition DCT list 1199 cc, code HN09, 107 kW system output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/600/365/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -233,6 +327,9 @@
       "years": {"start": 2001, "end": 2006},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.7, "fuel": "petrol", "power_kw": 96, "years": {"start": 2001, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/barchetta/183-facelift/995947/", "note": "ADAC technical data (06/03–01/06) for Fiat Barchetta 1.8 16V Adria list 1747 cc, 96 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/barchetta/183/106500/", "note": "ADAC technical data (04/01–06/03) for Fiat Barchetta 1.8 16V Milano list 1747 cc, 96 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/barchetta/183-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/barchetta/183/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -244,6 +341,10 @@
       "years": {"start": 2001, "end": 2001},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "petrol", "power_kw": 59, "years": {"start": 2001, "end": 2001}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/brava/182-facelift/994015/", "note": "ADAC technical data (10/00–10/01) for Fiat Brava 80 16V SX Clima list 1242 cc, 59 kW."}]},
+        {"displacement_l": 1.6, "fuel": "petrol", "power_kw": 76, "years": {"start": 2001, "end": 2001}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/brava/182-facelift/988496/", "note": "ADAC technical data (11/98–10/01) for Fiat Brava 100 16V ELX list 1596 cc, 76 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/brava/182-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -254,6 +355,10 @@
       "years": {"start": 2001, "end": 2001},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "petrol", "power_kw": 59, "years": {"start": 2001, "end": 2001}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/182-facelift/994012/", "note": "ADAC technical data (10/00–10/01) for Fiat Bravo 80 16V Trofeo list 1242 cc, 59 kW."}]},
+        {"displacement_l": 1.6, "fuel": "petrol", "power_kw": 76, "years": {"start": 2001, "end": 2001}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/182-facelift/988487/", "note": "ADAC technical data (11/98–10/01) for Fiat Bravo 100 16V GT list 1596 cc, 76 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/182-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -264,6 +369,13 @@
       "years": {"start": 2007, "end": 2014},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "844A3000", "displacement_l": 1.6, "fuel": "diesel", "power_kw": 77, "years": {"start": 2008, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/222901/", "note": "ADAC technical data (03/10–03/12) for Fiat Bravo 1.6 JTD Multijet 16V Active list 1598 cc, code 844A3000, 77 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/213159/", "note": "ADAC technical data (02/08–01/09) for Fiat Bravo 1.6 JTD Multijet 16V Emotion list 1598 cc, code 844A3000, 77 kW."}]},
+        {"code": "198A2000", "displacement_l": 1.6, "fuel": "diesel", "power_kw": 88, "years": {"start": 2008, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/231671/", "note": "ADAC technical data (03/12–01/14) for Fiat Bravo 1.6 JTD Multijet 16V Lounge Dualogic list 1598 cc, code 198A2000, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/217267/", "note": "ADAC technical data (01/09–03/10) for Fiat Bravo 1.6 JTD Multijet 16V Emotion Dualogic list 1598 cc, code 198A2000, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/215288/", "note": "ADAC technical data (07/08–01/09) for Fiat Bravo 1.6 JTD Multijet 16V Emotion Dualogic list 1598 cc, code 198A2000, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/227357/", "note": "ADAC technical data (02/11–06/11) for Fiat Bravo 1.6 JTD Multijet 16V MyLife Dualogic list 1598 cc, code 198A2000, 88 kW."}]},
+        {"code": "192A8000", "displacement_l": 1.9, "fuel": "diesel", "power_kw": 88, "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/209776/", "note": "ADAC technical data (04/07–06/08) for Fiat Bravo 1.9 JTD Multijet 8V DPF Emotion list 1910 cc, code 192A8000, 88 kW."}]},
+        {"code": "937A5000", "displacement_l": 1.9, "fuel": "diesel", "power_kw": 110, "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/209778/", "note": "ADAC technical data (04/07–01/09) for Fiat Bravo 1.9 JTD Multijet 16V Sport list 1910 cc, code 937A5000, 110 kW."}]},
+        {"code": "198A8000", "displacement_l": 2.0, "fuel": "diesel", "power_kw": 121, "years": {"start": 2008, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/222904/", "note": "ADAC technical data (03/10–07/12) for Fiat Bravo 2.0 JTD Multijet 16V Sport list 1956 cc, code 198A8000, 121 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/215792/", "note": "ADAC technical data (10/08–01/09) for Fiat Bravo 2.0 JTD Multijet 16V Sport Plus list 1956 cc, code 198A8000, 121 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -274,6 +386,12 @@
       "years": {"start": 2007, "end": 2014},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "192B2000", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 66, "years": {"start": 2007, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/209770/", "note": "ADAC technical data (04/07–03/10) for Fiat Bravo 1.4 16V Dynamic list 1368 cc, code 192B2000, 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/231667/", "note": "ADAC technical data (03/12–01/14) for Fiat Bravo 1.4 16V Lounge list 1368 cc, code 192B2000, 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/227353/", "note": "ADAC technical data (02/11–03/12) for Fiat Bravo 1.4 16V MyLife list 1368 cc, code 192B2000, 66 kW."}]},
+        {"code": "198A4000", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 88, "years": {"start": 2007, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/209772/", "note": "ADAC technical data (09/07–03/10) for Fiat Bravo 1.4 T-Jet 16V Emotion list 1368 cc, code 198A4000, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/231668/", "note": "ADAC technical data (03/12–01/14) for Fiat Bravo 1.4 T-Jet 16V Lounge list 1368 cc, code 198A4000, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/227354/", "note": "ADAC technical data (02/11–03/12) for Fiat Bravo 1.4 T-Jet 16V MyLife list 1368 cc, code 198A4000, 88 kW."}]},
+        {"code": "198A7000", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 103, "years": {"start": 2010, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/224824/", "note": "ADAC technical data (08/10–06/13) for Fiat Bravo 1.4 16V Multiair Turbo Start&Stopp Sport list 1368 cc, code 198A7000, 103 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/237565/", "note": "ADAC technical data (06/13–01/14) for Fiat Bravo 1.4 16V Multiair Turbo Start&Stopp S list 1368 cc, code 198A7000, 103 kW."}]},
+        {"code": "198A1000", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 110, "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/209773/", "note": "ADAC technical data (06/07–03/10) for Fiat Bravo 1.4 T-Jet 16V Emotion list 1368 cc, code 198A1000, 110 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/bravo/198/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -284,6 +402,11 @@
       "years": {"start": 2005, "end": 2011},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "939A1000", "displacement_l": 1.9, "fuel": "diesel", "power_kw": 88, "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/croma/194-facelift/212526/", "note": "ADAC technical data (12/07–01/09) for Fiat Croma 1.9 JTD Multijet 8V Dynamic list 1910 cc, code 939A1000, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/croma/194/203142/", "note": "ADAC technical data (06/05–12/07) for Fiat Croma 1.9 JTD Multijet 8V DPF Emotion list 1910 cc, code 939A1000, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/croma/194-facelift/220102/", "note": "ADAC technical data (08/09–02/10) for Fiat Croma 1.9 JTD Multijet 8V eco:log Dynamic list 1910 cc, code 939A1000, 88 kW."}]},
+        {"code": "939A2000", "displacement_l": 1.9, "fuel": "diesel", "power_kw": 110, "years": {"start": 2005, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/croma/194-facelift/212533/", "note": "ADAC technical data (12/07–01/11) for Fiat Croma 1.9 JTD Multijet 16V Emotion Automatik list 1910 cc, code 939A2000, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/croma/194/203147/", "note": "ADAC technical data (06/05–12/07) for Fiat Croma 1.9 JTD Multijet 16V DPF Emotion Automatik list 1910 cc, code 939A2000, 110 kW."}]},
+        {"code": "939A3000", "displacement_l": 2.4, "fuel": "diesel", "power_kw": 147, "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/croma/194-facelift/212534/", "note": "ADAC technical data (12/07–09/10) for Fiat Croma 2.4 JTD Multijet 20V Emotion Automatik list 2387 cc, code 939A3000, 147 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/croma/194/201895/", "note": "ADAC technical data (06/05–12/07) for Fiat Croma 2.4 JTD Multijet 20V DPF Emotion Automatik list 2387 cc, code 939A3000, 147 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/croma/194-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/croma/194/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -295,6 +418,10 @@
       "years": {"start": 2005, "end": 2011},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "939A4000", "displacement_l": 1.8, "fuel": "petrol", "power_kw": 103, "years": {"start": 2005, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/croma/194-facelift/212518/", "note": "ADAC technical data (12/07–01/11) for Fiat Croma 1.8 16V Dynamic list 1796 cc, code 939A4000, 103 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/croma/194/205175/", "note": "ADAC technical data (12/05–12/07) for Fiat Croma 1.8 16V Dynamic list 1796 cc, code 939A4000, 103 kW."}]},
+        {"code": "194A1000", "displacement_l": 2.2, "fuel": "petrol", "power_kw": 108, "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/croma/194-facelift/212524/", "note": "ADAC technical data (12/07–02/10) for Fiat Croma 2.2 16V Emotion Automatik list 2198 cc, code 194A1000, 108 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/croma/194/203151/", "note": "ADAC technical data (06/05–12/07) for Fiat Croma 2.2 16V Emotion Automatik list 2198 cc, code 194A1000, 108 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/croma/194-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/croma/194/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -306,6 +433,11 @@
       "years": {"start": 2001, "end": 2010},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "petrol", "power_kw": 48, "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/223/994377/", "note": "ADAC technical data (05/01–02/04) for Fiat Doblò Kombi 1.2 ELX list 1242 cc, 48 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/223/998070/", "note": "ADAC technical data (02/04–10/05) for Fiat Doblò Kombi 1.2 8V list 1242 cc, 48 kW."}]},
+        {"code": "350A1000", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 57, "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/223-facelift/204744/", "note": "ADAC technical data (10/05–01/10) for Fiat Doblò Kombi 1.4 8V Dynamic list 1368 cc, code 350A1000, 57 kW."}]},
+        {"code": "182B6000", "displacement_l": 1.6, "fuel": "petrol", "power_kw": 76, "years": {"start": 2002, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/223/109405/", "note": "ADAC technical data (03/02–02/04) for Fiat Doblò Kombi 1.6 16V Malibu list 1596 cc, code 182B6000, 76 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/223/998283/", "note": "ADAC technical data (02/04–10/05) for Fiat Doblò Kombi 1.6 16V Malibu list 1596 cc, code 182B6000, 76 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/223-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/223/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -317,6 +449,9 @@
       "years": {"start": 2005, "end": 2010},
       "markets": ["eu"],
       "fuel": "cng",
+      "engines": [
+        {"code": "182B6000", "displacement_l": 1.6, "fuel": "cng", "power_kw": 68, "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/223-facelift/204754/", "note": "ADAC technical data (10/05–01/10) for Fiat Doblò Kombi 1.6 16V Natural Power list 1596 cc, code 182B6000, 68 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/223-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/223/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -328,6 +463,11 @@
       "years": {"start": 2007, "end": 2010},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "223A9000", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 62, "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/223-facelift/209788/", "note": "ADAC technical data (03/07–01/10) for Fiat Doblò Kombi 1.3 JTD Multijet 16V Malibu list 1248 cc, code 223A9000, 62 kW."}]},
+        {"code": "223B1000", "displacement_l": 1.9, "fuel": "diesel", "power_kw": 77, "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/223-facelift/209789/", "note": "ADAC technical data (03/07–04/08) for Fiat Doblò Kombi 1.9 JTD Multijet 8V Malibu list 1910 cc, code 223B1000, 77 kW."}]},
+        {"code": "186A9000", "displacement_l": 1.9, "fuel": "diesel", "power_kw": 88, "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/223-facelift/209790/", "note": "ADAC technical data (03/07–01/10) for Fiat Doblò Kombi 1.9 JTD Multijet 8V Malibu list 1910 cc, code 186A9000, 88 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/223-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -338,6 +478,9 @@
       "years": {"start": 2010, "end": 2019},
       "markets": ["eu"],
       "fuel": "cng",
+      "engines": [
+        {"code": "198A4000", "displacement_l": 1.4, "fuel": "cng", "power_kw": 88, "years": {"start": 2010, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263-facelift/244909/", "note": "ADAC technical data (01/15–08/18) for Fiat Doblò Kombi 1.4 T-Jet 16V Natural Power Lounge list 1368 cc, code 198A4000, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263/225488/", "note": "ADAC technical data (09/10–08/13) for Fiat Doblò Kombi 1.4 T-Jet 16V Natural Power Emotion list 1368 cc, code 198A4000, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263-facelift/294442/", "note": "ADAC technical data (09/18–08/19) for Fiat Doblò Kombi 1.4 T-Jet 16V Natural Power Lounge list 1368 cc, code 198A4000, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263/239628/", "note": "ADAC technical data (12/13–01/15) for Fiat Doblò Kombi 1.4 T-Jet 16V Natural Power My Doblò list 1368 cc, code 198A4000, 88 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -349,6 +492,14 @@
       "years": {"start": 2010, "end": 2019},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "263A2000", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 66, "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263/225486/", "note": "ADAC technical data (09/10–01/12) for Fiat Doblò Kombi 1.3 JTD Multijet 16V Start&Stopp Emotion Family Dualogic list 1248 cc, code 263A2000, 66 kW."}]},
+        {"code": "263A5000", "displacement_l": 1.6, "fuel": "diesel", "power_kw": 66, "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263/238274/", "note": "ADAC technical data (08/13–01/15) for Fiat Doblò Kombi 1.6 JTD Multijet 16V Start&Stopp My Doblò Dualogic list 1598 cc, code 263A5000, 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263/230801/", "note": "ADAC technical data (01/12–08/13) for Fiat Doblò Kombi 1.6 JTD Multijet 16V Start&Stopp Emotion Dualogic list 1598 cc, code 263A5000, 66 kW."}]},
+        {"code": "55280444", "displacement_l": 1.6, "fuel": "diesel", "power_kw": 70, "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263-facelift/250259/", "note": "ADAC technical data (08/15–08/18) for Fiat Doblò Kombi lang 1.6 Multijet 16V Start&Stopp Lounge list 1598 cc, code 55280444, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263-facelift/294444/", "note": "ADAC technical data (09/18–08/19) for Fiat Doblò Kombi lang 1.6 Multijet 16V Start&Stopp Lounge list 1598 cc, code 55280444, 70 kW."}]},
+        {"code": "198A3000", "displacement_l": 1.6, "fuel": "diesel", "power_kw": 77, "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263/221789/", "note": "ADAC technical data (02/10–08/13) for Fiat Doblò Kombi 1.6 JTD Multijet 16V Start&Stopp Emotion list 1598 cc, code 198A3000, 77 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263/240768/", "note": "ADAC technical data (04/14–01/15) for Fiat Doblò Kombi 1.6 JTD Multijet 16V Start&Stopp Hochdach My Doblò list 1598 cc, code 198A3000, 77 kW."}]},
+        {"code": "940C1000", "displacement_l": 1.6, "fuel": "diesel", "power_kw": 88, "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263-facelift/250257/", "note": "ADAC technical data (08/15–08/18) for Fiat Doblò Kombi lang 1.6 Multijet 16V Start&Stopp Lounge list 1598 cc, code 940C1000, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263-facelift/294449/", "note": "ADAC technical data (09/18–08/19) for Fiat Doblò Kombi lang 1.6 Multijet 16V Start&Stopp Lounge list 1598 cc, code 940C1000, 88 kW."}]},
+        {"code": "263A1000", "displacement_l": 2.0, "fuel": "diesel", "power_kw": 99, "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263/221792/", "note": "ADAC technical data (02/10–08/13) for Fiat Doblò Kombi 2.0 JTD Multijet 16V Start&Stopp Emotion list 1956 cc, code 263A1000, 99 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263/240769/", "note": "ADAC technical data (04/14–01/15) for Fiat Doblò Kombi 2.0 JTD Multijet 16V Hochdach My Doblò list 1956 cc, code 263A1000, 99 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -360,6 +511,10 @@
       "years": {"start": 2010, "end": 2019},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "843A1000", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 70, "years": {"start": 2010, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263-facelift/244900/", "note": "ADAC technical data (01/15–08/18) for Fiat Doblò Kombi 1.4 16V Start&Stopp Lounge list 1368 cc, code 843A1000, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263/221778/", "note": "ADAC technical data (02/10–08/13) for Fiat Doblò Kombi 1.4 16V Start&Stopp Emotion list 1368 cc, code 843A1000, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263/240763/", "note": "ADAC technical data (04/14–01/15) for Fiat Doblò Kombi 1.4 16V Start&Stopp Hochdach My Doblò list 1368 cc, code 843A1000, 70 kW."}]},
+        {"code": "198A4000", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 88, "years": {"start": 2013, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263-facelift/244901/", "note": "ADAC technical data (01/15–08/18) for Fiat Doblò Kombi 1.4 T-Jet 16V Lounge list 1368 cc, code 198A4000, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263/239627/", "note": "ADAC technical data (12/13–01/15) for Fiat Doblò Kombi 1.4 T-Jet 16V My Doblò list 1368 cc, code 198A4000, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263-facelift/294439/", "note": "ADAC technical data (09/18–08/19) for Fiat Doblò Kombi 1.4 T-Jet 16V Lounge list 1368 cc, code 198A4000, 88 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/263/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -371,6 +526,12 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "diesel", "power_kw": 75, "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://www.largus.fr/actualite-automobile/fiat-doblo-et-e-doblo-2022-prix-gamme-et-equipements-du-petit-utilitaire-30001776.html", "note": "The French K9 launch range lists the 1499 cc BlueHDi 100."}]},
+        {"code": "YH01", "displacement_l": 1.5, "fuel": "diesel", "power_kw": 75, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/k9-facelift/337896/", "note": "ADAC technical data (03/24–10/26) for Fiat Doblò Kastenwagen XL 1.5 BlueHDi list 1499 cc, code YH01, 75 kW."}]},
+        {"displacement_l": 1.5, "fuel": "diesel", "power_kw": 96, "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://www.largus.fr/actualite-automobile/fiat-doblo-et-e-doblo-2022-prix-gamme-et-equipements-du-petit-utilitaire-30001776.html", "note": "The French K9 launch range lists the 1499 cc BlueHDi 130."}]},
+        {"code": "YH01", "displacement_l": 1.5, "fuel": "diesel", "power_kw": 96, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/k9-facelift/337898/", "note": "ADAC technical data (03/24–10/26) for Fiat Doblò Kastenwagen XL 1.5 BlueHDi Automatik list 1499 cc, code YH01, 96 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/k9-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.media.stellantis.com/fr-fr/fiat-professional/press/fiat-professional-commercialise-nouveau-doblo-et-e-doblo", "note": "Fiat's French launch lists petrol and diesel options for the commercial Doblò."}
@@ -382,6 +543,10 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 100, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.media.stellantis.com/de-de/fiat-professional/press/fiat-professional-praesentiert-erneuerte-modellpalette", "note": "Fiat specifies 100 kW traction for the updated E-Doblò; the 2022 launch used the same rating."}]},
+        {"code": "ZK01", "fuel": "electric", "power_kw": 100, "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/k9/328958/", "note": "ADAC technical data (11/22–12/23) for Fiat E-Doblò L1 Magic Top list code ZK01, 100 kW system output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/k9/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.media.stellantis.com/em-en/fiat/press/fiat-launches-the-new-doblo-and-e-doblo-driven-by-ingenuity-for-everyday-tasks-fiat", "note": "Fiat documents the 2022 electric Doblò."},
@@ -394,6 +559,10 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "petrol", "power_kw": 81, "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://www.largus.fr/actualite-automobile/fiat-doblo-et-e-doblo-2022-prix-gamme-et-equipements-du-petit-utilitaire-30001776.html", "note": "The French launch lists the 1199 cc PureTech 110 petrol at 81 kW."}]},
+        {"code": "HN05", "displacement_l": 1.2, "fuel": "petrol", "power_kw": 81, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/k9-facelift/337901/", "note": "ADAC technical data (03/24–10/26) for Fiat Doblò Kastenwagen M 1.2 PureTech list 1199 cc, code HN05, 81 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/doblo/k9-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.media.stellantis.com/fr-fr/fiat-professional/press/fiat-professional-commercialise-nouveau-doblo-et-e-doblo", "note": "Fiat's French launch lists petrol and diesel options for the commercial Doblò."}
@@ -405,6 +574,9 @@
       "years": {"start": 2002, "end": 2006},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "power_kw": 81, "years": {"start": 2002, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/244-facelift/109660/", "note": "ADAC technical data (04/02–07/06) for Fiat Ducato Luxusbus Panorama 15 Hochraum mittel 2.0 list 1998 cc, 81 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/244-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -415,6 +587,9 @@
       "years": {"start": 2003, "end": 2003},
       "markets": ["eu"],
       "fuel": "cng",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "cng", "power_kw": 71, "years": {"start": 2003, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/244-facelift/112553/", "note": "ADAC technical data (02/03–10/03) for Fiat Ducato Kombi 15 Hochdach mittel list 1998 cc, 71 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/244-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -425,6 +600,29 @@
       "years": {"start": 2007, "end": 2025},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "250A1000", "displacement_l": 2.0, "fuel": "diesel", "power_kw": 85, "years": {"start": 2011, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift/349098/", "note": "ADAC technical data (06/11–05/14) for Fiat Ducato Kastenwagen 35 L4H3 115 Multijet list 1956 cc, code 250A1000, 85 kW."}]},
+        {"code": "250A2000", "displacement_l": 2.0, "fuel": "diesel", "power_kw": 85, "years": {"start": 2014, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-2/338697/", "note": "ADAC technical data (05/14–09/19) for Fiat Ducato Kastenwagen 35 L4H3 115 Multijet list 1956 cc, code 250A2000, 85 kW."}]},
+        {"displacement_l": 2.2, "fuel": "diesel", "power_kw": 74, "years": {"start": 2007, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250/211377/", "note": "ADAC technical data (08/07–06/11) for Fiat Ducato Luxusbus Panorama 33 Hochraum mittel 2.2 JTD Multijet list 2198 cc, 74 kW."}]},
+        {"code": "4H03", "displacement_l": 2.2, "fuel": "diesel", "power_kw": 88, "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-4/331170/", "note": "ADAC technical data (11/23–ongoing) for Fiat Ducato Kastenwagen L3H2 3,3t 2.2 Diesel 120 list 2184 cc, code 4H03, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-3/323844/", "note": "ADAC technical data (11/21–08/22) for Fiat Ducato Multicab 35 L2H2 120 Multijet3 list 2184 cc, code 4H03, 88 kW."}]},
+        {"code": "46349131", "displacement_l": 2.2, "fuel": "diesel", "power_kw": 103, "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-3/323774/", "note": "ADAC technical data (11/21–11/23) for Fiat Ducato Maxi Kastenwagen 40 L5H2 140 Multijet3 list 2184 cc, code 46349131, 103 kW."}]},
+        {"code": "46356294", "displacement_l": 2.2, "fuel": "diesel", "power_kw": 103, "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-4/331162/", "note": "ADAC technical data (11/23–01/25) for Fiat Ducato Maxi Kastenwagen L3H2 4,25t 2.2 Diesel 140 list 2184 cc, code 46356294, 103 kW."}]},
+        {"code": "4H03", "displacement_l": 2.2, "fuel": "diesel", "power_kw": 103, "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-3/323862/", "note": "ADAC technical data (11/21–11/23) for Fiat Ducato Maxi Multicab 35 L4H2 140 Multijet3 list 2184 cc, code 4H03, 103 kW."}]},
+        {"code": "46348913", "displacement_l": 2.2, "fuel": "diesel", "power_kw": 118, "years": {"start": 2021, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-3/323865/", "note": "ADAC technical data (11/21–08/22) for Fiat Ducato Maxi Multicab 35 L4H2 160 Multijet3 Automatik list 2184 cc, code 46348913, 118 kW."}]},
+        {"code": "46348913", "displacement_l": 2.2, "fuel": "diesel", "power_kw": 132, "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-3/323867/", "note": "ADAC technical data (11/21–11/23) for Fiat Ducato Maxi Multicab 35 L4H2 180 Multijet3 Automatik list 2184 cc, code 46348913, 132 kW."}]},
+        {"code": "46356723", "displacement_l": 2.2, "fuel": "diesel", "power_kw": 132, "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-4/331168/", "note": "ADAC technical data (11/23–ongoing) for Fiat Ducato Maxi Kastenwagen L4H3 4,25t 2.2 Diesel 180 Automatik list 2184 cc, code 46356723, 132 kW."}]},
+        {"displacement_l": 2.3, "fuel": "diesel", "power_kw": 88, "years": {"start": 2007, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250/216767/", "note": "ADAC technical data (11/08–06/11) for Fiat Ducato Maxi Kombi 35 Hochraum mittel 2.3 JTD Multijet list 2287 cc, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250/207927/", "note": "ADAC technical data (10/06–06/11) for Fiat Ducato Maxi Kombi 35 Hochraum mittel 2.3 JTD Multijet list 2287 cc, 88 kW."}]},
+        {"code": "F1AGL4114", "displacement_l": 2.3, "fuel": "diesel", "power_kw": 88, "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-2/308621/", "note": "ADAC technical data (09/19–11/21) for Fiat Ducato Kastenwagen 35 L4H3 120 Multijet list 2287 cc, code F1AGL4114, 88 kW."}]},
+        {"code": "F1AE3481D", "displacement_l": 2.3, "fuel": "diesel", "power_kw": 96, "years": {"start": 2011, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift/349141/", "note": "ADAC technical data (06/11–05/14) for Fiat Ducato Maxi Kastenwagen 40 L5H3 130 Multijet list 2287 cc, code F1AE3481D, 96 kW."}]},
+        {"code": "F1AGL411D", "displacement_l": 2.3, "fuel": "diesel", "power_kw": 96, "years": {"start": 2014, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-2/338710/", "note": "ADAC technical data (05/14–09/19) for Fiat Ducato Kastenwagen 35 L4H3 130 Multijet list 2287 cc, code F1AGL411D, 96 kW."}]},
+        {"code": "F1AGL4113", "displacement_l": 2.3, "fuel": "diesel", "power_kw": 103, "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-2/308622/", "note": "ADAC technical data (09/19–11/21) for Fiat Ducato Kastenwagen 35 L4H3 140 Multijet list 2287 cc, code F1AGL4113, 103 kW."}]},
+        {"code": "F1AE3481E", "displacement_l": 2.3, "fuel": "diesel", "power_kw": 109, "years": {"start": 2011, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift/349142/", "note": "ADAC technical data (06/11–05/14) for Fiat Ducato Maxi Kastenwagen 40 L5H3 150 Multijet list 2287 cc, code F1AE3481E, 109 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-2/348970/", "note": "ADAC technical data (05/14–10/16) for Fiat Ducato Kastenwagen 35 L4H3 150 Multijet list 2287 cc, code F1AE3481E, 109 kW."}]},
+        {"code": "F1AGL411C", "displacement_l": 2.3, "fuel": "diesel", "power_kw": 110, "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-2/338723/", "note": "ADAC technical data (10/16–09/19) for Fiat Ducato Kastenwagen 35 L4H3 150 Multijet list 2287 cc, code F1AGL411C, 110 kW."}]},
+        {"code": "F1AGL4112", "displacement_l": 2.3, "fuel": "diesel", "power_kw": 118, "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-2/308623/", "note": "ADAC technical data (09/19–11/21) for Fiat Ducato Kastenwagen 35 L4H3 160 Multijet list 2287 cc, code F1AGL4112, 118 kW."}]},
+        {"code": "F1AGL411B", "displacement_l": 2.3, "fuel": "diesel", "power_kw": 131, "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-2/308624/", "note": "ADAC technical data (09/19–11/21) for Fiat Ducato Kastenwagen 35 L4H3 180 Multijet list 2287 cc, code F1AGL411B, 131 kW."}]},
+        {"displacement_l": 3.0, "fuel": "diesel", "power_kw": 116, "years": {"start": 2007, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250/216754/", "note": "ADAC technical data (11/08–06/11) for Fiat Ducato Maxi Kombi 35 Hochraum mittel 3.0 JTD Multijet teilverglast ComfortMatic list 2999 cc, 116 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250/207929/", "note": "ADAC technical data (10/06–06/11) for Fiat Ducato Maxi Kombi 35 Hochraum mittel 3.0 JTD Multijet list 2999 cc, 116 kW."}]},
+        {"code": "F1CE3481E", "displacement_l": 3.0, "fuel": "diesel", "power_kw": 130, "years": {"start": 2011, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-2/338736/", "note": "ADAC technical data (05/14–09/19) for Fiat Ducato Kastenwagen 35 L4H3 180 Multijet list 2999 cc, code F1CE3481E, 130 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift/349143/", "note": "ADAC technical data (06/11–05/14) for Fiat Ducato Maxi Kastenwagen 40 L5H3 180 Multijet Power list 2999 cc, code F1CE3481E, 130 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-3/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -436,21 +634,21 @@
     {
       "model": "Ducato",
       "generation": "250",
-      "years": {"start": 2019, "end": 2021},
+      "years": {"start": 2009, "end": 2021},
       "markets": ["eu"],
       "fuel": "cng",
+      "engines": [
+        {"displacement_l": 3.0, "fuel": "cng", "power_kw": 100, "years": {"start": 2009, "end": 2018}, "source": [{"url": "https://www.autokostencheck.de/Fiat/Fiat-Ducato/Ducato-CNG/fiat-ducato-3-0-cng-250_33874/autokredit-finanzierung/", "note": "German reference lists the 2999 cc, 100 kW Ducato CNG for 2009–2015."}, {"url": "https://www.media.stellantis.com/de-de/fiat-professional/press/fiat-professional-prasentiert-die-komplette-und-erneuerte-modelpalette-auf-der-iaa-nutzfahrzeuge-in-hannover", "note": "Fiat presents the 3.0-litre Natural Power Ducato in its 2016 German commercial range."}, {"url": "https://www.trucksnl.com/fiat-ducato-30-natural-power-cng-benzin-9-sitze-pdc-klima-euro-6-8638221-vd", "note": "Used Euro 6 Ducato Natural Power with 100 kW and first registration in July 2017."}, {"url": "https://www.autoscout24.ch/fr/modeles-voitures/fiat--ducato", "note": "Swiss market reference lists the 100 kW Ducato 3.0 CNG through September 2018."}]},
+        {"code": "F1CFA401C", "displacement_l": 3.0, "fuel": "cng", "power_kw": 100, "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-2/308626/", "note": "ADAC technical data (09/19–11/21) for Fiat Ducato Kastenwagen 35 L4H2 140 Multijet Natural Power list 2999 cc, code F1CFA401C, 100 kW."}]}
+      ],
       "source": [
-        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."}
-      ]
-    },
-    {
-      "model": "Ducato",
-      "generation": "250",
-      "years": {"start": 2019, "end": 2021},
-      "markets": ["eu"],
-      "fuel": "petrol",
-      "source": [
-        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ducato/250-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.media.stellantis.com/em-en/fiat-professional/press/here-comes-the-new-fiat-ducato-on-natural-gas", "note": "Fiat announces the 3.0-litre 100 kW Natural Power Ducato in 2009."},
+        {"url": "https://www.autokostencheck.de/Fiat/Fiat-Ducato/Ducato-CNG/fiat-ducato-3-0-cng-250_33874/autokredit-finanzierung/", "note": "German reference lists the 2999 cc, 100 kW Ducato CNG for 2009–2015."},
+        {"url": "https://www.media.stellantis.com/de-de/fiat-professional/press/fiat-professional-prasentiert-die-komplette-und-erneuerte-modelpalette-auf-der-iaa-nutzfahrzeuge-in-hannover", "note": "Fiat presents the 3.0-litre Natural Power Ducato in its 2016 German commercial range."},
+        {"url": "https://www.trucksnl.com/fiat-ducato-30-natural-power-cng-benzin-9-sitze-pdc-klima-euro-6-8638221-vd", "note": "Used Euro 6 Ducato Natural Power with 100 kW and first registration in July 2017."},
+        {"url": "https://www.autoscout24.ch/fr/modeles-voitures/fiat--ducato", "note": "Swiss market reference lists the 100 kW Ducato 3.0 CNG through September 2018."},
+        {"url": "https://www.media.stellantis.com/uploads/de/DE/2019/Fiat_Prof/Preislisten/190404_FP_Ducato_PL.pdf", "note": "April 2019 German Fiat price list for Ducato."}
       ]
     },
     {
@@ -459,6 +657,10 @@
       "years": {"start": 2021, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 90, "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://www.media.stellantis.com/uk-en/fiat-professional/press/orders-now-open-for-fully-electric-fiat-professional-e-ducato", "note": "Fiat specifies 90 kW traction for the first E-Ducato with both 47 and 79 kWh batteries."}]},
+        {"fuel": "electric", "power_kw": 200, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.media.stellantis.com/de-de/fiat-professional/press/neuer-elektro-transporter-fiat-e-ducato-ab-sofort-bestellbar", "note": "Fiat specifies 200 kW for the revised E-Ducato from 2024."}]}
+      ],
       "source": [
         {"url": "https://www.media.stellantis.com/em-en/fiat-professional/press/orders-kick-off-for-fiat-professional-s-innovative-e-ducato-the-electric-version-of-the-benchmark-vehicle-on-the-market", "note": "Fiat opens E-Ducato orders in 2021."},
         {"url": "https://www.media.stellantis.com/em-en/fiat-professional/press/fiat-professional-new-lineup-e-ducato-e-doblo-and-e-scudo-together-with-their-ice-versions-are-now-ready-for-ordering", "note": "Fiat documents the updated electric commercial range."}
@@ -470,6 +672,9 @@
       "years": {"start": 2001, "end": 2001},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 49, "years": {"start": 2001, "end": 2001}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/146/104397/", "note": "ADAC technical data (07/99–05/01) for Fiat Fiorino Kombi Panorama 1.4 Comfort list 1372 cc, 49 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/146/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -480,6 +685,11 @@
       "years": {"start": 2008, "end": 2024},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "199A9000", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 55, "years": {"start": 2008, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225/227533/", "note": "ADAC technical data (02/11–07/16) for Fiat Fiorino Kombi 1.3 JTD Multijet 16V Adventure SX Dualogic list 1248 cc, code 199A9000, 55 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225/213644/", "note": "ADAC technical data (04/08–02/11) for Fiat Fiorino Kombi 1.3 JTD Multijet 16V SX list 1248 cc, code 199A9000, 55 kW."}]},
+        {"code": "55283775", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 59, "years": {"start": 2016, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225-facelift/323575/", "note": "ADAC technical data (11/21–07/24) for Fiat Fiorino Kombi 1.3 Multijet 16V list 1248 cc, code 55283775, 59 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225-facelift/258250/", "note": "ADAC technical data (07/16–08/18) for Fiat Fiorino Kombi 1.3 Multijet 16V Ecojet Start&Stop Adventure SX Dualogic list 1248 cc, code 55283775, 59 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225-facelift/300003/", "note": "ADAC technical data (05/19–11/21) for Fiat Fiorino Kombi 1.3 Multijet 16V Adventure SX list 1248 cc, code 55283775, 59 kW."}]},
+        {"code": "55283775", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 70, "years": {"start": 2011, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225/227534/", "note": "ADAC technical data (02/11–07/16) for Fiat Fiorino Kombi 1.3 JTD Multijet 16V Adventure SX list 1248 cc, code 55283775, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225-facelift/323578/", "note": "ADAC technical data (11/21–07/24) for Fiat Fiorino Kombi 1.3 Multijet 16V list 1248 cc, code 55283775, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225-facelift/258253/", "note": "ADAC technical data (07/16–08/18) for Fiat Fiorino Kombi 1.3 Multijet 16V Ecojet Start&Stop Adventure SX list 1248 cc, code 55283775, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225-facelift/300004/", "note": "ADAC technical data (05/19–11/21) for Fiat Fiorino Kombi 1.3 Multijet 16V Adventure SX list 1248 cc, code 55283775, 70 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -491,6 +701,10 @@
       "years": {"start": 2008, "end": 2020},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "KFV", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 54, "years": {"start": 2008, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225/227531/", "note": "ADAC technical data (02/11–07/16) for Fiat Fiorino Kombi 1.4 8V SX list 1360 cc, code KFV, 54 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225/213642/", "note": "ADAC technical data (04/08–02/11) for Fiat Fiorino Kombi 1.4 8V SX list 1360 cc, code KFV, 54 kW."}]},
+        {"code": "350A1000", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 57, "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225-facelift/258231/", "note": "ADAC technical data (07/16–08/18) for Fiat Fiorino Kombi 1.4 8V SX list 1368 cc, code 350A1000, 57 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225-facelift/299994/", "note": "ADAC technical data (05/19–12/20) for Fiat Fiorino Kombi 1.4 8V SX list 1368 cc, code 350A1000, 57 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -502,6 +716,9 @@
       "years": {"start": 2010, "end": 2020},
       "markets": ["eu"],
       "fuel": "cng",
+      "engines": [
+        {"code": "350A1000", "displacement_l": 1.4, "fuel": "cng", "power_kw": 51, "years": {"start": 2010, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225/222606/", "note": "ADAC technical data (03/10–07/16) for Fiat Fiorino Kombi 1.4 8V Natural Power SX list 1368 cc, code 350A1000, 51 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225-facelift/300001/", "note": "ADAC technical data (05/19–12/20) for Fiat Fiorino Kombi 1.4 8V Natural Power SX list 1368 cc, code 350A1000, 51 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225-facelift/258241/", "note": "ADAC technical data (07/16–08/18) for Fiat Fiorino Kombi 1.4 8V Natural Power SX list 1368 cc, code 350A1000, 51 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fiorino/225/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -513,6 +730,10 @@
       "years": {"start": 2011, "end": 2016},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "BWD", "displacement_l": 2.0, "fuel": "diesel", "power_kw": 103, "years": {"start": 2011, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/freemont/jc/228564/", "note": "ADAC technical data (09/11–07/16) for Fiat Freemont 2.0 JTD Multijet 16V list 1956 cc, code BWD, 103 kW."}]},
+        {"displacement_l": 2.0, "fuel": "diesel", "power_kw": 125, "years": {"start": 2011, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/freemont/jc/243882/", "note": "ADAC technical data (11/14–07/16) for Fiat Freemont 2.0 JTD Multijet 16V Cross Allrad Automatik list 1956 cc, 125 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/freemont/jc/231673/", "note": "ADAC technical data (03/12–07/16) for Fiat Freemont 2.0 JTD Multijet 16V Lounge Allrad Automatik list 1956 cc, 125 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/freemont/jc/230796/", "note": "ADAC technical data (12/11–06/13) for Fiat Freemont 2.0 JTD Multijet 16V Urban Allrad Automatik list 1956 cc, 125 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/freemont/jc/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -523,6 +744,10 @@
       "years": {"start": 2013, "end": 2016},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "B", "displacement_l": 2.4, "fuel": "petrol", "power_kw": 125, "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/freemont/jc/240121/", "note": "ADAC technical data (02/14–07/16) for Fiat Freemont 2.4 16V Lounge Automatik list 2359 cc, code B, 125 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/freemont/jc/235315/", "note": "ADAC technical data (02/13–02/14) for Fiat Freemont 2.4 16V Lounge Automatik list 2359 cc, code B, 125 kW."}]},
+        {"displacement_l": 3.6, "fuel": "petrol", "power_kw": 206, "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/freemont/jc/240123/", "note": "ADAC technical data (02/14–07/16) for Fiat Freemont 3.6 V6 24V Black Code Allrad Automatik list 3605 cc, 206 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/freemont/jc/235316/", "note": "ADAC technical data (02/13–02/14) for Fiat Freemont 3.6 V6 24V Lounge Allrad Automatik list 3605 cc, 206 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/freemont/jc/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -533,6 +758,10 @@
       "years": {"start": 2016, "end": 2020},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "4N15", "displacement_l": 2.4, "fuel": "diesel", "power_kw": 113, "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fullback/kt0t/268874/", "note": "ADAC technical data (02/17–07/20) for Fiat Fullback Double Cab 2.4 TD SX Gold Adventure Comfort 4x4 list 2442 cc, code 4N15, 113 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fullback/kt0t/259624/", "note": "ADAC technical data (08/16–02/17) for Fiat Fullback Double Cab 2.4 TD SX Plus Adventure Comfort 4x4 list 2442 cc, code 4N15, 113 kW."}]},
+        {"code": "4N15", "displacement_l": 2.4, "fuel": "diesel", "power_kw": 133, "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fullback/kt0t/268888/", "note": "ADAC technical data (02/17–07/20) for Fiat Fullback Double Cab 2.4 TD LX Platinum 4x4 Automatik list 2442 cc, code 4N15, 133 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fullback/kt0t/258455/", "note": "ADAC technical data (07/16–02/17) for Fiat Fullback Double Cab 2.4 TD LX Professional Launch Edition 4x4 Automatik list 2442 cc, code 4N15, 133 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/fullback/kt0t/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -543,6 +772,9 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"code": "ZY01", "fuel": "electric", "power_kw": 83, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/grande-panda/328/337756/", "note": "ADAC technical data (07/25–10/25) for Grande Panda list code ZY01, 83 kW system output."}]}
+      ],
       "source": [
         {"url": "https://www.media.stellantis.com/it-it/fiat/press/la-prima-di-grande-panda-il-viaggio-in-italia-e-iniziato", "note": "Fiat documents the 2025 Italian launch of the electric Grande Panda."}
       ]
@@ -553,8 +785,12 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "HN09", "displacement_l": 1.2, "fuel": "petrol", "power_kw": 74, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/grande-panda/328/351702/", "note": "ADAC technical data (10/25–11/26) for Fiat Grande Panda 1.2 Turbo Business Edition list 1199 cc, code HN09, 74 kW."}]}
+      ],
       "source": [
-        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/grande-panda/328/", "note": "ADAC German-market series and dated fuel-variant listings."}
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/grande-panda/328/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.hopauto.com/p/fiat-grande-panda-t-gen-3-1.2-essence-turbo-100-ch-bvm6-icone-grande-panda-t-gen-3-1.2-essence-turbo-100-ch-bvm6-icone-marron-4-5-portes-2025-99884", "note": "French used-vehicle listing titles the car as the 100 hp manual turbo petrol and records first use on 12 December 2025; the generic fuel label conflicts with the trim title and gearbox."}
       ]
     },
     {
@@ -563,6 +799,9 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "HN09", "displacement_l": 1.2, "fuel": "petrol-hybrid", "power_kw": 81, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/grande-panda/328/338528/", "note": "ADAC technical data (07/25–10/25) for Fiat Grande Panda 1.2 Hybrid La Prima eDCT list 1199 cc, code HN09, 81 kW system output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/grande-panda/328/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -573,6 +812,11 @@
       "years": {"start": 2004, "end": 2008},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "diesel", "power_kw": 51, "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/idea/350-facelift/204929/", "note": "ADAC technical data (11/05–01/08) for Fiat Idea 1.3 JTD Multijet 16V Dynamic Dualogic list 1248 cc, 51 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/idea/350/996261/", "note": "ADAC technical data (05/04–11/05) for Fiat Idea 1.3 JTD 70 Multijet 16V Class Dualogic list 1248 cc, 51 kW."}]},
+        {"code": "199A3000", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 66, "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/idea/350-facelift/204927/", "note": "ADAC technical data (11/05–01/08) for Fiat Idea 1.3 JTD Multijet 16V Emotion Dualogic list 1248 cc, code 199A3000, 66 kW."}]},
+        {"displacement_l": 1.9, "fuel": "diesel", "power_kw": 74, "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/idea/350-facelift/204930/", "note": "ADAC technical data (11/05–01/08) for Fiat Idea 1.9 JTD Multijet 8V Emotion list 1910 cc, 74 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/idea/350/997229/", "note": "ADAC technical data (01/04–11/05) for Fiat Idea 1.9 JTD 100 Multijet 8V Emotion list 1910 cc, 74 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/idea/350-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/idea/350/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -584,6 +828,11 @@
       "years": {"start": 2004, "end": 2008},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "petrol", "power_kw": 59, "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/idea/350/997213/", "note": "ADAC technical data (01/04–11/05) for Fiat Idea 1.2 16V Active list 1242 cc, 59 kW."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 57, "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/idea/350-facelift/204916/", "note": "ADAC technical data (11/05–01/08) for Fiat Idea 1.4 8V Dynamic list 1368 cc, 57 kW."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 70, "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/idea/350-facelift/204925/", "note": "ADAC technical data (11/05–01/08) for Fiat Idea 1.4 16V Emotion Dualogic list 1368 cc, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/idea/350/997220/", "note": "ADAC technical data (03/04–11/05) for Fiat Idea 1.4 16V Emotion Dualogic list 1368 cc, 70 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/idea/350-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/idea/350/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -595,6 +844,10 @@
       "years": {"start": 2007, "end": 2011},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "199A3000", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 66, "years": {"start": 2007, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/linea/323/212011/", "note": "ADAC technical data (10/07–01/11) for Fiat Linea 1.3 JTD Multijet 16V Emotion Dualogic list 1248 cc, code 199A3000, 66 kW."}]},
+        {"code": "198A3000", "displacement_l": 1.6, "fuel": "diesel", "power_kw": 77, "years": {"start": 2009, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/linea/323/222452/", "note": "ADAC technical data (02/09–01/11) for Fiat Linea 1.6 JTD Multijet 16V Emotion list 1598 cc, code 198A3000, 77 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/linea/323/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -605,6 +858,10 @@
       "years": {"start": 2007, "end": 2011},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "350A1000", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 57, "years": {"start": 2007, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/linea/323/211153/", "note": "ADAC technical data (07/07–01/11) for Fiat Linea 1.4 8V Dynamic list 1368 cc, code 350A1000, 57 kW."}]},
+        {"code": "198A4000", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 88, "years": {"start": 2007, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/linea/323/212009/", "note": "ADAC technical data (11/07–01/11) for Fiat Linea 1.4 T-Jet 16V Emotion list 1368 cc, code 198A4000, 88 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/linea/323/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -615,6 +872,10 @@
       "years": {"start": 2001, "end": 2002},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "petrol", "power_kw": 76, "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/marea/185-facelift/106598/", "note": "ADAC technical data (05/01–07/02) for Fiat Marea 100 16V ELX Automatik list 1596 cc, 76 kW."}]},
+        {"displacement_l": 2.0, "fuel": "petrol", "power_kw": 110, "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/marea/185-facelift/106599/", "note": "ADAC technical data (05/01–07/02) for Fiat Marea 150 20V HLX list 1998 cc, 110 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/marea/185-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -625,6 +886,11 @@
       "years": {"start": 2001, "end": 2008},
       "markets": ["eu"],
       "fuel": "cng",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "cng", "power_kw": 68, "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/multipla/186/107646/", "note": "ADAC technical data (07/01–03/02) for Fiat Multipla Bipower Ravenna list 1581 cc, 68 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/multipla/186/107645/", "note": "ADAC technical data (01/01–09/04) for Fiat Multipla Bipower ELX list 1581 cc, 68 kW."}]},
+        {"code": "182B6000", "displacement_l": 1.6, "fuel": "cng", "power_kw": 68, "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/multipla/186-facelift/206586/", "note": "ADAC technical data (09/04–01/08) for Fiat Multipla 1.6 16V Natural Power Dynamic list 1596 cc, code 182B6000, 68 kW."}]},
+        {"displacement_l": 1.6, "fuel": "cng", "power_kw": 70, "years": {"start": 2001, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/multipla/186/107644/", "note": "ADAC technical data (10/00–09/04) for Fiat Multipla Blupower SX list 1581 cc, 70 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/multipla/186-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/multipla/186/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -636,6 +902,9 @@
       "years": {"start": 2001, "end": 2008},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "182B6000", "displacement_l": 1.6, "fuel": "petrol", "power_kw": 76, "years": {"start": 2001, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/multipla/186-facelift/206581/", "note": "ADAC technical data (09/04–01/08) for Fiat Multipla 1.6 16V Dynamic list 1596 cc, code 182B6000, 76 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/multipla/186/107361/", "note": "ADAC technical data (07/01–03/02) for Fiat Multipla 100 16V Ravenna list 1596 cc, code 182B6000, 76 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/multipla/186/110148/", "note": "ADAC technical data (04/02–09/04) for Fiat Multipla 1.6 16V ELX list 1596 cc, code 182B6000, 76 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/multipla/186-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/multipla/186/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -647,6 +916,10 @@
       "years": {"start": 2004, "end": 2008},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "186A8000", "displacement_l": 1.9, "fuel": "diesel", "power_kw": 85, "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/multipla/186-facelift/999249/", "note": "ADAC technical data (09/04–11/05) for Fiat Multipla 1.9 JTD Dynamic list 1910 cc, code 186A8000, 85 kW."}]},
+        {"code": "186A9000", "displacement_l": 1.9, "fuel": "diesel", "power_kw": 88, "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/multipla/186-facelift/206583/", "note": "ADAC technical data (11/05–01/08) for Fiat Multipla 1.9 JTD Multijet 8V DPF Dynamic list 1910 cc, code 186A9000, 88 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/multipla/186-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/multipla/186/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -658,6 +931,10 @@
       "years": {"start": 2001, "end": 2002},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "petrol", "power_kw": 44, "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/palio/178/993262/", "note": "ADAC technical data (10/00–08/02) for Fiat Palio Weekend list 1242 cc, 44 kW."}]},
+        {"displacement_l": 1.6, "fuel": "petrol", "power_kw": 76, "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/palio/178/993263/", "note": "ADAC technical data (10/00–08/02) for Fiat Palio Weekend 16V list 1596 cc, 76 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/palio/178/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -668,6 +945,10 @@
       "years": {"start": 2001, "end": 2003},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 0.9, "fuel": "petrol", "power_kw": 29, "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.largus.fr/fiche-technique/Fiat/Panda/I/2003/Berline+3+Portes/09+ie+39ch+Jolly+Shopping+FM-712461.html", "note": "The French Type 141 Panda 900 i.e. Jolly uses an 899 cc 29 kW petrol engine."}]},
+        {"displacement_l": 1.1, "fuel": "petrol", "power_kw": 40, "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.meyermotoren.de/en/fahrzeuge/4755/fiat/panda_141_/1100_4755", "note": "The Type 141 Panda 1100 Fire uses a 1108 cc 40 kW petrol engine."}]}
+      ],
       "source": [
         {"url": "https://www.autobild.de/marken-modelle/fiat/panda/typ-141/", "note": "Auto Bild documents the original petrol Panda through 2003."}
       ]
@@ -678,6 +959,12 @@
       "years": {"start": 2003, "end": 2013},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "187A1000", "displacement_l": 1.1, "fuel": "petrol", "power_kw": 40, "years": {"start": 2003, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/169/996258/", "note": "ADAC technical data (10/03–11/09) for Fiat Panda 1.1 8V Active list 1108 cc, code 187A1000, 40 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/169/221101/", "note": "ADAC technical data (11/09–08/10) for Fiat Panda 1.1 8V eco Active list 1108 cc, code 187A1000, 40 kW."}]},
+        {"code": "188A4000", "displacement_l": 1.2, "fuel": "petrol", "power_kw": 44, "years": {"start": 2003, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/169/200529/", "note": "ADAC technical data (10/04–08/10) for Fiat Panda 1.2 8V Climbing 4x4 list 1242 cc, code 188A4000, 44 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/169/996784/", "note": "ADAC technical data (10/03–11/09) for Fiat Panda 1.2 8V Emotion list 1242 cc, code 188A4000, 44 kW."}]},
+        {"code": "169A4000", "displacement_l": 1.2, "fuel": "petrol", "power_kw": 51, "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/169/224637/", "note": "ADAC technical data (09/10–02/12) for Fiat Panda 1.2 8V Climbing 4x4 list 1242 cc, code 169A4000, 51 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/169/231341/", "note": "ADAC technical data (02/12–03/13) for Fiat Panda 1.2 8V Classic 4x4 list 1242 cc, code 169A4000, 51 kW."}]},
+        {"code": "169A3000", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 73, "years": {"start": 2006, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/169/208216/", "note": "ADAC technical data (10/06–08/10) for Fiat Panda 1.4 16V 100 HP list 1368 cc, code 169A3000, 73 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/169/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -688,6 +975,10 @@
       "years": {"start": 2004, "end": 2013},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "188A8000", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 51, "years": {"start": 2004, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/169/996786/", "note": "ADAC technical data (05/04–08/10) for Fiat Panda 1.3 JTD Multijet 16V Emotion list 1248 cc, code 188A8000, 51 kW."}]},
+        {"code": "169A5000", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 55, "years": {"start": 2006, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/169/206912/", "note": "ADAC technical data (06/06–08/10) for Fiat Panda 1.3 JTD Multijet 16V Emotion list 1248 cc, code 169A5000, 55 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/169/224640/", "note": "ADAC technical data (09/10–02/12) for Fiat Panda 1.3 JTD Multijet 16V Climbing 4x4 list 1248 cc, code 169A5000, 55 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/169/231342/", "note": "ADAC technical data (02/12–03/13) for Fiat Panda 1.3 JTD Multijet 16V Classic 4x4 list 1248 cc, code 169A5000, 55 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/169/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -698,6 +989,10 @@
       "years": {"start": 2007, "end": 2012},
       "markets": ["eu"],
       "fuel": "cng",
+      "engines": [
+        {"code": "188A4000", "displacement_l": 1.2, "fuel": "cng", "power_kw": 38, "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/169/208421/", "note": "ADAC technical data (03/07–08/10) for Fiat Panda 1.2 8V Natural Power Panda Panda list 1242 cc, code 188A4000, 38 kW."}]},
+        {"code": "350A1000", "displacement_l": 1.4, "fuel": "cng", "power_kw": 51, "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/169/224638/", "note": "ADAC technical data (09/10–02/12) for Fiat Panda 1.4 8V Natural Power Panda Panda list 1368 cc, code 350A1000, 51 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/169/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -708,6 +1003,11 @@
       "years": {"start": 2012, "end": 2022},
       "markets": ["eu"],
       "fuel": "cng",
+      "engines": [
+        {"displacement_l": 0.9, "fuel": "cng", "power_kw": 52, "years": {"start": 2021, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312-facelift/321489/", "note": "ADAC technical data (08/21–05/22) for Fiat Panda 0.9 8V TwinAir Natural Power City Life list 875 cc, 52 kW."}]},
+        {"code": "46337561", "displacement_l": 0.9, "fuel": "cng", "power_kw": 52, "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312/292348/", "note": "ADAC technical data (07/18–08/19) for Fiat Panda 0.9 8V Twinair Natural Power Lounge list 875 cc, code 46337561, 52 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312/310627/", "note": "ADAC technical data (02/20–11/20) for Fiat Panda 0.9 8V Twinair Natural Power Lounge list 875 cc, code 46337561, 52 kW."}]},
+        {"code": "312A2000", "displacement_l": 0.9, "fuel": "cng", "power_kw": 59, "years": {"start": 2012, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312/239581/", "note": "ADAC technical data (12/13–07/18) for Fiat Panda 0.9 8V Twinair Natural Power Lounge list 875 cc, code 312A2000, 59 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312/234115/", "note": "ADAC technical data (10/12–12/13) for Fiat Panda 0.9 8V Twinair Natural Power Trekking list 875 cc, code 312A2000, 59 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -719,6 +1019,10 @@
       "years": {"start": 2012, "end": 2018},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "199A9000", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 55, "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312/234114/", "note": "ADAC technical data (10/12–08/15) for Fiat Panda 1.3 JTD Multijet 16V Start&Stopp 4x4 list 1248 cc, code 199A9000, 55 kW."}]},
+        {"code": "330A1000", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 70, "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312/250245/", "note": "ADAC technical data (08/15–07/18) for Fiat Panda 1.3 Multijet 16V Start&Stopp Lounge list 1248 cc, code 330A1000, 70 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -729,6 +1033,11 @@
       "years": {"start": 2012, "end": 2022},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 0.9, "fuel": "petrol", "power_kw": 63, "years": {"start": 2022, "end": 2022}, "source": [{"url": "https://www.autoguru.at/2022/01/fiat-panda-cross-twinair85-4x4-testbericht/", "note": "An Austrian 2022 road test documents the 875 cc 63 kW TwinAir Panda Cross 4x4."}]},
+        {"code": "312A2000", "displacement_l": 0.9, "fuel": "petrol", "power_kw": 63, "years": {"start": 2012, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312/239573/", "note": "ADAC technical data (12/13–07/18) for Fiat Panda 0.9 8V Twinair Turbo Start&Stopp Lounge Dualogic list 875 cc, code 312A2000, 63 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312-facelift/317183/", "note": "ADAC technical data (11/20–06/21) for Fiat Panda 0.9 8V Twinair Turbo Wild 4x4 list 875 cc, code 312A2000, 63 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312/292341/", "note": "ADAC technical data (07/18–08/19) for Fiat Panda 0.9 8V Twinair Turbo Start&Stopp Wild 4x4 list 875 cc, code 312A2000, 63 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312/234118/", "note": "ADAC technical data (10/12–12/13) for Fiat Panda 0.9 8V Twinair Start&Stopp 4x4 list 875 cc, code 312A2000, 63 kW."}]},
+        {"code": "169A4000", "displacement_l": 1.2, "fuel": "petrol", "power_kw": 51, "years": {"start": 2012, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312/239571/", "note": "ADAC technical data (12/13–07/18) for Fiat Panda 1.2 8V Lounge list 1242 cc, code 169A4000, 51 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312/303225/", "note": "ADAC technical data (06/19–11/20) for Fiat Panda 1.2 8V Lounge list 1242 cc, code 169A4000, 51 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312/231315/", "note": "ADAC technical data (03/12–12/13) for Fiat Panda 1.2 8V Lounge list 1242 cc, code 169A4000, 51 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -740,6 +1049,9 @@
       "years": {"start": 2020, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "46341162", "displacement_l": 1.0, "fuel": "petrol-hybrid", "power_kw": 51, "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312-facelift/317186/", "note": "ADAC technical data (11/20–05/22) for Fiat Panda 1.0 GSE Hybrid Sport list 999 cc, code 46341162, 51 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312-facelift/336152/", "note": "ADAC technical data (07/24–07/25) for Fiat Panda 1.0 GSE Hybrid list 999 cc, code 46341162, 51 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312-facelift/326124/", "note": "ADAC technical data (08/22–06/23) for Fiat Panda 1.0 GSE Hybrid GARMIN list 999 cc, code 46341162, 51 kW system output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/panda/312/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -751,6 +1063,10 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "46341162", "displacement_l": 1.0, "fuel": "petrol-hybrid", "power_kw": 48, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/pandina/312/346649/", "note": "ADAC technical data (10/25–ongoing) for Fiat Pandina 1.0 GSE Hybrid Icon list 999 cc, code 46341162, 48 kW system output."}]},
+        {"code": "46341162", "displacement_l": 1.0, "fuel": "petrol-hybrid", "power_kw": 51, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/pandina/312/336153/", "note": "ADAC technical data (07/24–10/25) for Pandina list 999 cc, code 46341162, 51 kW system output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/pandina/312/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.media.stellantis.com/em-en/fiat/press/orders-open-for-the-most-technological-fiat-panda-ever", "note": "Fiat opens Italian orders for the hybrid Pandina in July 2024."}
@@ -762,6 +1078,12 @@
       "years": {"start": 2001, "end": 2007},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "188A4000", "displacement_l": 1.2, "fuel": "petrol", "power_kw": 44, "years": {"start": 2001, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188-facelift/995944/", "note": "ADAC technical data (09/03–10/05) for Fiat Punto 1.2 8V Dynamic Dualogic list 1242 cc, code 188A4000, 44 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188-facelift/205584/", "note": "ADAC technical data (01/06–03/07) for Fiat Punto 1.2 8V Start list 1242 cc, code 188A4000, 44 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188/990065/", "note": "ADAC technical data (09/99–04/02) for Fiat Punto 1.2 SX list 1242 cc, code 188A4000, 44 kW."}]},
+        {"displacement_l": 1.2, "fuel": "petrol", "power_kw": 59, "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188-facelift/995937/", "note": "ADAC technical data (06/03–05/05) for Fiat Punto 1.2 16V Dynamic Speedgear list 1242 cc, 59 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188/109398/", "note": "ADAC technical data (03/02–06/03) for Fiat Punto 1.2 16V Emotion list 1242 cc, 59 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188/990066/", "note": "ADAC technical data (09/99–04/02) for Fiat Punto 1.2 16V HLX list 1242 cc, 59 kW."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 70, "years": {"start": 2003, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188-facelift/995931/", "note": "ADAC technical data (06/03–05/05) for Fiat Punto 1.4 16V Emotion list 1368 cc, 70 kW."}]},
+        {"displacement_l": 1.7, "fuel": "petrol", "power_kw": 96, "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188/990059/", "note": "ADAC technical data (09/99–04/02) for Fiat Punto 1.8 16V HGT list 1747 cc, 96 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188/109402/", "note": "ADAC technical data (03/02–06/03) for Fiat Punto 1.8 16V Abarth list 1747 cc, 96 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -773,6 +1095,9 @@
       "years": {"start": 2003, "end": 2007},
       "markets": ["eu"],
       "fuel": "cng",
+      "engines": [
+        {"code": "188A4000", "displacement_l": 1.2, "fuel": "cng", "power_kw": 38, "years": {"start": 2003, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188-facelift/205581/", "note": "ADAC technical data (01/06–12/07) for Fiat Punto 1.2 8V Natural Power Classic list 1242 cc, code 188A4000, 38 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188-facelift/998837/", "note": "ADAC technical data (05/04–10/05) for Fiat Punto 1.2 8V Natural Power list 1242 cc, code 188A4000, 38 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188-facelift/997125/", "note": "ADAC technical data (10/03–05/04) for Fiat Punto 1.2 8V Natural Power Active list 1242 cc, code 188A4000, 38 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -783,6 +1108,11 @@
       "years": {"start": 2004, "end": 2007},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "diesel", "power_kw": 51, "years": {"start": 2004, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188-facelift/205580/", "note": "ADAC technical data (01/06–02/07) for Fiat Punto 1.3 JTD Multijet 16V Start list 1248 cc, 51 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188-facelift/995946/", "note": "ADAC technical data (11/03–10/05) for Fiat Punto 1.3 JTD 70 Multijet Dynamic Dualogic list 1248 cc, 51 kW."}]},
+        {"displacement_l": 1.9, "fuel": "diesel", "power_kw": 63, "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188-facelift/995926/", "note": "ADAC technical data (06/03–05/05) for Fiat Punto 1.9 JTD 85 Emotion list 1910 cc, 63 kW."}]},
+        {"displacement_l": 1.9, "fuel": "diesel", "power_kw": 74, "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188-facelift/997124/", "note": "ADAC technical data (10/03–05/05) for Fiat Punto 1.9 JTD 100 Multijet Emotion list 1910 cc, 74 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/188-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -793,6 +1123,18 @@
       "years": {"start": 2005, "end": 2015},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "diesel", "power_kw": 55, "years": {"start": 2010, "end": 2010}, "source": [{"url": "https://www.media.stellantis.com/uk-en/fiat/press/new-fiat-punto-evo-evolution-of-the-species", "note": "Fiat’s UK 2010 Punto Evo launch specifies a 1248 cc 55 kW version."}]},
+        {"code": "199A9000", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 55, "years": {"start": 2005, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199/204253/", "note": "ADAC dates this Grande Punto powertrain to 2005–2009 and lists 1248 cc, code 199A9000, 55 kW."}]},
+        {"code": "199A9000", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 55, "years": {"start": 2011, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift/227333/", "note": "ADAC technical data (01/11–01/12) for Fiat Punto 1.3 JTD 16V Multijet Start&Stopp Dynamic list 1248 cc, code 199A9000, 55 kW."}]},
+        {"code": "199B4000", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 62, "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/237544/", "note": "ADAC technical data (06/13–07/15) for Fiat Punto 1.3 JTD 16V Multijet Start&Stopp Lounge list 1248 cc, code 199B4000, 62 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/232069/", "note": "ADAC technical data (04/12–06/13) for Fiat Punto 1.3 JTD 16V Multijet Start&Stopp More list 1248 cc, code 199B4000, 62 kW."}]},
+        {"code": "199B4000", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 63, "years": {"start": 2011, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift/227334/", "note": "ADAC technical data (01/11–07/11) for Fiat Punto 1.3 JTD 16V Multijet Start&Stopp Dynamic list 1248 cc, code 199B4000, 63 kW."}]},
+        {"code": "199A3000", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 66, "years": {"start": 2005, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199/204255/", "note": "ADAC dates this Grande Punto powertrain to 2005–2009 and lists 1248 cc, code 199A3000, 66 kW."}]},
+        {"code": "199B1000", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 70, "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift/220430/", "note": "ADAC dates this 1248 cc 70 kW Punto Evo diesel, code 199B1000, from October 2009 to January 2011."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/231168/", "note": "ADAC technical data (01/12–06/13) for Fiat Punto 1.3 JTD 16V Multijet Start&Stopp Sport list 1248 cc, code 199B1000, 70 kW."}]},
+        {"code": "955A3000", "displacement_l": 1.6, "fuel": "diesel", "power_kw": 88, "years": {"start": 2011, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift/227351/", "note": "ADAC technical data (01/11–01/12) for Fiat Punto 1.6 JTD 16V Multijet Start&Stopp Sport list 1598 cc, code 955A3000, 88 kW."}]},
+        {"displacement_l": 1.9, "fuel": "diesel", "power_kw": 88, "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.auto-data.net/en/fiat-grande-punto-199-1.9-multijet-120hp-35740", "note": "Grande Punto production data date the 1910 cc 120 PS MultiJet to 2005–2008; Fiat lists 88 kW."}]},
+        {"displacement_l": 1.9, "fuel": "diesel", "power_kw": 96, "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.auto-data.net/en/fiat-grande-punto-199-generation-3779", "note": "Grande Punto production data date the 1910 cc 130 PS MultiJet to 2005–2008; Fiat lists 96 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -805,6 +1147,20 @@
       "years": {"start": 2005, "end": 2018},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "312A2000", "displacement_l": 0.9, "fuel": "petrol", "power_kw": 62, "years": {"start": 2012, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/232067/", "note": "ADAC technical data (04/12–06/13) for Fiat Punto 0.9 8V Twinair Start&Stopp More list 875 cc, code 312A2000, 62 kW."}]},
+        {"code": "199B6000", "displacement_l": 0.9, "fuel": "petrol", "power_kw": 77, "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/239619/", "note": "ADAC technical data (12/13–07/17) for Fiat Punto 0.9 8V Twinair Start&Stopp Lounge list 875 cc, code 199B6000, 77 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/280979/", "note": "ADAC technical data (07/17–08/18) for Fiat Punto 0.9 8V Twinair Start&Stopp list 875 cc, code 199B6000, 77 kW."}]},
+        {"code": "199A4000", "displacement_l": 1.2, "fuel": "petrol", "power_kw": 48, "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199/204249/", "note": "ADAC dates this Grande Punto powertrain to 2005–2008 and lists 1242 cc, code 199A4000, 48 kW."}]},
+        {"code": "199A4000", "displacement_l": 1.2, "fuel": "petrol", "power_kw": 48, "years": {"start": 2010, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199/223841/", "note": "ADAC technical data (05/10–11/10) for Fiat Punto 1.2 8V list 1242 cc, code 199A4000, 48 kW."}]},
+        {"code": "169A4000", "displacement_l": 1.2, "fuel": "petrol", "power_kw": 51, "years": {"start": 2010, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/239608/", "note": "ADAC technical data (12/13–07/17) for Fiat Punto 1.2 8V Lounge list 1242 cc, code 169A4000, 51 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift/227329/", "note": "ADAC technical data (01/11–01/12) for Fiat Punto 1.2 8V Start&Stopp Dynamic list 1242 cc, code 169A4000, 51 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/280982/", "note": "ADAC technical data (07/17–08/18) for Fiat Punto 1.2 8V Start&Stopp list 1242 cc, code 169A4000, 51 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199/226756/", "note": "ADAC technical data (11/10–12/10) for Fiat Punto 1.2 8V Start&Stopp list 1242 cc, code 169A4000, 51 kW."}]},
+        {"code": "350A1000", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 57, "years": {"start": 2005, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/239615/", "note": "ADAC technical data (12/13–07/17) for Fiat Punto 1.4 8V Start&Stopp Lounge list 1368 cc, code 350A1000, 57 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199/204251/", "note": "ADAC dates this Grande Punto powertrain to 2005–2009 and lists 1368 cc, code 350A1000, 57 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift/227343/", "note": "ADAC technical data (01/11–01/12) for Fiat Punto 1.4 8V Start&Stopp Racing list 1368 cc, code 350A1000, 57 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/284308/", "note": "ADAC technical data (10/17–06/18) for Fiat Punto 1.4 8V Start&Stopp MORE list 1368 cc, code 350A1000, 57 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199/226757/", "note": "ADAC technical data (11/10–12/10) for Fiat Punto 1.4 8V Start&Stopp list 1368 cc, code 350A1000, 57 kW."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 70, "years": {"start": 2006, "end": 2009}, "source": [{"url": "https://www.auto-data.net/en/fiat-grande-punto-199-1.4-95hp-35741", "note": "Grande Punto production data date the 1368 cc 95 PS petrol variant to 2006–2009."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 77, "years": {"start": 2010, "end": 2010}, "source": [{"url": "https://www.media.stellantis.com/uk-en/fiat/press/new-fiat-punto-evo-evolution-of-the-species", "note": "Fiat’s UK 2010 Punto Evo launch specifies a 1368 cc 77 kW version."}]},
+        {"code": "955A6000", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 77, "years": {"start": 2011, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/231160/", "note": "ADAC technical data (01/12–06/13) for Fiat Punto 1.4 16V Multiair Start&Stopp Sport list 1368 cc, code 955A6000, 77 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift/227344/", "note": "ADAC technical data (01/11–01/12) for Fiat Punto 1.4 16V Multiair Start&Stopp Racing list 1368 cc, code 955A6000, 77 kW."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 88, "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://www.auto-data.net/en/fiat-grande-punto-199-1.4-t-jet-120hp-35742", "note": "Grande Punto production data date the 1368 cc 120 PS petrol variant to 2007–2009."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 99, "years": {"start": 2010, "end": 2010}, "source": [{"url": "https://www.media.stellantis.com/uk-en/fiat/press/new-fiat-punto-evo-evolution-of-the-species", "note": "Fiat’s UK 2010 Punto Evo launch specifies a 1368 cc 99 kW version."}]},
+        {"code": "955A2000", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 99, "years": {"start": 2011, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/231162/", "note": "ADAC technical data (01/12–06/13) for Fiat Punto 1.4 16V Multiair Turbo Start&Stopp Sport list 1368 cc, code 955A2000, 99 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift/227350/", "note": "ADAC technical data (01/11–01/12) for Fiat Punto 1.4 16V Multiair Turbo Start&Stopp Sport list 1368 cc, code 955A2000, 99 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -815,12 +1171,17 @@
     {
       "model": "Punto",
       "generation": "199",
-      "years": {"start": 2011, "end": 2018},
+      "years": {"start": 2008, "end": 2018},
       "markets": ["eu"],
       "fuel": "cng",
+      "engines": [
+        {"displacement_l": 1.4, "fuel": "cng", "power_kw": 51, "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.media.stellantis.com/de-de/fiat/press/fiat-grande-punto-jetzt-auch-mit-erdgasantrieb", "note": "Fiat documents the 1368 cc Natural Power at 51 kW in CNG mode; the petrol backup rating is not a separate trim."}]},
+        {"code": "350A1000", "displacement_l": 1.4, "fuel": "cng", "power_kw": 51, "years": {"start": 2011, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/239623/", "note": "ADAC technical data (12/13–07/17) for Fiat Punto 1.4 8V Natural Power Lounge list 1368 cc, code 350A1000, 51 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift/227335/", "note": "ADAC technical data (01/11–01/12) for Fiat Punto 1.4 8V Natural Power Dynamic list 1368 cc, code 350A1000, 51 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/280980/", "note": "ADAC technical data (07/17–08/18) for Fiat Punto 1.4 8V Natural Power list 1368 cc, code 350A1000, 51 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
-        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.media.stellantis.com/de-de/fiat/press/fiat-grande-punto-jetzt-auch-mit-erdgasantrieb", "note": "Fiat announces the Grande Punto Natural Power at German dealers in October 2008."}
       ]
     },
     {
@@ -829,6 +1190,9 @@
       "years": {"start": 2017, "end": 2018},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "330A1000", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 70, "years": {"start": 2017, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/280976/", "note": "ADAC technical data (07/17–08/18) for Fiat Punto 1.3 JTD 16V Multijet Start&Stopp list 1248 cc, code 330A1000, 70 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/punto/199-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -839,6 +1203,11 @@
       "years": {"start": 2008, "end": 2019},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "199A9000", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 55, "years": {"start": 2008, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225/224817/", "note": "ADAC technical data (08/10–07/15) for Fiat Qubo 1.3 JTD Multijet 16V Start&Stopp Trekking list 1248 cc, code 199A9000, 55 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225/215658/", "note": "ADAC technical data (09/08–06/09) for Fiat Qubo 1.3 JTD Multijet 16V Dynamic list 1248 cc, code 199A9000, 55 kW."}]},
+        {"code": "55283775", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 59, "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225-facelift/259336/", "note": "ADAC technical data (07/16–08/18) for Fiat Qubo 1.3 16V Multijet Start&Stopp Trekking list 1248 cc, code 55283775, 59 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225-facelift/299986/", "note": "ADAC technical data (01/19–08/19) for Fiat Qubo 1.3 16V Multijet Start&Stopp Trekking list 1248 cc, code 55283775, 59 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225/249756/", "note": "ADAC technical data (07/15–07/16) for Fiat Qubo 1.3 JTD Multijet 16V Start&Stopp Trekking list 1248 cc, code 55283775, 59 kW."}]},
+        {"code": "55283775", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 70, "years": {"start": 2010, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225/224820/", "note": "ADAC technical data (08/10–07/15) for Fiat Qubo 1.3 JTD Multijet 16V Start&Stopp Trekking list 1248 cc, code 55283775, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225-facelift/283990/", "note": "ADAC technical data (10/17–08/18) for Fiat Qubo 1.3 16V Multijet Start&Stopp Trekking Dualogic list 1248 cc, code 55283775, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225-facelift/299988/", "note": "ADAC technical data (01/19–08/19) for Fiat Qubo 1.3 16V Multijet Start&Stopp Trekking Dualogic list 1248 cc, code 55283775, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225/249761/", "note": "ADAC technical data (07/15–07/16) for Fiat Qubo 1.3 JTD Multijet 16V Start&Stopp Trekking list 1248 cc, code 55283775, 70 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -850,6 +1219,10 @@
       "years": {"start": 2008, "end": 2019},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "KFV", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 54, "years": {"start": 2008, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225/224812/", "note": "ADAC technical data (08/10–02/13) for Fiat Qubo 1.4 8V Dynamic list 1360 cc, code KFV, 54 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225/215655/", "note": "ADAC technical data (09/08–08/10) for Fiat Qubo 1.4 8V Dynamic list 1360 cc, code KFV, 54 kW."}]},
+        {"code": "350A1000", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 57, "years": {"start": 2014, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225-facelift/259329/", "note": "ADAC technical data (07/16–08/18) for Fiat Qubo 1.4 8V Lounge list 1368 cc, code 350A1000, 57 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225/243884/", "note": "ADAC technical data (11/14–07/16) for Fiat Qubo 1.4 8V My Qubo list 1360 cc, code 350A1000, 57 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225-facelift/299980/", "note": "ADAC technical data (01/19–08/19) for Fiat Qubo 1.4 8V Lounge list 1368 cc, code 350A1000, 57 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -861,6 +1234,9 @@
       "years": {"start": 2009, "end": 2019},
       "markets": ["eu"],
       "fuel": "cng",
+      "engines": [
+        {"code": "350A1000", "displacement_l": 1.4, "fuel": "cng", "power_kw": 51, "years": {"start": 2009, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225/220647/", "note": "ADAC technical data (09/09–02/13) for Fiat Qubo 1.4 8V Natural Power Dynamic list 1368 cc, code 350A1000, 51 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225-facelift/259339/", "note": "ADAC technical data (07/16–08/18) for Fiat Qubo 1.4 8V Natural Power Lounge list 1368 cc, code 350A1000, 51 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225/243885/", "note": "ADAC technical data (11/14–07/16) for Fiat Qubo 1.4 8V Natural Power My Qubo list 1368 cc, code 350A1000, 51 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225-facelift/299991/", "note": "ADAC technical data (01/19–08/19) for Fiat Qubo 1.4 8V Natural Power Lounge list 1368 cc, code 350A1000, 51 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/qubo/225/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -872,6 +1248,9 @@
       "years": {"start": 2001, "end": 2006},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "power_kw": 100, "years": {"start": 2001, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/222-facelift-2/998860/", "note": "ADAC technical data (05/04–04/06) for Fiat Scudo Kombi 2.0 16V ELX Automatik list 1997 cc, 100 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/222-facelift/110019/", "note": "ADAC technical data (05/02–05/04) for Fiat Scudo Kombi 2.0 16V Lusso Automatik list 1997 cc, 100 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/222-facelift/993180/", "note": "ADAC technical data (10/00–05/04) for Fiat Scudo Kombi 2.0 16V Automatik list 1997 cc, 100 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/222-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/222-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -883,6 +1262,14 @@
       "years": {"start": 2007, "end": 2016},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "9HU", "displacement_l": 1.6, "fuel": "diesel", "power_kw": 66, "years": {"start": 2007, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/270/209277/", "note": "ADAC technical data (02/07–02/11) for Fiat Scudo Kombi kurz 90 Multijet Panorama Executive list 1560 cc, code 9HU, 66 kW."}]},
+        {"code": "9HU", "displacement_l": 1.6, "fuel": "diesel", "power_kw": 66, "years": {"start": 2016, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/270/258255/", "note": "ADAC technical data (07/16–07/16) for Fiat Scudo Kombi lang 90 Multijet DPF list 1560 cc, code 9HU, 66 kW."}]},
+        {"code": "RHK", "displacement_l": 2.0, "fuel": "diesel", "power_kw": 88, "years": {"start": 2007, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/270/209288/", "note": "ADAC technical data (02/07–01/12) for Fiat Scudo Kombi lang 120 Multijet Panorama Executive list 1997 cc, code RHK, 88 kW."}]},
+        {"code": "RH02", "displacement_l": 2.0, "fuel": "diesel", "power_kw": 94, "years": {"start": 2011, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/270/230818/", "note": "ADAC technical data (08/11–07/16) for Fiat Scudo Kombi lang 130 Multijet DPF Panorama Executive list 1997 cc, code RH02, 94 kW."}]},
+        {"code": "RHR", "displacement_l": 2.0, "fuel": "diesel", "power_kw": 100, "years": {"start": 2007, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/270/209297/", "note": "ADAC technical data (02/07–01/12) for Fiat Scudo Kombi lang 140 Multijet DPF Panorama Executive list 1997 cc, code RHR, 100 kW."}]},
+        {"code": "RHH", "displacement_l": 2.0, "fuel": "diesel", "power_kw": 120, "years": {"start": 2011, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/270/227541/", "note": "ADAC technical data (02/11–07/16) for Fiat Scudo Kombi lang 165 Multijet DPF Panorama Executive list 1997 cc, code RHH, 120 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/270/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -893,6 +1280,14 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "diesel", "power_kw": 75, "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://www.werkzeugforum.de/wp-content/uploads/2023/02/Broschure_Scudo_05-2022.pdf", "note": "Fiat’s Scudo brochure lists the 1499 cc diesel with 75 kW (102 PS)."}]},
+        {"displacement_l": 1.5, "fuel": "diesel", "power_kw": 88, "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.werkzeugforum.de/wp-content/uploads/2023/02/Broschure_Scudo_05-2022.pdf", "note": "Fiat’s Scudo brochure lists the 1499 cc diesel with 88 kW (120 PS)."}]},
+        {"displacement_l": 2.0, "fuel": "diesel", "power_kw": 106, "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.werkzeugforum.de/wp-content/uploads/2023/02/Broschure_Scudo_05-2022.pdf", "note": "Fiat’s Scudo brochure lists the 1997 cc diesel with 106 kW (145 PS)."}]},
+        {"displacement_l": 2.0, "fuel": "diesel", "power_kw": 130, "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.werkzeugforum.de/wp-content/uploads/2023/02/Broschure_Scudo_05-2022.pdf", "note": "Fiat’s Scudo brochure lists the 1997 cc diesel with 130 kW (177 PS)."}]},
+        {"code": "46359066", "displacement_l": 2.2, "fuel": "diesel", "power_kw": 110, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/507-facelift/344897/", "note": "ADAC lists the 2184 cc, 110 kW Scudo, code 46359066, from September 2025."}]},
+        {"code": "46359236", "displacement_l": 2.2, "fuel": "diesel", "power_kw": 132, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/507-facelift/344898/", "note": "ADAC lists the 2184 cc, 132 kW Scudo, code 46359236, from September 2025."}]}
+      ],
       "source": [
         {"url": "https://www.media.stellantis.com/em-en/fiat-professional/press/new-scudo-a-van-for-true-professionals-with-the-comfort-of-a-car", "note": "Fiat's launch documents diesel Scudo variants."},
         {"url": "https://www.media.stellantis.com/em-en/fiat-professional/press/fiat-professional-new-lineup-e-ducato-e-doblo-and-e-scudo-together-with-their-ice-versions-are-now-ready-for-ordering", "note": "Fiat documents the updated diesel commercial range."}
@@ -904,6 +1299,10 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 100, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.media.stellantis.com/at-de/fiat-professional/press/sondermodell-fiat-e-scudo-s-design-sportlicher-look-fuer-den-kompakten-elektrotransporter-07042025", "note": "Fiat specifies 100 kW for the 2025 E-Scudo, matching the 2022 launch motor."}]},
+        {"code": "ZK01", "fuel": "electric", "power_kw": 100, "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/507/323523/", "note": "ADAC technical data (05/22–12/23) for Fiat E-Scudo Kombi L3 list code ZK01, 100 kW system output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/scudo/507/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.media.stellantis.com/em-en/fiat-professional/press/new-scudo-a-van-for-true-professionals-with-the-comfort-of-a-car", "note": "Fiat documents the 2022 electric Scudo."},
@@ -916,6 +1315,10 @@
       "years": {"start": 2006, "end": 2013},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "D19AA", "displacement_l": 1.9, "fuel": "diesel", "power_kw": 88, "years": {"start": 2006, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/sedici/fy/206627/", "note": "ADAC technical data (06/06–08/09) for Fiat Sedici 1.9 JTD Multijet 8V Emotion 4x4 list 1910 cc, code D19AA, 88 kW."}]},
+        {"code": "D20AA", "displacement_l": 2.0, "fuel": "diesel", "power_kw": 99, "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/sedici/fy-facelift/220155/", "note": "ADAC technical data (08/09–03/12) for Fiat Sedici 2.0 JTD Multijet 16V Luxury 4x4 list 1956 cc, code D20AA, 99 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/sedici/fy-facelift/231862/", "note": "ADAC technical data (03/12–08/13) for Fiat Sedici 2.0 JTD Multijet 16V Lounge 4x4 list 1956 cc, code D20AA, 99 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/sedici/fy-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/sedici/fy/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -927,6 +1330,10 @@
       "years": {"start": 2006, "end": 2014},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "M16A", "displacement_l": 1.6, "fuel": "petrol", "power_kw": 79, "years": {"start": 2006, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/sedici/fy/206626/", "note": "ADAC technical data (06/06–08/09) for Fiat Sedici 1.6 16V Emotion 4x4 list 1586 cc, code M16A, 79 kW."}]},
+        {"code": "M16A", "displacement_l": 1.6, "fuel": "petrol", "power_kw": 88, "years": {"start": 2009, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/sedici/fy-facelift/220151/", "note": "ADAC technical data (08/09–03/12) for Fiat Sedici 1.6 16V Luxury 4x4 list 1586 cc, code M16A, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/sedici/fy-facelift/231859/", "note": "ADAC technical data (03/12–10/14) for Fiat Sedici 1.6 16V Easy 4x4 list 1586 cc, code M16A, 88 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/sedici/fy-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/sedici/fy/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -938,6 +1345,9 @@
       "years": {"start": 2001, "end": 2008},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "187A1000", "displacement_l": 1.1, "fuel": "petrol", "power_kw": 40, "years": {"start": 2001, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/seicento/187-facelift/111840/", "note": "ADAC technical data (10/02–01/08) for Fiat Seicento 1.1 8V list 1108 cc, code 187A1000, 40 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/seicento/187-facelift/106502/", "note": "ADAC technical data (10/00–03/01) for Fiat Seicento 1.1 8V Michael Schumacher list 1108 cc, code 187A1000, 40 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/seicento/187-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -948,6 +1358,9 @@
       "years": {"start": 2002, "end": 2002},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 30, "years": {"start": 2002, "end": 2002}, "source": [{"url": "https://www.fiatforum.com/attachments/654-udwbj-pdf.166937/", "note": "Fiat’s Elettra technical dossier lists 30 kW maximum and 15 kW continuous motor output."}]}
+      ],
       "source": [
         {"url": "https://www.media.stellantis.com/it-it/fiat/press/35-fiat-seicento-elettra-per-l-amia-di-palermo", "note": "Fiat documents the delivery of 35 Seicento Elettra cars to a Palermo fleet in 2002."}
       ]
@@ -958,6 +1371,16 @@
       "years": {"start": 2001, "end": 2007},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "petrol", "power_kw": 59, "years": {"start": 2002, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192/112461/", "note": "ADAC technical data (02/03–12/03) for Fiat Stilo 1.2 16V list 1242 cc, 59 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192/995037/", "note": "ADAC technical data (03/02–02/03) for Fiat Stilo 1.2 16V Active list 1242 cc, 59 kW."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 66, "years": {"start": 2004, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift-2/206232/", "note": "ADAC technical data (04/06–04/07) for Fiat Stilo 1.4 16V Active list 1368 cc, 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift/204595/", "note": "ADAC technical data (09/04–04/06) for Fiat Stilo 1.4 16V Active list 1368 cc, 66 kW."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 70, "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift/201812/", "note": "ADAC technical data (09/04–10/05) for Fiat Stilo 1.4 16V Active list 1368 cc, 70 kW."}]},
+        {"displacement_l": 1.6, "fuel": "petrol", "power_kw": 76, "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift/201809/", "note": "ADAC technical data (09/04–10/05) for Fiat Stilo 1.6 16V Active list 1596 cc, 76 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192/111054/", "note": "ADAC technical data (10/02–02/03) for Fiat Stilo 1.6 16V Dynamic Sky Window list 1596 cc, 76 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192/108072/", "note": "ADAC technical data (10/01–09/04) for Fiat Stilo 1.6 16V Dynamic list 1596 cc, 76 kW."}]},
+        {"displacement_l": 1.6, "fuel": "petrol", "power_kw": 77, "years": {"start": 2004, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift-2/206234/", "note": "ADAC technical data (04/06–04/07) for Fiat Stilo 1.6 16V Dynamic list 1598 cc, 77 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift/204599/", "note": "ADAC technical data (09/04–04/06) for Fiat Stilo 1.6 16V Dynamic list 1598 cc, 77 kW."}]},
+        {"displacement_l": 1.7, "fuel": "petrol", "power_kw": 98, "years": {"start": 2001, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192/995039/", "note": "ADAC technical data (08/01–09/04) for Fiat Stilo 1.8 16V Dynamic list 1747 cc, 98 kW."}]},
+        {"displacement_l": 1.7, "fuel": "petrol", "power_kw": 98, "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift-2/206235/", "note": "ADAC technical data (04/06–10/06) for Fiat Stilo 1.8 16V Dynamic list 1747 cc, 98 kW."}]},
+        {"displacement_l": 2.4, "fuel": "petrol", "power_kw": 125, "years": {"start": 2001, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift-2/206226/", "note": "ADAC technical data (04/06–10/06) for Fiat Stilo 2.4 20V Abarth Selespeed list 2446 cc, 125 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift/204600/", "note": "ADAC technical data (09/04–04/06) for Fiat Stilo 2.4 20V Michael Schumacher Selespeed list 2446 cc, 125 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192/995041/", "note": "ADAC technical data (08/01–02/04) for Fiat Stilo 2.4 20V Abarth Selespeed list 2446 cc, 125 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -970,6 +1393,14 @@
       "years": {"start": 2004, "end": 2007},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.9, "fuel": "diesel", "power_kw": 59, "years": {"start": 2004, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192/112465/", "note": "ADAC technical data (02/03–09/04) for Fiat Stilo 1.9 JTD 80 list 1910 cc, 59 kW."}]},
+        {"displacement_l": 1.9, "fuel": "diesel", "power_kw": 74, "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift/201810/", "note": "ADAC technical data (09/04–10/05) for Fiat Stilo 1.9 JTD 100 Active list 1910 cc, 74 kW."}]},
+        {"displacement_l": 1.9, "fuel": "diesel", "power_kw": 85, "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift/201811/", "note": "ADAC technical data (09/04–10/05) for Fiat Stilo 1.9 JTD 115 Active list 1910 cc, 85 kW."}]},
+        {"code": "192A8000", "displacement_l": 1.9, "fuel": "diesel", "power_kw": 88, "years": {"start": 2004, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift/204604/", "note": "ADAC technical data (09/04–04/06) for Fiat Stilo 1.9 JTD 120 Dynamic list 1910 cc, code 192A8000, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift-2/206253/", "note": "ADAC technical data (04/06–04/07) for Fiat Stilo 1.9 JTD Multijet 8V DPF Dynamic list 1910 cc, code 192A8000, 88 kW."}]},
+        {"displacement_l": 1.9, "fuel": "diesel", "power_kw": 103, "years": {"start": 2004, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192/997445/", "note": "ADAC technical data (01/04–09/04) for Fiat Stilo 1.9 JTD Multijet 16V Dynamic list 1910 cc, 103 kW."}]},
+        {"code": "937A5000", "displacement_l": 1.9, "fuel": "diesel", "power_kw": 110, "years": {"start": 2004, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift/204607/", "note": "ADAC technical data (09/04–04/06) for Fiat Stilo 1.9 JTD Multijet 16V Dynamic list 1910 cc, code 937A5000, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift-2/206254/", "note": "ADAC technical data (04/06–04/07) for Fiat Stilo 1.9 JTD Multijet 16V DPF Dynamic list 1910 cc, code 937A5000, 110 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/stilo/192-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -982,6 +1413,9 @@
       "years": {"start": 2001, "end": 2005},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "petrol", "power_kw": 44, "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/strada/178-278/106606/", "note": "ADAC technical data (05/01–11/05) for Fiat Strada Pickup Kabine kurz 1.2 list 1242 cc, 44 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/strada/178-278/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -992,6 +1426,9 @@
       "years": {"start": 2007, "end": 2012},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "223A9000", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 62, "years": {"start": 2007, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/strada/178-278/207192/", "note": "ADAC technical data (07/06–02/12) for Fiat Strada Pickup Kabine lang 1.3 JTD Multijet 16V Adventure list 1248 cc, code 223A9000, 62 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/strada/178-278/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1002,6 +1439,15 @@
       "years": {"start": 2016, "end": 2021},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "diesel", "power_kw": 70, "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/talento/296/308411/", "note": "ADAC technical data (09/19–12/20) for Fiat Talento Kastenwagen L1H1 1,0t 1.6 Ecojet 95 Turbo SX list 1598 cc, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/talento/296/308436/", "note": "ADAC technical data (07/16–08/19) for Fiat Talento Kastenwagen L1H1 1,0t 1.6 Multijet 95 Turbo SX list 1598 cc, 70 kW."}]},
+        {"displacement_l": 1.6, "fuel": "diesel", "power_kw": 88, "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/talento/296/308452/", "note": "ADAC technical data (07/16–08/19) for Fiat Talento Kastenwagen L2H1 1,2t 1.6 Multijet 120 Turbo SX list 1598 cc, 88 kW."}]},
+        {"displacement_l": 1.6, "fuel": "diesel", "power_kw": 92, "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/talento/296/308458/", "note": "ADAC technical data (07/16–08/19) for Fiat Talento Kastenwagen L2H2 1,2t 1.6 Ecojet 125 Twin Turbo SX list 1598 cc, 92 kW."}]},
+        {"displacement_l": 1.6, "fuel": "diesel", "power_kw": 107, "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/talento/296/308471/", "note": "ADAC technical data (07/16–08/19) for Fiat Talento Kastenwagen L2H2 1,2t 1.6 Ecojet 145 Twin Turbo SX list 1598 cc, 107 kW."}]},
+        {"displacement_l": 2.0, "fuel": "diesel", "power_kw": 88, "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/talento/296/308419/", "note": "ADAC technical data (09/19–10/21) for Fiat Talento Kastenwagen L2H1 1,2t 2.0 Ecojet 120 Turbo SX list 1997 cc, 88 kW."}]},
+        {"displacement_l": 2.0, "fuel": "diesel", "power_kw": 107, "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/talento/296/308422/", "note": "ADAC technical data (09/19–10/21) for Fiat Talento Kastenwagen L2H2 1,2t 2.0 Ecojet 145 Turbo SX list 1997 cc, 107 kW."}]},
+        {"displacement_l": 2.0, "fuel": "diesel", "power_kw": 125, "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/talento/296/308423/", "note": "ADAC technical data (09/19–10/21) for Fiat Talento Kastenwagen L2H2 1,2t 2.0 Ecojet 170 Turbo SX list 1997 cc, 125 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/talento/296/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1012,6 +1458,12 @@
       "years": {"start": 2016, "end": 2022},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "55283775", "displacement_l": 1.2, "fuel": "diesel", "power_kw": 70, "years": {"start": 2016, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356/256048/", "note": "ADAC technical data (05/16–08/18) for Fiat Tipo 1.3 Multijet Start&Stopp Lounge list 1248 cc, code 55283775, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356-facelift/317847/", "note": "ADAC technical data (11/20–05/21) for Fiat Tipo 1.3 Multijet Cross list 1248 cc, code 55283775, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356/303660/", "note": "ADAC technical data (05/19–11/20) for Fiat Tipo 1.3 MultiJet Start&Stopp Sport list 1248 cc, code 55283775, 70 kW."}]},
+        {"code": "55280444", "displacement_l": 1.6, "fuel": "diesel", "power_kw": 88, "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356/264011/", "note": "ADAC technical data (11/16–08/18) for Fiat Tipo 1.6 Multijet Start&Stopp Lounge DCT list 1598 cc, code 55280444, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356/303668/", "note": "ADAC technical data (05/19–11/20) for Fiat Tipo 1.6 MultiJet Start&Stopp Sport list 1598 cc, code 55280444, 88 kW."}]},
+        {"code": "940C1000", "displacement_l": 1.6, "fuel": "diesel", "power_kw": 88, "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356/303669/", "note": "ADAC technical data (05/19–11/20) for Fiat Tipo 1.6 MultiJet Start&Stopp Sport list 1598 cc, code 940C1000, 88 kW."}]},
+        {"code": "46346020", "displacement_l": 1.6, "fuel": "diesel", "power_kw": 96, "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356-facelift/317848/", "note": "ADAC technical data (11/20–05/22) for Fiat Tipo 1.6 MultiJet Cross list 1598 cc, code 46346020, 96 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -1023,6 +1475,12 @@
       "years": {"start": 2016, "end": 2022},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "46349385", "displacement_l": 1.0, "fuel": "petrol", "power_kw": 74, "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356-facelift/317846/", "note": "ADAC technical data (11/20–05/22) for Fiat Tipo 1.0 T3 Cross list 999 cc, code 46349385, 74 kW."}]},
+        {"code": "843A1000", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 70, "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356/256045/", "note": "ADAC technical data (05/16–08/18) for Fiat Tipo 1.4 16V Lounge list 1368 cc, code 843A1000, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356/299967/", "note": "ADAC technical data (05/19–11/20) for Fiat Tipo 1.4 16V Start&Stopp Sport list 1368 cc, code 843A1000, 70 kW."}]},
+        {"code": "940B7000", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 88, "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356/256043/", "note": "ADAC technical data (05/16–08/18) for Fiat Tipo 1.4 T-Jet Start&Stopp Lounge list 1368 cc, code 940B7000, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356/303656/", "note": "ADAC technical data (05/19–11/20) for Fiat Tipo 1.4 T-Jet Start&Stopp Sport list 1368 cc, code 940B7000, 88 kW."}]},
+        {"code": "55268036", "displacement_l": 1.6, "fuel": "petrol", "power_kw": 81, "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356/264009/", "note": "ADAC technical data (11/16–08/18) for Fiat Tipo 1.6 E-torQ Lounge Automatik list 1598 cc, code 55268036, 81 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -1034,6 +1492,9 @@
       "years": {"start": 2022, "end": 2024},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "46347813", "displacement_l": 1.5, "fuel": "petrol-hybrid", "power_kw": 96, "years": {"start": 2022, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356-facelift/324835/", "note": "ADAC technical data (05/22–02/24) for Fiat Tipo 1.5 GSE Hybrid Cross DCT list 1469 cc, code 46347813, 96 kW system output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1044,6 +1505,9 @@
       "years": {"start": 2024, "end": 2024},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "46346020", "displacement_l": 1.6, "fuel": "diesel", "power_kw": 96, "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356-facelift/335379/", "note": "ADAC technical data (04/24–07/24) for Fiat Tipo 1.6 MultiJet Life list 1598 cc, code 46346020, 96 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/tipo/356-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1054,6 +1518,9 @@
       "years": {"start": 2023, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 6, "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/topolino/1generation/330789/", "note": "ADAC technical data (11/23–02/26) for Fiat Topolino list 6 kW system output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/topolino/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1064,6 +1531,9 @@
       "years": {"start": 2001, "end": 2002},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "power_kw": 100, "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/220-facelift/108561/", "note": "ADAC technical data (12/01–04/02) for Fiat Ulysse 2.0 16V Cervinia list 1997 cc, 100 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/220-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1074,6 +1544,10 @@
       "years": {"start": 2002, "end": 2005},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "power_kw": 100, "years": {"start": 2002, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/179/111586/", "note": "ADAC technical data (12/02–05/04) for Fiat Ulysse 2.0 16V Emotion Pro Automatik list 1997 cc, 100 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/179/110915/", "note": "ADAC technical data (09/02–10/05) for Fiat Ulysse 2.0 16V Emotion Automatik list 1997 cc, 100 kW."}]},
+        {"displacement_l": 2.9, "fuel": "petrol", "power_kw": 150, "years": {"start": 2002, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/179/995216/", "note": "ADAC technical data (09/02–10/05) for Fiat Ulysse 3.0 24V Admiral Automatik list 2946 cc, 150 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/179/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1084,6 +1558,14 @@
       "years": {"start": 2004, "end": 2010},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "diesel", "power_kw": 79, "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/179/996405/", "note": "ADAC technical data (07/03–05/04) for Fiat Ulysse 2.0 JTD DPF Emotion Pro Automatik list 1997 cc, 79 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/179/110917/", "note": "ADAC technical data (09/02–11/06) for Fiat Ulysse 2.0 JTD DPF Emotion Automatik list 1997 cc, 79 kW."}]},
+        {"displacement_l": 2.0, "fuel": "diesel", "power_kw": 80, "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/179/111043/", "note": "ADAC technical data (10/02–05/04) for Fiat Ulysse 2.0 JTD Emotion Pro list 1997 cc, 80 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/179/110916/", "note": "ADAC technical data (09/02–04/06) for Fiat Ulysse 2.0 JTD Emotion list 1997 cc, 80 kW."}]},
+        {"code": "RHK", "displacement_l": 2.0, "fuel": "diesel", "power_kw": 88, "years": {"start": 2006, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/179-facelift/212914/", "note": "ADAC technical data (01/08–04/10) for Fiat Ulysse 2.0 JTD Multijet 16V Emotion list 1997 cc, code RHK, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/179/206459/", "note": "ADAC technical data (04/06–01/08) for Fiat Ulysse 2.0 JTD Multijet 16V Emotion list 1997 cc, code RHK, 88 kW."}]},
+        {"code": "RHR", "displacement_l": 2.0, "fuel": "diesel", "power_kw": 100, "years": {"start": 2006, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/179-facelift/212916/", "note": "ADAC technical data (01/08–07/10) for Fiat Ulysse 2.0 JTD Multijet 16V Emotion list 1997 cc, code RHR, 100 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/179/206910/", "note": "ADAC technical data (06/06–01/08) for Fiat Ulysse 2.0 JTD Multijet 16V DPF Admiral list 1997 cc, code RHR, 100 kW."}]},
+        {"displacement_l": 2.2, "fuel": "diesel", "power_kw": 94, "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/179/110920/", "note": "ADAC technical data (09/02–06/06) for Fiat Ulysse 2.2 JTD DPF Admiral list 2179 cc, 94 kW."}]},
+        {"code": "4HT", "displacement_l": 2.2, "fuel": "diesel", "power_kw": 125, "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/179-facelift/214096/", "note": "ADAC technical data (04/08–04/10) for Fiat Ulysse 2.2 JTD Multijet 16V Emotion Automatik list 2179 cc, code 4HT, 125 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/179-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/179/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -1095,6 +1577,10 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 100, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.media.stellantis.com/em-en/fiat/press/new-e-ulysse-continuing-the-fiat-journey-towards-electrification", "note": "Fiat specifies the E-Ulysse’s 100 kW traction motor with both battery sizes."}]},
+        {"code": "ZK01", "fuel": "electric", "power_kw": 100, "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/507/324075/", "note": "ADAC technical data (05/22–12/23) for Fiat E-Ulysse L3 Living list code ZK01, 100 kW system output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/507/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.media.stellantis.com/em-en/fiat/press/new-e-ulysse-continuing-the-fiat-journey-towards-electrification", "note": "Fiat documents the arrival of the electric Ulysse in 2022."},
@@ -1107,6 +1593,9 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "AH01", "displacement_l": 2.0, "fuel": "diesel", "power_kw": 130, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/507-facelift/344885/", "note": "ADAC technical data (08/25–05/26) for Fiat Ulysse L3 2.0 BlueHDi 180 Top EAT8 list 1997 cc, code AH01, 130 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/ulysse/507-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
