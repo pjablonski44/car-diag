@@ -581,6 +581,14 @@ mod tests {
                 " °C",
                 33.3,
             ),
+            (
+                "cupra-born-2022",
+                "climate",
+                0x27c4,
+                "Interior humidity: ",
+                " %",
+                56.0,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,

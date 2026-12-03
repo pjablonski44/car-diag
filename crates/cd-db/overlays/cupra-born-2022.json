@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "cupra-born-2022",
+  "vehicle": {
+    "make": "Cupra",
+    "model": "Born",
+    "year": 2022,
+    "engine": "Electric powertrain variant unverified"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb MY2022 Cupra Born command support: https://github.com/OBDb/Cupra-Born/blob/f97307e1f6c55565c325df46f4a5dfe5303fa069/tests/test_cases/2022/command_support.yaml. Market, trim, powertrain variant and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "climate",
+      "name": "Climate control module",
+      "bus": "hs-can",
+      "request_id": 1862,
+      "response_id": 1968,
+      "dids": [
+        {
+          "did": 9735,
+          "description": "Radiator fan commanded duty",
+          "hints": ["This reports the controller's requested duty, not actual fan speed, and does not control the fan."],
+          "source": "OBDb MY2022 capture: https://github.com/OBDb/Cupra-Born/blob/f97307e1f6c55565c325df46f4a5dfe5303fa069/tests/test_cases/2022/commands/746.7B0.222607%7Cfc%3D1.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Radiator fan commanded duty", "unit": "%", "offset": 0, "width": 1, "scale": 0.4, "bias": 0}
+          ]
+        },
+        {
+          "did": 10180,
+          "description": "Windshield temperature and interior humidity",
+          "hints": ["These are climate sensor readings, not climate setpoints."],
+          "source": "OBDb MY2022 capture: https://github.com/OBDb/Cupra-Born/blob/f97307e1f6c55565c325df46f4a5dfe5303fa069/tests/test_cases/2022/commands/746.7B0.2227C4%7Cfc%3D1.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Windshield temperature", "unit": "°C", "offset": 0, "width": 1, "scale": 0.576, "bias": -38.8},
+            {"label": "Interior humidity", "unit": "%", "offset": 4, "width": 1, "scale": 0.5, "bias": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}

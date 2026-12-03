@@ -18,6 +18,7 @@ const SIERRA: &str = "gmc-sierra-1500-2022";
 const RAM: &str = "ram-1500-2022";
 const Q4: &str = "audi-q4-e-tron-2024";
 const ENYAQ: &str = "skoda-enyaq-2021";
+const BORN: &str = "cupra-born-2022";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -493,6 +494,47 @@ fn enyaq_decodes_pinned_2021_deflector_temperature_replies() {
     }
 }
 
+#[test]
+fn born_decodes_pinned_2022_climate_replies() {
+    for (response, duty) in [
+        (&b"7B00462260700\r>"[..], 0.0),
+        (&b"7B004622607BC\r>"[..], 75.2),
+    ] {
+        assert_capture(
+            BORN,
+            "climate",
+            (0x746, 0x7b0),
+            0x2607,
+            response,
+            &[("Radiator fan commanded duty", duty, "%")],
+        );
+    }
+    for (response, temperature, humidity) in [
+        (
+            &b"7B010086227C467DE91\r7B021887AAAAAAAAAAA\r>"[..],
+            20.528,
+            61.0,
+        ),
+        (
+            &b"7B010086227C4681F01\r7B0218C74AAAAAAAAAA\r>"[..],
+            21.104,
+            58.0,
+        ),
+    ] {
+        assert_capture(
+            BORN,
+            "climate",
+            (0x746, 0x7b0),
+            0x27c4,
+            response,
+            &[
+                ("Windshield temperature", temperature, "°C"),
+                ("Interior humidity", humidity, "%"),
+            ],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -530,7 +572,7 @@ fn assert_capture(
 fn capture_backed_overlays_reject_live_use_at_lookup_and_target_selection() {
     for selector in [
         IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF, ZOE, CORSA, OUTBACK, CX5, WRANGLER, SIERRA, RAM, Q4,
-        ENYAQ,
+        ENYAQ, BORN,
     ] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error

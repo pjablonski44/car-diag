@@ -269,6 +269,8 @@ impl Vehicle {
                 "22260A" => Some(vec![0x62, 0x26, 0x0a, 0x90]),
                 "22260C" => Some(vec![0x62, 0x26, 0x0c, 0x64]),
                 "22260D" => Some(vec![0x62, 0x26, 0x0d, 0x78]),
+                "222607" => Some(vec![0x62, 0x26, 0x07, 0x7d]),
+                "2227C4" => Some(vec![0x62, 0x27, 0xc4, 0x6e, 0, 0, 0, 0x70]),
                 _ => None,
             };
         }
