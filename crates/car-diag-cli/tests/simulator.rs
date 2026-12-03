@@ -164,10 +164,13 @@ fn cli_addressed_overlay_honors_250_kbit_without_functional_obd() {
             exchange.command
         })
         .collect();
-    assert!(commands.iter().any(|command| command == b"ATSP9\r"));
-    assert!(!commands
-        .iter()
-        .any(|command| command == b"ATSP7\r" || command == b"0100\r"));
+    assert!(commands
+        .windows(2)
+        .any(|pair| pair[0] == b"ATM0\r" && pair[1] == b"ATTP9\r"));
+    assert!(!commands.iter().any(|command| command == b"ATSP7\r"
+        || command == b"ATSP9\r"
+        || command == b"ATTP7\r"
+        || command == b"0100\r"));
 }
 
 #[test]

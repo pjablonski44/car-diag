@@ -324,7 +324,8 @@ impl<T: Transport> Adapter<T> {
             Protocol::Can29Bit250 => 9,
             _ => return Err(Error::Rejected("unsupported manual OBD protocol".into())),
         };
-        self.expect_ok(&format!("ATSP{number}"))
+        self.expect_ok("ATM0")?;
+        self.expect_ok(&format!("ATTP{number}"))
     }
 
     pub fn set_header(&mut self, id: u32) -> Result<(), Error> {

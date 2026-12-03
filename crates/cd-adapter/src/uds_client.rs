@@ -113,8 +113,11 @@ impl<T: Transport> Adapter<T> {
                 self.set_standard_protocol(Protocol::Can11Bit250)?;
             } else if self.capabilities.reports_stn {
                 self.select_stn_bus(target.bus)?;
-            } else if !self.probe_ok("ATSP6")? {
-                return Err(Error::BusUnavailable(target.bus));
+            } else {
+                match self.set_standard_protocol(Protocol::Can11Bit500) {
+                    Err(Error::Rejected(_)) => return Err(Error::BusUnavailable(target.bus)),
+                    result => result?,
+                }
             }
             for command in ["ATCAF1", "ATH1", "ATCFC1", "ATAT0"] {
                 self.expect_ok(command)?;
@@ -282,6 +285,7 @@ mod tests {
         for stn in [false, true] {
             let mut headers = false;
             let mut can_29bit_250 = false;
+            let mut memory = true;
             let transport = MemoryTransport::new(move |command: &[u8]| {
                 let reply = match command {
                     b"ATZ" | b"ATI" => "ELM327",
@@ -294,10 +298,22 @@ mod tests {
                     }
                     b"0100" if headers => "7E8 06 41 00 BE 1F A8 13",
                     b"0100" => "41 00 BE 1F A8 13",
-                    b"ATSP6" | b"ATSP7" | b"STP33" => {
+                    b"ATTP6" | b"ATTP7" | b"STP33" => {
                         panic!("switched away from the working 250 kbit/s bus")
                     }
-                    b"ATSP9" => {
+                    [b'A', b'T', b'S', b'P', b'1'..=b'9'] => {
+                        panic!("persisted protocol selection")
+                    }
+                    b"ATM0" => {
+                        memory = false;
+                        "OK"
+                    }
+                    b"ATTP8" => {
+                        assert!(!memory);
+                        "OK"
+                    }
+                    b"ATTP9" => {
+                        assert!(!memory);
                         can_29bit_250 = true;
                         "OK"
                     }

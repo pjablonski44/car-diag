@@ -163,9 +163,10 @@ impl Vehicle {
                 self.connected = false;
                 "OK".into()
             }
-            "ATSP6" | "ATSP7" | "ATSP8" | "ATSP9" => {
+            "ATM0" => "OK".into(),
+            "ATTP6" | "ATTP7" | "ATTP8" | "ATTP9" => {
                 self.preset = 33;
-                self.can_29bit = matches!(command.as_str(), "ATSP7" | "ATSP9");
+                self.can_29bit = matches!(command.as_str(), "ATTP7" | "ATTP9");
                 "OK".into()
             }
             "STP33" if self.personality == Personality::Stn1170 => {

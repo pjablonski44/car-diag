@@ -428,20 +428,25 @@ fn start_replay(
         let _ = adapter.voltage();
     }
     let fixed_protocol = match next.peek().copied() {
-        Some(b"ATSP6") => Some(Protocol::Can11Bit500),
-        Some(b"ATSP7") => Some(Protocol::Can29Bit500),
-        Some(b"ATSP8") => Some(Protocol::Can11Bit250),
-        Some(b"ATSP9") => Some(Protocol::Can29Bit250),
-        Some(b"ATSP1") => Some(Protocol::J1850Pwm),
-        Some(b"ATSP2") => Some(Protocol::J1850Vpw),
-        Some(b"ATSP3") => Some(Protocol::Iso9141),
-        Some(b"ATSP4") => Some(Protocol::KwpSlow),
-        Some(b"ATSP5") => Some(Protocol::KwpFast),
+        Some(b"ATM0") if connection_test => match next.nth(1) {
+            Some(b"ATTP1") => Some(Protocol::J1850Pwm),
+            Some(b"ATTP2") => Some(Protocol::J1850Vpw),
+            Some(b"ATTP3") => Some(Protocol::Iso9141),
+            Some(b"ATTP4") => Some(Protocol::KwpSlow),
+            Some(b"ATTP5") => Some(Protocol::KwpFast),
+            Some(b"ATTP6") => Some(Protocol::Can11Bit500),
+            Some(b"ATTP7") => Some(Protocol::Can29Bit500),
+            Some(b"ATTP8") => Some(Protocol::Can11Bit250),
+            Some(b"ATTP9") => Some(Protocol::Can29Bit250),
+            _ => {
+                return Err(
+                    "Expected protocol selection after ATM0 in connection setup trace.".into(),
+                )
+            }
+        },
         _ => None,
-    }
-    .filter(|_| connection_test);
+    };
     if let Some(protocol) = fixed_protocol {
-        next.next();
         adapter
             .select_standard_protocol(protocol)
             .map_err(|err| err.to_string())?;
@@ -837,8 +842,8 @@ mod tests {
             Ok(Data::Oem { result: Ok(()), .. })
         ));
         let commands = commands.lock().unwrap();
-        assert!(commands.iter().any(|command| command == b"ATSP9"));
-        assert!(!commands.iter().any(|command| command == b"ATSP7"));
+        assert!(commands.iter().any(|command| command == b"ATTP9"));
+        assert!(!commands.iter().any(|command| command == b"ATTP7"));
     }
 
     #[test]
