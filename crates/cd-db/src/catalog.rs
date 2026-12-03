@@ -471,6 +471,147 @@ mod tests {
     }
 
     #[test]
+    fn ford_e_series_v8s_become_flex_fuel_in_2009() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (year, fuel, expected) in [
+            (2008, Fuel::Petrol, &[168.0, 190.0, 227.0][..]),
+            (2008, Fuel::FlexFuel, &[][..]),
+            (2009, Fuel::Petrol, &[227.0][..]),
+            (2009, Fuel::FlexFuel, &[168.0, 190.0][..]),
+            (2010, Fuel::Petrol, &[227.0][..]),
+            (2010, Fuel::FlexFuel, &[168.0, 190.0][..]),
+        ] {
+            let mut outputs: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == "E-Series" && entry.markets == [Market::Us] && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .map(|engine| engine.power_kw.unwrap())
+                .collect();
+            outputs.sort_by(f64::total_cmp);
+            assert_eq!(outputs, expected, "{year} {fuel:?}");
+        }
+    }
+
+    #[test]
+    fn ford_eu_transit_diesels_overlap_in_2016() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (model, generation) in [
+            ("Transit", "7. Generation"),
+            ("Transit Custom", "1. Generation"),
+        ] {
+            let entry = catalog
+                .entries
+                .iter()
+                .find(|entry| {
+                    entry.model == model
+                        && entry.generation == generation
+                        && entry.markets == [Market::Eu]
+                        && entry.fuel == Fuel::Diesel
+                })
+                .unwrap();
+            let engines = entry.engines.as_ref().unwrap();
+            let mut outputs: Vec<_> = engines
+                .iter()
+                .filter(|engine| {
+                    engine.displacement_l == Some(2.2)
+                        && (engine.years.start..=engine.years.end).contains(&2016)
+                })
+                .map(|engine| engine.power_kw.unwrap())
+                .collect();
+            outputs.sort_by(f64::total_cmp);
+            assert_eq!(outputs, [74.0, 92.0, 114.0], "{model}");
+            assert!(engines.iter().any(|engine| {
+                engine.displacement_l == Some(2.0)
+                    && (engine.years.start..=engine.years.end).contains(&2016)
+            }));
+            assert!(engines
+                .iter()
+                .filter(|engine| engine.displacement_l == Some(2.2))
+                .all(|engine| engine.years.end == 2016));
+        }
+    }
+
+    #[test]
+    fn ford_powertrain_variants_cover_every_catalog_year() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
+        let catalog = Catalog::load(path).unwrap();
+        for entry in &catalog.entries {
+            for year in entry.years.start..=entry.years.end {
+                assert!(
+                    entry
+                        .engines
+                        .iter()
+                        .flatten()
+                        .any(|engine| (engine.years.start..=engine.years.end).contains(&year)),
+                    "{} {} {:?} {:?} {year}",
+                    entry.model,
+                    entry.generation,
+                    entry.markets,
+                    entry.fuel
+                );
+            }
+        }
+
+        let powers = |model, market, fuel, year| {
+            let mut powers: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model && entry.markets.contains(&market) && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .filter_map(|engine| engine.power_kw)
+                .collect();
+            powers.sort_by(f64::total_cmp);
+            powers
+        };
+        assert_eq!(
+            powers("Capri", Market::Eu, Fuel::Electric, 2024),
+            [210.0, 250.0]
+        );
+        assert_eq!(
+            powers("Capri", Market::Eu, Fuel::Electric, 2025),
+            [125.0, 210.0, 250.0]
+        );
+        assert_eq!(
+            powers("E-Transit", Market::Eu, Fuel::Electric, 2025),
+            [135.0, 198.0]
+        );
+        assert_eq!(
+            powers("E-Transit", Market::Us, Fuel::Electric, 2025),
+            [198.0]
+        );
+        assert_eq!(
+            powers("C-Max Energi", Market::Eu, Fuel::PetrolPlugInHybrid, 2015),
+            [136.0]
+        );
+        assert_eq!(
+            powers("Mustang Mach-E", Market::Us, Fuel::Electric, 2024),
+            [197.0, 216.0, 242.0, 272.0, 358.0]
+        );
+        for (generation, start) in [("I", 2005), ("II", 2018)] {
+            let starts: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == "GT"
+                        && entry.generation == generation
+                        && entry.markets == [Market::Eu]
+                })
+                .map(|entry| entry.years.start)
+                .collect();
+            assert_eq!(starts, [start], "EU GT {generation}");
+        }
+    }
+
+    #[test]
     fn ford_freestar_2005_matches_the_owner_guide() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
         let catalog = Catalog::load(path).unwrap();
