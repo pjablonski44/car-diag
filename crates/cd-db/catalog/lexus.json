@@ -1320,8 +1320,8 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "2GR-FE", "displacement_l": 3.5, "power_kw": 205, "fuel": "petrol", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://pressroom.lexus.com/lexus-rx-350-seamlessly-blends-luxury-and-utility/", "note": "US RX 350 V6 (275 hp); 3456 cc; 205 kW."}]},
-        {"code": "2GR-FE", "displacement_l": 3.5, "power_kw": 201, "fuel": "petrol", "years": {"start": 2013, "end": 2015}, "source": [{"url": "https://pressroom.lexus.com/lexus-2015-rx350-convenience-comes-standard/", "note": "US RX 350 V6 (270 hp); 3456 cc; 201 kW."}]}
+        {"code": "2GR-FE", "displacement_l": 3.5, "power_kw": 205, "fuel": "petrol", "years": {"start": 2010, "end": 2011}, "source": [{"url": "https://pressroom.lexus.com/lexus-rx-350-seamlessly-blends-luxury-and-utility/", "note": "US RX 350 V6 (275 hp); 3456 cc; 205 kW."}]},
+        {"code": "2GR-FE", "displacement_l": 3.5, "power_kw": 201, "fuel": "petrol", "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://pressroom.lexus.com/2012-lexus-rx350-drive-models/", "note": "Lexus USA quotes 270 hp SAE net (201 kW) for the MY2012 RX 350 in both FWD and AWD."}, {"url": "https://pressroom.lexus.com/lexus-2015-rx350-convenience-comes-standard/", "note": "US RX 350 V6 (270 hp); 3456 cc; 201 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX 350, RX 350 2WD, RX 350 AWD)."},

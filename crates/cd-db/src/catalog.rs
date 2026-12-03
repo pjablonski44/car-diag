@@ -3934,6 +3934,10 @@ mod tests {
         };
         assert_eq!(powers(Market::Us, "UX", Fuel::PetrolHybrid, 2024), [135.0]);
         assert_eq!(powers(Market::Us, "UX", Fuel::PetrolHybrid, 2025), [146.0]);
+        for year in 2010..=2015 {
+            let expected = if year < 2012 { 205.0 } else { 201.0 };
+            assert_eq!(powers(Market::Us, "RX", Fuel::Petrol, year), [expected]);
+        }
         assert_eq!(
             powers(Market::Us, "TX", Fuel::PetrolPlugInHybrid, 2024),
             [301.0]
