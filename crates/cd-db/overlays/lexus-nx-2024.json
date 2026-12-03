@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "lexus-nx-2024",
+  "vehicle": {
+    "make": "Lexus",
+    "model": "NX",
+    "year": 2024,
+    "engine": "Hybrid powertrain variant unverified"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb MY2024 Lexus NX command support: https://github.com/OBDb/Lexus-NX/blob/77702f7fa9c55833186ba51f678ee6581024e7d1/tests/test_cases/2024/command_support.yaml. Market, trim, powertrain variant and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "hybrid",
+      "name": "Hybrid control ECU",
+      "bus": "hs-can",
+      "request_id": 2002,
+      "response_id": 2010,
+      "dids": [
+        {
+          "did": 4160,
+          "description": "Transaxle oil temperature",
+          "hints": ["This is the reported transaxle oil temperature, not engine oil temperature."],
+          "source": "OBDb MY2024 capture: https://github.com/OBDb/Lexus-NX/blob/77702f7fa9c55833186ba51f678ee6581024e7d1/tests/test_cases/2024/commands/7D2.7DA.221040.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Transaxle oil temperature", "unit": "°C", "offset": 2, "width": 1, "scale": 1, "bias": -40}
+          ]
+        },
+        {
+          "did": 4274,
+          "description": "Inverter coolant temperature",
+          "hints": ["This is the reported inverter coolant temperature, not engine coolant temperature."],
+          "source": "OBDb MY2024 capture: https://github.com/OBDb/Lexus-NX/blob/77702f7fa9c55833186ba51f678ee6581024e7d1/tests/test_cases/2024/commands/7D2.7DA.2210B2.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Inverter coolant temperature", "unit": "°C", "offset": 0, "width": 1, "scale": 1, "bias": -40}
+          ]
+        }
+      ]
+    }
+  ]
+}

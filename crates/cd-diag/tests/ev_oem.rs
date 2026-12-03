@@ -57,6 +57,7 @@ const FIAT_500E: &str = "fiat-500e-2022";
 const BMW_I3: &str = "bmw-i3-2021";
 const COROLLA_CROSS: &str = "toyota-corolla-cross-2025-hybrid-captures";
 const ID4: &str = "volkswagen-id4-2023";
+const LEXUS_NX: &str = "lexus-nx-2024";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -924,6 +925,39 @@ fn id4_decodes_pinned_2023_climate_replies() {
     }
 }
 
+#[test]
+fn lexus_nx_decodes_pinned_2024_hybrid_temperature_replies() {
+    let addresses = (0x7d2, 0x7da);
+    for (response, temperature) in [
+        (&b"7DA066210408E3072\r>"[..], 74.0),
+        (&b"7DA066210408EF072\r>"[..], 74.0),
+        (&b"7DA066210408F0071\r>"[..], 73.0),
+        (&b"7DA06621040DA102E\r>"[..], 6.0),
+    ] {
+        assert_capture(
+            LEXUS_NX,
+            "hybrid",
+            addresses,
+            0x1040,
+            response,
+            &[("Transaxle oil temperature", temperature, "°C")],
+        );
+    }
+    for (response, temperature) in [
+        (&b"7DA046210B228\r>"[..], 0.0),
+        (&b"7DA046210B254\r>"[..], 44.0),
+    ] {
+        assert_capture(
+            LEXUS_NX,
+            "hybrid",
+            addresses,
+            0x10b2,
+            response,
+            &[("Inverter coolant temperature", temperature, "°C")],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -986,6 +1020,7 @@ fn capture_backed_overlays_reject_live_use_at_lookup_and_target_selection() {
         BMW_I3,
         COROLLA_CROSS,
         ID4,
+        LEXUS_NX,
     ] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error
