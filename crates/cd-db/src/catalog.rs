@@ -2947,6 +2947,9 @@ mod tests {
                     && engine.power_kw == Some(103.0)));
         }
         assert_eq!(outputs("Captur", "II", Fuel::PetrolHybrid, 2020), [103.0]);
+        assert!(engines("Captur", "II", Fuel::PetrolHybrid, 2021)
+            .iter()
+            .any(|engine| engine.displacement_l == Some(1.6) && engine.power_kw == Some(105.0)));
         for year in 2006..=2008 {
             assert_eq!(outputs("Clio", "II", Fuel::Petrol, year), [43.0, 55.0]);
             assert_eq!(outputs("Clio", "II", Fuel::Diesel, year), [48.0]);
