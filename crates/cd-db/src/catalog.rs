@@ -1856,27 +1856,60 @@ mod tests {
 
         for entry in &catalog.entries {
             for year in entry.years.start..=entry.years.end {
-                let known_gap = entry.markets == [Market::Eu]
-                    && matches!(
-                        (
-                            entry.model.as_str(),
-                            entry.generation.as_str(),
-                            entry.fuel,
-                            year
-                        ),
-                        ("Ceed", "ED", Fuel::Diesel | Fuel::Petrol, 2013)
-                            | ("Sportage", "QL", Fuel::Diesel, 2021 | 2022)
-                    );
                 assert!(
-                    known_gap
-                        || entry.engines.iter().flatten().any(|engine| {
-                            (engine.years.start..=engine.years.end).contains(&year)
-                        }),
+                    entry
+                        .engines
+                        .iter()
+                        .flatten()
+                        .any(|engine| { (engine.years.start..=engine.years.end).contains(&year) }),
                     "no Kia engine for {:?} {} {} {:?} {year}",
                     entry.markets,
                     entry.model,
                     entry.generation,
                     entry.fuel
+                );
+            }
+        }
+
+        for (model, generation, fuel, year, power) in [
+            ("Ceed", "ED", Fuel::Diesel, 2012, 85.0),
+            ("Ceed", "ED", Fuel::Diesel, 2012, 94.0),
+            ("Ceed", "ED", Fuel::Petrol, 2012, 92.0),
+            ("Sportage", "QL", Fuel::Diesel, 2021, 85.0),
+            ("Sportage", "QL", Fuel::Diesel, 2022, 85.0),
+        ] {
+            assert!(
+                catalog.entries.iter().any(|entry| {
+                    entry.markets == [Market::Eu]
+                        && entry.model == model
+                        && entry.generation == generation
+                        && entry.fuel == fuel
+                        && entry.engines.iter().flatten().any(|engine| {
+                            engine.power_kw == Some(power)
+                                && (engine.years.start..=engine.years.end).contains(&year)
+                        })
+                }),
+                "{model} {generation} {year} {power} kW"
+            );
+        }
+
+        for fuel in [Fuel::Diesel, Fuel::Petrol] {
+            for (model, generation, year, expected) in [
+                ("Ceed", "ED", 2012, true),
+                ("Ceed", "ED", 2013, false),
+                ("Ceed", "JD", 2013, true),
+                ("ProCeed", "ED", 2013, true),
+            ] {
+                assert_eq!(
+                    catalog.entries.iter().any(|entry| {
+                        entry.markets == [Market::Eu]
+                            && entry.model == model
+                            && entry.generation == generation
+                            && entry.fuel == fuel
+                            && (entry.years.start..=entry.years.end).contains(&year)
+                    }),
+                    expected,
+                    "{model} {generation} {fuel:?} {year}"
                 );
             }
         }

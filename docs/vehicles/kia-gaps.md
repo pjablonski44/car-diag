@@ -12,13 +12,10 @@ Kia is [rank 7](brands.md). The [catalog](../../crates/cd-db/catalog/kia.json) u
 
 ## Engine coverage
 
-All catalog entries have sourced engine records. Three entries still have uncovered calendar years; this is not an exhaustive trim or national-market inventory.
+All catalog entries have sourced engine records for every retained year. This is not an exhaustive trim or national-market inventory.
 
-| Entry | Uncovered engine years and reason |
-| --- | --- |
-| EU Ceed ED petrol and diesel | **2013.** The ADAC histories date the ED five-door hatchback and wagon through 2012; their 2013 date is for the outgoing three-door ProCeed. That does not establish a 2013 engine for the Ceed entry. |
-| EU Sportage QL conventional diesel | **2021–2022.** Dated German conventional diesel sheets run through 2020. [French 2021 range reporting](https://www.largus.fr/actualite-automobile/prix-kia-sportage-2021-gamme-moteurs-finitions-10502395.html) documents withdrawal of the conventional 115 PS diesel and retention of the 136 PS mild hybrid. That is not evidence for a conventional engine in those years; conventional NQ5 diesel evidence applies to the successor. |
-
+- Kia Slovakia's [2012 annual report](https://www.kia.sk/svc/stream/media/o-spolocnosti/vyrocne-spravy/annual-reports/Annual%20report%20ENG%20final%202012) dates second-generation five-door and wagon production to 2012. ADAC's five-door and wagon histories likewise end ED sales in 2012; its 2013 ED listings belong to the separately cataloged three-door ProCeed. [Auto Bild's ED overview](https://www.autobild.de/marken-modelle/kia/ceed/generation-1-2006/) gives a broad hatchback production window into 2013, but its dated five-door retail variants end in 2012. A generation-wide date does not establish 2013 sales of the five-door or wagon.
+- [French range reporting](https://www.largus.fr/actualite-automobile/prix-kia-sportage-2021-gamme-moteurs-finitions-10502395.html) documents withdrawal of the QL 115 PS diesel in France, but [German type 2234/AAE](https://www.dieversicherer.de/typklassen/versicherer/Kia_Sportage-hsn-2234-tsn-AAE) identifies a conventional 85 kW QLE diesel for 2021–2022, separately from QL mild hybrids and the later NQ5.
 - EU technical sheets provide actual combustion displacement (rounded to one decimal litre), engine codes where stated, and dated outputs. LPG/bi-fuel petrol-mode sheets do not establish a conventional petrol option. Some body styles and national rollouts are not separable from the surviving evidence.
 - US petrol EPA rows can support model-specific displacement, not a rating, a trim distinction, or retail availability by themselves. Many older US petrol records still lack codes and rated outputs; same-displacement variants without a corroborating rating may not be enumerated. Independent US evidence identifies the 1.8 L engine in each of the Sephia and Spectra in 2000–2001 without relying on the combined EPA label.
 - The EPA lists a 3.3 L US Sorento for 2007, but [Kia's 2007 launch material](https://www.autoblog.com/features/new-york-auto-show-kia-shows-fortified-sorento-for-2007) specifies the new 3.8 L and [Kia's 2009 overview](https://www.kiamedia.com/us/en/media/pressreleases/3592/2009-kia-sorento) dates introduction of the 3.3 L to 2008. The 2007 3.3 L record is omitted.
