@@ -2820,6 +2820,18 @@ mod tests {
                 "{drive}"
             );
         }
+        for year in 2013..=2014 {
+            let mut codes: Vec<_> = engines("Roomster", "1. Generation", Fuel::Diesel, year)
+                .into_iter()
+                .filter(|engine| engine.displacement_l == Some(1.6))
+                .map(|engine| (engine.code.as_deref(), engine.power_kw))
+                .collect();
+            codes.sort_unstable_by_key(|(code, _)| *code);
+            assert_eq!(
+                codes,
+                [(Some("CAYB"), Some(66.0)), (Some("CAYC"), Some(77.0))]
+            );
+        }
         for (model, generation, year, displacement, power, expected) in [
             (
                 "Fabia",
