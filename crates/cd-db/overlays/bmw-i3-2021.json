@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "id": "bmw-i3-2021",
+  "vehicle": {
+    "make": "BMW",
+    "model": "i3",
+    "year": 2021,
+    "engine": "Electric drive; powertrain variant unverified"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb MY2021 BMW i3 command support: https://github.com/OBDb/BMW-i3/blob/90fabdb2792a26aa5d81743b61498950e79de891/tests/test_cases/2021/command_support.yaml. Market, battery and powertrain variants, and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "battery",
+      "name": "High-voltage battery ECU",
+      "bus": "hs-can",
+      "request_id": 1777,
+      "response_id": 1543,
+      "isotp_extended_address": {"request": 7, "response": 241},
+      "dids": [
+        {
+          "did": 56680,
+          "description": "High-voltage battery voltage",
+          "hints": ["This is the traction battery voltage, not the low-voltage battery reading."],
+          "source": "OBDb MY2021 capture: https://github.com/OBDb/BMW-i3/blob/90fabdb2792a26aa5d81743b61498950e79de891/tests/test_cases/2021/commands/6F1.607.22DD68%7Ce%3D07%2Cfc%3D1.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "High-voltage battery voltage", "unit": "V", "offset": 0, "width": 2, "scale": 0.01, "bias": 0}
+          ]
+        },
+        {
+          "did": 56764,
+          "description": "High-voltage battery state of charge",
+          "hints": ["These are ECU-reported values; the pack state of charge may differ from the dashboard display."],
+          "source": "OBDb MY2021 capture: https://github.com/OBDb/BMW-i3/blob/90fabdb2792a26aa5d81743b61498950e79de891/tests/test_cases/2021/commands/6F1.607.22DDBC%7Ce%3D07%2Cfc%3D1.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "High-voltage battery state of charge", "unit": "%", "offset": 0, "width": 2, "scale": 0.1, "bias": 0},
+            {"label": "Reported maximum state of charge", "unit": "%", "offset": 2, "width": 2, "scale": 0.1, "bias": 0},
+            {"label": "Reported minimum state of charge", "unit": "%", "offset": 4, "width": 2, "scale": 0.1, "bias": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}

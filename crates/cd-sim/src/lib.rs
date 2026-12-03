@@ -369,6 +369,18 @@ impl Vehicle {
                 (true, None, 0x18da_40f1, "221004") => {
                     (0x18da_f140, None, "300000", vec![0x62, 0x10, 0x04, 0x87])
                 }
+                (false, Some(0x07), 0x6f1, "22DD68") => (
+                    0x607,
+                    Some(0xf1),
+                    "07300000",
+                    vec![0x62, 0xdd, 0x68, 0x8c, 0xa0],
+                ),
+                (false, Some(0x07), 0x6f1, "22DDBC") => (
+                    0x607,
+                    Some(0xf1),
+                    "07300000",
+                    vec![0x62, 0xdd, 0xbc, 0x02, 0x8a, 0x03, 0x98, 0x00, 0x64],
+                ),
                 _ => return "NO DATA".into(),
             };
         if !self.headers
