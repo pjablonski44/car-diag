@@ -1,0 +1,1228 @@
+{
+  "version": 1,
+  "make": "Subaru",
+  "entries": [
+    {
+      "model": "Ascent",
+      "generation": "First generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FA24 turbo", "displacement_l": 2.4, "power_kw": 194, "fuel": "petrol", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://media.subaru.com/pressrelease/2247/1/2025-subaru-ascent-press-kit", "note": "US market: Ascent direct-injection turbo boxer; 2387 cc; 260 hp."}, {"url": "https://media.subaru.com/pressrelease/1256/1/2019-subaru-ascent-press-kit", "note": "US market: Ascent launch specifications; 2387 cc; 260 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Ascent, Ascent Limited/Touring, Ascent Limited/Touring/Onyx AWD)."},
+        {"url": "https://www.cars.com/research/subaru-ascent/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Baja",
+      "generation": "First generation",
+      "years": {"start": 2003, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.5, "power_kw": 123, "fuel": "petrol", "years": {"start": 2003, "end": 2006}, "source": [{"url": "https://importarchive.com/brochure/subarubaja2003_03", "note": "US market: Baja naturally aspirated 2.5 boxer; 2457 cc; 165 hp."}]},
+        {"code": "EJ255", "displacement_l": 2.5, "power_kw": 157, "fuel": "petrol", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/06/Subaru-Baja-2006-USA.pdf", "note": "US market: Baja Turbo 2.5 boxer introduced in MY2004; 2457 cc; 210 hp."}, {"url": "https://importarchive.com/brochure/subarubaja2004_01", "note": "US market: Baja Turbo launch brochure; 2457 cc; 210 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Baja AWD)."},
+        {"url": "https://www.cars.com/research/subaru-baja/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "BRZ",
+      "generation": "1. Generation",
+      "years": {"start": 2012, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FA20", "displacement_l": 2.0, "power_kw": 147.0, "fuel": "petrol", "years": {"start": 2012, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/brz/1generation/233616/", "note": "ADAC technical data for Subaru BRZ 2.0i Sport Automatik (09/12 - 07/15); 1998 cc; 147 kW maximum output; motor code FA20."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/brz/1generation/250719/", "note": "ADAC technical data for Subaru BRZ 2.0i Sport Automatik (07/15 - 01/17); 1998 cc; 147 kW maximum output; motor code FA20."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/brz/1generation-facelift/304613/", "note": "ADAC technical data for Subaru BRZ 2.0i Sport+ Automatik (09/19 - 12/20); 1998 cc; 147 kW maximum output; motor code FA20."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/brz/1generation-facelift/292753/", "note": "ADAC technical data for Subaru BRZ 2.0i Sport+ Automatik (08/18 - 08/19); 1998 cc; 147 kW maximum output; motor code FA20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/brz/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/brz/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "BRZ",
+      "generation": "2. Generation",
+      "years": {"start": 2023, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FA24", "displacement_l": 2.4, "power_kw": 172.0, "fuel": "petrol", "years": {"start": 2023, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/brz/2generation/327358/", "note": "ADAC technical data for Subaru BRZ 2.4 Sport ES Automatik (04/23 - 06/24); 2387 cc; 172 kW maximum output; motor code FA24."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/brz/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "BRZ",
+      "generation": "First generation",
+      "years": {"start": 2013, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FA20", "displacement_l": 2.0, "power_kw": 149, "fuel": "petrol", "years": {"start": 2013, "end": 2020}, "source": [{"url": "https://media.subaru.com/pressrelease/189/1/2013-subaru-brz-marks-return-pure-sports-car", "note": "US market: original BRZ 2.0 boxer; 1998 cc; 200 hp."}, {"url": "https://media.subaru.com/pressrelease/954/1/2017-subaru-brz-press-kit", "note": "US market: facelift BRZ automatic retains 200 hp; 1998 cc; 200 hp."}]},
+        {"code": "FA20", "displacement_l": 2.0, "power_kw": 153, "fuel": "petrol", "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://media.subaru.com/pressrelease/954/1/2017-subaru-brz-press-kit", "note": "US market: facelift BRZ manual gains 205 hp; 1998 cc; 205 hp."}, {"url": "https://www.caranddriver.com/subaru/brz-2020", "note": "US market: MY2020 BRZ manual rating; 1998 cc; 205 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. BRZ, BRZ tS)."},
+        {"url": "https://www.cars.com/research/subaru-brz/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "BRZ",
+      "generation": "Second generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FA24", "displacement_l": 2.4, "power_kw": 170, "fuel": "petrol", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://media.subaru.com/pressrelease/2244/1/2025-subaru-brz-press-kit", "note": "US market: second-generation BRZ 2.4 boxer; 2387 cc; 228 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. BRZ)."},
+        {"url": "https://www.cars.com/research/subaru-brz/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Crosstrek",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "FB20", "displacement_l": 2.0, "power_kw": 100.0, "fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/crosstrek/1generation/331309/", "note": "ADAC technical data for Subaru Crosstrek 2.0ie Platinum Lineartronic (01/24 - 12/25); 1995 cc; 100 kW maximum output; motor code FB20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/crosstrek/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Crosstrek",
+      "generation": "First generation",
+      "years": {"start": 2013, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FB20", "displacement_l": 2.0, "power_kw": 110, "fuel": "petrol", "years": {"start": 2013, "end": 2017}, "source": [{"url": "https://media.subaru.com/pressrelease/665/1/2015-subaru-xv-crosstrek-xv-crosstrek-hybrid-get", "note": "US market: first-generation conventional 2.0 boxer; 1995 cc; 148 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Crosstrek AWD, XV Crosstrek AWD)."},
+        {"url": "https://www.cars.com/research/subaru-crosstrek/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Crosstrek",
+      "generation": "First generation",
+      "years": {"start": 2014, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 2.0, "power_kw": 119, "fuel": "petrol-hybrid", "years": {"start": 2014, "end": 2016}, "source": [{"url": "https://media.subaru.com/pressrelease/665/1/2015-subaru-xv-crosstrek-xv-crosstrek-hybrid-get", "note": "US market: non-plug-in XV Crosstrek Hybrid combined output; 1995 cc; 160 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. XV Crosstrek Hybrid AWD)."},
+        {"url": "https://www.cars.com/research/subaru-crosstrek/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Crosstrek",
+      "generation": "Second generation",
+      "years": {"start": 2018, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FB20", "displacement_l": 2.0, "power_kw": 113, "fuel": "petrol", "years": {"start": 2018, "end": 2023}, "source": [{"url": "https://media.subaru.com/pressrelease/1308/1/2019-subaru-crosstrek-press-kit", "note": "US market: second-generation Crosstrek direct-injection 2.0; 1995 cc; 152 hp."}]},
+        {"code": "FB25", "displacement_l": 2.5, "power_kw": 136, "fuel": "petrol", "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://media.subaru.com/pressrelease/1639/1/2021-subaru-crosstrek-press-kit", "note": "US market: Crosstrek Sport and Limited 2.5 boxer from MY2021; 2498 cc; 182 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Crosstrek AWD)."},
+        {"url": "https://www.cars.com/research/subaru-crosstrek/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Crosstrek",
+      "generation": "Second generation",
+      "years": {"start": 2019, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"displacement_l": 2.0, "power_kw": 110, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2019, "end": 2023}, "source": [{"url": "https://media.subaru.com/pressrelease/1371/1/2019-subaru-crosstrek-hybrid-press-kit", "note": "US market: Crosstrek plug-in hybrid combined output; 1995 cc; 148 hp."}, {"url": "https://www.subaru.com/content/dam/subaru/downloads/pdf/brochures/2022/crosstrek/2022_CTK_Hybrid_Brochure_Final.pdf", "note": "US market: MY2022 US plug-in hybrid brochure specifies combined output; 1995 cc; 148 hp."}, {"url": "https://www.caranddriver.com/subaru/crosstrek/specs/2023/subaru_crosstrek_subaru-crosstrek-hybrid_2023", "note": "US market: MY2023 Crosstrek plug-in hybrid combined output; 1995 cc; 148 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Crosstrek Hybrid AWD)."},
+        {"url": "https://www.cars.com/research/subaru-crosstrek/", "note": "US nameplate and series history."},
+        {"url": "https://media.subaru.com/pressrelease/1824/1/subaru-announces-pricing-2022-crosstrek-crosstrek-hybrid", "note": "Subaru quotes US pricing for the 2022 plug-in Crosstrek Hybrid."}
+      ]
+    },
+    {
+      "model": "Crosstrek",
+      "generation": "Third generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FB20", "displacement_l": 2.0, "power_kw": 113, "fuel": "petrol", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://media.subaru.com/pressrelease/2051/1/2024-subaru-crosstrek-press-kit", "note": "US market: Crosstrek 2.0 boxer; 1995 cc; 152 hp."}, {"url": "https://media.subaru.com/pressrelease/2241/1/2025-subaru-crosstrek-press-kit", "note": "US market: Crosstrek 2.0 boxer; 1995 cc; 152 hp."}]},
+        {"code": "FB25", "displacement_l": 2.5, "power_kw": 136, "fuel": "petrol", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://media.subaru.com/pressrelease/2051/1/2024-subaru-crosstrek-press-kit", "note": "US market: Crosstrek 2.5 boxer; 2498 cc; 182 hp."}, {"url": "https://media.subaru.com/pressrelease/2241/1/2025-subaru-crosstrek-press-kit", "note": "US market: Crosstrek 2.5 boxer; 2498 cc; 182 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Crosstrek AWD, Crosstrek Wilderness AWD)."},
+        {"url": "https://www.cars.com/research/subaru-crosstrek/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": "I",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "power_kw": 92.0, "fuel": "petrol", "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/i-facelift/110181/", "note": "ADAC technical data for Subaru Forester 2.0 Style Automatik (11/01 - 06/02); 1994 cc; 92 kW maximum output."}]},
+        {"displacement_l": 2.0, "power_kw": 125.0, "fuel": "petrol", "years": {"start": 2001, "end": 2001}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/i/281712/", "note": "ADAC technical data for Subaru Forester 2.0 Turbo S 20th Anniversary (11/00 - 01/01); 1994 cc; 125 kW maximum output."}]},
+        {"displacement_l": 2.0, "power_kw": 130.0, "fuel": "petrol", "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/i-facelift/110183/", "note": "ADAC technical data for Subaru Forester 2.0 Turbo Style Automatik (11/01 - 06/02); 1994 cc; 130 kW maximum output."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": "II",
+      "years": {"start": 2002, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "power_kw": 92.0, "fuel": "petrol", "years": {"start": 2002, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/ii/110521/", "note": "ADAC technical data for Subaru Forester 2.0X Comfort Automatik (07/02 - 09/05); 1994 cc; 92 kW maximum output."}]},
+        {"code": "EJ20", "displacement_l": 2.0, "power_kw": 116.0, "fuel": "petrol", "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/ii-facelift/204535/", "note": "ADAC technical data for Subaru Forester 2.0X Comfort mit Winterpaket Automatik (10/05 - 03/08); 1994 cc; 116 kW maximum output; motor code EJ20."}]},
+        {"displacement_l": 2.0, "power_kw": 130.0, "fuel": "petrol", "years": {"start": 2002, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/ii/995314/", "note": "ADAC technical data for Subaru Forester 2.0XT Turbo Automatik (07/02 - 09/05); 1994 cc; 130 kW maximum output."}]},
+        {"displacement_l": 2.5, "power_kw": 155.0, "fuel": "petrol", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/ii/200731/", "note": "ADAC technical data for Subaru Forester 2.5XT Turbo (10/04 - 09/05); 2457 cc; 155 kW maximum output."}]},
+        {"code": "EJ25", "displacement_l": 2.5, "power_kw": 169.0, "fuel": "petrol", "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/ii-facelift/204537/", "note": "ADAC technical data for Subaru Forester 2.5XT Turbo mit Businesspaket Automatik (10/05 - 03/08); 2457 cc; 169 kW maximum output; motor code EJ25."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": "III",
+      "years": {"start": 2008, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "EE20", "displacement_l": 2.0, "power_kw": 108.0, "fuel": "diesel", "years": {"start": 2008, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/iii-facelift/227645/", "note": "ADAC technical data for Subaru Forester 2.0D Exclusive Navigation (03/11 - 03/13); 1998 cc; 108 kW maximum output; motor code EE20."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/iii/215670/", "note": "ADAC technical data for Subaru Forester 2.0D Exclusive Navigation (10/08 - 06/10); 1998 cc; 108 kW maximum output; motor code EE20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": "III",
+      "years": {"start": 2008, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "EJ20", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2008, "end": 2011}, "source": [{"url": "https://typenscheine.ch/en/Info/1SC702-SUBARUForester2_0XAWD", "note": "Swiss type approval 1SC702 identifies the 110 kW Forester 2.0X AWD engine as EJ20; 1994 cc."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/iii/215672/", "note": "ADAC dates the 1994 cc, 110 kW Forester 2.0X to 09/2008–06/2010; its FB20 label conflicts with type approval."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/iii/224172/", "note": "ADAC dates the matching 1994 cc, 110 kW Forester 2.0X Active to 06/2010–03/2011."}]},
+        {"code": "FB20", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2011, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/iii-facelift/227641/", "note": "ADAC technical data for Subaru Forester 2.0X Exclusive Navigation Automatik (03/11 - 03/13); 1995 cc; 110 kW maximum output; motor code FB20."}, {"url": "https://www.subaru-presse.de/fileadmin/data/Subaru_Boxermotor/Assets/UEbersicht_Subaru_Boxermotoren_seit_1966.pdf", "note": "Subaru Germany dates the 1995 cc, 110 kW FB20 family in the Forester from 2011."}]},
+        {"code": "EJ25", "displacement_l": 2.5, "power_kw": 126.0, "fuel": "petrol", "years": {"start": 2010, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/iii/281701/", "note": "ADAC technical data for Subaru Forester 2.5X Automatik (06/10 - 12/10); 2457 cc; 126 kW maximum output; motor code EJ25."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": "IV",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "EE20", "displacement_l": 2.0, "power_kw": 108.0, "fuel": "diesel", "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/iv-facelift/245441/", "note": "ADAC technical data for Subaru Forester 2.0D Sport Lineartronic (03/15 - 08/18); 1998 cc; 108 kW maximum output; motor code EE20."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/iv/235624/", "note": "ADAC technical data for Subaru Forester 2.0D Sport (03/13 - 02/15); 1998 cc; 108 kW maximum output; motor code EE20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": "IV",
+      "years": {"start": 2013, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FB20", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2013, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/iv-facelift/245434/", "note": "ADAC technical data for Subaru Forester 2.0X Platinum Lineartronic (03/15 - 08/18); 1995 cc; 110 kW maximum output; motor code FB20."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/iv/235618/", "note": "ADAC technical data for Subaru Forester 2.0X Platinum Lineartronic (03/13 - 02/15); 1995 cc; 110 kW maximum output; motor code FB20."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/iv-facelift/296633/", "note": "ADAC technical data for Subaru Forester 2.0X Platinum Lineartronic (01/19 - 02/20); 1995 cc; 110 kW maximum output; motor code FB20."}]},
+        {"code": "FA20", "displacement_l": 2.0, "power_kw": 177.0, "fuel": "petrol", "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/iv-facelift/245436/", "note": "ADAC technical data for Subaru Forester 2.0XT Sport Lineartronic (03/15 - 08/18); 1998 cc; 177 kW maximum output; motor code FA20."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/iv/235620/", "note": "ADAC technical data for Subaru Forester 2.0XT Platinum Lineartronic (03/13 - 02/15); 1998 cc; 177 kW maximum output; motor code FA20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": "V",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "FB20", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "petrol-hybrid", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/v-facelift/322594/", "note": "ADAC technical data for Subaru Forester 2.0ie Platinum Lineartronic (12/21 - 01/25); 1995 cc; 110 kW maximum output; motor code FB20."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/v/305222/", "note": "ADAC technical data for Subaru Forester 2.0ie Platinum Lineartronic (03/20 - 12/21); 1995 cc; 110 kW maximum output; motor code FB20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/v-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": "VI",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "FB20", "displacement_l": 2.0, "power_kw": 100.0, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/vi/338597/", "note": "ADAC technical data for Subaru Forester 2.0ie Platinum Lineartronic (01/25 - 11/25); 1995 cc; 100 kW maximum output; motor code FB20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/forester/vi/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": "First generation",
+      "years": {"start": 1998, "end": 2002},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "EJ25 DOHC", "displacement_l": 2.5, "power_kw": 123, "fuel": "petrol", "years": {"start": 1998, "end": 1998}, "source": [{"url": "https://www.motortrend.com/reviews/163-0902-preowned-1998-2002-subaru-forester", "note": "US market: first-year 2.5 DOHC boxer; 2457 cc; 165 hp."}]},
+        {"code": "EJ25 SOHC", "displacement_l": 2.5, "power_kw": 123, "fuel": "petrol", "years": {"start": 1999, "end": 2002}, "source": [{"url": "https://www.motortrend.com/reviews/163-0902-preowned-1998-2002-subaru-forester", "note": "US market: second-year switch to 2.5 SOHC at the same rating; 2457 cc; 165 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Forester AWD)."},
+        {"url": "https://www.cars.com/research/subaru-forester/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": "Second generation",
+      "years": {"start": 2003, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "EJ25 SOHC", "displacement_l": 2.5, "power_kw": 123, "fuel": "petrol", "years": {"start": 2003, "end": 2005}, "source": [{"url": "https://www.cars.com/research/subaru-forester-2004/specs/", "note": "US market: early second-generation naturally aspirated Forester; 2457 cc; 165 hp."}]},
+        {"code": "EJ25 SOHC", "displacement_l": 2.5, "power_kw": 129, "fuel": "petrol", "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.cars.com/research/subaru-forester-2008/specs/", "note": "US market: later second-generation naturally aspirated Forester; 2457 cc; 173 hp."}]},
+        {"code": "EJ255", "displacement_l": 2.5, "power_kw": 157, "fuel": "petrol", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.theautopian.com/22-years-ago-subaru-made-a-stick-shift-turbo-forester-that-could-outrun-a-350z/", "note": "US market: 2.5 XT turbo introduced in MY2004; 2457 cc; 210 hp."}]},
+        {"code": "EJ255", "displacement_l": 2.5, "power_kw": 167, "fuel": "petrol", "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.cars.com/articles/2007-subaru-forester-whats-new-1420687181862/", "note": "US market: later second-generation Forester XT turbo; 2457 cc; 224 hp."}]},
+        {"code": "EJ255", "displacement_l": 2.5, "power_kw": 172, "fuel": "petrol", "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://www.cars.com/research/subaru-forester-2006/", "note": "US market: MY2006 Forester XT turbo; 2457 cc; 230 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Forester AWD)."},
+        {"url": "https://www.cars.com/research/subaru-forester/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": "Third generation",
+      "years": {"start": 2009, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "EJ25 SOHC", "displacement_l": 2.5, "power_kw": 127, "fuel": "petrol", "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/06/Subaru-Forester-2009-USA.pdf", "note": "US market: pre-FB naturally aspirated Forester 2.5; 2457 cc; 170 hp."}]},
+        {"code": "FB25", "displacement_l": 2.5, "power_kw": 127, "fuel": "petrol", "years": {"start": 2011, "end": 2013}, "source": [{"url": "https://www.caranddriver.com/reviews/a15122492/2011-subaru-forester-25x-touring-road-test-review/", "note": "US market: new naturally aspirated FB25 introduced for MY2011; 2498 cc; 170 hp."}]},
+        {"code": "EJ255", "displacement_l": 2.5, "power_kw": 167, "fuel": "petrol", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://media.subaru.com/pressrelease/362/1/2013-subaru-forester-press-kit", "note": "US market: Forester XT retained the 2.5 turbo; 2457 cc; 224 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Forester AWD)."},
+        {"url": "https://www.cars.com/research/subaru-forester/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": "Fourth generation",
+      "years": {"start": 2014, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FA20 turbo", "displacement_l": 2.0, "power_kw": 186, "fuel": "petrol", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://media.subaru.com/pressrelease/407/1/subaru-announces-pricing-all-new-2014-forester", "note": "US market: Forester XT direct-injection turbo; actual displacement 2.0; 1998 cc; 250 hp."}]},
+        {"code": "FB25", "displacement_l": 2.5, "power_kw": 127, "fuel": "petrol", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://media.subaru.com/pressrelease/407/1/subaru-announces-pricing-all-new-2014-forester", "note": "US market: Forester 2.5 naturally aspirated boxer; 2498 cc; 170 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Forester AWD)."},
+        {"url": "https://www.cars.com/research/subaru-forester/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": "Fifth generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FB25", "displacement_l": 2.5, "power_kw": 136, "fuel": "petrol", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://media.subaru.com/pressrelease/1330/1/2019-subaru-forester-press-kit", "note": "US market: fifth-generation Forester direct-injection 2.5; 2498 cc; 182 hp."}, {"url": "https://media.subaru.com/pressrelease/2251/1/subaru-announces-pricing-2025-forester-wilderness", "note": "US market: previous-generation Wilderness carryover only; 2498 cc; 182 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Forester AWD, Forester Wilderness AWD)."},
+        {"url": "https://media.subaru.com/pressrelease/2251/1/subaru-announces-pricing-2025-forester-wilderness", "note": "US nameplate and series history."},
+        {"url": "https://www.cars.com/research/subaru-forester/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": "Sixth generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FB25", "displacement_l": 2.5, "power_kw": 134, "fuel": "petrol", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.subaru.com/pressrelease/2162/1/2025-subaru-forester-press-kit", "note": "US market: sixth-generation Forester 2.5 boxer; 2498 cc; 180 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Forester AWD, Forester Sport/Touring AWD)."},
+        {"url": "https://www.cars.com/research/subaru-forester/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": "Sixth generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 2.5, "power_kw": 145, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.subaru.com/pressrelease/2279/1/subaru-introduces-all-new-2025-forester-hybrid-next", "note": "US market: new Forester Hybrid combined output; 2498 cc; 194 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Forester Hybrid AWD)."},
+        {"url": "https://www.cars.com/research/subaru-forester/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": "II",
+      "years": {"start": 2001, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "EL15", "displacement_l": 1.5, "power_kw": 77.0, "fuel": "petrol", "years": {"start": 2006, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/ii-facelift-2/207887/", "note": "ADAC technical data for Subaru Impreza 1.5R Automatik (09/06 - 09/07); 1498 cc; 77 kW maximum output; motor code EL15."}]},
+        {"displacement_l": 2.0, "power_kw": 92.0, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/ii-facelift/993356/", "note": "ADAC technical data for Subaru Impreza 2.0 GX Automatik (12/02 - 09/05); 1994 cc; 92 kW maximum output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/ii/201959/", "note": "ADAC technical data for Subaru Impreza 2.0 GX Automatik (11/00 - 12/02); 1994 cc; 92 kW maximum output."}]},
+        {"code": "EJ20", "displacement_l": 2.0, "power_kw": 118.0, "fuel": "petrol", "years": {"start": 2005, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/ii-facelift-2/204541/", "note": "ADAC technical data for Subaru Impreza 2.0R Comfort Automatik (10/05 - 09/07); 1994 cc; 118 kW maximum output; motor code EJ20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/ii-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": "III",
+      "years": {"start": 2007, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "EL15", "displacement_l": 1.5, "power_kw": 79.0, "fuel": "petrol", "years": {"start": 2007, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/iii/211148/", "note": "ADAC technical data for Subaru Impreza 1.5R Comfort Automatik (09/07 - 09/10); 1498 cc; 79 kW maximum output; motor code EL15."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/iii/225373/", "note": "ADAC technical data for Subaru Impreza 1.5R Comfort Automatik (09/10 - 03/12); 1498 cc; 79 kW maximum output; motor code EL15."}]},
+        {"code": "EJ20", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2007, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/iii/211537/", "note": "ADAC technical data for Subaru Impreza 2.0R Sport Automatik (09/07 - 09/10); 1994 cc; 110 kW maximum output; motor code EJ20."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/iii/225379/", "note": "ADAC technical data for Subaru Impreza 2.0R Sport Automatik (09/10 - 03/12); 1994 cc; 110 kW maximum output; motor code EJ20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": "III",
+      "years": {"start": 2009, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "EE20", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2009, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/iii/225382/", "note": "ADAC technical data for Subaru Impreza 2.0D Exclusive (09/10 - 03/12); 1998 cc; 110 kW maximum output; motor code EE20."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/iii/217893/", "note": "ADAC technical data for Subaru Impreza 2.0D Exclusive (03/09 - 09/10); 1998 cc; 110 kW maximum output; motor code EE20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": "IV",
+      "years": {"start": 2013, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FB16", "displacement_l": 1.6, "power_kw": 84.0, "fuel": "petrol", "years": {"start": 2013, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/iv/235628/", "note": "ADAC technical data for Subaru Impreza 1.6i Comfort Lineartronic (03/13 - 01/16); 1600 cc; 84 kW maximum output; motor code FB16."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/iv-facelift/251744/", "note": "ADAC technical data for Subaru Impreza 1.6i Trend Lineartronic (01/16 - 12/17); 1600 cc; 84 kW maximum output; motor code FB16."}]},
+        {"code": "FB20", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2016, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/iv-facelift/251745/", "note": "ADAC technical data for Subaru Impreza 2.0i Comfort Lineartronic (01/16 - 12/17); 1995 cc; 110 kW maximum output; motor code FB20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": "V",
+      "years": {"start": 2018, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FB16", "displacement_l": 1.6, "power_kw": 84.0, "fuel": "petrol", "years": {"start": 2018, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/v-facelift/317063/", "note": "ADAC technical data for Subaru Impreza 1.6i Exclusive Lineartronic (10/20 - 06/24); 1600 cc; 84 kW maximum output; motor code FB16."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/v/290429/", "note": "ADAC technical data for Subaru Impreza 1.6i Exclusive Lineartronic (06/18 - 04/19); 1600 cc; 84 kW maximum output; motor code FB16."}]},
+        {"code": "FB20", "displacement_l": 2.0, "power_kw": 115.0, "fuel": "petrol", "years": {"start": 2018, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/v/283762/", "note": "ADAC technical data for Subaru Impreza 2.0i Sport Lineartronic (01/18 - 08/18); 1995 cc; 115 kW maximum output; motor code FB20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/v-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": "V",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "FB20", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "petrol-hybrid", "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/v-facelift/312105/", "note": "ADAC technical data for Subaru Impreza 2.0ie Platinum Lineartronic (06/20 - 06/24); 1995 cc; 110 kW maximum output; motor code FB20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/v-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": "VI",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "FB20", "displacement_l": 2.0, "power_kw": 100.0, "fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/vi/331305/", "note": "ADAC technical data for Subaru Impreza 2.0ie Platinum Lineartronic (01/24 - 12/25); 1995 cc; 100 kW maximum output; motor code FB20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/impreza/vi/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 2001},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.8, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12653.shtml", "note": "EPA model year 1996 Impreza lists 1.8 L displacement."}]},
+        {"displacement_l": 2.2, "fuel": "petrol", "years": {"start": 1996, "end": 1999}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12656.shtml", "note": "EPA model year 1996 Impreza AWD lists 2.2 L displacement."}]},
+        {"displacement_l": 2.2, "fuel": "petrol", "years": {"start": 2001, "end": 2001}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/16546.shtml", "note": "EPA model year 2001 Impreza AWD lists 2.2 L displacement."}]},
+        {"code": "EJ22", "displacement_l": 2.2, "power_kw": 106, "fuel": "petrol", "years": {"start": 2000, "end": 2000}, "source": [{"url": "https://www.cars.com/research/subaru-impreza-2000/specs/", "note": "US market: Impreza L 2.2 wagon and coupe; 2212 cc; 142 hp."}]},
+        {"displacement_l": 2.5, "fuel": "petrol", "years": {"start": 1998, "end": 2001}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/14143.shtml", "note": "EPA model year 1998 Impreza AWD lists 2.5 L displacement."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Impreza, Impreza AWD, Impreza Wagon AWD)."},
+        {"url": "https://www.cars.com/research/subaru-impreza/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": "Second generation",
+      "years": {"start": 2002, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "EJ205", "displacement_l": 2.0, "power_kw": 169, "fuel": "petrol", "years": {"start": 2002, "end": 2005}, "source": [{"url": "https://www.auto-brochures.com/makes/Subaru/Impreza/Subaru_US%20Impreza_2002.pdf", "note": "US market: Impreza WRX 2.0 turbo; 1994 cc; 227 hp."}]},
+        {"code": "EJ25 SOHC", "displacement_l": 2.5, "power_kw": 123, "fuel": "petrol", "years": {"start": 2002, "end": 2005}, "source": [{"url": "https://www.auto-brochures.com/makes/Subaru/Impreza/Subaru_US%20Impreza_2002.pdf", "note": "US market: naturally aspirated 2.5 Impreza; 2457 cc; 165 hp."}]},
+        {"code": "EJ25 SOHC", "displacement_l": 2.5, "power_kw": 129, "fuel": "petrol", "years": {"start": 2006, "end": 2007}, "source": [{"url": "https://www.auto-brochures.com/makes/Subaru/Impreza%20WRX/Subaru_US%20Impreza-WRX_2007.pdf", "note": "US market: facelift naturally aspirated Impreza; 2457 cc; 173 hp."}]},
+        {"code": "EJ255", "displacement_l": 2.5, "power_kw": 167, "fuel": "petrol", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://www.auto-brochures.com/makes/Subaru/Impreza%20WRX/Subaru_US%20Impreza-WRX_2007.pdf", "note": "US market: WRX turbo at the revised SAE rating; 2457 cc; 224 hp."}]},
+        {"code": "EJ255", "displacement_l": 2.5, "power_kw": 172, "fuel": "petrol", "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://www.auto-brochures.com/makes/Subaru/Impreza%20WRX/Subaru_US%20Impreza-WRX_2006.pdf", "note": "US market: WRX moves to the turbo 2.5 boxer; 2457 cc; 230 hp."}]},
+        {"code": "EJ257", "displacement_l": 2.5, "power_kw": 218, "fuel": "petrol", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://www.auto-brochures.com/makes/Subaru/Impreza%20WRX/Subaru_US%20Impreza-WRX_2007.pdf", "note": "US market: MY2007 WRX STI 2.5 turbo at the revised SAE rating; 2457 cc; 293 hp."}]},
+        {"code": "EJ257", "displacement_l": 2.5, "power_kw": 224, "fuel": "petrol", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.motortrend.com/how-to/impp-1103-subaru-ej-series-engine-tech", "note": "US market: Impreza WRX STI 2.5 turbo distinct from 2.0 WRX; 2457 cc; 300 hp."}, {"url": "https://www.auto-brochures.com/makes/Subaru/Impreza%20WRX/Subaru_US%20Impreza-WRX_2006.pdf", "note": "US market: MY2006 WRX STI 2.5 turbo; 2457 cc; 300 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Impreza AWD, Impreza Wagon AWD, Impreza Wagon/Outback SPT AWD)."},
+        {"url": "https://www.cars.com/research/subaru-impreza/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": "Third generation",
+      "years": {"start": 2008, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "EJ25 SOHC", "displacement_l": 2.5, "power_kw": 127, "fuel": "petrol", "years": {"start": 2008, "end": 2011}, "source": [{"url": "https://www.cars.com/research/subaru-impreza-2011/specs/", "note": "US market: naturally aspirated 2.5i; 2457 cc; 170 hp."}]},
+        {"code": "EJ255", "displacement_l": 2.5, "power_kw": 167, "fuel": "petrol", "years": {"start": 2008, "end": 2008}, "source": [{"url": "https://media.subaru.com/newsrelease.do?id=35", "note": "US market: initial third-generation Impreza WRX turbo; 2457 cc; 224 hp."}]},
+        {"code": "EJ255", "displacement_l": 2.5, "power_kw": 198, "fuel": "petrol", "years": {"start": 2009, "end": 2014}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/06/Subaru-Impreza-WRXSTi-2009-USA.pdf", "note": "US market: revised Impreza WRX turbo; 2457 cc; 265 hp."}, {"url": "https://media.subaru.com/pressrelease/225/1/2012-subaru-wrx-sti-press-kit", "note": "Subaru retained the previous platform and 265 hp turbo for the MY2012 Impreza WRX."}, {"url": "https://media.subaru.com/pressrelease/469/1/subaru-announces-pricing-2014-wrx-wrx-sti", "note": "US pricing confirms the outgoing WRX remained available for MY2014."}]},
+        {"code": "EJ257", "displacement_l": 2.5, "power_kw": 227, "fuel": "petrol", "years": {"start": 2008, "end": 2014}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/06/Subaru-Impreza-WRXSTi-2011-USA.pdf", "note": "US market: Impreza WRX STI high-output turbo; 2457 cc; 305 hp."}, {"url": "https://media.subaru.com/pressrelease/366/1/2013-subaru-wrx-sti-press-kit", "note": "Subaru confirms the carryover 305 hp turbo and retained four- and five-door body styles for MY2013."}, {"url": "https://media.subaru.com/pressrelease/469/1/subaru-announces-pricing-2014-wrx-wrx-sti", "note": "US pricing confirms the outgoing WRX STI remained available for MY2014."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Impreza AWD, Impreza Wagon/Outback SPT AWD, Impreza Wagon/Outback Sport)."},
+        {"url": "https://www.cars.com/research/subaru-impreza/", "note": "US nameplate and series history."},
+        {"url": "https://media.subaru.com/pressrelease/225/1/2012-subaru-wrx-sti-press-kit", "note": "Subaru distinguishes the carryover WRX from the redesigned MY2012 Impreza."},
+        {"url": "https://media.subaru.com/pressrelease/469/1/subaru-announces-pricing-2014-wrx-wrx-sti", "note": "US manufacturer pricing confirms WRX and WRX STI availability through MY2014 before the redesign."}
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": "Fourth generation",
+      "years": {"start": 2012, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FB20", "displacement_l": 2.0, "power_kw": 110, "fuel": "petrol", "years": {"start": 2012, "end": 2016}, "source": [{"url": "https://media.subaru.com/pressrelease/532/1/2014-subaru-impreza-press-kit", "note": "US market: fourth-generation Impreza 2.0 naturally aspirated boxer; 1995 cc; 148 hp."}, {"url": "https://media.subaru.com/pressrelease/321/1/2012-subaru-impreza-press-kit", "note": "Subaru identifies the naturally aspirated 2.0 L sedan and hatchback as the new fourth-generation Impreza for MY2012."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Impreza AWD, Impreza Sport AWD, Impreza Wagon AWD)."},
+        {"url": "https://www.cars.com/research/subaru-impreza/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": "Fifth generation",
+      "years": {"start": 2017, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FB20", "displacement_l": 2.0, "power_kw": 113, "fuel": "petrol", "years": {"start": 2017, "end": 2023}, "source": [{"url": "https://media.subaru.com/pressrelease/1930/1/2023-subaru-impreza-press-kit", "note": "US market: fifth-generation Impreza direct-injection boxer; 1995 cc; 152 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Impreza 4-Door, Impreza 5-Door, Impreza Sport 4-Door)."},
+        {"url": "https://www.cars.com/research/subaru-impreza/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": "Sixth generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FB20", "displacement_l": 2.0, "power_kw": 113, "fuel": "petrol", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.subaru.co.jp/news-en/2022_11_18_172656/", "note": "US market: sixth-generation Impreza 2.0 boxer; 1995 cc; 152 hp."}]},
+        {"code": "FB25", "displacement_l": 2.5, "power_kw": 136, "fuel": "petrol", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.subaru.co.jp/news-en/2022_11_18_172656/", "note": "US market: Impreza RS 2.5 boxer; 2498 cc; 182 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Impreza)."},
+        {"url": "https://www.cars.com/research/subaru-impreza/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Justy",
+      "generation": "II",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.3, "power_kw": 50.0, "fuel": "petrol", "years": {"start": 2001, "end": 2001}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/justy/ii/983893/", "note": "ADAC technical data for Subaru Justy 1.3 GX (5-Türer) (09/96 - 01/01); 1298 cc; 50 kW maximum output."}]},
+        {"displacement_l": 1.3, "power_kw": 63.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/justy/ii/994017/", "note": "ADAC technical data for Subaru Justy 1.3 GX (5-Türer) (01/01 - 08/03); 1298 cc; 63 kW maximum output."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/justy/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Justy",
+      "generation": "III",
+      "years": {"start": 2003, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "M13A", "displacement_l": 1.3, "power_kw": 69.0, "fuel": "petrol", "years": {"start": 2003, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/justy/iii/996437/", "note": "ADAC technical data for Subaru G3X Justy 1.3 (11/03 - 04/09); 1328 cc; 69 kW maximum output; motor code M13A."}]},
+        {"code": "M15A", "displacement_l": 1.5, "power_kw": 73.0, "fuel": "petrol", "years": {"start": 2003, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/justy/iii/996436/", "note": "ADAC technical data for Subaru G3X Justy 1.5 (11/03 - 04/09); 1490 cc; 73 kW maximum output; motor code M15A."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/justy/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Justy",
+      "generation": "IV",
+      "years": {"start": 2007, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "1KR", "displacement_l": 1.0, "power_kw": 51.0, "fuel": "petrol", "years": {"start": 2007, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/justy/iv/211397/", "note": "ADAC technical data for Subaru Justy 1.0 Active (09/07 - 01/11); 998 cc; 51 kW maximum output; motor code 1KR."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/justy/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Legacy",
+      "generation": "III",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "power_kw": 92.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/legacy/iii/988996/", "note": "ADAC technical data for Subaru Legacy 2.0 GL Automatik (12/01 - 08/03); 1994 cc; 92 kW maximum output."}]},
+        {"displacement_l": 2.5, "power_kw": 115.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/legacy/iii/988997/", "note": "ADAC technical data for Subaru Legacy 2.5 GX Automatik (12/01 - 08/03); 2457 cc; 115 kW maximum output."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/legacy/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Legacy",
+      "generation": "IV",
+      "years": {"start": 2003, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "power_kw": 101.0, "fuel": "petrol", "years": {"start": 2003, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/legacy/iv/996606/", "note": "ADAC technical data for Subaru Legacy 2.0 Automatik (08/03 - 10/05); 1994 cc; 101 kW maximum output."}]},
+        {"code": "EJ20", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/legacy/iv-facelift/211545/", "note": "ADAC technical data for Subaru Legacy 2.0R Comfort Automatik (09/07 - 09/09); 1994 cc; 110 kW maximum output; motor code EJ20."}]},
+        {"code": "EJ20", "displacement_l": 2.0, "power_kw": 121.0, "fuel": "petrol", "years": {"start": 2005, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/legacy/iv-facelift/207819/", "note": "ADAC technical data for Subaru Legacy 2.0R Comfort Automatik (09/06 - 09/07); 1994 cc; 121 kW maximum output; motor code EJ20."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/legacy/iv/204554/", "note": "ADAC technical data for Subaru Legacy 2.0R Comfort Navigation Automatik (10/05 - 09/06); 1994 cc; 121 kW maximum output; motor code EJ20."}]},
+        {"displacement_l": 2.5, "power_kw": 121.0, "fuel": "petrol", "years": {"start": 2003, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/legacy/iv/996607/", "note": "ADAC technical data for Subaru Legacy 2.5 Automatik (08/03 - 10/05); 2457 cc; 121 kW maximum output."}]},
+        {"code": "EJ25", "displacement_l": 2.5, "power_kw": 127.0, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/legacy/iv-facelift/211543/", "note": "ADAC technical data for Subaru Legacy 2.5i Comfort Automatik (09/07 - 09/09); 2457 cc; 127 kW maximum output; motor code EJ25."}]},
+        {"code": "EZ30", "displacement_l": 3.0, "power_kw": 180.0, "fuel": "petrol", "years": {"start": 2003, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/legacy/iv-facelift/207824/", "note": "ADAC technical data for Subaru Legacy 3.0R spec. B Navigation Automatik (09/06 - 09/09); 3000 cc; 180 kW maximum output; motor code EZ30."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/legacy/iv/996431/", "note": "ADAC technical data for Subaru Legacy 3.0R Automatik (08/03 - 09/06); 3000 cc; 180 kW maximum output; motor code EZ30."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/legacy/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/legacy/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Legacy",
+      "generation": "IV",
+      "years": {"start": 2008, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "EE20", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2008, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/legacy/iv-facelift/215896/", "note": "ADAC technical data for Subaru Legacy 2.0D Exclusive Navigation (10/08 - 09/09); 1998 cc; 110 kW maximum output; motor code EE20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/legacy/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Legacy",
+      "generation": "V",
+      "years": {"start": 2009, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "EE20", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2009, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/legacy/v/220215/", "note": "ADAC technical data for Subaru Legacy 2.0D Active (09/09 - 01/15); 1998 cc; 110 kW maximum output; motor code EE20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/legacy/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Legacy",
+      "generation": "V",
+      "years": {"start": 2009, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "EJ20", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/legacy/v/220205/", "note": "ADAC technical data for Subaru Legacy 2.0i Trend Lineartronic (09/09 - 04/13); 1994 cc; 110 kW maximum output; motor code EJ20."}]},
+        {"code": "EJ25", "displacement_l": 2.5, "power_kw": 123.0, "fuel": "petrol", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/legacy/v/220210/", "note": "ADAC technical data for Subaru Legacy 2.5i Comfort Lineartronic (09/09 - 04/13); 2457 cc; 123 kW maximum output; motor code EJ25."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/legacy/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Legacy",
+      "generation": "Second generation",
+      "years": {"start": 1996, "end": 1999},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.2, "fuel": "petrol", "years": {"start": 1996, "end": 1999}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12782.shtml", "note": "EPA model year 1996 Legacy lists 2.2 L displacement."}]},
+        {"displacement_l": 2.5, "fuel": "petrol", "years": {"start": 1996, "end": 1999}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12786.shtml", "note": "EPA model year 1996 Legacy AWD lists 2.5 L displacement."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Legacy, Legacy AWD, Legacy Wagon)."},
+        {"url": "https://www.cars.com/research/subaru-legacy/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Legacy",
+      "generation": "Third generation",
+      "years": {"start": 2000, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "EJ25 SOHC", "displacement_l": 2.5, "power_kw": 123, "fuel": "petrol", "years": {"start": 2000, "end": 2004}, "source": [{"url": "https://www.cars101.com/subaru/legacy/legacy2004.html", "note": "US market: Legacy-branded L and GT 2.5; Outback H6 was a different model; 2457 cc; 165 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Legacy AWD, Legacy Wagon AWD, Legacy/Outback AWD)."},
+        {"url": "https://www.cars.com/research/subaru-legacy/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Legacy",
+      "generation": "Fourth generation",
+      "years": {"start": 2005, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "EJ25 SOHC", "displacement_l": 2.5, "power_kw": 125, "fuel": "petrol", "years": {"start": 2005, "end": 2005}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/06/Subaru-Legacy-2005-USA.pdf", "note": "US market: original 2.5i naturally aspirated boxer; 2457 cc; 168 hp."}]},
+        {"code": "EJ25 SOHC", "displacement_l": 2.5, "power_kw": 127, "fuel": "petrol", "years": {"start": 2008, "end": 2009}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/06/Subaru-Legacy-2009-USA.pdf", "note": "US market: later 2.5i naturally aspirated boxer; 2457 cc; 170 hp."}]},
+        {"code": "EJ25 SOHC", "displacement_l": 2.5, "power_kw": 130, "fuel": "petrol", "years": {"start": 2006, "end": 2007}, "source": [{"url": "https://www.cars101.com/subaru/legacy/legacy2006.html", "note": "US market: 2.5i naturally aspirated boxer with i-Active Valve Lift; 2457 cc; 175 hp."}]},
+        {"code": "EJ255", "displacement_l": 2.5, "power_kw": 181, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/06/Subaru-Legacy-2009-USA.pdf", "note": "US market: Legacy 2.5 GT turbo at the revised rating; 2457 cc; 243 hp."}]},
+        {"code": "EJ255", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/06/Subaru-Legacy-2005-USA.pdf", "note": "US market: Legacy 2.5 GT turbo before the revised SAE rating; 2457 cc; 250 hp."}]},
+        {"code": "EZ30", "displacement_l": 3.0, "power_kw": 183, "fuel": "petrol", "years": {"start": 2008, "end": 2009}, "source": [{"url": "https://www.motorauthority.com/news/1028130_subaru-debuts-2008-legacy-and-outback", "note": "US market: US Legacy 3.0R launch for MY2008; 3000 cc; 245 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Legacy AWD, Legacy Wagon AWD)."},
+        {"url": "https://www.cars.com/research/subaru-legacy/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Legacy",
+      "generation": "Fifth generation",
+      "years": {"start": 2010, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "EJ25 SOHC", "displacement_l": 2.5, "power_kw": 127, "fuel": "petrol", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.cars.com/research/subaru-legacy-2010/", "note": "US market: original naturally aspirated 2.5; 2457 cc; 170 hp."}]},
+        {"code": "FB25", "displacement_l": 2.5, "power_kw": 129, "fuel": "petrol", "years": {"start": 2013, "end": 2014}, "source": [{"url": "https://media.subaru.com/pressrelease/203/1/2013-subaru-legacy-press-kit", "note": "US market: facelift replaces the naturally aspirated EJ with the new FB 2.5; 2498 cc; 173 hp."}]},
+        {"code": "EJ255", "displacement_l": 2.5, "power_kw": 198, "fuel": "petrol", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.cars.com/research/subaru-legacy-2012/", "note": "US market: Legacy 2.5 GT turbo, not the base 2.5; 2457 cc; 265 hp."}]},
+        {"code": "EZ36", "displacement_l": 3.6, "power_kw": 191, "fuel": "petrol", "years": {"start": 2010, "end": 2014}, "source": [{"url": "https://media.subaru.com/pressrelease/203/1/2013-subaru-legacy-press-kit", "note": "US market: 3.6R six-cylinder boxer; 3630 cc; 256 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Legacy AWD)."},
+        {"url": "https://www.cars.com/research/subaru-legacy/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Legacy",
+      "generation": "Sixth generation",
+      "years": {"start": 2015, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FB25", "displacement_l": 2.5, "power_kw": 130, "fuel": "petrol", "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://media.subaru.com/pressrelease/1319/1/2019-subaru-legacy-press-kit", "note": "US market: naturally aspirated 2.5 boxer; 2498 cc; 175 hp."}]},
+        {"code": "EZ36", "displacement_l": 3.6, "power_kw": 191, "fuel": "petrol", "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://media.subaru.com/pressrelease/1319/1/2019-subaru-legacy-press-kit", "note": "US market: 3.6R six-cylinder boxer; 3630 cc; 256 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Legacy AWD)."},
+        {"url": "https://www.cars.com/research/subaru-legacy/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Legacy",
+      "generation": "Seventh generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FA24 turbo", "displacement_l": 2.4, "power_kw": 194, "fuel": "petrol", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://media.subaru.com/pressrelease/2235/1/2025-subaru-legacy-press-kit", "note": "US market: direct-injection 2.4 turbo boxer; 2387 cc; 260 hp."}]},
+        {"code": "FB25", "displacement_l": 2.5, "power_kw": 136, "fuel": "petrol", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://media.subaru.com/pressrelease/2235/1/2025-subaru-legacy-press-kit", "note": "US market: naturally aspirated 2.5 boxer; 2498 cc; 182 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Legacy AWD)."},
+        {"url": "https://www.cars.com/research/subaru-legacy/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Levorg",
+      "generation": "1. Generation",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FB16", "displacement_l": 1.6, "power_kw": 125.0, "fuel": "petrol", "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/levorg/1generation/283782/", "note": "ADAC technical data for Subaru Levorg 1.6 Turbo Sport Lineartronic (08/17 - 07/19); 1600 cc; 125 kW maximum output; motor code FB16."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/levorg/1generation/249166/", "note": "ADAC technical data for Subaru Levorg 1.6 Turbo Sport Lineartronic (09/15 - 08/17); 1600 cc; 125 kW maximum output; motor code FB16."}]},
+        {"code": "FB20", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/levorg/1generation-facelift/302384/", "note": "ADAC technical data for Subaru Levorg 2.0i Exclusive Lineartronic (07/19 - 12/20); 1995 cc; 110 kW maximum output; motor code FB20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/levorg/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/levorg/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Outback",
+      "generation": "II",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.5, "power_kw": 115.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/ii-facelift/993816/", "note": "ADAC technical data for Subaru Outback 2.5 GX Automatik (12/01 - 09/03); 2457 cc; 115 kW maximum output."}]},
+        {"displacement_l": 3.0, "power_kw": 154.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/ii-facelift/993362/", "note": "ADAC technical data for Subaru Outback 3.0 H6 Automatik (12/01 - 09/03); 3000 cc; 154 kW maximum output."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Outback",
+      "generation": "III",
+      "years": {"start": 2003, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "EJ25", "displacement_l": 2.5, "power_kw": 121.0, "fuel": "petrol", "years": {"start": 2003, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/iii/997040/", "note": "ADAC technical data for Subaru Outback 2.5 Automatik (09/03 - 10/05); 2457 cc; 121 kW maximum output; motor code EJ25."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/iii-facelift/207881/", "note": "ADAC technical data for Subaru Outback 2.5 Comfort Navigation Automatik (09/06 - 09/07); 2457 cc; 121 kW maximum output; motor code EJ25."}]},
+        {"code": "EJ25", "displacement_l": 2.5, "power_kw": 127.0, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/iii-facelift/211561/", "note": "ADAC technical data for Subaru Outback 2.5i Comfort Navigation Automatik (09/07 - 09/09); 2457 cc; 127 kW maximum output; motor code EJ25."}]},
+        {"code": "EZ30", "displacement_l": 3.0, "power_kw": 180.0, "fuel": "petrol", "years": {"start": 2003, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/iii/997041/", "note": "ADAC technical data for Subaru Outback 3.0R Automatik (09/03 - 09/06); 3000 cc; 180 kW maximum output; motor code EZ30."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/iii-facelift/207867/", "note": "ADAC technical data for Subaru Outback 3.0R Navigation Automatik (09/06 - 10/08); 3000 cc; 180 kW maximum output; motor code EZ30."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/iii-facelift/215901/", "note": "ADAC technical data for Subaru Outback 3.0R Exclusive Navigation Automatik (10/08 - 09/09); 3000 cc; 180 kW maximum output; motor code EZ30."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/iii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Outback",
+      "generation": "III",
+      "years": {"start": 2008, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "EE20", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2008, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/iii-facelift/215902/", "note": "ADAC technical data for Subaru Outback 2.0D Exclusive Navigation (10/08 - 09/09); 1998 cc; 110 kW maximum output; motor code EE20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/iii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Outback",
+      "generation": "IV",
+      "years": {"start": 2009, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "EE20", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2009, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/iv/220249/", "note": "ADAC technical data for Subaru Outback 2.0D Comfort Navigation (09/09 - 04/13); 1998 cc; 110 kW maximum output; motor code EE20."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/iv-facelift/236533/", "note": "ADAC technical data for Subaru Outback 2.0D Comfort Lineartronic (04/13 - 03/15); 1998 cc; 110 kW maximum output; motor code EE20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Outback",
+      "generation": "IV",
+      "years": {"start": 2009, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "EJ25", "displacement_l": 2.5, "power_kw": 123.0, "fuel": "petrol", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/iv/220251/", "note": "ADAC technical data for Subaru Outback 2.5i Comfort Navigation Lineartronic (09/09 - 04/13); 2457 cc; 123 kW maximum output; motor code EJ25."}]},
+        {"code": "FB25", "displacement_l": 2.5, "power_kw": 127.0, "fuel": "petrol", "years": {"start": 2013, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/iv-facelift/236529/", "note": "ADAC technical data for Subaru Outback 2.5i Comfort Lineartronic (04/13 - 03/15); 2498 cc; 127 kW maximum output; motor code FB25."}]},
+        {"code": "EZ36", "displacement_l": 3.6, "power_kw": 191.0, "fuel": "petrol", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/iv/220245/", "note": "ADAC technical data for Subaru Outback 3.6R Exclusive Navigation Automatik (09/09 - 04/13); 3630 cc; 191 kW maximum output; motor code EZ36."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/iv-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/iv/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Outback",
+      "generation": "V",
+      "years": {"start": 2015, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "EE20", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/v/245596/", "note": "ADAC technical data for Subaru Outback 2.0D Sport Lineartronic (03/15 - 02/18); 1998 cc; 110 kW maximum output; motor code EE20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Outback",
+      "generation": "V",
+      "years": {"start": 2015, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FB25", "displacement_l": 2.5, "power_kw": 129.0, "fuel": "petrol", "years": {"start": 2015, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/v/245590/", "note": "ADAC technical data for Subaru Outback 2.5i Comfort Lineartronic (03/15 - 02/18); 2498 cc; 129 kW maximum output; motor code FB25."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/v-facelift/309013/", "note": "ADAC technical data for Subaru Outback 2.5i Sport Lineartronic (09/19 - 05/21); 2498 cc; 129 kW maximum output; motor code FB25."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/v-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Outback",
+      "generation": "VI",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FB25", "displacement_l": 2.5, "power_kw": 124.0, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/vi/320041/", "note": "ADAC technical data for Subaru Outback 2.5i Platinum Lineartronic (05/21 - 11/24); 2498 cc; 124 kW maximum output; motor code FB25."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/vi/338615/", "note": "ADAC technical data for Subaru Outback 2.5i Platinum Lineartronic (ab 11/24); 2498 cc; 124 kW maximum output; motor code FB25."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/outback/vi/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Outback",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1999},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "EJ22", "displacement_l": 2.2, "power_kw": 101, "fuel": "petrol", "years": {"start": 1996, "end": 1996}, "source": [{"url": "https://www.cars101.com/outback_archive95-97.html", "note": "US market: Legacy Outback 2.2 with manual transmission; 2212 cc; 135 hp."}]},
+        {"code": "EJ25 DOHC", "displacement_l": 2.5, "power_kw": 116, "fuel": "petrol", "years": {"start": 1996, "end": 1996}, "source": [{"url": "https://www.cars101.com/outback_archive95-97.html", "note": "US market: Legacy Outback 2.5 with automatic transmission; 2457 cc; 155 hp."}]},
+        {"code": "EJ25 DOHC", "displacement_l": 2.5, "power_kw": 123, "fuel": "petrol", "years": {"start": 1997, "end": 1999}, "source": [{"url": "https://www.cars101.com/outback_archive98-99.html", "note": "US market: Legacy Outback 2.5 DOHC, rated 165 hp from MY1997; 2457 cc; 165 hp."}]}
+      ],
+      "source": [
+        {"url": "https://media.subaru.com/pressrelease/334/1/subaru-america-inc-corporate-timeline", "note": "Subaru documents the US Outback introduction as a Legacy derivative."},
+        {"url": "https://www.fueleconomy.gov/Feg/bymodel/1999_Subaru_Legacy_Outback.shtml", "note": "EPA identifies the outgoing first-generation 1999 Legacy Outback."}
+      ]
+    },
+    {
+      "model": "Outback",
+      "generation": "Second generation",
+      "years": {"start": 2000, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "EJ25 SOHC", "displacement_l": 2.5, "power_kw": 123, "fuel": "petrol", "years": {"start": 2000, "end": 2004}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2018/03/Subaru-Outback-2004-USA.pdf", "note": "US market: second-generation Outback 2.5 SOHC boxer; 2457 cc; 165 hp."}]},
+        {"code": "EZ30", "displacement_l": 3.0, "power_kw": 158, "fuel": "petrol", "years": {"start": 2001, "end": 2004}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2018/03/Subaru-Outback-2004-USA.pdf", "note": "US market: second-generation Outback H6 introduced for MY2001; 3000 cc; 212 hp."}, {"url": "https://www.theautochannel.com/news/press/date/20000420/press013595.html", "note": "US market: Subaru launch release for the MY2001 Outback H6; 3000 cc; 212 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Legacy AWD (incl. Outback), Legacy Wagon AWD (incl. Outback))."},
+        {"url": "https://www.cars.com/research/subaru-outback/", "note": "The US model archive dates the second-generation Outback from 2000."},
+        {"url": "https://importarchive.com/brochure/subarulegacy2003_02", "note": "Archived 2003 US Subaru brochure for the Outback family."},
+        {"url": "https://autocatalogarchive.com/wp-content/uploads/2018/03/Subaru-Outback-2004-USA.pdf", "note": "Archived 2004 US Subaru Outback brochure."}
+      ]
+    },
+    {
+      "model": "Outback",
+      "generation": "Third generation",
+      "years": {"start": 2005, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "EJ25 SOHC", "displacement_l": 2.5, "power_kw": 122, "fuel": "petrol", "years": {"start": 2005, "end": 2005}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2018/03/Subaru-Outback-2005-USA.pdf", "note": "US market: separate California PZEV 2.5i rating; 2457 cc; 163 hp."}]},
+        {"code": "EJ25 SOHC", "displacement_l": 2.5, "power_kw": 125, "fuel": "petrol", "years": {"start": 2005, "end": 2005}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2018/03/Subaru-Outback-2005-USA.pdf", "note": "US market: original 2.5i naturally aspirated boxer; 2457 cc; 168 hp."}]},
+        {"code": "EJ25 SOHC", "displacement_l": 2.5, "power_kw": 127, "fuel": "petrol", "years": {"start": 2008, "end": 2009}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/06/Subaru-Outback-2009-USA.pdf", "note": "US market: later 2.5i naturally aspirated boxer; 2457 cc; 170 hp."}]},
+        {"code": "EJ25 SOHC", "displacement_l": 2.5, "power_kw": 130, "fuel": "petrol", "years": {"start": 2006, "end": 2007}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/06/Subaru-Outback-2007-USA.pdf", "note": "US market: 2.5i naturally aspirated boxer with i-Active Valve Lift; 2457 cc; 175 hp."}]},
+        {"code": "EJ255", "displacement_l": 2.5, "power_kw": 181, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/06/Subaru-Outback-2009-USA.pdf", "note": "US market: Outback 2.5 XT turbo at the revised rating; 2457 cc; 243 hp."}]},
+        {"code": "EJ255", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2018/03/Subaru-Outback-2005-USA.pdf", "note": "US market: Outback 2.5 XT turbo before the revised SAE rating; 2457 cc; 250 hp."}]},
+        {"code": "EZ30", "displacement_l": 3.0, "power_kw": 183, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/06/Subaru-Outback-2007-USA.pdf", "note": "US market: later US Outback H6 at the revised rating; 3000 cc; 245 hp."}]},
+        {"code": "EZ30", "displacement_l": 3.0, "power_kw": 186, "fuel": "petrol", "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2018/03/Subaru-Outback-2005-USA.pdf", "note": "US market: Outback H6 at the original rating; 3000 cc; 250 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Outback AWD, Outback Wagon AWD)."},
+        {"url": "https://www.cars.com/research/subaru-outback/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Outback",
+      "generation": "Fourth generation",
+      "years": {"start": 2010, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "EJ25 SOHC", "displacement_l": 2.5, "power_kw": 127, "fuel": "petrol", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.cars.com/research/subaru-outback-2010/", "note": "US market: original naturally aspirated 2.5; 2457 cc; 170 hp."}]},
+        {"code": "FB25", "displacement_l": 2.5, "power_kw": 129, "fuel": "petrol", "years": {"start": 2013, "end": 2014}, "source": [{"url": "https://media.subaru.com/pressrelease/210/1/2013-subaru-outback-press-kit", "note": "US market: facelift replaces the naturally aspirated EJ with the new FB 2.5; 2498 cc; 173 hp."}]},
+        {"code": "EZ36", "displacement_l": 3.6, "power_kw": 191, "fuel": "petrol", "years": {"start": 2010, "end": 2014}, "source": [{"url": "https://media.subaru.com/pressrelease/210/1/2013-subaru-outback-press-kit", "note": "US market: 3.6R six-cylinder boxer; 3630 cc; 256 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Outback AWD, Outback Wagon AWD)."},
+        {"url": "https://www.cars.com/research/subaru-outback/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Outback",
+      "generation": "Fifth generation",
+      "years": {"start": 2015, "end": 2019},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FB25", "displacement_l": 2.5, "power_kw": 130, "fuel": "petrol", "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://media.subaru.com/pressrelease/591/1/2015-subaru-outback-press-kit", "note": "US market: naturally aspirated 2.5 boxer; 2498 cc; 175 hp."}]},
+        {"code": "EZ36", "displacement_l": 3.6, "power_kw": 191, "fuel": "petrol", "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://media.subaru.com/pressrelease/591/1/2015-subaru-outback-press-kit", "note": "US market: 3.6R six-cylinder boxer; 3630 cc; 256 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Outback AWD)."},
+        {"url": "https://www.cars.com/research/subaru-outback/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Outback",
+      "generation": "Sixth generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FA24 turbo", "displacement_l": 2.4, "power_kw": 194, "fuel": "petrol", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://media.subaru.com/pressrelease/2233/1/2025-subaru-outback-press-kit", "note": "US market: direct-injection 2.4 turbo boxer; 2387 cc; 260 hp."}]},
+        {"code": "FB25", "displacement_l": 2.5, "power_kw": 136, "fuel": "petrol", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://media.subaru.com/pressrelease/2233/1/2025-subaru-outback-press-kit", "note": "US market: naturally aspirated 2.5 boxer; 2498 cc; 182 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Outback AWD, Outback Wilderness AWD)."},
+        {"url": "https://www.cars.com/research/subaru-outback/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Solterra",
+      "generation": "1. Generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "engines": [
+        {"code": "1YM", "power_kw": 160.0, "fuel": "electric", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/solterra/1generation/324859/", "note": "ADAC technical data for Subaru Solterra Platinum plus AWD (10/22 - 05/26); 160 kW maximum output; motor code 1YM."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/solterra/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Solterra",
+      "generation": "First generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "engines": [
+        {"power_kw": 160, "fuel": "electric", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://media.subaru.com/pressrelease/1863/1/2023-subaru-solterra-press-kit", "note": "US market: Solterra AWD combined motor output; 215 hp."}, {"url": "https://media.subaru.com/pressrelease/2227/1/2024-subaru-solterra-press-kit", "note": "US market: Solterra AWD combined motor output; 215 hp."}, {"url": "https://media.subaru.com/pressrelease/2264/1/2025-subaru-solterra-press-kit", "note": "US market: Solterra AWD combined motor output; 215 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Solterra AWD, Solterra Limited/Touring AWD)."},
+        {"url": "https://www.cars.com/research/subaru-solterra/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "SVX",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.3, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12658.shtml", "note": "EPA model year 1996 SVX AWD lists 3.3 L displacement."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. SVX AWD)."},
+        {"url": "https://media.subaru.com/pressrelease/334/1/subaru-america-inc-corporate-timeline", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Trezia",
+      "generation": "1. Generation",
+      "years": {"start": 2011, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "1ND", "displacement_l": 1.4, "power_kw": 66.0, "fuel": "diesel", "years": {"start": 2011, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/trezia/1generation/227251/", "note": "ADAC technical data for Subaru Trezia 1.4D Comfort MMT (03/11 - 06/14); 1364 cc; 66 kW maximum output; motor code 1ND."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/trezia/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Trezia",
+      "generation": "1. Generation",
+      "years": {"start": 2011, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "1NR", "displacement_l": 1.3, "power_kw": 73.0, "fuel": "petrol", "years": {"start": 2011, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/trezia/1generation/227249/", "note": "ADAC technical data for Subaru Trezia 1.3i Active (03/11 - 06/14); 1329 cc; 73 kW maximum output; motor code 1NR."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/trezia/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tribeca",
+      "generation": "1. Generation",
+      "years": {"start": 2006, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "EZ30", "displacement_l": 3.0, "power_kw": 180.0, "fuel": "petrol", "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/tribeca/1generation/207224/", "note": "ADAC technical data for Subaru B9 Tribeca 3.0R Exclusive Automatik (10/06 - 01/08); 3000 cc; 180 kW maximum output; motor code EZ30."}]},
+        {"code": "EZ36", "displacement_l": 3.6, "power_kw": 190.0, "fuel": "petrol", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/tribeca/1generation-facelift/211687/", "note": "ADAC technical data for Subaru Tribeca 3.6R Exclusive Automatik (01/08 - 08/10); 3630 cc; 190 kW maximum output; motor code EZ36."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/tribeca/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/tribeca/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Tribeca",
+      "generation": "First generation",
+      "years": {"start": 2006, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 2006, "end": 2007}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22579.shtml", "note": "EPA model year 2006 B9 Tribeca AWD lists 3 L displacement."}]},
+        {"displacement_l": 3.6, "fuel": "petrol", "years": {"start": 2008, "end": 2014}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/24151.shtml", "note": "EPA model year 2008 Tribeca AWD lists 3.6 L displacement."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. B9 Tribeca AWD, Tribeca AWD)."},
+        {"url": "https://media.subaru.com/pressrelease/334/1/subaru-america-inc-corporate-timeline", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "WRX",
+      "generation": "VA",
+      "years": {"start": 2015, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FA20 turbo", "displacement_l": 2.0, "power_kw": 200, "fuel": "petrol", "years": {"start": 2015, "end": 2021}, "source": [{"url": "https://media.subaru.com/pressrelease/1696/1/2021-subaru-wrx-press-kit", "note": "US market: WRX direct-injection turbo 2.0; 1998 cc; 268 hp."}]},
+        {"code": "EJ257", "displacement_l": 2.5, "power_kw": 227, "fuel": "petrol", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://media.subaru.com/pressrelease/574/1/all-new-2015-subaru-wrx-sti-brings-motorsports", "note": "US market: standard WRX STI 2.5 turbo at original rating; 2457 cc; 305 hp."}]},
+        {"code": "EJ257", "displacement_l": 2.5, "power_kw": 231, "fuel": "petrol", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://media.subaru.com/pressrelease/1696/1/2021-subaru-wrx-press-kit", "note": "US market: revised standard WRX STI 2.5 turbo; 2457 cc; 310 hp."}, {"url": "https://media.subaru.com/pressrelease/1237/1/subaru-announces-pricing-limited-edition-2018-wrx-sti", "note": "US market: limited 2018 STI Type RA revision; 2457 cc; 310 hp."}]},
+        {"code": "EJ257", "displacement_l": 2.5, "power_kw": 254, "fuel": "petrol", "years": {"start": 2019, "end": 2019}, "source": [{"url": "https://www.subaru.co.jp/press/news-en/2019_01_15_6739/", "note": "US market: US-exclusive STI S209 limited version; 2457 cc; 341 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. WRX, WRX STI Type RA)."},
+        {"url": "https://www.cars.com/research/subaru-wrx/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "WRX",
+      "generation": "VB",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FA24 turbo", "displacement_l": 2.4, "power_kw": 202, "fuel": "petrol", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://media.subaru.com/pressrelease/1790/1/subaru-debuts-all-new-2022-wrx", "note": "US market: new-generation WRX 2.4 turbo; 2387 cc; 271 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. WRX)."},
+        {"url": "https://www.cars.com/research/subaru-wrx/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "XV",
+      "generation": "I",
+      "years": {"start": 2012, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "EE20", "displacement_l": 2.0, "power_kw": 108.0, "fuel": "diesel", "years": {"start": 2012, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/xv/i/230347/", "note": "ADAC technical data for Subaru XV 2.0D Exclusive (03/12 - 01/16); 1998 cc; 108 kW maximum output; motor code EE20."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/xv/i-facelift/251740/", "note": "ADAC technical data for Subaru XV 2.0D Exclusive+ (01/16 - 12/17); 1998 cc; 108 kW maximum output; motor code EE20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/xv/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/xv/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XV",
+      "generation": "I",
+      "years": {"start": 2012, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FB16", "displacement_l": 1.6, "power_kw": 84.0, "fuel": "petrol", "years": {"start": 2012, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/xv/i/231846/", "note": "ADAC technical data for Subaru XV 1.6i Comfort Lineartronic (03/12 - 01/16); 1600 cc; 84 kW maximum output; motor code FB16."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/xv/i-facelift/251734/", "note": "ADAC technical data for Subaru XV 1.6i Comfort Lineartronic (01/16 - 12/17); 1600 cc; 84 kW maximum output; motor code FB16."}]},
+        {"code": "FB20", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2012, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/xv/i/230342/", "note": "ADAC technical data for Subaru XV 2.0i Exclusive Lineartronic (03/12 - 01/16); 1995 cc; 110 kW maximum output; motor code FB20."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/xv/i-facelift/251738/", "note": "ADAC technical data for Subaru XV 2.0i Exclusive+ Lineartronic (01/16 - 12/17); 1995 cc; 110 kW maximum output; motor code FB20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/xv/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/xv/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XV",
+      "generation": "II",
+      "years": {"start": 2018, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "FB16", "displacement_l": 1.6, "power_kw": 84.0, "fuel": "petrol", "years": {"start": 2018, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/xv/ii-facelift/317215/", "note": "ADAC technical data for Subaru XV 1.6i Exclusive Lineartronic (01/21 - 07/24); 1600 cc; 84 kW maximum output; motor code FB16."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/xv/ii/290426/", "note": "ADAC technical data for Subaru XV 1.6i Exclusive Lineartronic (06/18 - 04/19); 1600 cc; 84 kW maximum output; motor code FB16."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/xv/ii/317060/", "note": "ADAC technical data for Subaru XV 1.6i Exclusive Lineartronic (09/20 - 12/20); 1600 cc; 84 kW maximum output; motor code FB16."}]},
+        {"code": "FB20", "displacement_l": 2.0, "power_kw": 115.0, "fuel": "petrol", "years": {"start": 2018, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/xv/ii/283768/", "note": "ADAC technical data for Subaru XV 2.0i Exclusive+ Lineartronic (01/18 - 08/18); 1995 cc; 115 kW maximum output; motor code FB20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/xv/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/xv/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "XV",
+      "generation": "II",
+      "years": {"start": 2020, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "FB20", "displacement_l": 2.0, "power_kw": 110.0, "fuel": "petrol-hybrid", "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/xv/ii-facelift/317219/", "note": "ADAC technical data for Subaru XV 2.0ie Platinum Lineartronic (01/21 - 07/24); 1995 cc; 110 kW maximum output; motor code FB20."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/xv/ii/305225/", "note": "ADAC technical data for Subaru XV 2.0ie Platinum Lineartronic (03/20 - 12/20); 1995 cc; 110 kW maximum output; motor code FB20."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/xv/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/subaru/xv/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    }
+  ]
+}
