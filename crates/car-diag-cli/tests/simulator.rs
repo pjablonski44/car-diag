@@ -134,6 +134,43 @@ fn overlay_cli_reads_addressed_dids_only_with_simulation_enabled() {
 }
 
 #[test]
+fn cli_addressed_overlay_honors_250_kbit_without_functional_obd() {
+    let overlay = concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/../cd-diag/tests/addressing-overlay.json"
+    );
+    let path = artifact("addressed-can250.jsonl");
+    let reply = output(cli(&[
+        "--sim",
+        "--trace",
+        path.to_str().unwrap(),
+        "uds",
+        "read",
+        "F1A0",
+        "--overlay",
+        overlay,
+        "--ecu",
+        "can29",
+        "--can-bitrate",
+        "250000",
+    ]));
+    let trace = std::fs::read_to_string(&path).unwrap();
+    std::fs::remove_file(path).unwrap();
+    assert!(reply.contains("HS-CAN 18DAF110 DID F1A0:"));
+    let commands: Vec<_> = trace
+        .lines()
+        .map(|line| {
+            let exchange: TraceExchange = serde_json::from_str(line).unwrap();
+            exchange.command
+        })
+        .collect();
+    assert!(commands.iter().any(|command| command == b"ATSP9\r"));
+    assert!(!commands
+        .iter()
+        .any(|command| command == b"ATSP7\r" || command == b"0100\r"));
+}
+
+#[test]
 fn simulator_cli_basics() {
     assert_eq!(
         output(cli(&["scan-ports", "--sim"])).trim(),

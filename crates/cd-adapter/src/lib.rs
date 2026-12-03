@@ -75,6 +75,10 @@ pub enum Protocol {
 }
 
 impl Protocol {
+    fn can_250(self) -> bool {
+        matches!(self, Self::Can11Bit250 | Self::Can29Bit250)
+    }
+
     pub fn standard_can_id_width(self) -> Option<usize> {
         match self {
             Self::Can11Bit500 | Self::Can11Bit250 | Self::SocketCan11Bit => Some(3),
@@ -143,6 +147,7 @@ pub struct Adapter<T> {
     protocol: Option<DetectedProtocol>,
     header_width: Option<usize>,
     uds_bus: Option<(CanBus, bool, bool)>,
+    hs_can_250: bool,
     elm_extended: bool,
     native_can: bool,
     native_tx: u32,
@@ -169,6 +174,7 @@ impl<T: Transport> Adapter<T> {
             protocol: None,
             header_width: None,
             uds_bus: None,
+            hs_can_250: false,
             elm_extended: false,
             native_can,
             native_tx: 0x7df,
@@ -179,6 +185,7 @@ impl<T: Transport> Adapter<T> {
     pub fn initialize(&mut self) -> Result<Identity, Error> {
         self.header_width = None;
         self.uds_bus = None;
+        self.hs_can_250 = false;
         self.protocol = None;
         self.capabilities = Capabilities::default();
         self.identity = None;
@@ -293,10 +300,18 @@ impl<T: Transport> Adapter<T> {
             self.capabilities.can_flow_control = self.probe_ok("ATCFC1")?;
         }
         self.protocol = Some(detected);
+        self.hs_can_250 = detected.protocol.can_250();
         Ok(detected)
     }
 
     pub fn select_standard_protocol(&mut self, protocol: Protocol) -> Result<(), Error> {
+        self.set_standard_protocol(protocol)?;
+        self.hs_can_250 = protocol.can_250();
+        self.uds_bus = None;
+        Ok(())
+    }
+
+    fn set_standard_protocol(&mut self, protocol: Protocol) -> Result<(), Error> {
         let number = match protocol {
             Protocol::J1850Pwm => 1,
             Protocol::J1850Vpw => 2,

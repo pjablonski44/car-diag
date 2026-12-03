@@ -92,16 +92,7 @@ impl<T: Transport> Adapter<T> {
             self.expect_ok("ATNL")?;
             self.elm_extended = false;
         }
-        let keep_hs_250 = target.bus == CanBus::HsCan
-            && (self
-                .uds_bus
-                .is_some_and(|(bus, _, rate_250)| bus == CanBus::HsCan && rate_250)
-                || self.protocol.is_some_and(|detected| {
-                    matches!(
-                        detected.protocol,
-                        Protocol::Can11Bit250 | Protocol::Can29Bit250
-                    )
-                }));
+        let keep_hs_250 = target.bus == CanBus::HsCan && self.hs_can_250;
         let mode = (target.bus, addressing.can_29bit, keep_hs_250);
         let width = if addressing.can_29bit { 8 } else { 3 };
         if self.uds_bus != Some(mode) {
@@ -113,13 +104,13 @@ impl<T: Transport> Adapter<T> {
             self.capabilities.can_flow_control = false;
             self.capabilities.can_rx_filter = false;
             if addressing.can_29bit {
-                self.select_standard_protocol(if keep_hs_250 {
+                self.set_standard_protocol(if keep_hs_250 {
                     Protocol::Can29Bit250
                 } else {
                     Protocol::Can29Bit500
                 })?;
             } else if keep_hs_250 {
-                self.select_standard_protocol(Protocol::Can11Bit250)?;
+                self.set_standard_protocol(Protocol::Can11Bit250)?;
             } else if self.capabilities.reports_stn {
                 self.select_stn_bus(target.bus)?;
             } else if !self.probe_ok("ATSP6")? {
@@ -290,6 +281,7 @@ mod tests {
     fn physical_hs_probe_keeps_the_detected_250_kbit_protocol() {
         for stn in [false, true] {
             let mut headers = false;
+            let mut can_29bit_250 = false;
             let transport = MemoryTransport::new(move |command: &[u8]| {
                 let reply = match command {
                     b"ATZ" | b"ATI" => "ELM327",
@@ -302,7 +294,14 @@ mod tests {
                     }
                     b"0100" if headers => "7E8 06 41 00 BE 1F A8 13",
                     b"0100" => "41 00 BE 1F A8 13",
-                    b"ATSP6" | b"STP33" => panic!("switched away from the working 250 kbit/s bus"),
+                    b"ATSP6" | b"ATSP7" | b"STP33" => {
+                        panic!("switched away from the working 250 kbit/s bus")
+                    }
+                    b"ATSP9" => {
+                        can_29bit_250 = true;
+                        "OK"
+                    }
+                    b"22F1A0" if can_29bit_250 => "18DAF110 04 62 F1 A0 2A",
                     _ => "OK",
                 };
                 Ok(format!("{reply}\r>").into_bytes())
@@ -322,6 +321,18 @@ mod tests {
                 })
                 .unwrap();
             assert_eq!(target.read_pid(0).unwrap(), [0xbe, 0x1f, 0xa8, 0x13]);
+            let mut target = adapter
+                .uds(UdsTarget {
+                    bus: CanBus::HsCan,
+                    request_id: 0x18da_10f1,
+                    response_id: 0x18da_f110,
+                    addressing: CanAddressing {
+                        can_29bit: true,
+                        ..Default::default()
+                    },
+                })
+                .unwrap();
+            assert_eq!(target.read_did(0xf1a0).unwrap(), [42]);
         }
     }
 

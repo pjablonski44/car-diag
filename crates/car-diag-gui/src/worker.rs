@@ -599,6 +599,11 @@ fn test_connection(
         Err(err) => {
             details.push(format!("Vehicle protocol could not be confirmed: {err}. Check ignition, OBD plug seating, and vehicle compatibility. OEM diagnostics remain available."));
             adapter.initialize().map_err(|err| err.to_string())?;
+            if let Some(protocol) = fixed_protocol {
+                adapter
+                    .select_standard_protocol(protocol)
+                    .map_err(|err| err.to_string())?;
+            }
             return Ok(Session {
                 adapter,
                 identity: identity.ati,
@@ -799,6 +804,42 @@ fn bluetooth_hint() -> String {
 mod tests {
     use super::*;
     use std::sync::atomic::Ordering;
+
+    #[test]
+    fn oem_keeps_explicit_250_kbit_when_functional_detection_fails() {
+        let commands = Arc::new(std::sync::Mutex::new(Vec::new()));
+        let seen = Arc::clone(&commands);
+        let mut vehicle = cd_sim::Vehicle::default();
+        let transport = cd_transport::MemoryTransport::new(move |command: &[u8]| {
+            seen.lock().unwrap().push(command.to_vec());
+            if command == b"0100" {
+                Ok(b"NO DATA\r>".to_vec())
+            } else {
+                vehicle.respond(command)
+            }
+        });
+        let endpoint =
+            Endpoint::FixedProtocol(Box::new(Endpoint::Simulator), Protocol::Can11Bit250);
+        let mut session =
+            Some(test_connection(Box::new(transport), &endpoint, None, &mut Vec::new()).unwrap());
+        assert!(session.as_ref().unwrap().protocol.is_none());
+        let action = crate::oem::Action::Overlay {
+            selector: concat!(
+                env!("CARGO_MANIFEST_DIR"),
+                "/../cd-diag/tests/addressing-overlay.json"
+            )
+            .into(),
+            ecu: "can29".into(),
+            did: 0xf1a0,
+        };
+        assert!(matches!(
+            execute(&mut session, Job::Oem(action, true)),
+            Ok(Data::Oem { result: Ok(()), .. })
+        ));
+        let commands = commands.lock().unwrap();
+        assert!(commands.iter().any(|command| command == b"ATSP9"));
+        assert!(!commands.iter().any(|command| command == b"ATSP7"));
+    }
 
     #[test]
     fn stopping_during_a_batch_read_logs_only_through_that_read() {
