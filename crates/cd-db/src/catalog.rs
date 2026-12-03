@@ -3493,6 +3493,84 @@ mod tests {
     }
 
     #[test]
+    fn dacia_engine_variants_cover_every_catalog_year() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/dacia.json");
+        let catalog = Catalog::load(path).unwrap();
+        for entry in &catalog.entries {
+            let engines = entry.engines.as_ref().unwrap();
+            for year in entry.years.start..=entry.years.end {
+                assert!(
+                    engines
+                        .iter()
+                        .any(|engine| (engine.years.start..=engine.years.end).contains(&year)),
+                    "{} {} {:?} {year}",
+                    entry.model,
+                    entry.generation,
+                    entry.fuel
+                );
+            }
+        }
+
+        let engines = |model, generation, fuel, year| {
+            catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model && entry.generation == generation && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .collect::<Vec<_>>()
+        };
+        let powers = |model, generation, fuel, year| {
+            let mut powers: Vec<_> = engines(model, generation, fuel, year)
+                .iter()
+                .map(|engine| engine.power_kw.unwrap())
+                .collect();
+            powers.sort_by(f64::total_cmp);
+            powers.dedup();
+            powers
+        };
+        let first = "1. Generation";
+        let third = "3. Generation";
+        assert_eq!(powers("Logan", first, Fuel::Petrol, 2004), [55.0, 64.0]);
+        assert_eq!(powers("Logan", first, Fuel::Petrol, 2013), [62.0]);
+        assert_eq!(powers("Logan", first, Fuel::Diesel, 2013), [65.0]);
+        assert_eq!(powers("Logan", first, Fuel::FlexFuel, 2013), [77.0]);
+        assert!(engines("Logan", first, Fuel::Petrol, 2014).is_empty());
+        assert_eq!(
+            powers("Logan Express", first, Fuel::Diesel, 2009),
+            [50.0, 63.0]
+        );
+        assert_eq!(powers("Logan Express", first, Fuel::Petrol, 2012), [62.0]);
+        assert!(engines("Duster", third, Fuel::Petrol, 2024).is_empty());
+        assert!(engines("Bigster", first, Fuel::Petrol, 2025).is_empty());
+        assert_eq!(
+            powers("Duster", third, Fuel::PetrolHybrid, 2024),
+            [96.0, 104.0]
+        );
+        assert_eq!(
+            powers("Duster", third, Fuel::PetrolHybrid, 2025),
+            [96.0, 103.0, 104.0, 116.0]
+        );
+        assert_eq!(
+            powers("Bigster", first, Fuel::PetrolHybrid, 2025),
+            [96.0, 103.0, 116.0]
+        );
+        assert_eq!(powers("Duster", first, Fuel::FlexFuel, 2010), [77.0]);
+        assert!(engines("Duster", first, Fuel::FlexFuel, 2012).is_empty());
+        assert_eq!(powers("Spring", first, Fuel::Electric, 2022), [33.0]);
+        assert_eq!(powers("Spring", first, Fuel::Electric, 2023), [33.0, 48.0]);
+        assert_eq!(powers("Spring", first, Fuel::Electric, 2025), [33.0, 48.0]);
+        let spring_codes: Vec<_> = engines("Spring", first, Fuel::Electric, 2024)
+            .into_iter()
+            .filter(|engine| engine.power_kw == Some(33.0))
+            .map(|engine| engine.code.as_deref().unwrap())
+            .collect();
+        assert_eq!(spring_codes, ["4DB401", "4DB403"]);
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
