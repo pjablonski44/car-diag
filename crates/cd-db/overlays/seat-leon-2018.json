@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "seat-leon-2018",
+  "vehicle": {
+    "make": "SEAT",
+    "model": "León",
+    "year": 2018,
+    "engine": "Engine variant unverified"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb MY2018 SEAT León command support: https://github.com/OBDb/Seat-Leon/blob/0c89db89227b2e473d47f10d7ebb236c8a9655e9/tests/test_cases/2018/command_support.yaml. Market, engine variant and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "engine",
+      "name": "Engine control module",
+      "bus": "hs-can",
+      "request_id": 2016,
+      "response_id": 2024,
+      "dids": [
+        {
+          "did": 4138,
+          "description": "Accelerator pedal sensor 1 voltage",
+          "hints": ["This is a sensor voltage, not a pedal position percentage or throttle command."],
+          "source": "OBDb MY2018 capture: https://github.com/OBDb/Seat-Leon/blob/0c89db89227b2e473d47f10d7ebb236c8a9655e9/tests/test_cases/2018/commands/7E0.7E8.22102A.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Accelerator pedal sensor 1 voltage", "unit": "mV", "offset": 0, "width": 2, "scale": 0.2, "bias": 0}
+          ]
+        },
+        {
+          "did": 4139,
+          "description": "Accelerator pedal sensor 2 voltage",
+          "hints": ["This is a sensor voltage, not a pedal position percentage or throttle command."],
+          "source": "OBDb MY2018 capture: https://github.com/OBDb/Seat-Leon/blob/0c89db89227b2e473d47f10d7ebb236c8a9655e9/tests/test_cases/2018/commands/7E0.7E8.22102B.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Accelerator pedal sensor 2 voltage", "unit": "mV", "offset": 0, "width": 2, "scale": 0.2, "bias": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}

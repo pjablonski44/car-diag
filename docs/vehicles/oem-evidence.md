@@ -230,6 +230,15 @@ The tests replay two single-frame duty replies and two multi-frame temperature/h
 - **CLI:** `car-diag-cli --sim uds read 27C4 --overlay cupra-born-2022 --ecu climate`; use `2607` for the duty readback.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `cupra-born-2022`, `climate`, and `2607` or `27C4`.
 
+## Seventeenth bundled overlay: 2018 SEAT León
+
+The [2018 SEAT León overlay](../../crates/cd-db/overlays/seat-leon-2018.json) uses only UDS `0x22` reads from the engine control module at physical CAN `0x7E0 → 0x7E8`. DIDs `102A` and `102B` report accelerator pedal sensor 1 and 2 voltages, respectively. Each decoder divides an unsigned 16-bit big-endian count by 5 to get mV. The [pinned León OBDb signalset](https://github.com/OBDb/Seat-Leon/blob/0c89db89227b2e473d47f10d7ebb236c8a9655e9/signalsets/v3/default.json) defines the decoders, and [MY2018 command support](https://github.com/OBDb/Seat-Leon/blob/0c89db89227b2e473d47f10d7ebb236c8a9655e9/tests/test_cases/2018/command_support.yaml) lists both addressed reads. The same DID numbers have different meanings at the transmission controller; this overlay does not query it.
+
+The tests replay two MY2018 León single-frame replies per sensor. The source does not identify market, trim, engine variant, ECU software, or diagnostic-port access. The readings do not command the throttle or represent pedal position percentages. Live use is blocked; no hardware was tested.
+
+- **CLI:** `car-diag-cli --sim uds read 102A --overlay seat-leon-2018 --ecu engine`; use `102B` for sensor 2.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `seat-leon-2018`, `engine`, and `102A` or `102B`.
+
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
 [gts]: https://www.techdoc-toyota.com/api/diagnostic-tools/resource/td4-assets/diagnostic-tools/software-file/7/GTS+%20Independent%20User%20Guide.pdf

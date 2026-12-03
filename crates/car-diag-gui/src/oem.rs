@@ -589,6 +589,14 @@ mod tests {
                 " %",
                 56.0,
             ),
+            (
+                "seat-leon-2018",
+                "engine",
+                0x102a,
+                "Accelerator pedal sensor 1 voltage: ",
+                " mV",
+                750.0,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,
