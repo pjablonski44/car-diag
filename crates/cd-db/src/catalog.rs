@@ -4034,6 +4034,16 @@ mod tests {
             [83.0]
         );
         assert_eq!(powers("Vectra", "C", Fuel::Petrol, 2002), [108.0]);
+        assert!(catalog.entries.iter().any(|entry| {
+            entry.model == "Corsa"
+                && entry.generation == "D"
+                && entry.fuel == Fuel::Diesel
+                && entry.engines.iter().flatten().any(|engine| {
+                    engine.code.as_deref() == Some("Z13DTJ")
+                        && engine.power_kw == Some(55.0)
+                        && (engine.years.start..=engine.years.end).contains(&2010)
+                })
+        }));
 
         for (model, generation, fuel, year, code, litres, kw) in [
             ("Astra", "G", Fuel::Petrol, 2009, None, 1.4, 66.0),
