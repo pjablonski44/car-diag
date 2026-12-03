@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "nissan-leaf-2022",
+  "vehicle": {
+    "make": "Nissan",
+    "model": "LEAF",
+    "year": 2022,
+    "engine": "Battery electric (ZE1)"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb 2022 Nissan LEAF captured replies: https://github.com/OBDb/nissan-LEAF/tree/e9e7a0770febcdc3d083cf75d21422fe6af71c8e/tests/test_cases/2022. Market, trim, pack variant, and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "meter",
+      "name": "Instrument meter diagnostic endpoint",
+      "bus": "hs-can",
+      "request_id": 1859,
+      "response_id": 1891,
+      "dids": [
+        {
+          "did": 3585,
+          "description": "Total odometer distance",
+          "hints": ["The diagnostic value is reported in kilometers."],
+          "source": "OBDb MY2022 capture: https://github.com/OBDb/nissan-LEAF/blob/e9e7a0770febcdc3d083cf75d21422fe6af71c8e/tests/test_cases/2022/commands/743.763.220E01%7Cfc%3D1%2Cf%3D2018-.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Odometer", "unit": "km", "offset": 0, "width": 3, "scale": 1, "bias": 0}
+          ]
+        },
+        {
+          "did": 3629,
+          "description": "Dashboard battery state of charge",
+          "hints": ["This is the displayed percentage, not raw battery controller state of charge."],
+          "source": "OBDb MY2022 capture: https://github.com/OBDb/nissan-LEAF/blob/e9e7a0770febcdc3d083cf75d21422fe6af71c8e/tests/test_cases/2022/commands/743.763.220E2D%7Cfc%3D1%2Cf%3D2018-.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Displayed state of charge", "unit": "%", "offset": 14, "width": 1, "scale": 1, "bias": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}

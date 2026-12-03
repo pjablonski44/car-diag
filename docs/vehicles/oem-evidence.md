@@ -131,6 +131,15 @@ The shared EV integration test replays four pinned MY2024 EQB replies, separate 
 - **CLI:** `car-diag-cli --sim uds read 6050 --overlay mercedes-benz-eqb-2024 --ecu hv-battery`. Read `6075` for pack voltage.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `mercedes-benz-eqb-2024`, `hv-battery`, and `6050` or `6075`.
 
+## Sixth bundled overlay: 2022 Nissan LEAF (ZE1)
+
+The [2022 LEAF overlay](../../crates/cd-db/overlays/nissan-leaf-2022.json) reads the meter endpoint at physical 11-bit CAN `0x743 → 0x763` using only UDS `0x22`. DID `0E01` reports the odometer as an unsigned 24-bit big-endian kilometer count. DID `0E2D` reports displayed charge from byte offset 14 after the SID and DID echo. The [pinned OBDb signalset](https://github.com/OBDb/nissan-LEAF/blob/e9e7a0770febcdc3d083cf75d21422fe6af71c8e/signalsets/v3/default.json) supplies the layout, and the [MY2022 command support file](https://github.com/OBDb/nissan-LEAF/blob/e9e7a0770febcdc3d083cf75d21422fe6af71c8e/tests/test_cases/2022/command_support.yaml) lists both requests. The existing adapter configures the explicit reply filter and sends ISO-TP flow control to `0x743`; this reply address is not request ID plus eight. The LEAF's separate `0x21` pack reads are not included.
+
+The shared EV test replays two odometer and two multi-frame charge replies from the pinned LEAF MY2022 captures. These establish model-year evidence, not the market, trim, pack revision, ECU software or diagnostic-port access conditions. No hardware was tested by this project; the overlay is blocked outside simulation and does not imply support for other LEAF model years.
+
+- **CLI:** `car-diag-cli --sim uds read 0E01 --overlay nissan-leaf-2022 --ecu meter`. Read `0E2D` for displayed charge.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `nissan-leaf-2022`, `meter`, and `0E01` or `0E2D`.
+
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
 [gts]: https://www.techdoc-toyota.com/api/diagnostic-tools/resource/td4-assets/diagnostic-tools/software-file/7/GTS+%20Independent%20User%20Guide.pdf
