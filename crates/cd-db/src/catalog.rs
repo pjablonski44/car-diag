@@ -4736,6 +4736,96 @@ mod tests {
     }
 
     #[test]
+    fn suzuki_powertrain_variants_cover_every_catalog_year() {
+        use Fuel::{Diesel, Petrol, PetrolHybrid, PetrolPlugInHybrid};
+
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/suzuki.json");
+        let catalog = Catalog::load(path).unwrap();
+        for entry in &catalog.entries {
+            for year in entry.years.start..=entry.years.end {
+                assert!(
+                    entry
+                        .engines
+                        .iter()
+                        .flatten()
+                        .any(|engine| { (engine.years.start..=engine.years.end).contains(&year) }),
+                    "{} {} {:?} {:?} {year}",
+                    entry.model,
+                    entry.generation,
+                    entry.markets,
+                    entry.fuel
+                );
+            }
+        }
+
+        let specs = |model: &str, market, fuel, year| {
+            catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model && entry.markets == [market] && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .map(|engine| {
+                    (
+                        engine.code.as_deref(),
+                        engine.displacement_l,
+                        engine.power_kw,
+                    )
+                })
+                .collect::<Vec<_>>()
+        };
+        assert_eq!(
+            specs("Swift", Market::Eu, Diesel, 2005),
+            [(None, Some(1.2), Some(51.0))]
+        );
+        assert!(specs("Swift", Market::Us, Diesel, 2005).is_empty());
+        assert!(specs("Swift", Market::Eu, Petrol, 2012).contains(&(
+            Some("M16A"),
+            Some(1.6),
+            Some(100.0),
+        )));
+        assert!(specs("Swift", Market::Eu, PetrolHybrid, 2024).contains(&(
+            Some("K14D"),
+            Some(1.4),
+            Some(95.0),
+        )));
+        assert_eq!(
+            specs("Swace", Market::Eu, PetrolHybrid, 2023),
+            [
+                (Some("2ZR-FXE"), Some(1.8), Some(90.0)),
+                (Some("2ZR-FXE"), Some(1.8), Some(103.0)),
+            ]
+        );
+        assert_eq!(
+            specs("Across", Market::Eu, PetrolPlugInHybrid, 2025),
+            [(Some("A25A-FXS"), Some(2.5), Some(225.0))]
+        );
+        assert_eq!(
+            specs("S-Cross", Market::Eu, PetrolHybrid, 2021),
+            [(Some("K14D"), Some(1.4), Some(95.0))]
+        );
+        assert_eq!(
+            specs("SX4", Market::Eu, Diesel, 2014),
+            [
+                (None, Some(2.0), Some(99.0)),
+                (Some("D16AA"), Some(1.6), Some(88.0)),
+            ]
+        );
+        assert!(specs("Esteem", Market::Us, Petrol, 1999)
+            .iter()
+            .all(|spec| spec.1 != Some(2.0)));
+        assert_eq!(
+            specs("SX4", Market::Us, Petrol, 2010),
+            [
+                (None, Some(2.0), Some(110.0)),
+                (None, Some(2.0), Some(112.0))
+            ]
+        );
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
