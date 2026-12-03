@@ -4679,6 +4679,16 @@ mod tests {
             [(Some("L3T"), Some(1.3), 116.0)]
         );
         assert_eq!(
+            variants("LaCrosse", Petrol, 2010)
+                .into_iter()
+                .filter(|spec| spec.1 == Some(3.0))
+                .collect::<Vec<_>>(),
+            [
+                (Some("LF1"), Some(3.0), 190.0),
+                (Some("LF1"), Some(3.0), 188.0)
+            ]
+        );
+        assert_eq!(
             variants("LaCrosse", PetrolHybrid, 2016),
             [(Some("LUK"), Some(2.4), 136.0)]
         );
