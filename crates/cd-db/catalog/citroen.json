@@ -221,10 +221,11 @@
     {
       "model": "C-Elysee",
       "generation": "1. Generation",
-      "years": {"start": 2012, "end": 2017},
+      "years": {"start": 2012, "end": 2019},
       "markets": ["eu"],
       "fuel": "diesel",
       "engines": [
+        {"displacement_l": 1.5, "fuel": "diesel", "power_kw": 75, "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.motor.es/noticias/precio-citroen-c-elysee-2019-201849901.html", "note": "September 2018 Spanish retail report identifies the incoming 1.5 BlueHDi 100 in the 2019 range."}, {"url": "https://www.media.stellantis.com/es-es/citroen/press/citroen-celebra-100-anos-de-berlinas-con-la-edicion-especial-origins-en-el-citroen-c-elysee", "note": "Citroën Spain offers the 1.5 BlueHDi 100 Origins in 2019."}, {"url": "https://www.autonews.pt/carros-novos/b/citroen/s/c-elysee/?order=hp_desc&view=list", "note": "The 1.5 BlueHDi 100 is rated at 75 kW and displaces 1499 cc, unlike the preceding 1560 cc diesel."}]},
         {"displacement_l": 1.6, "fuel": "diesel", "power_kw": 68, "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.media.stellantis.com/es-es/citroen/press/citroen-c-elysee-calidad-gallega-para-el-mundo", "note": "The Spanish launch lists the 1560 cc 1.6 HDi 92 diesel (68 kW)."}]},
         {"displacement_l": 1.6, "fuel": "diesel", "power_kw": 73, "years": {"start": 2015, "end": 2015}, "source": [{"url": "https://www.media.stellantis.com/es-es/citroen/press/el-citroen-c-elysee-amplia-su-gama-de-motores", "note": "Citroën Spain adds the 1560 cc BlueHDi 100 (73 kW) in 2015."}]},
         {"code": "BH02", "displacement_l": 1.6, "fuel": "diesel", "power_kw": 73, "years": {"start": 2016, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c-elysee/1generation/257175/", "note": "ADAC technical data (06/16–05/17) for Citroen C-Elysee BlueHDi 100 Selection list 1560 cc, code BH02, 73 kW."}]}
@@ -238,13 +239,14 @@
     {
       "model": "C-Elysee",
       "generation": "1. Generation",
-      "years": {"start": 2012, "end": 2017},
+      "years": {"start": 2012, "end": 2019},
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
         {"displacement_l": 1.2, "fuel": "petrol", "power_kw": 53, "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.media.stellantis.com/es-es/citroen/press/citroen-c-elysee-calidad-gallega-para-el-mundo", "note": "The Spanish launch lists the 1199 cc 1.2 VTi 72 petrol (53 kW)."}]},
         {"displacement_l": 1.2, "fuel": "petrol", "power_kw": 60, "years": {"start": 2015, "end": 2015}, "source": [{"url": "https://www.media.stellantis.com/es-es/citroen/press/el-citroen-c-elysee-amplia-su-gama-de-motores", "note": "Citroën Spain adds the 1199 cc PureTech 82 (60 kW) in 2015."}]},
         {"code": "HM01", "displacement_l": 1.2, "fuel": "petrol", "power_kw": 60, "years": {"start": 2016, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c-elysee/1generation/257173/", "note": "ADAC technical data (06/16–05/17) for Citroen C-Elysee PureTech 82 Selection list 1199 cc, code HM01, 60 kW."}]},
+        {"displacement_l": 1.2, "fuel": "petrol", "power_kw": 60, "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.motor.es/noticias/precio-citroen-c-elysee-2019-201849901.html", "note": "September 2018 Spanish retail report lists the conventional PureTech 82 in the 2019 range."}, {"url": "https://www.media.stellantis.com/es-es/citroen/press/citroen-celebra-100-anos-de-berlinas-con-la-edicion-especial-origins-en-el-citroen-c-elysee", "note": "Citroën Spain offers the PureTech 82 Origins in 2019."}, {"url": "https://www.cataloge.eu/citroen/c-elysee-2017", "note": "The 1199 cc PureTech 82 manual is rated at 60 kW."}]},
         {"displacement_l": 1.6, "fuel": "petrol", "power_kw": 85, "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.media.stellantis.com/es-es/citroen/press/citroen-c-elysee-calidad-gallega-para-el-mundo", "note": "The Spanish launch lists the 1587 cc 1.6 VTi 115 petrol (85 kW)."}]},
         {"code": "NFP", "displacement_l": 1.6, "fuel": "petrol", "power_kw": 85, "years": {"start": 2016, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c-elysee/1generation/257174/", "note": "ADAC technical data (06/16–05/17) for Citroen C-Elysee VTi 115 Selection list 1587 cc, code NFP, 85 kW."}]}
       ],
