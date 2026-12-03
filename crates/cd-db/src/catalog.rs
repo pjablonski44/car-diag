@@ -1987,6 +1987,72 @@ mod tests {
     }
 
     #[test]
+    fn loads_tesla_catalog() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/tesla.json");
+        let catalog = Catalog::load(path).unwrap();
+        assert_eq!(catalog.make, "Tesla");
+        assert!(catalog
+            .entries
+            .iter()
+            .all(|entry| entry.fuel == Fuel::Electric));
+        for (market, model, year) in [
+            (Market::Eu, "Model Y", 2025),
+            (Market::Us, "Cybertruck", 2024),
+            (Market::Us, "Roadster", 2008),
+        ] {
+            assert!(catalog.entries.iter().any(|entry| {
+                entry.model == model
+                    && entry.markets.contains(&market)
+                    && (entry.years.start..=entry.years.end).contains(&year)
+            }));
+        }
+    }
+
+    #[test]
+    fn tesla_motor_variants_cover_every_catalog_year() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/tesla.json");
+        let catalog = Catalog::load(path).unwrap();
+        for entry in &catalog.entries {
+            let engines = entry.engines.as_ref().unwrap();
+            for year in entry.years.start..=entry.years.end {
+                assert!(
+                    engines.iter().any(|engine| {
+                        engine.displacement_l.is_none()
+                            && (engine.years.start..=engine.years.end).contains(&year)
+                    }),
+                    "{:?} {} {year}",
+                    entry.markets,
+                    entry.model
+                );
+            }
+        }
+        for (market, model, year, expected) in [
+            (Market::Us, "Roadster", 2008, &[185.0][..]),
+            (Market::Us, "Roadster", 2012, &[215.0][..]),
+            (Market::Us, "Cybertruck", 2024, &[447.0, 630.0][..]),
+            (Market::Us, "Cybertruck", 2025, &[235.0, 447.0, 630.0][..]),
+            (Market::Us, "Model S", 2022, &[500.0, 761.0][..]),
+            (Market::Us, "Model X", 2021, &[][..]),
+            (Market::Us, "Model X", 2022, &[500.0, 761.0][..]),
+            (Market::Us, "Model 3", 2020, &[147.0, 188.0, 211.0][..]),
+            (Market::Us, "Model 3", 2024, &[192.0, 225.0, 380.0][..]),
+            (Market::Us, "Model Y", 2020, &[286.0, 318.0][..]),
+        ] {
+            let mut outputs: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| entry.markets == [market] && entry.model == model)
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .filter_map(|engine| engine.power_kw)
+                .collect();
+            outputs.sort_by(f64::total_cmp);
+            outputs.dedup();
+            assert_eq!(outputs, expected, "{model} {year}");
+        }
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
