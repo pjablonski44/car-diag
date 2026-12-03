@@ -122,6 +122,15 @@ The selected `0101` reply is from the Kia capture set and is byte-distinct from 
 - **CLI:** `car-diag-cli --sim uds read 0101 --overlay kia-ev6-2022 --ecu bms`. Read `0106` for observed compressor speed.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `kia-ev6-2022`, `bms`, and `0101` or `0106`.
 
+## Fifth bundled overlay: 2024 Mercedes-Benz EQB
+
+The [2024 EQB overlay](../../crates/cd-db/overlays/mercedes-benz-eqb-2024.json) uses physical 11-bit CAN `0x7E5 → 0x7ED` and UDS `0x22` only. Both reads decode two unsigned big-endian bytes after the SID and DID echo: `6050` reports pack state of charge (÷ 100), and `6075` reports pack voltage (× 0.025 V). The [pinned OBDb signalset](https://github.com/OBDb/Mercedes-Benz-EQB/blob/e1e91c953f7c23d6d11ee0e2a7f9c511e8f16739/signalsets/v3/default.json) supplies the formulas, and the [MY2024 command support file](https://github.com/OBDb/Mercedes-Benz-EQB/blob/e1e91c953f7c23d6d11ee0e2a7f9c511e8f16739/tests/test_cases/2024/command_support.yaml) lists both requests. The single-frame fixtures identify `0x7ED` as the reply address even though these signalset entries specify only `0x7E5`.
+
+The shared EV integration test replays four pinned MY2024 EQB replies, separate from the synthetic simulator values. This is EQB model-year evidence, not proof of the exact market, pack, controller software, or DLC access conditions. The overlay is blocked outside simulation; it does not imply support for other EQB years or other Mercedes-Benz models. No hardware was tested by this project.
+
+- **CLI:** `car-diag-cli --sim uds read 6050 --overlay mercedes-benz-eqb-2024 --ecu hv-battery`. Read `6075` for pack voltage.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `mercedes-benz-eqb-2024`, `hv-battery`, and `6050` or `6075`.
+
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
 [gts]: https://www.techdoc-toyota.com/api/diagnostic-tools/resource/td4-assets/diagnostic-tools/software-file/7/GTS+%20Independent%20User%20Guide.pdf
