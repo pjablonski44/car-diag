@@ -4812,6 +4812,44 @@ mod tests {
                 (Some("D16AA"), Some(1.6), Some(88.0)),
             ]
         );
+        assert_eq!(
+            specs("Liana", Market::Eu, Petrol, 2001),
+            [(None, Some(1.6), Some(76.0))]
+        );
+        assert_eq!(
+            specs("Liana", Market::Eu, Petrol, 2008),
+            [(None, Some(1.6), Some(79.0))]
+        );
+        assert_eq!(
+            specs("Liana", Market::Eu, Diesel, 2007),
+            [(None, Some(1.4), Some(66.0))]
+        );
+        assert!(specs("Liana", Market::Eu, Diesel, 2008).is_empty());
+        assert!(specs("Ignis", Market::Eu, Petrol, 2006).contains(&(None, Some(1.5), Some(80.0))));
+        assert!(!specs("Ignis", Market::Eu, Petrol, 2007).contains(&(None, Some(1.5), Some(80.0))));
+        assert_eq!(
+            specs("Grand Vitara XL-7", Market::Eu, Petrol, 2004),
+            [
+                (None, Some(2.7), Some(127.0)),
+                (None, Some(2.7), Some(135.0))
+            ]
+        );
+        for year in 2005..=2006 {
+            assert_eq!(
+                specs("Grand Vitara XL-7", Market::Eu, Petrol, year),
+                [
+                    (None, Some(2.7), Some(127.0)),
+                    (None, Some(2.7), Some(135.0))
+                ],
+                "{year}"
+            );
+        }
+        assert_eq!(
+            specs("Grand Vitara XL-7", Market::Eu, Diesel, 2006),
+            [(None, Some(2.0), Some(80.0))]
+        );
+        assert!(specs("Grand Vitara XL-7", Market::Eu, Diesel, 2003).is_empty());
+        assert!(specs("Grand Vitara XL-7", Market::Us, Petrol, 2004).is_empty());
         assert!(specs("Esteem", Market::Us, Petrol, 1999)
             .iter()
             .all(|spec| spec.1 != Some(2.0)));
