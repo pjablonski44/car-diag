@@ -621,6 +621,14 @@ mod tests {
                 " °C",
                 90.0,
             ),
+            (
+                "volvo-v60-2015",
+                "cem",
+                0x402a,
+                "Battery voltage: ",
+                " V",
+                13.5,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,
