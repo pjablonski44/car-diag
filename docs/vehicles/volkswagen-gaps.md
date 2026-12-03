@@ -18,8 +18,10 @@ US years are model years from the [EPA fuel-economy dataset](https://www.fueleco
 
 ## Engine variant coverage
 
-The backfill records dated EPA US displacement and dated ADAC German combustion displacements where the model, generation, fuel and year match. 194 of 236 catalog entries have at least one sourced variant; this is not a count of all engines sold. Same-displacement variants without separately corroborated codes or outputs, country-specific EU availability, and gaps within populated entries still need dated manufacturer or homologation evidence. Unresolved examples include the separately sourced Golf Plus, Golf Sportsvan and Passat CC entries, EU commercial van variants and many EU ID. motor ratings.
+All 236 catalog entries now have a sourced powertrain for each retained year. This is not an exhaustive inventory: national trim availability, the full commercial-body and conversion lineup, and codes or outputs for same-displacement variants may need further dated manufacturer or homologation evidence. The European Golf Plus, Golf Sportsvan and Passat CC are sourced separately from the contemporary Golf and Passat ranges.
 
 Volkswagen's [2017 US CC release](https://media.vw.com/releases/764) explicitly drops the V6 Executive, so the EPA's 3.6 L listing does not extend the engine beyond 2016. Conversely, the [2019 Golf SportWagen press kit](https://media.vw.com/press-kits/2019-golf-sportwagen-press-kit) confirms the 1.8 L carryover for 4Motion even though front-wheel-drive cars switched to 1.4 L. Suspected carryovers require dated manufacturer confirmation before extending an engine range.
 
 US e-Golf, ID.4 and ID. Buzz output comes from Volkswagen specifications, not EPA motor component fields. The ID.4 and ID. Buzz AWD records use complete system ratings; the 2025 ID.4 also includes the low-volume 62 kWh RWD trims, which Volkswagen identifies as equivalent to the 2024 entry models.
+
+European electrified records use the rated traction motor or full propulsion-system output, not charging power. The XL1 diesel plug-in hybrid is rated at 51 kW combined. The 2025 electric Transporter and Caravelle are not ID. Buzz variants; the 85 kW electric option is documented for Transporter only.

@@ -8,6 +8,9 @@
       "years": {"start": 2020, "end": 2020},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 83, "years": {"start": 2020, "end": 2020}, "source": [{"url": "https://www.volkswagen-comerciales.es/comunicacion/2020/05/26/volkswagen-vehiculos-comerciales-ofrece-su-gama-completa-100-electrica-con-la-llegada-del-e-caddy-abt-y-e-transporter-abt/", "note": "Volkswagen Spain records 83 kW traction output for both ABT vans in its 2020 lineup."}]}
+      ],
       "source": [
         {"url": "https://www.volkswagen-comerciales.es/comunicacion/2020/05/26/volkswagen-vehiculos-comerciales-ofrece-su-gama-completa-100-electrica-con-la-llegada-del-e-caddy-abt-y-e-transporter-abt/", "note": "Volkswagen Commercial Vehicles lists this electric model in its 2020 Spanish lineup."}
       ]
@@ -18,6 +21,9 @@
       "years": {"start": 2020, "end": 2020},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 83, "years": {"start": 2020, "end": 2020}, "source": [{"url": "https://www.volkswagen-comerciales.es/comunicacion/2020/05/26/volkswagen-vehiculos-comerciales-ofrece-su-gama-completa-100-electrica-con-la-llegada-del-e-caddy-abt-y-e-transporter-abt/", "note": "Volkswagen Spain records 83 kW traction output for both ABT vans in its 2020 lineup."}]}
+      ],
       "source": [
         {"url": "https://www.volkswagen-comerciales.es/comunicacion/2020/05/26/volkswagen-vehiculos-comerciales-ofrece-su-gama-completa-100-electrica-con-la-llegada-del-e-caddy-abt-y-e-transporter-abt/", "note": "Volkswagen Commercial Vehicles lists this electric model in its 2020 Spanish lineup."}
       ]
@@ -401,6 +407,12 @@
       "years": {"start": 2015, "end": 2018},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 62, "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.presseportal.de/en/pm/55462/3057451", "note": "Volkswagen lists the original California Euro 6 1968 cc diesel range."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 75, "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.presseportal.de/en/pm/55462/3057451", "note": "Volkswagen lists the original California Euro 6 1968 cc diesel range."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 110, "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t6/261587/", "note": "ADAC documents the dated California 1968 cc 110 kW diesel."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 150, "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.presseportal.de/en/pm/55462/3057451", "note": "Volkswagen lists the original California Euro 6 1968 cc diesel range."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t6/261587/", "note": "Dated German-market California Beach T6 diesel."}
       ]
@@ -411,6 +423,9 @@
       "years": {"start": 2021, "end": 2022},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 110, "years": {"start": 2021, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t61-facelift/322462/", "note": "ADAC documents the dated California 1968 cc 110 kW diesel."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t61-facelift/322462/", "note": "Dated German-market T6.1 California diesel."}
       ]
@@ -421,6 +436,9 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2, "fuel": "petrol", "power_kw": 150, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t7/336080/", "note": "ADAC lists the new California petrol TSI at 1984 cc and 150 kW from 2024."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t7/336080/", "note": "Dated German-market California 2.0 TSI."}
       ]
@@ -431,6 +449,9 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol-plug-in-hybrid", "power_kw": 180, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t7/337488/", "note": "ADAC dates the 1498 cc 180 kW combined eHybrid to November 2024."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t7/337488/", "note": "Dated German-market California eHybrid."}
       ]
@@ -441,6 +462,9 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 110, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t7/340902/", "note": "ADAC documents the California 1968 cc 110 kW TDI."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/transporter/t7/340902/", "note": "Dated German-market California 2.0 TDI."}
       ]
@@ -451,6 +475,17 @@
       "years": {"start": 2015, "end": 2024},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 62, "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0360-vw-t6-2015-2024-diesel-bericht.pdf", "note": "ADAC dates the original 62 kW TDI through the 2019 change to 66 kW."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 75, "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://nfz.vwpress.ch/sites/default/files/media/vwn_weltpremiere_vw_t6_d.pdf", "note": "Volkswagen documents the original 75 kW 2.0 TDI; ADAC confirms it was still available in the revised 2018 range."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 110, "years": {"start": 2015, "end": 2024}, "source": [{"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0360-vw-t6-2015-2024-diesel-bericht.pdf", "note": "ADAC lists the 110 kW 1968 cc TDI in both the T6 and T6.1."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 150, "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0360-vw-t6-2015-2024-diesel-bericht.pdf", "note": "ADAC lists the original 150 kW TDI and its replacement in October 2018."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 84, "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0360-vw-t6-2015-2024-diesel-bericht.pdf", "note": "ADAC dates the 84 kW TDI from December 2016 and lists it in the outgoing T6."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 146, "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0360-vw-t6-2015-2024-diesel-bericht.pdf", "note": "ADAC dates the 146 kW TDI from October 2018 to its February 2021 replacement."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 66, "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0360-vw-t6-2015-2024-diesel-bericht.pdf", "note": "ADAC reports that the 66 kW TDI replaced the 62 kW engine at the T6.1 facelift."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 81, "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://www.volkswagen-comerciales.es/comunicacion/2020/06/11/icono-de-ultima-generacion-actualizacion-de-la-gama-t6/", "note": "Volkswagen Spain lists the 81 kW TDI specifically in both Transporter and Caravelle."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 150, "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0360-vw-t6-2015-2024-diesel-bericht.pdf", "note": "ADAC documents the return of the 150 kW TDI in February 2021."}]}
+      ],
       "source": [
         {"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0360-vw-t6-2015-2024-diesel-bericht.pdf", "note": "ADAC covers T6 and T6.1 diesels including the Caravelle passenger van."}
       ]
@@ -461,6 +496,11 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 81, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://de.motor1.com/news/750905/vw-transporter-caravelle-2025-marktstart/", "note": "Dated German launch reports three new Transporter and Caravelle 2.0 TDI outputs of 81, 110 and 125 kW."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 110, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://de.motor1.com/news/750905/vw-transporter-caravelle-2025-marktstart/", "note": "Dated German launch reports three new Transporter and Caravelle 2.0 TDI outputs of 81, 110 and 125 kW."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 125, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://de.motor1.com/news/750905/vw-transporter-caravelle-2025-marktstart/", "note": "Dated German launch reports three new Transporter and Caravelle 2.0 TDI outputs of 81, 110 and 125 kW."}]}
+      ],
       "source": [
         {"url": "https://de.motor1.com/news/750905/vw-transporter-caravelle-2025-marktstart/", "note": "German 2025 launch of the new Transporter and Caravelle with TDI engines."}
       ]
@@ -471,6 +511,11 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 100, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.electrive.net/2025/02/18/lieferstart-erste-vw-e-transporter-gehen-an-kunden/", "note": "Dated customer delivery report lists peak traction outputs for the seventh-generation electric vans, including an 85 kW option exclusive to Transporter."}]},
+        {"fuel": "electric", "power_kw": 160, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.electrive.net/2025/02/18/lieferstart-erste-vw-e-transporter-gehen-an-kunden/", "note": "Dated customer delivery report lists peak traction outputs for the seventh-generation electric vans, including an 85 kW option exclusive to Transporter."}]},
+        {"fuel": "electric", "power_kw": 210, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.electrive.net/2025/02/18/lieferstart-erste-vw-e-transporter-gehen-an-kunden/", "note": "Dated customer delivery report lists peak traction outputs for the seventh-generation electric vans, including an 85 kW option exclusive to Transporter."}]}
+      ],
       "source": [
         {"url": "https://www.electrive.net/2025/02/18/lieferstart-erste-vw-e-transporter-gehen-an-kunden/", "note": "German 2025 launch and first deliveries of the electric Transporter family."}
       ]
@@ -553,6 +598,9 @@
       "years": {"start": 2020, "end": 2020},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 100, "years": {"start": 2020, "end": 2020}, "source": [{"url": "https://www.drivingeco.com/volkswagen-e-crafter-2020/", "note": "Contemporary Spanish road test specifies 100 kW peak motor output."}]}
+      ],
       "source": [
         {"url": "https://www.volkswagen-comerciales.es/comunicacion/2020/05/26/volkswagen-vehiculos-comerciales-ofrece-su-gama-completa-100-electrica-con-la-llegada-del-e-caddy-abt-y-e-transporter-abt/", "note": "Volkswagen Commercial Vehicles lists this electric model in its 2020 Spanish lineup."}
       ]
@@ -563,6 +611,10 @@
       "years": {"start": 2014, "end": 2020},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 85, "years": {"start": 2014, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/vii/240387/", "note": "ADAC dates the German 85 kW e-Golf through October 2016."}, {"url": "https://www.largus.fr/fiche-technique/Volkswagen/E-Golf/Vii/2017/Berline+5+Portes/115+5p-1324248.html", "note": "L’Argus lists the outgoing 85 kW e-Golf on the French market through February 2017."}]},
+        {"fuel": "electric", "power_kw": 100, "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/vii-facelift/266575/", "note": "German 100 kW e-Golf from April 2017; Volkswagen records the end of e-Golf production in 2020."}]}
+      ],
       "source": [
         {"url": "https://www.volkswagen-newsroom.com/en/press-releases/phasing-out-the-e-golf-volkswagen-prepares-to-launch-the-id3-at-the-transparent-factory-in-dresden-6739", "note": "Volkswagen dates the e-Golf's European series production from 2014 to 2020."}
       ]
@@ -588,6 +640,10 @@
       "years": {"start": 2013, "end": 2023},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 60, "years": {"start": 2013, "end": 2019}, "source": [{"url": "https://media.vw.com/releases/33", "note": "Volkswagen lists the original European e-up! motor at 60 kW."}]},
+        {"fuel": "electric", "power_kw": 61, "years": {"start": 2019, "end": 2023}, "source": [{"url": "https://www.volkswagen-newsroom.com/en/the-e-up-taken-to-a-new-level-5583/technical-data-5590", "note": "Volkswagen rates the 2019 update at 61 kW peak, used through the end of the model."}]}
+      ],
       "source": [
         {"url": "https://www.volkswagen.at/service-zubehoer/ueber-dein-auto/vorgaengermodelle/up/e-up-2013", "note": "Volkswagen Austria documents the 2013 original e-up!."},
         {"url": "https://insideevs.de/news/690938/volkswagen-eup-produktionsende-2023/", "note": "German production history documents the 2023 end."}
@@ -824,6 +880,9 @@
       "years": {"start": 2014, "end": 2018},
       "markets": ["eu"],
       "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"displacement_l": 1.4, "fuel": "petrol-plug-in-hybrid", "power_kw": 150, "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/vii/242952/", "note": "Golf VII GTE combines a 1395 cc petrol engine and electric drive for 150 kW system output; the entry documents the 2018 order stop."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/vii/242952/", "note": "German-market Golf VII GTE from December 2014."},
         {"url": "https://www.electrive.net/2018/05/24/vw-bestellstopp-fuer-golf-gte-passat-gte-in-deutschland/", "note": "German Golf GTE orders stop during calendar 2018."}
@@ -1136,6 +1195,12 @@
       "years": {"start": 2005, "end": 2014},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.9, "fuel": "diesel", "power_kw": 77, "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/v/201300/", "note": "ADAC dates the original Golf Plus 1896 cc 77 kW 1.9 TDI."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 103, "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.volkswagen.es/comunicacion/dossier/volkswagen-presenta-el-golf-plus-en-el-salon-de-bolonia/", "note": "Volkswagen specifies the original 103 kW 2.0 TDI in the launch range."}]},
+        {"displacement_l": 1.6, "fuel": "diesel", "power_kw": 77, "years": {"start": 2009, "end": 2014}, "source": [{"url": "https://www.autoweek.nl/auto/54251/volkswagen-golf-plus-1-6-tdi-105pk-bmt-highline/", "note": "Dutch deliveries of the 1598 cc 77 kW Golf Plus lasted to 2014."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 103, "years": {"start": 2009, "end": 2014}, "source": [{"url": "https://www.autoweek.nl/auto/52319/volkswagen-golf-plus-2-0-tdi-140pk-highline/", "note": "Dutch deliveries of the 1968 cc 103 kW Golf Plus lasted to 2014."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/v/201300/", "note": "ADAC dates the German 1.9 TDI from January 2005."},
         {"url": "https://de.wikipedia.org/wiki/VW_Golf_Plus", "note": "The engine chronology lists TDI variants through January 2014."}
@@ -1147,6 +1212,13 @@
       "years": {"start": 2005, "end": 2014},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 55, "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://www.volkswagen.es/comunicacion/dossier/volkswagen-presenta-el-golf-plus-en-el-salon-de-bolonia/", "note": "Volkswagen lists the base 55 kW, 1.4-litre Golf Plus at launch."}]},
+        {"displacement_l": 1.6, "fuel": "petrol", "power_kw": 85, "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.volkswagen.es/comunicacion/dossier/volkswagen-presenta-el-golf-plus-en-el-salon-de-bolonia/", "note": "Volkswagen identifies the 85 kW 1.6 FSI in the original range."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 59, "years": {"start": 2006, "end": 2012}, "source": [{"url": "https://www.autoweek.nl/auto/42776/volkswagen-golf-plus-1-4-16v-trendline/", "note": "Dutch deliveries list the 1390 cc 59 kW Golf Plus from June 2006 to April 2009."}, {"url": "https://www.autoweek.nl/auto/52290/volkswagen-golf-plus-1-4-16v-easyline/", "note": "Dutch deliveries list the same output and displacement from April 2009 to October 2012."}]},
+        {"displacement_l": 1.2, "fuel": "petrol", "power_kw": 77, "years": {"start": 2009, "end": 2014}, "source": [{"url": "https://www.autoweek.nl/auto/54304/volkswagen-golf-plus-1-2-tsi-105pk-bmt-highline/", "note": "Dutch market 1197 cc 77 kW 1.2 TSI."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 90, "years": {"start": 2009, "end": 2014}, "source": [{"url": "https://www.autoweek.nl/auto/52299/volkswagen-golf-plus-1-4-tsi-122pk-comfortline/", "note": "Dutch market 1390 cc 90 kW Golf Plus from 2009 to 2014."}]}
+      ],
       "source": [
         {"url": "https://www.volkswagen-newsroom.com/en/golf-plus-3604", "note": "Volkswagen documents the Golf Plus as a separate model in the range."},
         {"url": "https://de.wikipedia.org/wiki/VW_Golf_Plus", "note": "The engine chronology documents original and facelift petrol variants through January 2014."}
@@ -1229,6 +1301,11 @@
       "years": {"start": 2014, "end": 2020},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "diesel", "power_kw": 81, "years": {"start": 2014, "end": 2017}, "source": [{"url": "https://www.volkswagen.de/de/besitzer-und-service/ueber-ihr-auto/vorgaengermodelle/mpv/golf-sportsvan.html", "note": "Volkswagen identifies the 81 kW 1.6 TDI before the 2017 change."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 110, "years": {"start": 2014, "end": 2020}, "source": [{"url": "https://www.volkswagen.de/de/besitzer-und-service/ueber-ihr-auto/vorgaengermodelle/mpv/golf-sportsvan.html", "note": "Volkswagen lists the Golf Sportsvan 110 kW 2.0 TDI."}]},
+        {"displacement_l": 1.6, "fuel": "diesel", "power_kw": 85, "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.volkswagen.de/de/besitzer-und-service/ueber-ihr-auto/vorgaengermodelle/mpv/golf-sportsvan.html", "note": "Volkswagen identifies the 85 kW 1.6 TDI from 2017."}]}
+      ],
       "source": [
         {"url": "https://www.volkswagen.de/de/besitzer-und-service/ueber-ihr-auto/vorgaengermodelle/mpv/golf-sportsvan.html", "note": "Volkswagen Germany dates the AUV series and lists its original and facelift TDI engines."}
       ]
@@ -1239,6 +1316,15 @@
       "years": {"start": 2014, "end": 2020},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "petrol", "power_kw": 63, "years": {"start": 2014, "end": 2017}, "source": [{"url": "https://www.volkswagen.de/de/besitzer-und-service/ueber-ihr-auto/vorgaengermodelle/mpv/golf-sportsvan.html", "note": "Volkswagen lists two 1.2 TSI power outputs on the original Golf Sportsvan."}]},
+        {"displacement_l": 1.2, "fuel": "petrol", "power_kw": 81, "years": {"start": 2014, "end": 2017}, "source": [{"url": "https://www.volkswagen.de/de/besitzer-und-service/ueber-ihr-auto/vorgaengermodelle/mpv/golf-sportsvan.html", "note": "Volkswagen lists two 1.2 TSI power outputs on the original Golf Sportsvan."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 92, "years": {"start": 2014, "end": 2017}, "source": [{"url": "https://www.volkswagen.de/de/besitzer-und-service/ueber-ihr-auto/vorgaengermodelle/mpv/golf-sportsvan.html", "note": "Volkswagen lists two 1.4 TSI outputs on the original Golf Sportsvan."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 110, "years": {"start": 2014, "end": 2017}, "source": [{"url": "https://www.volkswagen.de/de/besitzer-und-service/ueber-ihr-auto/vorgaengermodelle/mpv/golf-sportsvan.html", "note": "Volkswagen lists two 1.4 TSI outputs on the original Golf Sportsvan."}]},
+        {"displacement_l": 1.5, "fuel": "petrol", "power_kw": 96, "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.volkswagen-newsroom.com/en/golf-sportsvan-3605", "note": "Volkswagen lists the facelift Golf Sportsvan 1.5 TSI ACT family."}]},
+        {"displacement_l": 1.5, "fuel": "petrol", "power_kw": 110, "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.volkswagen-newsroom.com/en/golf-sportsvan-3605", "note": "Volkswagen lists the facelift Golf Sportsvan 1.5 TSI ACT family."}]},
+        {"displacement_l": 1, "fuel": "petrol", "power_kw": 85, "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.volkswagen.de/de/besitzer-und-service/ueber-ihr-auto/vorgaengermodelle/mpv/golf-sportsvan.html", "note": "Volkswagen documents the 85 kW 1.0 TSI from 2018."}]}
+      ],
       "source": [
         {"url": "https://www.volkswagen.de/de/besitzer-und-service/ueber-ihr-auto/vorgaengermodelle/mpv/golf-sportsvan.html", "note": "Volkswagen Germany dates the AUV series and lists its original and facelift TSI engines."}
       ]
@@ -1263,6 +1349,12 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 150, "years": {"start": 2022, "end": 2024}, "source": [{"url": "https://www.volkswagen-newsroom.com/en/the-new-id-buzz-and-id-buzz-cargo-international-media-drive-15144/technical-data-of-the-id-buzz-pro-and-id-buzz-cargo-15156", "note": "Initial European ID. Buzz traction motor is rated at 150 kW."}]},
+        {"fuel": "electric", "power_kw": 125, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.vwpress.co.uk/view/releases/5191", "note": "Volkswagen describes Pure, Pro and GTX passenger versions for the expanded 2024 range."}]},
+        {"fuel": "electric", "power_kw": 210, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.vwpress.co.uk/view/releases/5191", "note": "Volkswagen describes Pure, Pro and GTX passenger versions for the expanded 2024 range."}]},
+        {"fuel": "electric", "power_kw": 250, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.vwpress.co.uk/view/releases/5191", "note": "Volkswagen describes Pure, Pro and GTX passenger versions for the expanded 2024 range."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw-nutzfahrzeuge/id-buzz/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1288,6 +1380,12 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 150, "years": {"start": 2022, "end": 2024}, "source": [{"url": "https://www.volkswagen-newsroom.com/en/the-new-id-buzz-and-id-buzz-cargo-international-media-drive-15144/overview-15145", "note": "Volkswagen gives the initial ID. Buzz Cargo traction rating of 150 kW."}]},
+        {"fuel": "electric", "power_kw": 125, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.motor.es/noticias/volkswagen-id-buzz-cargo-2025-2024103851.html", "note": "Dated Spanish reporting specifies 125 and 210 kW rear-drive and 250 kW AWD Cargo variants."}]},
+        {"fuel": "electric", "power_kw": 210, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.motor.es/noticias/volkswagen-id-buzz-cargo-2025-2024103851.html", "note": "Dated Spanish reporting specifies 125 and 210 kW rear-drive and 250 kW AWD Cargo variants."}]},
+        {"fuel": "electric", "power_kw": 250, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.motor.es/noticias/volkswagen-id-buzz-cargo-2025-2024103851.html", "note": "Dated Spanish reporting specifies 125 and 210 kW rear-drive and 250 kW AWD Cargo variants."}]}
+      ],
       "source": [
         {"url": "https://www.volkswagen-newsroom.com/en/the-new-id-buzz-and-id-buzz-cargo-international-media-drive-15144/overview-15145", "note": "Volkswagen documents the 2022 European Cargo launch."},
         {"url": "https://www.porscheholding-newsroom.at/pressemeldungen/detail/2026-01-15-volkswagen-nutzfahrzeuge-auslieferungen-2025-multivan-mit-rekordjahr-id-buzz-mehr-als-verdoppelt-bev-quote-steigt-auf-ueber-16-prozent", "note": "Volkswagen's Austrian distributor reports 2025 Cargo deliveries."}
@@ -1299,6 +1397,15 @@
       "years": {"start": 2020, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 107, "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id3/1generation/317600/", "note": "ADAC dates VW ID.3 Pro Family (11/20 - 05/21) and lists 107 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id3/1generation/320811/", "note": "ADAC dates VW ID.3 Pro (05/21 - 01/22) and lists 107 kW."}]},
+        {"fuel": "electric", "power_kw": 150, "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id3/1generation/313858/", "note": "ADAC dates VW ID.3 Pro S Tour (4-Sitzer) (09/20 - 05/21) and lists 150 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id3/1generation/320814/", "note": "ADAC dates VW ID.3 Pro S (5-Sitzer) (05/21 - 12/22) and lists 150 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id3/1generation-facelift/326865/", "note": "ADAC dates VW ID.3 Pro S (4-Sitzer) (10/23 - 05/24) and lists 150 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id3/1generation-facelift/335651/", "note": "ADAC dates VW ID.3 Pro GOAL (05/24 - 06/25) and lists 150 kW."}]},
+        {"fuel": "electric", "power_kw": 110, "years": {"start": 2021, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id3/1generation/319028/", "note": "ADAC dates VW ID.3 Pure Performance Style (01/21 - 05/21) and lists 110 kW."}]},
+        {"fuel": "electric", "power_kw": 125, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id3/1generation-facelift/335650/", "note": "ADAC dates VW ID.3 Pure GOAL (05/24 - 06/25) and lists 125 kW."}]},
+        {"fuel": "electric", "power_kw": 170, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id3/1generation-facelift/335264/", "note": "ADAC dates VW ID.3 Pro S GOAL (5-Sitzer) (05/24 - 06/25) and lists 170 kW."}]},
+        {"fuel": "electric", "power_kw": 210, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id3/1generation-facelift/335652/", "note": "ADAC dates the 210 kW ID.3 GTX."}]},
+        {"fuel": "electric", "power_kw": 240, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id3/1generation-facelift/336644/", "note": "ADAC dates the 240 kW ID.3 GTX Performance."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id3/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id3/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -1310,6 +1417,15 @@
       "years": {"start": 2020, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 150, "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id4/1generation/318521/", "note": "ADAC dates VW ID.4 Pro Performance Max (12/20 - 05/21) and lists 150 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id4/1generation/320818/", "note": "ADAC dates VW ID.4 Pro Performance (05/21 - 10/23) and lists 150 kW."}]},
+        {"fuel": "electric", "power_kw": 109, "years": {"start": 2021, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id4/1generation/319693/", "note": "ADAC dates VW ID.4 Pure Style (03/21 - 05/21) and lists 109 kW."}]},
+        {"fuel": "electric", "power_kw": 125, "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id4/1generation/320817/", "note": "ADAC dates VW ID.4 Pure Performance (05/21 - 06/22) and lists 125 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id4/1generation/327809/", "note": "ADAC dates VW ID.4 Pure (04/23 - 03/26) and lists 125 kW."}]},
+        {"fuel": "electric", "power_kw": 220, "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://www.volkswagen-newsroom.com/en/press-releases/intelligent-performance-for-sustainable-driving-fun-the-new-id4-gtx-7073", "note": "Volkswagen gives 220 kW combined for the original ID.4 GTX."}]},
+        {"fuel": "electric", "power_kw": 195, "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id4/1generation/325316/", "note": "ADAC dates VW ID.4 Pro 4MOTION (06/22 - 10/23) and lists 195 kW."}]},
+        {"fuel": "electric", "power_kw": 210, "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id4/1generation/329960/", "note": "ADAC dates VW ID.4 Pro 4MOTION (10/23 - 03/26) and lists 210 kW."}]},
+        {"fuel": "electric", "power_kw": 250, "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.volkswagen-newsroom.com/en/the-new-id4-and-id5-17756", "note": "Volkswagen documents the hardware upgrade and 250 kW combined output for both GTX models."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id4/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1337,6 +1453,14 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 128, "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id5/1generation/322563/", "note": "ADAC dates VW ID.5 Pro (05/22 - 07/23) and lists 128 kW."}]},
+        {"fuel": "electric", "power_kw": 150, "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id5/1generation/322564/", "note": "ADAC dates VW ID.5 Pro Performance (05/22 - 10/23) and lists 150 kW."}]},
+        {"fuel": "electric", "power_kw": 220, "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/vw-id-5/", "note": "ADAC reports the original ID.5 GTX with 220 kW peak output."}]},
+        {"fuel": "electric", "power_kw": 210, "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id5/1generation/329958/", "note": "ADAC dates VW ID.5 Pro (10/23 - 07/25) and lists 210 kW."}]},
+        {"fuel": "electric", "power_kw": 250, "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.volkswagen-newsroom.com/en/the-new-id4-and-id5-17756", "note": "Volkswagen documents the hardware upgrade and 250 kW combined output for both GTX models."}]},
+        {"fuel": "electric", "power_kw": 125, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id5/1generation/335778/", "note": "ADAC dates VW ID.5 Pure GOAL (06/24 - 06/25) and lists 125 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id5/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1347,6 +1471,10 @@
       "years": {"start": 2023, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 210, "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id7/1generation/328849/", "note": "ADAC dates VW ID.7 Pro (ab 10/23) and lists 210 kW."}]},
+        {"fuel": "electric", "power_kw": 250, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id7/1generation/335715/", "note": "ADAC documents the 250 kW ID.7 GTX fastback."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id7/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1357,6 +1485,10 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 210, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.volkswagen-newsroom.com/en/at-a-glance-id7-tourer-19982", "note": "Volkswagen distinguishes the 210 kW ID.7 Tourer Pro/Pro S and 250 kW GTX Tourer AWD."}]},
+        {"fuel": "electric", "power_kw": 250, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.volkswagen-newsroom.com/en/at-a-glance-id7-tourer-19982", "note": "Volkswagen distinguishes the 210 kW ID.7 Tourer Pro/Pro S and 250 kW GTX Tourer AWD."}]}
+      ],
       "source": [
         {"url": "https://www.volkswagen-newsroom.com/en/press-releases/electrical-variability-volkswagen-starts-pre-sales-of-the-new-id7-tourer-18269", "note": "Volkswagen reports German presales of the electric ID.7 Tourer in 2024."},
         {"url": "https://www.volkswagen.de/de/modelle/id-7-tourer.html", "note": "Volkswagen Germany's Tourer model listing."}
@@ -2049,6 +2181,9 @@
       "years": {"start": 2015, "end": 2023},
       "markets": ["eu"],
       "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"displacement_l": 1.4, "fuel": "petrol-plug-in-hybrid", "power_kw": 160, "years": {"start": 2015, "end": 2023}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2019/06/VW-Passat-GTE-2015-GER.pdf", "note": "Volkswagen launch brochure: 1395 cc Passat B8 GTE rated at 160 kW combined."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/passat/b8-facelift/304134/", "note": "The 2019 facelift retains 1395 cc and 160 kW combined. The earlier order stop and the 2023 end are documented in the parent sources."}]}
+      ],
       "source": [
         {"url": "https://autocatalogarchive.com/wp-content/uploads/2019/06/VW-Passat-GTE-2015-GER.pdf", "note": "German brochure introduces the B8 Passat GTE plug-in."},
         {"url": "https://www.electrive.net/2018/05/24/vw-bestellstopp-fuer-golf-gte-passat-gte-in-deutschland/", "note": "German GTE orders stop during calendar 2018."},
@@ -2233,6 +2368,11 @@
       "years": {"start": 2008, "end": 2011},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 103, "years": {"start": 2008, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation/214318/", "note": "ADAC dates VW Passat CC 2.0 TDI DPF DSG (06/08 - 10/08) and lists 1968 cc and 103 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation/220734/", "note": "ADAC dates VW Passat CC 2.0 TDI BMT (10/09 - 11/11) and lists 1968 cc and 103 kW."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 125, "years": {"start": 2008, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation/216628/", "note": "ADAC dates VW Passat CC 2.0 TDI DSG (10/08 - 10/10) and lists 1968 cc and 125 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation/226990/", "note": "ADAC dates VW Passat CC 2.0 TDI BMT Exclusive 4MOTION DSG (12/10 - 11/11) and lists 1968 cc and 125 kW."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 105, "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation/272860/", "note": "ADAC dates VW Passat CC 2.0 BlueTDI Individual DSG (05/09 - 05/10) and lists 1968 cc and 105 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation/", "note": "ADAC dates the original Passat CC and its diesel variants before the CC facelift."}
       ]
@@ -2243,6 +2383,12 @@
       "years": {"start": 2008, "end": 2011},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.8, "fuel": "petrol", "power_kw": 118, "years": {"start": 2008, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation/216896/", "note": "ADAC dates VW Passat CC 1.8 TSI DSG (7-Gang) (12/08 - 02/10) and lists 1798 cc and 118 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation/226981/", "note": "ADAC dates VW Passat CC 1.8 TSI Exclusive DSG (7-Gang) (12/10 - 11/11) and lists 1798 cc and 118 kW."}]},
+        {"displacement_l": 2, "fuel": "petrol", "power_kw": 147, "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation/214319/", "note": "ADAC dates VW Passat CC 2.0 TSI Tiptronic (06/08 - 02/10) and lists 1984 cc and 147 kW."}]},
+        {"displacement_l": 3.6, "fuel": "petrol", "power_kw": 220, "years": {"start": 2008, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation/213566/", "note": "ADAC dates VW Passat CC 3.6 V6 4MOTION DSG (06/08 - 04/09) and lists 3597 cc and 220 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation/272855/", "note": "ADAC dates VW Passat CC 3.6 V6 Individual 4MOTION DSG (02/09 - 05/10) and lists 3597 cc and 220 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation/226984/", "note": "ADAC dates VW Passat CC 3.6 V6 Exclusive 4MOTION DSG (12/10 - 11/11) and lists 3597 cc and 220 kW."}]},
+        {"displacement_l": 2, "fuel": "petrol", "power_kw": 155, "years": {"start": 2010, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation/226983/", "note": "ADAC dates VW Passat CC 2.0 TSI Exclusive DSG (12/10 - 11/11) and lists 1984 cc and 155 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/cc/1generation/", "note": "ADAC dates the original Passat CC and its petrol variants before the CC facelift."}
       ]
@@ -2253,6 +2399,13 @@
       "years": {"start": 2002, "end": 2016},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.2, "fuel": "petrol", "power_kw": 177, "years": {"start": 2002, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation/109905/", "note": "ADAC dates VW Phaeton V6 Tiptronic (4-Sitzer) (05/02 - 04/04) and lists 3189 cc and 177 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation/998694/", "note": "ADAC dates VW Phaeton lang V6 4MOTION Tiptronic (4-Sitzer) (04/04 - 05/07) and lists 3189 cc and 177 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation-facelift/210260/", "note": "ADAC dates VW Phaeton lang V6 4MOTION Tiptronic (4-Sitzer) (05/07 - 10/08) and lists 3189 cc and 177 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation-facelift/272866/", "note": "ADAC dates VW Phaeton V6 \"Edition 6\" 4MOTION Tiptronic (5-Sitzer) (04/08 - 04/09) and lists 3189 cc and 177 kW."}]},
+        {"displacement_l": 3.6, "fuel": "petrol", "power_kw": 206, "years": {"start": 2008, "end": 2015}, "source": [{"url": "https://www.volkswagen-newsroom.com/en/engine-versions-phaeton-profile-19709", "note": "Volkswagen specifies 3597 cc and 206 kW for the 3.6 V6 FSI."}, {"url": "https://www.volkswagen-newsroom.com/en/vehicle-data-phaeton-profile-19708", "note": "Volkswagen dates the Phaeton V6 FSI to 2008–2015."}]},
+        {"displacement_l": 6, "fuel": "petrol", "power_kw": 309, "years": {"start": 2002, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation/109907/", "note": "ADAC dates VW Phaeton W12 4MOTION Tiptronic (4-Sitzer) (05/02 - 07/05) and lists 5998 cc and 309 kW."}]},
+        {"displacement_l": 4.2, "fuel": "petrol", "power_kw": 246, "years": {"start": 2003, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation/997245/", "note": "ADAC dates VW Phaeton lang V8 4MOTION Tiptronic (4-Sitzer) (10/03 - 05/07) and lists 4172 cc and 246 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation-facelift/272867/", "note": "ADAC dates VW Phaeton V8 \"Edition 6\" 4MOTION Tiptronic (5-Sitzer) (10/08 - 04/09) and lists 4172 cc and 246 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation-facelift-2/223740/", "note": "ADAC dates VW Phaeton lang V8 4MOTION Tiptronic (4-Sitzer) (05/10 - 04/15) and lists 4172 cc and 246 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation-facelift-2/246557/", "note": "ADAC dates VW Phaeton lang V8 4MOTION Tiptronic (4-Sitzer) (04/15 - 01/16) and lists 4172 cc and 246 kW."}]},
+        {"displacement_l": 6, "fuel": "petrol", "power_kw": 331, "years": {"start": 2005, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation/203853/", "note": "ADAC dates VW Phaeton lang W12 4MOTION Tiptronic (4-Sitzer) (07/05 - 05/07) and lists 5998 cc and 331 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation-facelift/210264/", "note": "ADAC dates VW Phaeton lang W12 4MOTION Tiptronic (4-Sitzer) (05/07 - 10/08) and lists 5998 cc and 331 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation-facelift/216638/", "note": "ADAC dates VW Phaeton lang W12 4MOTION Tiptronic (4-Sitzer) (10/08 - 05/10) and lists 5998 cc and 331 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation-facelift-2/223742/", "note": "ADAC dates VW Phaeton lang W12 4MOTION Tiptronic (4-Sitzer) (05/10 - 07/11) and lists 5998 cc and 331 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -2265,6 +2418,13 @@
       "years": {"start": 2004, "end": 2015},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 3, "fuel": "diesel", "power_kw": 165, "years": {"start": 2004, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation/200248/", "note": "ADAC dates VW Phaeton V6 TDI DPF 4MOTION Tiptronic (4-Sitzer) (11/04 - 05/07) and lists 2967 cc and 165 kW."}]},
+        {"displacement_l": 4.9, "fuel": "diesel", "power_kw": 230, "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation/997249/", "note": "ADAC dates VW Phaeton lang V10 TDI 4MOTION Tiptronic (4-Sitzer) (10/03 - 10/06) and lists 4921 cc and 230 kW."}]},
+        {"displacement_l": 3, "fuel": "diesel", "power_kw": 171, "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation-facelift/210266/", "note": "ADAC dates VW Phaeton lang V6 TDI DPF 4MOTION Tiptronic (4-Sitzer) (05/07 - 04/08) and lists 2967 cc and 171 kW."}]},
+        {"displacement_l": 3, "fuel": "diesel", "power_kw": 176, "years": {"start": 2008, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation-facelift/216640/", "note": "ADAC dates VW Phaeton lang V6 TDI 4MOTION Tiptronic (4-Sitzer) (10/08 - 05/10) and lists 2967 cc and 176 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation-facelift-2/223744/", "note": "ADAC dates VW Phaeton lang V6 TDI 4MOTION Tiptronic (4-Sitzer) (05/10 - 10/13) and lists 2967 cc and 176 kW."}]},
+        {"displacement_l": 3, "fuel": "diesel", "power_kw": 180, "years": {"start": 2013, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation-facelift-2/238785/", "note": "ADAC dates VW Phaeton lang V6 TDI 4MOTION Tiptronic (4-Sitzer) (10/13 - 08/15) and lists 2967 cc and 180 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/phaeton/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -2890,6 +3050,11 @@
       "years": {"start": 2017, "end": 2024},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 110, "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/ii/282437/", "note": "ADAC dates the original Tiguan Allspace 1968 cc 110 kW TDI."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 110, "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.volkswagen-newsroom.com/en/the-new-tiguan-allspace-test-drives-7543/technical-data-7556", "note": "Volkswagen publishes the facelift Allspace 2.0 TDI outputs and displacement."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 147, "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.volkswagen-newsroom.com/en/the-new-tiguan-allspace-test-drives-7543/technical-data-7556", "note": "Volkswagen publishes the facelift Allspace 2.0 TDI outputs and displacement."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/ii/282437/", "note": "ADAC dates the original Tiguan Allspace diesel to 2017."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/ii-facelift/326952/", "note": "Dated German-market Allspace diesel through 2024."},
@@ -2902,6 +3067,11 @@
       "years": {"start": 2021, "end": 2021},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol", "power_kw": 110, "years": {"start": 2021, "end": 2021}, "source": [{"url": "https://www.volkswagen-newsroom.com/en/the-new-tiguan-allspace-test-drives-7543/technical-data-7556", "note": "Volkswagen documents the 1498 cc 110 kW TSI at launch."}]},
+        {"displacement_l": 2, "fuel": "petrol", "power_kw": 140, "years": {"start": 2021, "end": 2021}, "source": [{"url": "https://www.volkswagen-newsroom.com/en/the-new-tiguan-allspace-test-drives-7543/technical-data-7556", "note": "Volkswagen lists the two 1984 cc TSI Allspace outputs."}]},
+        {"displacement_l": 2, "fuel": "petrol", "power_kw": 180, "years": {"start": 2021, "end": 2021}, "source": [{"url": "https://www.volkswagen-newsroom.com/en/the-new-tiguan-allspace-test-drives-7543/technical-data-7556", "note": "Volkswagen lists the two 1984 cc TSI Allspace outputs."}]}
+      ],
       "source": [
         {"url": "https://www.volkswagen-newsroom.com/en/press-releases/the-new-tiguan-allspace-available-to-order-now-7170", "note": "Volkswagen documents German-market facelift petrol variants in 2021."}
       ]
@@ -2926,6 +3096,14 @@
       "years": {"start": 2002, "end": 2010},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.2, "fuel": "petrol", "power_kw": 162, "years": {"start": 2002, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i/995316/", "note": "ADAC dates VW Touareg V6 4MOTION Tiptronic (07/02 - 06/04) and lists 3189 cc and 162 kW."}]},
+        {"displacement_l": 4.2, "fuel": "petrol", "power_kw": 228, "years": {"start": 2003, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i/996054/", "note": "ADAC dates VW Touareg V8 4MOTION Tiptronic (06/03 - 11/06) and lists 4172 cc and 228 kW."}]},
+        {"displacement_l": 3.2, "fuel": "petrol", "power_kw": 177, "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i/999253/", "note": "ADAC dates VW Touareg V6 4MOTION Tiptronic (06/04 - 12/05) and lists 3189 cc and 177 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i/272872/", "note": "ADAC dates VW Touareg V6 Kong 4MOTION Tiptronic (12/05 - 05/06) and lists 3189 cc and 177 kW."}]},
+        {"displacement_l": 6, "fuel": "petrol", "power_kw": 331, "years": {"start": 2004, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i/200623/", "note": "ADAC dates VW Touareg W12 Sport Edition 4MOTION Tiptronic (10/04 - 11/06) and lists 5998 cc and 331 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i-facelift/211984/", "note": "ADAC dates VW Touareg W12 Individual 4MOTION Tiptronic (10/07 - 02/10) and lists 5998 cc and 331 kW."}]},
+        {"displacement_l": 3.6, "fuel": "petrol", "power_kw": 206, "years": {"start": 2006, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i-facelift/207930/", "note": "ADAC dates VW Touareg V6 FSI 4MOTION Tiptronic (11/06 - 11/08) and lists 3597 cc and 206 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i-facelift/216779/", "note": "ADAC dates VW Touareg V6 FSI 4MOTION Tiptronic (11/08 - 02/10) and lists 3597 cc and 206 kW."}]},
+        {"displacement_l": 4.2, "fuel": "petrol", "power_kw": 257, "years": {"start": 2006, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i-facelift/207931/", "note": "ADAC dates VW Touareg V8 FSI 4MOTION Tiptronic (11/06 - 02/10) and lists 4163 cc and 257 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -2937,6 +3115,14 @@
       "years": {"start": 2004, "end": 2010},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 2.5, "fuel": "diesel", "power_kw": 128, "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i/996726/", "note": "ADAC dates VW Touareg R5 TDI 4MOTION Tiptronic (10/03 - 05/06) and lists 2461 cc and 128 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i-facelift/207934/", "note": "ADAC dates VW Touareg TDI DPF 4MOTION Tiptronic (11/06 - 11/08) and lists 2461 cc and 128 kW."}]},
+        {"displacement_l": 4.9, "fuel": "diesel", "power_kw": 230, "years": {"start": 2004, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i/200922/", "note": "ADAC dates VW Touareg V10 TDI DPF 4MOTION Tiptronic (11/04 - 11/06) and lists 4921 cc and 230 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i-facelift/207937/", "note": "ADAC dates VW Touareg V10 TDI 4MOTION Tiptronic (11/06 - 02/10) and lists 4921 cc and 230 kW."}]},
+        {"displacement_l": 3, "fuel": "diesel", "power_kw": 165, "years": {"start": 2006, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i-facelift/207936/", "note": "ADAC dates VW Touareg V6 TDI DPF 4MOTION Tiptronic (11/06 - 10/07) and lists 2967 cc and 165 kW."}]},
+        {"displacement_l": 3, "fuel": "diesel", "power_kw": 176, "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i-facelift/211950/", "note": "ADAC dates VW Touareg V6 TDI DPF 4MOTION Tiptronic (10/07 - 11/08) and lists 2967 cc and 176 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i-facelift/216783/", "note": "ADAC dates VW Touareg V6 TDI 4MOTION Tiptronic (11/08 - 02/10) and lists 2967 cc and 176 kW."}]},
+        {"displacement_l": 4.9, "fuel": "diesel", "power_kw": 258, "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i-facelift/211951/", "note": "ADAC dates VW Touareg R50 4MOTION Tiptronic (10/07 - 02/10) and lists 4921 cc and 258 kW."}]},
+        {"displacement_l": 3, "fuel": "diesel", "power_kw": 165, "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i-facelift/218798/", "note": "ADAC dates VW Touareg V6 TDI BMT 4MOTION Tiptronic (04/09 - 02/10) and lists 2967 cc and 165 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -2948,6 +3134,13 @@
       "years": {"start": 2010, "end": 2018},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 3, "fuel": "diesel", "power_kw": 150, "years": {"start": 2010, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/ii/224234/", "note": "ADAC dates VW Touareg V6 TDI BMT 4MOTION Tiptronic (10/10 - 08/14) and lists 2967 cc and 150 kW."}]},
+        {"displacement_l": 3, "fuel": "diesel", "power_kw": 176, "years": {"start": 2010, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/ii/226994/", "note": "ADAC dates VW Touareg V6 TDI BMT Exclusive 4MOTION Tiptronic (12/10 - 04/11) and lists 2967 cc and 176 kW."}]},
+        {"displacement_l": 4.1, "fuel": "diesel", "power_kw": 250, "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/ii/226995/", "note": "ADAC dates VW Touareg V8 TDI Exclusive 4MOTION Tiptronic (12/10 - 08/14) and lists 4134 cc and 250 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/ii-facelift/242782/", "note": "ADAC dates VW Touareg V8 TDI Exclusive 4MOTION Tiptronic (08/14 - 06/15) and lists 4134 cc and 250 kW."}]},
+        {"displacement_l": 3, "fuel": "diesel", "power_kw": 180, "years": {"start": 2011, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/ii/230199/", "note": "ADAC dates VW Touareg V6 TDI BMT Terrain Tech Exclusive 4MOTION Tiptronic (10/11 - 08/14) and lists 2967 cc and 180 kW."}]},
+        {"displacement_l": 3, "fuel": "diesel", "power_kw": 193, "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/ii-facelift/242781/", "note": "ADAC dates VW Touareg Terrain Tech V6 TDI SCR BMT Exclusive 4MOTION Tiptronic (08/14 - 02/18) and lists 2967 cc and 193 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -2959,6 +3152,9 @@
       "years": {"start": 2010, "end": 2013},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.6, "fuel": "petrol", "power_kw": 206, "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/ii/226991/", "note": "ADAC dates VW Touareg V6 FSI BMT Exclusive 4MOTION Tiptronic (12/10 - 06/13) and lists 3597 cc and 206 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -2969,6 +3165,9 @@
       "years": {"start": 2010, "end": 2015},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 3, "fuel": "petrol-hybrid", "power_kw": 279, "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/ii/226992/", "note": "ADAC dates VW Touareg V6 TSI Hybrid Exclusive 4MOTION Tiptronic (12/10 - 08/14) and lists 2995 cc and 279 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/ii-facelift/242774/", "note": "ADAC dates VW Touareg V6 TSI Hybrid 4MOTION Tiptronic (08/14 - 06/15) and lists 2995 cc and 279 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/touareg/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -3192,6 +3391,16 @@
       "years": {"start": 2007, "end": 2015},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.9, "fuel": "diesel", "power_kw": 62, "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://de.wikipedia.org/wiki/VW_T5/T6", "note": "The pre-update T5 engine history documents the 1896 cc TDI outputs."}]},
+        {"displacement_l": 1.9, "fuel": "diesel", "power_kw": 75, "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://de.wikipedia.org/wiki/VW_T5/T6", "note": "The pre-update T5 engine history documents the 1896 cc TDI outputs."}]},
+        {"displacement_l": 2.5, "fuel": "diesel", "power_kw": 96, "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://de.wikipedia.org/wiki/VW_T5/T6", "note": "The pre-update T5 engine history documents the 2461 cc TDI outputs."}]},
+        {"displacement_l": 2.5, "fuel": "diesel", "power_kw": 128, "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://de.wikipedia.org/wiki/VW_T5/T6", "note": "The pre-update T5 engine history documents the 2461 cc TDI outputs."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 62, "years": {"start": 2009, "end": 2015}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2019/07/VW-T5-Transporter-2009-GER.pdf", "note": "German Volkswagen technical brochure lists the facelift 1968 cc Transporter diesel engines."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 75, "years": {"start": 2009, "end": 2015}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2019/07/VW-T5-Transporter-2009-GER.pdf", "note": "German Volkswagen technical brochure lists the facelift 1968 cc Transporter diesel engines."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 103, "years": {"start": 2009, "end": 2015}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2019/07/VW-T5-Transporter-2009-GER.pdf", "note": "German Volkswagen technical brochure lists the facelift 1968 cc Transporter diesel engines."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 132, "years": {"start": 2009, "end": 2015}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2019/07/VW-T5-Transporter-2009-GER.pdf", "note": "German Volkswagen technical brochure lists the facelift 1968 cc Transporter diesel engines."}]}
+      ],
       "source": [
         {"url": "https://de.wikipedia.org/wiki/VW_T5/T6", "note": "T5 German commercial-van diesel range and T6 transition; earlier class dates not inferred."}
       ]
@@ -3202,6 +3411,17 @@
       "years": {"start": 2015, "end": 2024},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 62, "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0360-vw-t6-2015-2024-diesel-bericht.pdf", "note": "ADAC dates the original 62 kW TDI through the 2019 change to 66 kW."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 75, "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://nfz.vwpress.ch/sites/default/files/media/vwn_weltpremiere_vw_t6_d.pdf", "note": "Volkswagen documents the original 75 kW 2.0 TDI; ADAC confirms it was still available in the revised 2018 range."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 110, "years": {"start": 2015, "end": 2024}, "source": [{"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0360-vw-t6-2015-2024-diesel-bericht.pdf", "note": "ADAC lists the 110 kW 1968 cc TDI in both the T6 and T6.1."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 150, "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0360-vw-t6-2015-2024-diesel-bericht.pdf", "note": "ADAC lists the original 150 kW TDI and its replacement in October 2018."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 84, "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0360-vw-t6-2015-2024-diesel-bericht.pdf", "note": "ADAC dates the 84 kW TDI from December 2016 and lists it in the outgoing T6."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 146, "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0360-vw-t6-2015-2024-diesel-bericht.pdf", "note": "ADAC dates the 146 kW TDI from October 2018 to its February 2021 replacement."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 66, "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0360-vw-t6-2015-2024-diesel-bericht.pdf", "note": "ADAC reports that the 66 kW TDI replaced the 62 kW engine at the T6.1 facelift."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 81, "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://www.volkswagen-comerciales.es/comunicacion/2020/06/11/icono-de-ultima-generacion-actualizacion-de-la-gama-t6/", "note": "Volkswagen Spain lists the 81 kW TDI specifically in both Transporter and Caravelle."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 150, "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0360-vw-t6-2015-2024-diesel-bericht.pdf", "note": "ADAC documents the return of the 150 kW TDI in February 2021."}]}
+      ],
       "source": [
         {"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0360-vw-t6-2015-2024-diesel-bericht.pdf", "note": "ADAC covers the T6/T6.1 diesel Transporter series, including cargo variants."}
       ]
@@ -3212,6 +3432,11 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 81, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://de.motor1.com/news/750905/vw-transporter-caravelle-2025-marktstart/", "note": "Dated German launch reports three new Transporter and Caravelle 2.0 TDI outputs of 81, 110 and 125 kW."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 110, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://de.motor1.com/news/750905/vw-transporter-caravelle-2025-marktstart/", "note": "Dated German launch reports three new Transporter and Caravelle 2.0 TDI outputs of 81, 110 and 125 kW."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 125, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://de.motor1.com/news/750905/vw-transporter-caravelle-2025-marktstart/", "note": "Dated German launch reports three new Transporter and Caravelle 2.0 TDI outputs of 81, 110 and 125 kW."}]}
+      ],
       "source": [
         {"url": "https://de.motor1.com/news/750905/vw-transporter-caravelle-2025-marktstart/", "note": "German 2025 launch of the new Transporter and Caravelle with TDI engines."}
       ]
@@ -3222,6 +3447,12 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 85, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.electrive.net/2025/02/18/lieferstart-erste-vw-e-transporter-gehen-an-kunden/", "note": "Dated customer delivery report lists peak traction outputs for the seventh-generation electric vans, including an 85 kW option exclusive to Transporter."}]},
+        {"fuel": "electric", "power_kw": 100, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.electrive.net/2025/02/18/lieferstart-erste-vw-e-transporter-gehen-an-kunden/", "note": "Dated customer delivery report lists peak traction outputs for the seventh-generation electric vans, including an 85 kW option exclusive to Transporter."}]},
+        {"fuel": "electric", "power_kw": 160, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.electrive.net/2025/02/18/lieferstart-erste-vw-e-transporter-gehen-an-kunden/", "note": "Dated customer delivery report lists peak traction outputs for the seventh-generation electric vans, including an 85 kW option exclusive to Transporter."}]},
+        {"fuel": "electric", "power_kw": 210, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.electrive.net/2025/02/18/lieferstart-erste-vw-e-transporter-gehen-an-kunden/", "note": "Dated customer delivery report lists peak traction outputs for the seventh-generation electric vans, including an 85 kW option exclusive to Transporter."}]}
+      ],
       "source": [
         {"url": "https://www.electrive.net/2025/02/18/lieferstart-erste-vw-e-transporter-gehen-an-kunden/", "note": "German 2025 launch and first deliveries of the electric Transporter family."}
       ]
@@ -3260,6 +3491,9 @@
       "years": {"start": 2014, "end": 2016},
       "markets": ["eu"],
       "fuel": "diesel-plug-in-hybrid",
+      "engines": [
+        {"displacement_l": 0.8, "fuel": "diesel-plug-in-hybrid", "power_kw": 51, "years": {"start": 2014, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/xl1/1generation/278877/", "note": "ADAC dates VW XL1 DSG (7-Gang) (03/14 - 06/16) and lists 800 cc and 51 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/xl1/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
