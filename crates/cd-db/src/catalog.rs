@@ -3819,6 +3819,27 @@ mod tests {
                 [184.0]
             );
         }
+        let v40_d3_codes = |year| {
+            catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == "V40"
+                        && entry.markets.contains(&Market::Eu)
+                        && entry.fuel == Fuel::Diesel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| {
+                    engine.power_kw == Some(110.0)
+                        && (engine.years.start..=engine.years.end).contains(&year)
+                })
+                .filter_map(|engine| engine.code.as_deref())
+                .collect::<Vec<_>>()
+        };
+        assert_eq!(v40_d3_codes(2014), ["D5204T6"]);
+        assert_eq!(v40_d3_codes(2015), ["D5204T6", "D4204T9"]);
+        assert_eq!(v40_d3_codes(2018), ["D4204T9", "D4204T16"]);
+        assert_eq!(v40_d3_codes(2019), ["D4204T16"]);
     }
 
     #[test]
