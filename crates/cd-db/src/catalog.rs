@@ -2432,6 +2432,169 @@ mod tests {
     }
 
     #[test]
+    fn subaru_engine_variants_cover_every_catalog_year() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/subaru.json");
+        let catalog = Catalog::load(path).unwrap();
+        for entry in &catalog.entries {
+            let engines = entry.engines.as_ref().unwrap();
+            for year in entry.years.start..=entry.years.end {
+                assert!(
+                    engines
+                        .iter()
+                        .any(|e| (e.years.start..=e.years.end).contains(&year)),
+                    "{:?} {} {} {:?} {year}",
+                    entry.markets,
+                    entry.model,
+                    entry.generation,
+                    entry.fuel
+                );
+            }
+        }
+
+        let engines = |market, model: &str, generation: &str, fuel, year| {
+            catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.markets == [market]
+                        && entry.model == model
+                        && entry.generation == generation
+                        && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|e| (e.years.start..=e.years.end).contains(&year))
+                .collect::<Vec<_>>()
+        };
+
+        for (model, generation, year, expected) in [
+            (
+                "Forester",
+                "First generation",
+                1998,
+                &[(2.5, "EJ25 DOHC", 123.0)][..],
+            ),
+            (
+                "Forester",
+                "First generation",
+                1999,
+                &[(2.5, "EJ25 SOHC", 123.0)][..],
+            ),
+            (
+                "Forester",
+                "Third generation",
+                2010,
+                &[(2.5, "EJ25 SOHC", 127.0), (2.5, "EJ255", 167.0)][..],
+            ),
+            (
+                "Forester",
+                "Third generation",
+                2011,
+                &[(2.5, "FB25", 127.0), (2.5, "EJ255", 167.0)][..],
+            ),
+            (
+                "Forester",
+                "Fifth generation",
+                2025,
+                &[(2.5, "FB25", 136.0)][..],
+            ),
+            (
+                "Forester",
+                "Sixth generation",
+                2025,
+                &[(2.5, "FB25", 134.0)][..],
+            ),
+            (
+                "Legacy",
+                "Third generation",
+                2003,
+                &[(2.5, "EJ25 SOHC", 123.0)][..],
+            ),
+            (
+                "Outback",
+                "First generation",
+                1996,
+                &[(2.2, "EJ22", 101.0), (2.5, "EJ25 DOHC", 116.0)][..],
+            ),
+            (
+                "Outback",
+                "Second generation",
+                2003,
+                &[(2.5, "EJ25 SOHC", 123.0), (3.0, "EZ30", 158.0)][..],
+            ),
+            (
+                "BRZ",
+                "First generation",
+                2017,
+                &[(2.0, "FA20", 149.0), (2.0, "FA20", 153.0)][..],
+            ),
+        ] {
+            let actual = engines(Market::Us, model, generation, Fuel::Petrol, year);
+            assert_eq!(actual.len(), expected.len(), "{model} {generation} {year}");
+            for (litres, code, kw) in expected {
+                assert!(
+                    actual.iter().any(|e| e.displacement_l == Some(*litres)
+                        && e.code.as_deref() == Some(*code)
+                        && e.power_kw == Some(*kw)),
+                    "{model} {generation} {year} {code} {kw}"
+                );
+            }
+        }
+
+        for (model, generation, fuel, year, displacement, output) in [
+            (
+                "Crosstrek",
+                "First generation",
+                Fuel::PetrolHybrid,
+                2015,
+                Some(2.0),
+                119.0,
+            ),
+            (
+                "Crosstrek",
+                "Second generation",
+                Fuel::PetrolPlugInHybrid,
+                2022,
+                Some(2.0),
+                110.0,
+            ),
+            (
+                "Forester",
+                "Sixth generation",
+                Fuel::PetrolHybrid,
+                2025,
+                Some(2.5),
+                145.0,
+            ),
+            (
+                "Solterra",
+                "First generation",
+                Fuel::Electric,
+                2025,
+                None,
+                160.0,
+            ),
+        ] {
+            let actual = engines(Market::Us, model, generation, fuel, year);
+            assert_eq!(actual.len(), 1, "{model} {year}");
+            assert_eq!(actual[0].displacement_l, displacement, "{model} {year}");
+            assert_eq!(actual[0].power_kw, Some(output), "{model} {year}");
+        }
+
+        for (year, litres, code) in [(2018, 1.6, "FB16"), (2020, 2.0, "FB20")] {
+            assert!(
+                engines(Market::Eu, "Levorg", "1. Generation", Fuel::Petrol, year)
+                    .iter()
+                    .any(|e| e.displacement_l == Some(litres) && e.code.as_deref() == Some(code)),
+                "EU Levorg {year}"
+            );
+        }
+        assert!(catalog
+            .entries
+            .iter()
+            .all(|entry| { entry.markets != [Market::Us] || entry.fuel != Fuel::Diesel }));
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();
