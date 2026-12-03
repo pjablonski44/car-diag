@@ -4297,6 +4297,8 @@ mod tests {
             (Eu, "500e", Electric, 2025, &[70.0, 87.0]),
             (Eu, "600", Electric, 2025, &[115.0]),
             (Eu, "600", PetrolHybrid, 2025, &[81.0, 107.0]),
+            (Eu, "Doblò", Diesel, 2005, &[62.0, 77.0, 88.0]),
+            (Eu, "Doblò", Diesel, 2006, &[62.0, 77.0, 88.0]),
             (Eu, "Doblò", Diesel, 2024, &[75.0, 96.0]),
             (Eu, "Doblò", Petrol, 2024, &[81.0]),
             (Eu, "Doblò", Electric, 2024, &[100.0]),
