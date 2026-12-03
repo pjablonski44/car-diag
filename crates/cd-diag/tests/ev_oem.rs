@@ -21,6 +21,7 @@ const ENYAQ: &str = "skoda-enyaq-2021";
 const BORN: &str = "cupra-born-2022";
 const LEON: &str = "seat-leon-2018";
 const DUSTER: &str = "dacia-duster-2018";
+const PEUGEOT_208: &str = "peugeot-208-2021";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -597,6 +598,36 @@ fn duster_decodes_pinned_2018_engine_replies() {
     }
 }
 
+#[test]
+fn peugeot_208_decodes_pinned_2021_engine_replies() {
+    for (response, expected) in [
+        (&b"6880562D4210D42\r>"[..], 3.394),
+        (&b"6880562D4212BF6\r>"[..], 11.254),
+    ] {
+        assert_capture(
+            PEUGEOT_208,
+            "engine",
+            (0x6a8, 0x688),
+            0xd421,
+            response,
+            &[("A/C pressure", expected, "bar")],
+        );
+    }
+    for (response, expected) in [
+        (&b"6880562D78A0694\r>"[..], 13.15625),
+        (&b"6880562D78A06F9\r>"[..], 13.94531),
+    ] {
+        assert_capture(
+            PEUGEOT_208,
+            "engine",
+            (0x6a8, 0x688),
+            0xd78a,
+            response,
+            &[("Service battery voltage", expected, "V")],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -633,8 +664,25 @@ fn assert_capture(
 #[test]
 fn capture_backed_overlays_reject_live_use_at_lookup_and_target_selection() {
     for selector in [
-        IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF, ZOE, CORSA, OUTBACK, CX5, WRANGLER, SIERRA, RAM, Q4,
-        ENYAQ, BORN, LEON, DUSTER,
+        IONIQ5,
+        BOLT,
+        MACH_E,
+        EV6,
+        EQB,
+        LEAF,
+        ZOE,
+        CORSA,
+        OUTBACK,
+        CX5,
+        WRANGLER,
+        SIERRA,
+        RAM,
+        Q4,
+        ENYAQ,
+        BORN,
+        LEON,
+        DUSTER,
+        PEUGEOT_208,
     ] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error

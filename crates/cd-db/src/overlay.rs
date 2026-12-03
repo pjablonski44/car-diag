@@ -232,6 +232,7 @@ const BUNDLED: &[&str] = &[
     include_str!("../overlays/cupra-born-2022.json"),
     include_str!("../overlays/seat-leon-2018.json"),
     include_str!("../overlays/dacia-duster-2018.json"),
+    include_str!("../overlays/peugeot-208-2021.json"),
 ];
 
 pub fn bundled() -> &'static [Overlay] {

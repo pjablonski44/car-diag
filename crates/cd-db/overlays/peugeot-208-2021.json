@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "peugeot-208-2021",
+  "vehicle": {
+    "make": "Peugeot",
+    "model": "208",
+    "year": 2021,
+    "engine": "Engine variant unverified"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb MY2021 Peugeot 208 command support: https://github.com/OBDb/peugeot-208/blob/bdb80348b89e7e88561d0c51eaf91af9b67944cc/tests/test_cases/2021/command_support.yaml. Market, engine variant and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "engine",
+      "name": "Engine diagnostic ECU",
+      "bus": "hs-can",
+      "request_id": 1704,
+      "response_id": 1672,
+      "dids": [
+        {
+          "did": 54305,
+          "description": "A/C pressure",
+          "hints": ["This is the reported air-conditioning circuit pressure, not a pressure command."],
+          "source": "OBDb MY2021 capture: https://github.com/OBDb/peugeot-208/blob/bdb80348b89e7e88561d0c51eaf91af9b67944cc/tests/test_cases/2021/commands/6A8.688.22D421%7Cfc%3D1.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "A/C pressure", "unit": "bar", "offset": 0, "width": 2, "scale": 0.001, "bias": 0}
+          ]
+        },
+        {
+          "did": 55178,
+          "description": "Service battery voltage",
+          "hints": ["This is the reported service battery voltage, not a charging setpoint."],
+          "source": "OBDb MY2021 capture: https://github.com/OBDb/peugeot-208/blob/bdb80348b89e7e88561d0c51eaf91af9b67944cc/tests/test_cases/2021/commands/6A8.688.22D78A%7Cfc%3D1.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Service battery voltage", "unit": "V", "offset": 0, "width": 2, "scale": 0.0078125, "bias": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}
