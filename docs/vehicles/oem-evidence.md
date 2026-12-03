@@ -77,7 +77,7 @@ Same order as the [catalog ranking](brands.md). **Definitions** means a public m
 | 20 | Dacia | Definitions: [Spring](https://github.com/OBDb/dacia-Spring) and [Duster](https://github.com/OBDb/Dacia-Duster); prefer a model-specific reply over Renault platform inference or a [DDT4All][ddt] label. |
 | 21 | Ram | Definitions: [1500](https://github.com/OBDb/Ram-1500) includes `0x21` and `0x22`; do not assume Jeep routing or unrestricted gateway access. |
 | 22 | Volvo | Limited: [Volvo TIS/VIDA](https://tis.volvocars.biz/) for procedures; the checked [EX30](https://github.com/OBDb/Volvo-EX30) enhanced signal set had no commands. |
-| 23 | Lexus | Limited for LBX: [TechDoc][lexus-tech] and equipment evidence, but no model-specific wire decoder found; GA-B is only a research lead. |
+| 23 | Lexus | Model-year captures: [2024 NX](#2024-lexus-nx), simulator-only. LBX remains limited to [TechDoc][lexus-tech] and equipment evidence, without a model-specific wire decoder. |
 | 24 | Opel | Definitions: [Corsa-e](https://github.com/OBDb/VauxhallOpel-Corsa-e); distinguish Stellantis EV evidence from older GM-era Opel. |
 | 25 | Citroën | Limited model definitions: [ë-C4 X](https://github.com/OBDb/Citroen-eC4-X) had one command in the inspected set; use [Stellantis service info][stellantis] rather than importing Peugeot coverage. |
 | 26 | Fiat | Model-year captures: [2022 500e](#2022-fiat-500e); simulator-only, with market and powertrain variant unverified. See also [MultiECUScan's model/ECU matrix](https://www.multiecuscan.net/SupportedVehiclesList.aspx). |
@@ -323,6 +323,15 @@ The [2023 Volkswagen ID.4 overlay](../../crates/cd-db/overlays/volkswagen-id4-20
 
 - **CLI:** `car-diag-cli --sim uds read 2603 --overlay volkswagen-id4-2023 --ecu climate`; use `260A` for outside temperature.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `volkswagen-id4-2023`, `climate`, and `2603` or `260A`.
+
+### 2024 Lexus NX
+
+The [2024 Lexus NX overlay](../../crates/cd-db/overlays/lexus-nx-2024.json) reads the hybrid control ECU with UDS `0x22` over 11-bit physical CAN `0x7D2 → 0x7DA`, with no separate ISO-TP address byte. The [pinned NX signalset](https://github.com/OBDb/Lexus-NX/blob/77702f7fa9c55833186ba51f678ee6581024e7d1/signalsets/v3/default.json) defines DID `1040` as transaxle oil temperature (data byte at offset 2 minus 40 °C) and DID `10B2` as inverter coolant temperature (data byte at offset 0 minus 40 °C).
+
+[MY2024 command support](https://github.com/OBDb/Lexus-NX/blob/77702f7fa9c55833186ba51f678ee6581024e7d1/tests/test_cases/2024/command_support.yaml) lists both reads. The tests replay all six single-frame NX replies for these DIDs. The simulator shares the existing synthetic hybrid-control replies with the Corolla Cross; the NX decoder is backed by Lexus captures, not Toyota captures. The evidence does not identify market, trim, exact powertrain (including NX 350h versus NX 450h+), ECU software, bitrate, or diagnostic-port access. It does not establish applicability to other model years or Lexus models. Live use is blocked; no hardware was tested and no writes were added.
+
+- **CLI:** `car-diag-cli --sim uds read 1040 --overlay lexus-nx-2024 --ecu hybrid`; use `10B2` for inverter coolant temperature.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `lexus-nx-2024`, `hybrid`, and `1040` or `10B2`.
 
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair

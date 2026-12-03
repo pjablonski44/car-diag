@@ -729,6 +729,22 @@ mod tests {
                 " °C",
                 22.0,
             ),
+            (
+                "lexus-nx-2024",
+                "hybrid",
+                0x1040,
+                "Transaxle oil temperature: ",
+                " °C",
+                50.0,
+            ),
+            (
+                "lexus-nx-2024",
+                "hybrid",
+                0x10b2,
+                "Inverter coolant temperature: ",
+                " °C",
+                40.0,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,
