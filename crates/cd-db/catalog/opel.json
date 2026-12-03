@@ -1555,8 +1555,9 @@
       "markets": ["eu"],
       "fuel": "electric",
       "engines": [
+        {"fuel": "electric", "power_kw": 100, "years": {"start": 2020, "end": 2021}, "source": [{"url": "https://www.media.stellantis.com/de-de/opel/press/ab-sofort-bestellbar-elektrischer-opel-vivaro-e-bereits-ab-26-650-euro-mit-umweltbonus", "note": "Opel specifies 100 kW for the original Vivaro-e without publishing a motor code."}]},
         {"fuel": "electric", "power_kw": 100, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.media.stellantis.com/em-en/opel/press/all-rounder-with-style-the-new-opel-vivaro", "note": "Opel rates the facelift Vivaro Electric at 100 kW, with 50 or 75 kWh batteries."}]},
-        {"code": "ZK01", "fuel": "electric", "power_kw": 100, "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vivaro/c/327988/", "note": "ADAC lists ZK01 and 100 kW for the 50 kWh Vivaro Electric (11/22–01/24); Opel published the same installed traction output at launch in 2020."}]},
+        {"code": "ZK01", "fuel": "electric", "power_kw": 100, "years": {"start": 2022, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vivaro/c/327988/", "note": "ADAC lists ZK01 and 100 kW for the 50 kWh Vivaro Electric (11/22–01/24)."}]},
         {"code": "ZK02", "fuel": "electric", "power_kw": 100, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vivaro/c-facelift/350800/", "note": "ADAC lists ZK02 and 100 kW for the Vivaro Kombi from September 2025."}]}
       ],
       "source": [
@@ -1753,7 +1754,9 @@
       "markets": ["eu"],
       "fuel": "electric",
       "engines": [
-        {"code": "ZK01", "fuel": "electric", "power_kw": 100, "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/zafira-life/v/315131/", "note": "ADAC lists ZK01 and 100 kW for the pre-facelift Zafira-e Life M (01/21–05/22); Opel reports the same output for the original range."}]},
+        {"fuel": "electric", "power_kw": 100, "years": {"start": 2020, "end": 2020}, "source": [{"url": "https://www.media.stellantis.com/de-de/opel/press/ab-sofort-bestellbar-neuer-elektrischer-opel-zafira-e-life-ab-45-825-euro-mit-umweltbonus", "note": "Opel specifies 100 kW for the original Zafira-e Life without publishing a motor code."}]},
+        {"code": "ZK01", "fuel": "electric", "power_kw": 100, "years": {"start": 2021, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/zafira-life/v/315131/", "note": "ADAC lists ZK01 and 100 kW for the pre-facelift Zafira-e Life M (01/21–05/22)."}]},
+        {"fuel": "electric", "power_kw": 100, "years": {"start": 2023, "end": 2023}, "source": [{"url": "https://www.media.stellantis.com/de-de/opel/press/ab-sofort-bestellbar-neuer-elektrischer-opel-zafira-e-life-ab-45-825-euro-mit-umweltbonus", "note": "The original Zafira-e Life family uses 100 kW traction; a 2023 motor identifier is not corroborated."}]},
         {"code": "ZK02", "fuel": "electric", "power_kw": 100, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/zafira-life/v-facelift/336372/", "note": "ADAC technical data (07/24–ongoing) for Opel Zafira Electric list code ZK02, 100 kW system output."}]}
       ],
       "source": [

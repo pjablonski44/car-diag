@@ -4034,6 +4034,32 @@ mod tests {
             [83.0]
         );
         assert_eq!(powers("Vectra", "C", Fuel::Petrol, 2002), [108.0]);
+        for (model, generation, year, code) in [
+            ("Vivaro", "C", 2020, None),
+            ("Vivaro", "C", 2021, None),
+            ("Vivaro", "C", 2022, Some("ZK01")),
+            ("Zafira Life", "V", 2020, None),
+            ("Zafira Life", "V", 2021, Some("ZK01")),
+            ("Zafira Life", "V", 2022, Some("ZK01")),
+            ("Zafira Life", "V", 2023, None),
+        ] {
+            let codes: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model
+                        && entry.generation == generation
+                        && entry.fuel == Fuel::Electric
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| {
+                    engine.power_kw == Some(100.0)
+                        && (engine.years.start..=engine.years.end).contains(&year)
+                })
+                .map(|engine| engine.code.as_deref())
+                .collect();
+            assert_eq!(codes, [code], "{model} {year}");
+        }
         assert!(catalog.entries.iter().any(|entry| {
             entry.model == "Corsa"
                 && entry.generation == "D"
