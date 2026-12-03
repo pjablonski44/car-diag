@@ -194,6 +194,15 @@ The replay tests use one pinned MY2022 reply per wheel. The source does not iden
 - **CLI:** `car-diag-cli --sim uds read 5005 --overlay gmc-sierra-1500-2022 --ecu bcm`. Choose `5006`, `5007`, or `5008` for the other wheels.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `gmc-sierra-1500-2022`, `bcm`, and a DID from `5005` through `5008`.
 
+## Thirteenth bundled overlay: 2022 Ram 1500
+
+The [2022 Ram 1500 overlay](../../crates/cd-db/overlays/ram-1500-2022.json) uses only UDS `0x22` reads from the powertrain control module at physical CAN `0x7E0 → 0x7E8`. DID `069E` reports variable valve timing oil pressure (first data byte × 4 kPa), and DID `14B1` reports filtered throttle inlet air temperature (second data byte − 64 °C). The [pinned OBDb signalset](https://github.com/OBDb/Ram-1500/blob/e9549f3740bbd1bc039edf2f172d2b8c24ce9ff9/signalsets/v3/default.json) defines both layouts, and [MY2022 command support](https://github.com/OBDb/Ram-1500/blob/e9549f3740bbd1bc039edf2f172d2b8c24ce9ff9/tests/test_cases/2022/command_support.yaml) lists both addressed reads.
+
+The replay tests reproduce four pinned MY2022 replies, including zero and nonzero pressure and two distinct temperatures. The source does not identify the market, trim, engine variant, ECU software, or diagnostic-port access conditions. The overlay does not establish support for the Ram 1500 Classic, other engines, or other model years. Live use is blocked and no hardware was tested.
+
+- **CLI:** `car-diag-cli --sim uds read 069E --overlay ram-1500-2022 --ecu engine`; use `14B1` for temperature.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `ram-1500-2022`, `engine`, and `069E` or `14B1`.
+
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
 [gts]: https://www.techdoc-toyota.com/api/diagnostic-tools/resource/td4-assets/diagnostic-tools/software-file/7/GTS+%20Independent%20User%20Guide.pdf
