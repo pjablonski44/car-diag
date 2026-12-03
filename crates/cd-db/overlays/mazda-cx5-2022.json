@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "mazda-cx5-2022",
+  "vehicle": {
+    "make": "Mazda",
+    "model": "CX-5",
+    "year": 2022,
+    "engine": "Engine variant unverified"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb MY2022 Mazda CX-5 captures: https://github.com/OBDb/mazda-CX-5/tree/a05eb56eff8980e67a626adb5b0d3a6c8af144d4/tests/test_cases/2022. Market, engine variant and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "engine",
+      "name": "Engine diagnostic endpoint",
+      "bus": "hs-can",
+      "request_id": 2016,
+      "response_id": 2024,
+      "dids": [
+        {
+          "did": 2327,
+          "description": "Throttle position sensor 1 signal voltage",
+          "hints": ["This is the reported sensor signal in volts, not throttle opening in percent."],
+          "source": "OBDb MY2022 capture: https://github.com/OBDb/mazda-CX-5/blob/a05eb56eff8980e67a626adb5b0d3a6c8af144d4/tests/test_cases/2022/commands/7E0.7E8.220917.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Throttle position sensor 1 voltage", "unit": "V", "offset": 0, "width": 2, "scale": 0.001, "bias": 0}
+          ]
+        },
+        {
+          "did": 2328,
+          "description": "Throttle position sensor 2 signal voltage",
+          "hints": ["This reads the second throttle position signal, not accelerator pedal position."],
+          "source": "OBDb MY2022 capture: https://github.com/OBDb/mazda-CX-5/blob/a05eb56eff8980e67a626adb5b0d3a6c8af144d4/tests/test_cases/2022/commands/7E0.7E8.220918.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Throttle position sensor 2 voltage", "unit": "V", "offset": 0, "width": 2, "scale": 0.001, "bias": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}

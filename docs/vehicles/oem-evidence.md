@@ -167,6 +167,15 @@ The replay tests use four MY2013 replies. The source does not identify the marke
 - **CLI:** `car-diag-cli --sim uds read 10E7 --overlay subaru-outback-2013 --ecu engine`. Read `0005` for coolant temperature.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `subaru-outback-2013`, `engine`, and `0005` or `10E7`.
 
+## Tenth bundled overlay: 2022 Mazda CX-5
+
+The [2022 CX-5 overlay](../../crates/cd-db/overlays/mazda-cx5-2022.json) uses only UDS `0x22` reads over physical 11-bit CAN `0x7E0 → 0x7E8`. DIDs `0917` and `0918` report the two throttle position sensor voltages, not throttle opening or accelerator pedal position. Each decoder reads an unsigned 16-bit big-endian count after the SID and DID echo and divides it by 1000 to get volts. The [pinned OBDb signalset](https://github.com/OBDb/mazda-CX-5/blob/a05eb56eff8980e67a626adb5b0d3a6c8af144d4/signalsets/v3/default.json) supplies both decoders, and the [MY2022 command support file](https://github.com/OBDb/mazda-CX-5/blob/a05eb56eff8980e67a626adb5b0d3a6c8af144d4/tests/test_cases/2022/command_support.yaml) lists both addressed requests.
+
+The replay tests use four MY2022 replies. The source does not identify the market, engine variant, ECU software or diagnostic-port access conditions. The overlay is blocked outside simulation and does not imply support for other CX-5 years or engines. No hardware was tested by this project.
+
+- **CLI:** `car-diag-cli --sim uds read 0917 --overlay mazda-cx5-2022 --ecu engine`. Read `0918` for the second sensor.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `mazda-cx5-2022`, `engine`, and `0917` or `0918`.
+
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
 [gts]: https://www.techdoc-toyota.com/api/diagnostic-tools/resource/td4-assets/diagnostic-tools/software-file/7/GTS+%20Independent%20User%20Guide.pdf

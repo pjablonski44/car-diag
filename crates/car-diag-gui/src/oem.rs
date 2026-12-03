@@ -533,6 +533,14 @@ mod tests {
                 " °C",
                 93.0,
             ),
+            (
+                "mazda-cx5-2022",
+                "engine",
+                0x0917,
+                "Throttle position sensor 1 voltage: ",
+                " V",
+                0.64,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,
