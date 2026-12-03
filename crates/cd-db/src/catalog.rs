@@ -1694,6 +1694,58 @@ mod tests {
     }
 
     #[test]
+    fn mercedes_benz_us_v8_and_v12_families_are_not_merged_by_badge() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/mercedes-benz.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (model, generation, year, expected) in [
+            ("G-Class", "W463", 2015, &[("M157", 5.5), ("M273", 5.5)][..]),
+            ("G-Class", "W463", 2016, &[("M157", 5.5), ("M279", 6.0)][..]),
+            (
+                "SL",
+                "R230",
+                2009,
+                &[("M273", 5.5), ("M275", 5.5), ("M275", 6.0), ("M275", 6.0)][..],
+            ),
+            ("SLK", "R171", 2010, &[("M113", 5.4)][..]),
+            ("SLK", "R172", 2012, &[("M152", 5.5)][..]),
+            (
+                "CL-Class",
+                "C216",
+                2009,
+                &[("M273", 5.5), ("M275", 5.5), ("M275", 6.0)][..],
+            ),
+            (
+                "S-Class",
+                "222 series",
+                2015,
+                &[("M157", 5.5), ("M277", 6.0), ("M279", 6.0)][..],
+            ),
+        ] {
+            let mut variants = Vec::new();
+            for engine in catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.markets == [Market::Us]
+                        && entry.model == model
+                        && entry.generation == generation
+                        && entry.fuel == Fuel::Petrol
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+            {
+                if let Some(displacement @ (5.4 | 5.5 | 6.0)) = engine
+                    .displacement_l
+                    .filter(|_| (engine.years.start..=engine.years.end).contains(&year))
+                {
+                    variants.push((engine.code.as_deref().unwrap_or_default(), displacement));
+                }
+            }
+            variants.sort_by(|a, b| a.0.cmp(b.0).then(a.1.total_cmp(&b.1)));
+            assert_eq!(variants, expected, "{model} {generation} {year}");
+        }
+    }
+
+    #[test]
     fn mercedes_benz_engine_variants_preserve_sourced_years_and_outputs() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/mercedes-benz.json");
         let catalog = Catalog::load(path).unwrap();
