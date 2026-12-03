@@ -65,7 +65,7 @@ Same order as the [catalog ranking](brands.md). **Definitions** means a public m
 | 8 | Nissan | Definitions: [LEAF](https://github.com/OBDb/nissan-LEAF), with both `0x21` and `0x22` entries; identify service and pack generation before choosing a read. |
 | 9 | BMW | Model-year captures: [2021 i3](#2021-bmw-i3); simulator-only. Use [BMW AOS](https://aos.bmwgroup.com/) for exact-build service information; do not infer routing for other models. |
 | 10 | Mercedes-Benz | Definitions: [EQB](https://github.com/OBDb/Mercedes-Benz-EQB); use exact-build XENTRY information to check transport and access. |
-| 11 | Tesla | Limited: [Model 3 OEM manual](https://service.tesla.com/docs/Model3/ServiceManual/en-us/) and [opendbc](https://github.com/commaai/opendbc); passive messages and service screens are not a public UDS decoder. |
+| 11 | Tesla | Blocked: the [Model 3/Y CAN definitions](https://github.com/joshwardell/model3dbc) describe passive telemetry, and [diagnostic tooling](https://github.com/outlandnish/tm3diag) does not supply a model-year-attributed UDS `0x22` request/reply and matching decoder. |
 | 12 | Audi | Definitions: [Q4 e-tron](https://github.com/OBDb/audi-Q4-e-tron); validate Audi ECU/revision even where signals match VW MEB. |
 | 13 | Jeep | Definitions: [Wrangler](https://github.com/OBDb/jeep-Wrangler); confirm model year and allowed read access through its gateway. |
 | 14 | Subaru | Definitions: [Outback](https://github.com/OBDb/subaru-Outback); [FreeSSM](https://github.com/Comer352L/FreeSSM) covers older systems, not modern UDS interchangeability. |
@@ -77,14 +77,14 @@ Same order as the [catalog ranking](brands.md). **Definitions** means a public m
 | 20 | Dacia | Definitions: [Spring](https://github.com/OBDb/dacia-Spring) and [Duster](https://github.com/OBDb/Dacia-Duster); prefer a model-specific reply over Renault platform inference or a [DDT4All][ddt] label. |
 | 21 | Ram | Definitions: [1500](https://github.com/OBDb/Ram-1500) includes `0x21` and `0x22`; do not assume Jeep routing or unrestricted gateway access. |
 | 22 | Volvo | Limited: [Volvo TIS/VIDA](https://tis.volvocars.biz/) for procedures; the checked [EX30](https://github.com/OBDb/Volvo-EX30) enhanced signal set had no commands. |
-| 23 | Lexus | Model-year captures: [2024 NX](#2024-lexus-nx), simulator-only. LBX remains limited to [TechDoc][lexus-tech] and equipment evidence, without a model-specific wire decoder. |
+| 23 | Lexus | Model-year captures: [2024 NX](#2024-lexus-nx), simulator-only. [2025 LBX](#2025-lexus-lbx--europe) blocked: no LBX-specific public diagnostic request/reply or wire decoder; tool and equipment coverage do not establish either. |
 | 24 | Opel | Definitions: [Corsa-e](https://github.com/OBDb/VauxhallOpel-Corsa-e); distinguish Stellantis EV evidence from older GM-era Opel. |
-| 25 | Citroën | Limited model definitions: [ë-C4 X](https://github.com/OBDb/Citroen-eC4-X) had one command in the inspected set; use [Stellantis service info][stellantis] rather than importing Peugeot coverage. |
+| 25 | Citroën | Blocked: the [ë-C4 X SOC definition](https://github.com/OBDb/Citroen-eC4-X) has no model-year replay fixture, the [posted ë-C4-family trace](https://github.com/meatpiHQ/wican-fw/issues/788#issuecomment-4692982134) lacks model-year attribution, and [2024 Jumper fixtures](https://github.com/OBDb/Citroen-Jumper/tree/main/tests/test_cases/2024) are standard OBD-II Mode `01`, not OEM UDS `0x22`. |
 | 26 | Fiat | Model-year captures: [2022 500e](#2022-fiat-500e); simulator-only, with market and powertrain variant unverified. See also [MultiECUScan's model/ECU matrix](https://www.multiecuscan.net/SupportedVehiclesList.aspx). |
 | 27 | SEAT | Definitions: [Leon](https://github.com/OBDb/Seat-Leon) and [Ross-Tech measurements][ross]; select a specific MQB generation rather than a shared address list. |
 | 28 | Cupra | Definitions: [Born](https://github.com/OBDb/Cupra-Born); check Cupra-specific revision and authorized route; shared MEB is not validation. |
 | 29 | Buick | Definitions: [Envision](https://github.com/OBDb/Buick-Envision) and [GM service portal][gm]; align market/build, not Chevrolet ECU names. |
-| 30 | Suzuki | Limited model definitions: [Swift](https://github.com/OBDb/Suzuki-Swift) has a small `0x21` set; [SZ Viewer](https://malykh.com/soft/sz-viewer/) documents tool support, not a modern UDS map. |
+| 30 | Suzuki | Blocked: the model-year enhanced replies found for [Swift](https://github.com/OBDb/Suzuki-Swift), [Jimny](https://github.com/OBDb/Suzuki-Jimny), [SX4](https://github.com/OBDb/Suzuki-SX4), and [Splash](https://github.com/OBDb/Suzuki-Splash) use KWP `0x21`, outside the UDS `0x22` overlay path. |
 
 If exact EU Cross evidence is delayed, prioritize an accessible **Bolt EV**, **Mustang Mach-E**, or **IONIQ 5/EV6** with matching public replies and owner consent rather than guessing LBX identifiers. Require a same-vehicle comparison and replay before marking any of them verified.
 
