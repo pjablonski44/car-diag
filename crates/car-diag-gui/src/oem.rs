@@ -467,16 +467,39 @@ mod tests {
     use egui_kittest::{kittest::Queryable, Harness};
 
     #[test]
-    fn ev_overlays_show_decoded_charge_in_simulation() {
+    fn ev_overlays_show_decoded_readings_in_simulation() {
         let mut adapter = Adapter::new(
             cd_sim::Vehicle::default().transport(),
             Duration::from_millis(250),
         );
         adapter.initialize().unwrap();
-        for (selector, ecu, did, expected) in [
-            ("hyundai-ioniq-5-2022", "bms", 0x0105, 72.0),
-            ("chevrolet-bolt-ev-2017", "hpcm2", 0x8334, 80.0),
-            ("ford-mustang-mach-e-2021", "becm", 0x4845, 62.0),
+        let charge = "Displayed state of charge: ";
+        for (selector, ecu, did, prefix, suffix, expected) in [
+            ("hyundai-ioniq-5-2022", "bms", 0x0105, charge, " %", 72.0),
+            (
+                "chevrolet-bolt-ev-2017",
+                "hpcm2",
+                0x8334,
+                charge,
+                " %",
+                80.0,
+            ),
+            (
+                "ford-mustang-mach-e-2021",
+                "becm",
+                0x4845,
+                charge,
+                " %",
+                62.0,
+            ),
+            (
+                "kia-ev6-2022",
+                "bms",
+                0x0106,
+                "A/C compressor speed: ",
+                " rpm",
+                1200.0,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,
@@ -489,14 +512,14 @@ mod tests {
             );
             result.unwrap();
             assert!(rows.iter().any(|row| row.contains("unverified")));
-            let charge: f64 = rows
+            let reading: f64 = rows
                 .iter()
-                .find_map(|row| row.strip_prefix("Displayed state of charge: "))
-                .and_then(|row| row.strip_suffix(" %"))
+                .find_map(|row| row.strip_prefix(prefix))
+                .and_then(|row| row.strip_suffix(suffix))
                 .unwrap()
                 .parse()
                 .unwrap();
-            assert!((charge - expected).abs() < 1e-9, "{rows:?}");
+            assert!((reading - expected).abs() < 1e-9, "{rows:?}");
         }
     }
 

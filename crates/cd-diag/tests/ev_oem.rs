@@ -6,6 +6,7 @@ use std::time::Duration;
 const IONIQ5: &str = "hyundai-ioniq-5-2022";
 const BOLT: &str = "chevrolet-bolt-ev-2017";
 const MACH_E: &str = "ford-mustang-mach-e-2021";
+const EV6: &str = "kia-ev6-2022";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -112,6 +113,39 @@ fn mach_e_becm_decodes_pinned_2021_replies() {
     }
 }
 
+#[test]
+fn ev6_bms_decodes_pinned_2022_multiframe_replies() {
+    let pack = b"7EC103E620101EFFBE7\r\
+7EC21EF792040047F00\r\
+7EC22FB8A1DA3131010\r\
+7EC23121113110034C6\r\
+7EC24AFC44200008300\r\
+7EC2501F1D00001EB04\r\
+7EC260001751C000167\r\
+7EC27FB0161A9B90002\r\
+7EC28F8000000000BB8\r>";
+    let compressor = b"7EC102662010617F811\r\
+7EC2100040003000000\r\
+7EC2200005E7C000000\r\
+7EC230000000400EA00\r\
+7EC2400000000000000\r\
+7EC2500000000AAAAAA\r>";
+    assert_capture(
+        EV6,
+        "bms",
+        0x0101,
+        pack,
+        &[("Battery DC voltage", 758.7, "V")],
+    );
+    assert_capture(
+        EV6,
+        "bms",
+        0x0106,
+        compressor,
+        &[("A/C compressor speed", 1880.0, "rpm")],
+    );
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -146,7 +180,7 @@ fn assert_capture(
 
 #[test]
 fn ev_overlays_reject_live_use_at_lookup_and_target_selection() {
-    for selector in [IONIQ5, BOLT, MACH_E] {
+    for selector in [IONIQ5, BOLT, MACH_E, EV6] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error
             .to_string()

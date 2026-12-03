@@ -113,6 +113,15 @@ Four pinned single-frame replies are replayed in the shared EV integration test,
 - **CLI:** `car-diag-cli --sim uds read 4801 --overlay ford-mustang-mach-e-2021 --ecu becm`. Read `4845` for displayed charge.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `ford-mustang-mach-e-2021`, `becm`, and `4801` or `4845`.
 
+## Fourth bundled overlay: 2022 Kia EV6
+
+The [2022 EV6 overlay](../../crates/cd-db/overlays/kia-ev6-2022.json) uses physical CAN `0x7E4 → 0x7EC` and UDS `0x22` only. It reads DC pack voltage from `0101` (unsigned 16-bit big-endian ÷ 10) and observed A/C compressor speed from `0106` (unsigned byte × 20 rpm). Both use byte offset 12 after the positive response SID and DID echo. The [pinned Kia signalset](https://github.com/OBDb/Kia-EV6/blob/e409e865570157e61f471cf38fccca10360f28e0/signalsets/v3/default.json) documents the fields, and its [MY2022 command support](https://github.com/OBDb/Kia-EV6/blob/e409e865570157e61f471cf38fccca10360f28e0/tests/test_cases/2022/command_support.yaml) lists both commands.
+
+The selected `0101` reply is from the Kia capture set and is byte-distinct from the pinned Hyundai MY2022 replies despite the shared pack-voltage layout. The Kia set also contains seven positive `0106` replies; there is no corresponding fixture in the pinned Hyundai MY2022 set. The shared EV test replays one Kia reply for each DID. This is EV6 model-year evidence, not an extrapolation from IONIQ 5, but it does not establish market, battery variant, ECU software, or DLC access conditions. No hardware was tested by this project; the overlay remains simulator-only.
+
+- **CLI:** `car-diag-cli --sim uds read 0101 --overlay kia-ev6-2022 --ecu bms`. Read `0106` for observed compressor speed.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `kia-ev6-2022`, `bms`, and `0101` or `0106`.
+
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
 [gts]: https://www.techdoc-toyota.com/api/diagnostic-tools/resource/td4-assets/diagnostic-tools/software-file/7/GTS+%20Independent%20User%20Guide.pdf
