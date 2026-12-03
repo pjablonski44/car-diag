@@ -613,6 +613,14 @@ mod tests {
                 " V",
                 13.5,
             ),
+            (
+                "buick-encore-2021",
+                "engine",
+                0x1154,
+                "Calculated engine oil temperature: ",
+                " °C",
+                90.0,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,

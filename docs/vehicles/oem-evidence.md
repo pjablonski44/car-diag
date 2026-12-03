@@ -257,6 +257,15 @@ The replay tests use two MY2021 Peugeot 208 single-frame replies per DID. The so
 - **CLI:** `car-diag-cli --sim uds read D78A --overlay peugeot-208-2021 --ecu engine`; use `D421` for A/C pressure.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `peugeot-208-2021`, `engine`, and `D421` or `D78A`.
 
+## Twentieth bundled overlay: 2021 Buick Encore
+
+The [2021 Buick Encore overlay](../../crates/cd-db/overlays/buick-encore-2021.json) uses only UDS `0x22` reads over physical CAN `0x7E0 → 0x7E8`. DID `1141` reports Ignition 1 voltage (unsigned byte ÷ 10 V). DID `1154` reports calculated engine oil temperature (unsigned byte − 40 °C), not a direct sensor measurement. The [pinned Encore OBDb signalset](https://github.com/OBDb/Buick-Encore/blob/2927f41a648dd65bdb15df7429ada275cc4fec41/signalsets/v3/default.json) defines both decoders, and [MY2021 command support](https://github.com/OBDb/Buick-Encore/blob/2927f41a648dd65bdb15df7429ada275cc4fec41/tests/test_cases/2021/command_support.yaml) lists both addressed reads.
+
+The replay tests use two MY2021 Encore replies per DID. The source does not identify market, trim, ECU software, diagnostic-port access, or which engine variant was captured. The catalog lists both LUV and LE2 for US MY2021; it does not establish diagnostic applicability to either. The captures do not establish compatibility with the Encore GX. Live use is blocked, no hardware was tested, and no writes were added.
+
+- **CLI:** `car-diag-cli --sim uds read 1141 --overlay buick-encore-2021 --ecu engine`; use `1154` for calculated oil temperature.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `buick-encore-2021`, `engine`, and `1141` or `1154`.
+
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
 [gts]: https://www.techdoc-toyota.com/api/diagnostic-tools/resource/td4-assets/diagnostic-tools/software-file/7/GTS+%20Independent%20User%20Guide.pdf
