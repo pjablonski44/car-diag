@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "kia-ev6-2022",
+  "vehicle": {
+    "make": "Kia",
+    "model": "EV6",
+    "year": 2022,
+    "engine": "Battery electric (CV)"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb 2022 Kia EV6 captured replies: https://github.com/OBDb/Kia-EV6/tree/e409e865570157e61f471cf38fccca10360f28e0/tests/test_cases/2022. Market, pack variant, and ECU calibration are unverified.",
+  "ecus": [
+    {
+      "id": "bms",
+      "name": "High-voltage battery management system",
+      "bus": "hs-can",
+      "request_id": 2020,
+      "response_id": 2028,
+      "dids": [
+        {
+          "did": 257,
+          "description": "High-voltage battery DC pack voltage",
+          "hints": ["Pack voltage depends on charge and operating conditions; it does not identify the battery variant."],
+          "source": "OBDb MY2022 Kia EV6 capture: https://github.com/OBDb/Kia-EV6/blob/e409e865570157e61f471cf38fccca10360f28e0/tests/test_cases/2022/commands/7E4.7EC.220101%7Cfc%3D1.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Battery DC voltage", "unit": "V", "offset": 12, "width": 2, "scale": 0.1, "bias": 0}
+          ]
+        },
+        {
+          "did": 262,
+          "description": "A/C compressor speed reported by the BMS",
+          "hints": ["This is an observed speed, not a command to run the compressor."],
+          "source": "OBDb MY2022 Kia EV6 capture: https://github.com/OBDb/Kia-EV6/blob/e409e865570157e61f471cf38fccca10360f28e0/tests/test_cases/2022/commands/7E4.7EC.220106%7Cfc%3D1.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "A/C compressor speed", "unit": "rpm", "offset": 12, "width": 1, "scale": 20, "bias": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}

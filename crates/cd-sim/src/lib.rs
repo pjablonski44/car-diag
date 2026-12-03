@@ -268,6 +268,12 @@ impl Vehicle {
                 "228334" => Some(vec![0x62, 0x83, 0x34, 0xcc]),
                 "224801" => Some(vec![0x62, 0x48, 0x01, 0x75, 0x30]),
                 "224845" => Some(vec![0x62, 0x48, 0x45, 0x7c]),
+                "220106" => {
+                    let mut reply = vec![0; 38];
+                    reply[..3].copy_from_slice(&[0x62, 0x01, 0x06]);
+                    reply[15] = 60;
+                    Some(reply)
+                }
                 _ => None,
             };
         }
