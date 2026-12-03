@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "jeep-wrangler-2020",
+  "vehicle": {
+    "make": "Jeep",
+    "model": "Wrangler",
+    "year": 2020,
+    "engine": "Engine variant unverified"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb MY2020 Jeep Wrangler captures: https://github.com/OBDb/jeep-Wrangler/tree/0ca984b9ab562d34b3089fac08018701220d703c/tests/test_cases/2020. Market, engine variant, ECU software and gateway access are unverified.",
+  "ecus": [
+    {
+      "id": "engine",
+      "name": "Engine diagnostic endpoint",
+      "bus": "hs-can",
+      "request_id": 2016,
+      "response_id": 2024,
+      "dids": [
+        {
+          "did": 299,
+          "description": "Modeled catalyst temperature",
+          "hints": ["The ECU reports a modeled temperature, not a direct sensor measurement."],
+          "source": "OBDb MY2020 capture: https://github.com/OBDb/jeep-Wrangler/blob/0ca984b9ab562d34b3089fac08018701220d703c/tests/test_cases/2020/commands/7E0.7E8.22012B.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Modeled catalyst temperature", "unit": "°C", "offset": 0, "width": 2, "scale": 1, "bias": 0}
+          ]
+        },
+        {
+          "did": 5588,
+          "description": "Low-temperature charge-air coolant pump speed",
+          "hints": ["This reports pump speed; it does not command the pump."],
+          "source": "OBDb MY2020 capture: https://github.com/OBDb/jeep-Wrangler/blob/0ca984b9ab562d34b3089fac08018701220d703c/tests/test_cases/2020/commands/7E0.7E8.2215D4.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Charge-air coolant pump speed", "unit": "rpm", "offset": 0, "width": 2, "scale": 1, "bias": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}

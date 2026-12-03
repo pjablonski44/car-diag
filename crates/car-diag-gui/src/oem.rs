@@ -541,6 +541,14 @@ mod tests {
                 " V",
                 0.64,
             ),
+            (
+                "jeep-wrangler-2020",
+                "engine",
+                0x15d4,
+                "Charge-air coolant pump speed: ",
+                " rpm",
+                2400.0,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,
