@@ -540,18 +540,20 @@
     {
       "model": "Impreza",
       "generation": "Third generation",
-      "years": {"start": 2008, "end": 2011},
+      "years": {"start": 2008, "end": 2014},
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
         {"code": "EJ25 SOHC", "displacement_l": 2.5, "power_kw": 127, "fuel": "petrol", "years": {"start": 2008, "end": 2011}, "source": [{"url": "https://www.cars.com/research/subaru-impreza-2011/specs/", "note": "US market: naturally aspirated 2.5i; 2457 cc; 170 hp."}]},
         {"code": "EJ255", "displacement_l": 2.5, "power_kw": 167, "fuel": "petrol", "years": {"start": 2008, "end": 2008}, "source": [{"url": "https://media.subaru.com/newsrelease.do?id=35", "note": "US market: initial third-generation Impreza WRX turbo; 2457 cc; 224 hp."}]},
-        {"code": "EJ255", "displacement_l": 2.5, "power_kw": 198, "fuel": "petrol", "years": {"start": 2009, "end": 2011}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/06/Subaru-Impreza-WRXSTi-2009-USA.pdf", "note": "US market: revised Impreza WRX turbo; 2457 cc; 265 hp."}]},
-        {"code": "EJ257", "displacement_l": 2.5, "power_kw": 227, "fuel": "petrol", "years": {"start": 2008, "end": 2011}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/06/Subaru-Impreza-WRXSTi-2011-USA.pdf", "note": "US market: Impreza WRX STI high-output turbo; 2457 cc; 305 hp."}]}
+        {"code": "EJ255", "displacement_l": 2.5, "power_kw": 198, "fuel": "petrol", "years": {"start": 2009, "end": 2014}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/06/Subaru-Impreza-WRXSTi-2009-USA.pdf", "note": "US market: revised Impreza WRX turbo; 2457 cc; 265 hp."}, {"url": "https://media.subaru.com/pressrelease/225/1/2012-subaru-wrx-sti-press-kit", "note": "Subaru retained the previous platform and 265 hp turbo for the MY2012 Impreza WRX."}, {"url": "https://media.subaru.com/pressrelease/469/1/subaru-announces-pricing-2014-wrx-wrx-sti", "note": "US pricing confirms the outgoing WRX remained available for MY2014."}]},
+        {"code": "EJ257", "displacement_l": 2.5, "power_kw": 227, "fuel": "petrol", "years": {"start": 2008, "end": 2014}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/06/Subaru-Impreza-WRXSTi-2011-USA.pdf", "note": "US market: Impreza WRX STI high-output turbo; 2457 cc; 305 hp."}, {"url": "https://media.subaru.com/pressrelease/366/1/2013-subaru-wrx-sti-press-kit", "note": "Subaru confirms the carryover 305 hp turbo and retained four- and five-door body styles for MY2013."}, {"url": "https://media.subaru.com/pressrelease/469/1/subaru-announces-pricing-2014-wrx-wrx-sti", "note": "US pricing confirms the outgoing WRX STI remained available for MY2014."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Impreza AWD, Impreza Wagon/Outback SPT AWD, Impreza Wagon/Outback Sport)."},
-        {"url": "https://www.cars.com/research/subaru-impreza/", "note": "US nameplate and series history."}
+        {"url": "https://www.cars.com/research/subaru-impreza/", "note": "US nameplate and series history."},
+        {"url": "https://media.subaru.com/pressrelease/225/1/2012-subaru-wrx-sti-press-kit", "note": "Subaru distinguishes the carryover WRX from the redesigned MY2012 Impreza."},
+        {"url": "https://media.subaru.com/pressrelease/469/1/subaru-announces-pricing-2014-wrx-wrx-sti", "note": "US manufacturer pricing confirms WRX and WRX STI availability through MY2014 before the redesign."}
       ]
     },
     {
@@ -561,9 +563,7 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "FB20", "displacement_l": 2.0, "power_kw": 110, "fuel": "petrol", "years": {"start": 2012, "end": 2016}, "source": [{"url": "https://media.subaru.com/pressrelease/532/1/2014-subaru-impreza-press-kit", "note": "US market: fourth-generation Impreza 2.0 naturally aspirated boxer; 1995 cc; 148 hp."}]},
-        {"code": "EJ255", "displacement_l": 2.5, "power_kw": 198, "fuel": "petrol", "years": {"start": 2012, "end": 2014}, "source": [{"url": "https://media.subaru.com/pressrelease/469/1/subaru-announces-pricing-2014-wrx-wrx-sti", "note": "US market: outgoing Impreza-based WRX; 2457 cc; 265 hp."}]},
-        {"code": "EJ257", "displacement_l": 2.5, "power_kw": 227, "fuel": "petrol", "years": {"start": 2012, "end": 2014}, "source": [{"url": "https://media.subaru.com/pressrelease/469/1/subaru-announces-pricing-2014-wrx-wrx-sti", "note": "US market: outgoing Impreza-based WRX STI; 2457 cc; 305 hp."}]}
+        {"code": "FB20", "displacement_l": 2.0, "power_kw": 110, "fuel": "petrol", "years": {"start": 2012, "end": 2016}, "source": [{"url": "https://media.subaru.com/pressrelease/532/1/2014-subaru-impreza-press-kit", "note": "US market: fourth-generation Impreza 2.0 naturally aspirated boxer; 1995 cc; 148 hp."}, {"url": "https://media.subaru.com/pressrelease/321/1/2012-subaru-impreza-press-kit", "note": "Subaru identifies the naturally aspirated 2.0 L sedan and hatchback as the new fourth-generation Impreza for MY2012."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Impreza AWD, Impreza Sport AWD, Impreza Wagon AWD)."},

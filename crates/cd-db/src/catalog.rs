@@ -2588,6 +2588,43 @@ mod tests {
                 "EU Levorg {year}"
             );
         }
+        for year in 2012..=2014 {
+            let carryovers = engines(
+                Market::Us,
+                "Impreza",
+                "Third generation",
+                Fuel::Petrol,
+                year,
+            );
+            assert_eq!(carryovers.len(), 2, "third-generation Impreza {year}");
+            for (code, power) in [("EJ255", 198.0), ("EJ257", 227.0)] {
+                assert!(
+                    carryovers
+                        .iter()
+                        .any(|engine| engine.code.as_deref() == Some(code)
+                            && engine.displacement_l == Some(2.5)
+                            && engine.power_kw == Some(power)),
+                    "third-generation Impreza {year} {code}"
+                );
+            }
+            let redesigned = engines(
+                Market::Us,
+                "Impreza",
+                "Fourth generation",
+                Fuel::Petrol,
+                year,
+            );
+            assert_eq!(redesigned.len(), 1, "fourth-generation Impreza {year}");
+            assert_eq!(redesigned[0].code.as_deref(), Some("FB20"));
+        }
+        assert!(engines(
+            Market::Us,
+            "Impreza",
+            "Third generation",
+            Fuel::Petrol,
+            2015
+        )
+        .is_empty());
         assert!(catalog
             .entries
             .iter()
