@@ -7,6 +7,7 @@ const IONIQ5: &str = "hyundai-ioniq-5-2022";
 const BOLT: &str = "chevrolet-bolt-ev-2017";
 const MACH_E: &str = "ford-mustang-mach-e-2021";
 const EV6: &str = "kia-ev6-2022";
+const EQB: &str = "mercedes-benz-eqb-2024";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -45,7 +46,7 @@ fn ioniq5_bms_decodes_pinned_2022_multiframe_replies() {
             &[("Displayed state of charge", 36.5, "%")][..],
         ),
     ] {
-        assert_capture(IONIQ5, "bms", did, response, expected);
+        assert_capture(IONIQ5, "bms", (0x7e4, 0x7ec), did, response, expected);
     }
 }
 
@@ -77,7 +78,14 @@ fn bolt_hpcm2_decodes_pinned_2017_replies() {
             100.0,
         ),
     ] {
-        assert_capture(BOLT, "hpcm2", did, response, &[(label, value, "%")]);
+        assert_capture(
+            BOLT,
+            "hpcm2",
+            (0x7e4, 0x7ec),
+            did,
+            response,
+            &[(label, value, "%")],
+        );
     }
 }
 
@@ -109,7 +117,14 @@ fn mach_e_becm_decodes_pinned_2021_replies() {
             100.0,
         ),
     ] {
-        assert_capture(MACH_E, "becm", did, response, &[(label, value, "%")]);
+        assert_capture(
+            MACH_E,
+            "becm",
+            (0x7e4, 0x7ec),
+            did,
+            response,
+            &[(label, value, "%")],
+        );
     }
 }
 
@@ -133,6 +148,7 @@ fn ev6_bms_decodes_pinned_2022_multiframe_replies() {
     assert_capture(
         EV6,
         "bms",
+        (0x7e4, 0x7ec),
         0x0101,
         pack,
         &[("Battery DC voltage", 758.7, "V")],
@@ -140,15 +156,60 @@ fn ev6_bms_decodes_pinned_2022_multiframe_replies() {
     assert_capture(
         EV6,
         "bms",
+        (0x7e4, 0x7ec),
         0x0106,
         compressor,
         &[("A/C compressor speed", 1880.0, "rpm")],
     );
 }
 
+#[test]
+fn eqb_decodes_pinned_2024_battery_replies() {
+    for (did, response, label, value, unit) in [
+        (
+            0x6050,
+            &b"7ED056260501B83\r>"[..],
+            "Pack state of charge",
+            70.43,
+            "%",
+        ),
+        (
+            0x6050,
+            &b"7ED0562605022AC\r>"[..],
+            "Pack state of charge",
+            88.76,
+            "%",
+        ),
+        (
+            0x6075,
+            &b"7ED056260753564\r>"[..],
+            "Battery DC voltage",
+            341.7,
+            "V",
+        ),
+        (
+            0x6075,
+            &b"7ED056260753800\r>"[..],
+            "Battery DC voltage",
+            358.4,
+            "V",
+        ),
+    ] {
+        assert_capture(
+            EQB,
+            "hv-battery",
+            (0x7e5, 0x7ed),
+            did,
+            response,
+            &[(label, value, unit)],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
+    addresses: (u32, u32),
     did: u16,
     response: &'static [u8],
     expected: &[(&str, f64, &str)],
@@ -167,7 +228,7 @@ fn assert_capture(
     adapter.initialize().unwrap();
     let (target, definition) = read_target(&overlay, ecu, did, true).unwrap();
     assert_eq!(target.bus, CanBus::HsCan);
-    assert_eq!((target.request_id, target.response_id), (0x7e4, 0x7ec));
+    assert_eq!((target.request_id, target.response_id), addresses);
     let data = adapter.uds(target).unwrap().read_did(did).unwrap();
     assert_eq!(definition.fields.len(), expected.len());
     for (field, &(label, value, unit)) in definition.fields.iter().zip(expected) {
@@ -180,7 +241,7 @@ fn assert_capture(
 
 #[test]
 fn ev_overlays_reject_live_use_at_lookup_and_target_selection() {
-    for selector in [IONIQ5, BOLT, MACH_E, EV6] {
+    for selector in [IONIQ5, BOLT, MACH_E, EV6, EQB] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error
             .to_string()

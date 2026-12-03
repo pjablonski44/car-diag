@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "mercedes-benz-eqb-2024",
+  "vehicle": {
+    "make": "Mercedes-Benz",
+    "model": "EQB",
+    "year": 2024,
+    "engine": "Battery electric"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb 2024 Mercedes-Benz EQB captured replies: https://github.com/OBDb/Mercedes-Benz-EQB/tree/e1e91c953f7c23d6d11ee0e2a7f9c511e8f16739/tests/test_cases/2024. Market, battery variant, and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "hv-battery",
+      "name": "High-voltage battery diagnostic endpoint",
+      "bus": "hs-can",
+      "request_id": 2021,
+      "response_id": 2029,
+      "dids": [
+        {
+          "did": 24656,
+          "description": "High-voltage battery state of charge",
+          "hints": ["This is a pack reading; the captures do not establish whether it matches the dashboard."],
+          "source": "OBDb MY2024 capture: https://github.com/OBDb/Mercedes-Benz-EQB/blob/e1e91c953f7c23d6d11ee0e2a7f9c511e8f16739/tests/test_cases/2024/commands/7E5.226050.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Pack state of charge", "unit": "%", "offset": 0, "width": 2, "scale": 0.01, "bias": 0}
+          ]
+        },
+        {
+          "did": 24693,
+          "description": "High-voltage battery voltage",
+          "hints": ["This is measured pack voltage, not the DC converter voltage request."],
+          "source": "OBDb MY2024 capture: https://github.com/OBDb/Mercedes-Benz-EQB/blob/e1e91c953f7c23d6d11ee0e2a7f9c511e8f16739/tests/test_cases/2024/commands/7E5.226075.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Battery DC voltage", "unit": "V", "offset": 0, "width": 2, "scale": 0.025, "bias": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}

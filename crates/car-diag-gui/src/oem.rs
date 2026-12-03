@@ -500,6 +500,14 @@ mod tests {
                 " rpm",
                 1200.0,
             ),
+            (
+                "mercedes-benz-eqb-2024",
+                "hv-battery",
+                0x6050,
+                "Pack state of charge: ",
+                " %",
+                65.0,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,
