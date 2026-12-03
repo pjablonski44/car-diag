@@ -827,6 +827,59 @@ mod tests {
     }
 
     #[test]
+    fn volkswagen_powertrain_variants_cover_every_catalog_year() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/volkswagen.json");
+        let catalog = Catalog::load(path).unwrap();
+        for entry in &catalog.entries {
+            for year in entry.years.start..=entry.years.end {
+                assert!(
+                    entry
+                        .engines
+                        .iter()
+                        .flatten()
+                        .any(|engine| (engine.years.start..=engine.years.end).contains(&year)),
+                    "{} {} {:?} {:?} {year}",
+                    entry.model,
+                    entry.generation,
+                    entry.markets,
+                    entry.fuel
+                );
+            }
+        }
+
+        for (model, fuel, year, expected) in [
+            ("ABT e-Transporter", Fuel::Electric, 2020, &[83.0][..]),
+            (
+                "Caravelle",
+                Fuel::Electric,
+                2025,
+                &[100.0, 160.0, 210.0][..],
+            ),
+            (
+                "Transporter",
+                Fuel::Electric,
+                2025,
+                &[85.0, 100.0, 160.0, 210.0][..],
+            ),
+            ("e-Golf", Fuel::Electric, 2017, &[85.0, 100.0][..]),
+            ("XL1", Fuel::DieselPlugInHybrid, 2014, &[51.0][..]),
+        ] {
+            let mut outputs: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model && entry.markets == [Market::Eu] && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .filter_map(|engine| engine.power_kw)
+                .collect();
+            outputs.sort_by(f64::total_cmp);
+            assert_eq!(outputs, expected, "{model} {year}");
+        }
+    }
+
+    #[test]
     fn loads_volkswagen_catalog() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/volkswagen.json");
         let catalog = Catalog::load(path).unwrap();
