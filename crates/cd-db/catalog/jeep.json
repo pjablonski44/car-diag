@@ -160,7 +160,7 @@
       "engines": [
         {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2019, "end": 2023}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/39892.shtml", "note": "EPA model year 2019 Cherokee FWD lists 2 L displacement."}]},
         {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2014, "end": 2021}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/34377.shtml", "note": "EPA model year 2014 Cherokee FWD lists 2.4 L displacement."}]},
-        {"code": "Tigershark MultiAir2", "displacement_l": 2.4, "power_kw": 134, "fuel": "petrol", "years": {"start": 2023, "end": 2023}, "source": [{"url": "https://www.caranddriver.com/news/a42362030/2023-jeep-cherokee-lineup-reduced/", "note": "US market: 2.4 four-cylinder returned for the final Cherokee model year; 2360 cc; 180 hp."}]},
+        {"displacement_l": 2.4, "power_kw": 134, "fuel": "petrol", "years": {"start": 2023, "end": 2023}, "source": [{"url": "https://www.caranddriver.com/news/a42362030/2023-jeep-cherokee-lineup-reduced/", "note": "Tigershark MultiAir2: US market: 2.4 four-cylinder returned for the final Cherokee model year; 2360 cc; 180 hp."}]},
         {"displacement_l": 3.2, "fuel": "petrol", "years": {"start": 2014, "end": 2022}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/34376.shtml", "note": "EPA model year 2014 Cherokee FWD lists 3.2 L displacement."}]}
       ],
       "source": [
@@ -203,7 +203,7 @@
       "fuel": "petrol",
       "engines": [
         {"code": "661", "displacement_l": 4.7, "power_kw": 170.0, "fuel": "petrol", "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/commander/wh/207760/", "note": "ADAC technical data for Jeep Commander 4.7 Sport Automatik (09/06 - 05/08); 4701 cc; 170 kW maximum output; motor code 661."}]},
-        {"code": "5.7L", "displacement_l": 5.7, "power_kw": 240.0, "fuel": "petrol", "years": {"start": 2006, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/commander/wh/206476/", "note": "ADAC technical data for Jeep Commander 5.7 Limited Automatik (05/06 - 05/08); 5654 cc; 240 kW maximum output; motor code 5.7L."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/commander/wh/214272/", "note": "ADAC technical data for Jeep Commander 5.7 Overland Automatik (05/08 - 05/09); 5654 cc; 240 kW maximum output; motor code 5.7L."}]}
+        {"displacement_l": 5.7, "power_kw": 240.0, "fuel": "petrol", "years": {"start": 2006, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/commander/wh/206476/", "note": "5.7L: ADAC technical data for Jeep Commander 5.7 Limited Automatik (05/06 - 05/08); 5654 cc; 240 kW maximum output; motor code 5.7L."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/commander/wh/214272/", "note": "ADAC technical data for Jeep Commander 5.7 Overland Automatik (05/08 - 05/09); 5654 cc; 240 kW maximum output; motor code 5.7L."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/commander/wh/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -217,7 +217,7 @@
       "fuel": "petrol",
       "engines": [
         {"displacement_l": 3.7, "fuel": "petrol", "years": {"start": 2006, "end": 2010}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22416.shtml", "note": "EPA model year 2006 Commander 2WD lists 3.7 L displacement."}]},
-        {"code": "PowerTech", "displacement_l": 4.7, "power_kw": 175, "fuel": "petrol", "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://www.cars.com/research/jeep-commander-2006/specs/", "note": "US market: earlier 4.7 PowerTech V8; 4701 cc; 235 hp."}]},
+        {"displacement_l": 4.7, "power_kw": 175, "fuel": "petrol", "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://www.cars.com/research/jeep-commander-2006/specs/", "note": "PowerTech: US market: earlier 4.7 PowerTech V8; 4701 cc; 235 hp."}]},
         {"displacement_l": 5.7, "fuel": "petrol", "years": {"start": 2006, "end": 2010}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22418.shtml", "note": "EPA model year 2006 Commander 2WD lists 5.7 L displacement."}]}
       ],
       "source": [
@@ -232,8 +232,8 @@
       "markets": ["us"],
       "fuel": "flex-fuel",
       "engines": [
-        {"code": "PowerTech", "displacement_l": 4.7, "power_kw": 175, "fuel": "flex-fuel", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=5826", "note": "US market: earlier flex-fuel 4.7 PowerTech V8; 4701 cc; 235 hp."}, {"url": "https://www.cars.com/research/jeep-commander-2007/specs/", "note": "MY2007 Commander specifications list the 235 hp 4.7 V8."}]},
-        {"code": "PowerTech dual-plug", "displacement_l": 4.7, "power_kw": 227, "fuel": "flex-fuel", "years": {"start": 2008, "end": 2009}, "source": [{"url": "https://www.auto-brochures.com/makes/Jeep/Commander/Jeep_US%20Commander_2008.pdf", "note": "US market: redesigned dual-plug flex-fuel 4.7 PowerTech V8; 4701 cc; 305 hp."}, {"url": "https://autocatalogarchive.com/wp-content/uploads/2017/03/Jeep-Commander-2009-USA.pdf", "note": "US market: MY2009 customer brochure lists the 305 hp 4.7 flex-fuel V8; 4701 cc; 305 hp."}]}
+        {"displacement_l": 4.7, "power_kw": 175, "fuel": "flex-fuel", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=5826", "note": "PowerTech: US market: earlier flex-fuel 4.7 PowerTech V8; 4701 cc; 235 hp."}, {"url": "https://www.cars.com/research/jeep-commander-2007/specs/", "note": "MY2007 Commander specifications list the 235 hp 4.7 V8."}]},
+        {"displacement_l": 4.7, "power_kw": 227, "fuel": "flex-fuel", "years": {"start": 2008, "end": 2009}, "source": [{"url": "https://www.auto-brochures.com/makes/Jeep/Commander/Jeep_US%20Commander_2008.pdf", "note": "PowerTech dual-plug: US market: redesigned dual-plug flex-fuel 4.7 PowerTech V8; 4701 cc; 305 hp."}, {"url": "https://autocatalogarchive.com/wp-content/uploads/2017/03/Jeep-Commander-2009-USA.pdf", "note": "US market: MY2009 customer brochure lists the 305 hp 4.7 flex-fuel V8; 4701 cc; 305 hp."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Commander 2WD, Commander 4WD)."},
@@ -367,7 +367,7 @@
       "fuel": "petrol",
       "engines": [
         {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2007, "end": 2017}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23989.shtml", "note": "EPA model year 2007 Compass 2WD lists 2 L displacement."}]},
-        {"code": "World Gas Engine", "displacement_l": 2.4, "power_kw": 128, "fuel": "petrol", "years": {"start": 2007, "end": 2017}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=17585", "note": "US market: first-generation Compass 2.4 dual-VVT four-cylinder; 2360 cc; 172 hp."}]}
+        {"displacement_l": 2.4, "power_kw": 128, "fuel": "petrol", "years": {"start": 2007, "end": 2017}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=17585", "note": "World Gas Engine: US market: first-generation Compass 2.4 dual-VVT four-cylinder; 2360 cc; 172 hp."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Compass 2WD, Compass 4WD, Compass FWD)."},
@@ -382,7 +382,7 @@
       "fuel": "petrol",
       "engines": [
         {"displacement_l": 2.0, "power_kw": 149, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26016", "note": "US market: Compass 2.0 turbo; replaces the 2.4 for MY2023; 1995 cc; 200 hp."}]},
-        {"code": "Tigershark MultiAir2", "displacement_l": 2.4, "power_kw": 134, "fuel": "petrol", "years": {"start": 2017, "end": 2022}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=17952", "note": "US market: second-generation Compass 2.4 MultiAir2 four-cylinder; 2360 cc; 180 hp."}]}
+        {"displacement_l": 2.4, "power_kw": 134, "fuel": "petrol", "years": {"start": 2017, "end": 2022}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=17952", "note": "Tigershark MultiAir2: US market: second-generation Compass 2.4 MultiAir2 four-cylinder; 2360 cc; 180 hp."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Compass 4WD, Compass FWD)."},
@@ -410,7 +410,7 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "Pentastar", "displacement_l": 3.6, "power_kw": 213, "fuel": "petrol", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26089", "note": "US market: Gladiator 3.6 Pentastar V6; 3604 cc; 285 hp."}]}
+        {"displacement_l": 3.6, "power_kw": 213, "fuel": "petrol", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26089", "note": "Pentastar: US market: Gladiator 3.6 Pentastar V6; 3604 cc; 285 hp."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Gladiator 4WD, Gladiator Pickup 4WD)."},
@@ -424,7 +424,7 @@
       "markets": ["us"],
       "fuel": "diesel",
       "engines": [
-        {"code": "EcoDiesel Gen 3", "displacement_l": 3.0, "power_kw": 194, "fuel": "diesel", "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25104", "note": "US market: Jeep confirms the Gladiator EcoDiesel launch in MY2021 and final FarOut edition in MY2023; 2987 cc; 260 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=21845", "note": "US market: MY2021 Gladiator EcoDiesel customer launch; 2987 cc; 260 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=24124", "note": "US market: MY2023 Gladiator EcoDiesel specification; 2987 cc; 260 hp."}]}
+        {"displacement_l": 3.0, "power_kw": 194, "fuel": "diesel", "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25104", "note": "EcoDiesel Gen 3: US market: Jeep confirms the Gladiator EcoDiesel launch in MY2021 and final FarOut edition in MY2023; 2987 cc; 260 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=21845", "note": "US market: MY2021 Gladiator EcoDiesel customer launch; 2987 cc; 260 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=24124", "note": "US market: MY2023 Gladiator EcoDiesel specification; 2987 cc; 260 hp."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Gladiator EcoDiesel 4WD, Gladiator Rubic EcoDiesel 4WD, Gladiator Rubicon EcoDiesel 4WD)."},
@@ -483,9 +483,9 @@
       "fuel": "petrol",
       "engines": [
         {"code": "661", "displacement_l": 4.7, "power_kw": 170.0, "fuel": "petrol", "years": {"start": 2005, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh/203053/", "note": "ADAC technical data for Jeep Grand Cherokee 4.7 Limited Automatik (06/05 - 10/07); 4701 cc; 170 kW maximum output; motor code 661."}]},
-        {"code": "5.7L", "displacement_l": 5.7, "power_kw": 240.0, "fuel": "petrol", "years": {"start": 2005, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh/202576/", "note": "ADAC technical data for Jeep Grand Cherokee 5.7 Limited Automatik (06/05 - 10/07); 5654 cc; 240 kW maximum output; motor code 5.7L."}]},
-        {"code": "5.7L", "displacement_l": 5.7, "power_kw": 259.0, "fuel": "petrol", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh-facelift/216097/", "note": "ADAC technical data for Jeep Grand Cherokee 5.7 V8 Overland Automatik (11/08 - 12/10); 5654 cc; 259 kW maximum output; motor code 5.7L."}]},
-        {"code": "6.1", "displacement_l": 6.1, "power_kw": 313.0, "fuel": "petrol", "years": {"start": 2006, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh-facelift/211988/", "note": "ADAC technical data for Jeep Grand Cherokee SRT-8 Automatik (10/07 - 12/10); 6063 cc; 313 kW maximum output; motor code 6.1."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh/207189/", "note": "ADAC technical data for Jeep Grand Cherokee SRT-8 Automatik (07/06 - 10/07); 6063 cc; 313 kW maximum output; motor code 6.1."}]}
+        {"displacement_l": 5.7, "power_kw": 240.0, "fuel": "petrol", "years": {"start": 2005, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh/202576/", "note": "5.7L: ADAC technical data for Jeep Grand Cherokee 5.7 Limited Automatik (06/05 - 10/07); 5654 cc; 240 kW maximum output; motor code 5.7L."}]},
+        {"displacement_l": 5.7, "power_kw": 259.0, "fuel": "petrol", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh-facelift/216097/", "note": "5.7L: ADAC technical data for Jeep Grand Cherokee 5.7 V8 Overland Automatik (11/08 - 12/10); 5654 cc; 259 kW maximum output; motor code 5.7L."}]},
+        {"displacement_l": 6.1, "power_kw": 313.0, "fuel": "petrol", "years": {"start": 2006, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh-facelift/211988/", "note": "6.1: ADAC technical data for Jeep Grand Cherokee SRT-8 Automatik (10/07 - 12/10); 6063 cc; 313 kW maximum output; motor code 6.1."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh/207189/", "note": "ADAC technical data for Jeep Grand Cherokee SRT-8 Automatik (07/06 - 10/07); 6063 cc; 313 kW maximum output; motor code 6.1."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -514,9 +514,9 @@
       "fuel": "petrol",
       "engines": [
         {"code": "G", "displacement_l": 3.6, "power_kw": 213.0, "fuel": "petrol", "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/267931/", "note": "ADAC technical data for Jeep Grand Cherokee 3.6 V6 Summit Automatik (01/17 - 08/18); 3604 cc; 213 kW maximum output; motor code G."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift/255056/", "note": "ADAC technical data for Jeep Grand Cherokee 3.6 V6 Summit Automatik (04/16 - 12/16); 3604 cc; 213 kW maximum output; motor code G."}]},
-        {"code": "5.7L", "displacement_l": 5.7, "power_kw": 259.0, "fuel": "petrol", "years": {"start": 2010, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift/236321/", "note": "ADAC technical data for Jeep Grand Cherokee 5.7 V8 Summit Automatik (06/13 - 12/16); 5654 cc; 259 kW maximum output; motor code 5.7L."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2/227283/", "note": "ADAC technical data for Jeep Grand Cherokee 5.7 V8 Overland Automatik (12/10 - 06/13); 5654 cc; 259 kW maximum output; motor code 5.7L."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/267926/", "note": "ADAC technical data for Jeep Grand Cherokee 5.7 V8 Summit Automatik (01/17 - 08/18); 5654 cc; 259 kW maximum output; motor code 5.7L."}]},
-        {"code": "6.2L", "displacement_l": 6.2, "power_kw": 522.0, "fuel": "petrol", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/296862/", "note": "ADAC technical data for Jeep Grand Cherokee 6.2 V8 Trackhawk Automatik (01/19 - 12/19); 6166 cc; 522 kW maximum output; motor code 6.2L."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/288687/", "note": "ADAC technical data for Jeep Grand Cherokee 6.2 V8 Trackhawk Automatik (05/18 - 08/18); 6166 cc; 522 kW maximum output; motor code 6.2L."}]},
-        {"code": "6.4L", "displacement_l": 6.4, "power_kw": 344.0, "fuel": "petrol", "years": {"start": 2012, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift/236322/", "note": "ADAC technical data for Jeep Grand Cherokee 6.4 V8 SRT Automatik (06/13 - 12/16); 6417 cc; 344 kW maximum output; motor code 6.4L."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/267927/", "note": "ADAC technical data for Jeep Grand Cherokee 6.4 V8 SRT Automatik (01/17 - 08/18); 6417 cc; 344 kW maximum output; motor code 6.4L."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2/232923/", "note": "ADAC technical data for Jeep Grand Cherokee 6.4 V8 SRT Automatik (06/12 - 06/13); 6417 cc; 344 kW maximum output; motor code 6.4L."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/296861/", "note": "ADAC technical data for Jeep Grand Cherokee 6.4 V8 SRT Automatik (01/19 - 12/19); 6417 cc; 344 kW maximum output; motor code 6.4L."}]}
+        {"displacement_l": 5.7, "power_kw": 259.0, "fuel": "petrol", "years": {"start": 2010, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift/236321/", "note": "5.7L: ADAC technical data for Jeep Grand Cherokee 5.7 V8 Summit Automatik (06/13 - 12/16); 5654 cc; 259 kW maximum output; motor code 5.7L."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2/227283/", "note": "ADAC technical data for Jeep Grand Cherokee 5.7 V8 Overland Automatik (12/10 - 06/13); 5654 cc; 259 kW maximum output; motor code 5.7L."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/267926/", "note": "ADAC technical data for Jeep Grand Cherokee 5.7 V8 Summit Automatik (01/17 - 08/18); 5654 cc; 259 kW maximum output; motor code 5.7L."}]},
+        {"displacement_l": 6.2, "power_kw": 522.0, "fuel": "petrol", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/296862/", "note": "6.2L: ADAC technical data for Jeep Grand Cherokee 6.2 V8 Trackhawk Automatik (01/19 - 12/19); 6166 cc; 522 kW maximum output; motor code 6.2L."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/288687/", "note": "ADAC technical data for Jeep Grand Cherokee 6.2 V8 Trackhawk Automatik (05/18 - 08/18); 6166 cc; 522 kW maximum output; motor code 6.2L."}]},
+        {"displacement_l": 6.4, "power_kw": 344.0, "fuel": "petrol", "years": {"start": 2012, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift/236322/", "note": "6.4L: ADAC technical data for Jeep Grand Cherokee 6.4 V8 SRT Automatik (06/13 - 12/16); 6417 cc; 344 kW maximum output; motor code 6.4L."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/267927/", "note": "ADAC technical data for Jeep Grand Cherokee 6.4 V8 SRT Automatik (01/17 - 08/18); 6417 cc; 344 kW maximum output; motor code 6.4L."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2/232923/", "note": "ADAC technical data for Jeep Grand Cherokee 6.4 V8 SRT Automatik (06/12 - 06/13); 6417 cc; 344 kW maximum output; motor code 6.4L."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/296861/", "note": "ADAC technical data for Jeep Grand Cherokee 6.4 V8 SRT Automatik (01/19 - 12/19); 6417 cc; 344 kW maximum output; motor code 6.4L."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -578,8 +578,8 @@
       "fuel": "petrol",
       "engines": [
         {"displacement_l": 4.0, "fuel": "petrol", "years": {"start": 1999, "end": 2004}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/15475.shtml", "note": "EPA model year 1999 Grand Cherokee 2WD lists 4 L displacement."}]},
-        {"code": "PowerTech", "displacement_l": 4.7, "power_kw": 175, "fuel": "petrol", "years": {"start": 1999, "end": 2004}, "source": [{"url": "https://wjbible.com/engine.html", "note": "US market: WJ standard-output PowerTech V8; 4701 cc; 235 hp."}]},
-        {"code": "PowerTech HO", "displacement_l": 4.7, "power_kw": 198, "fuel": "petrol", "years": {"start": 2002, "end": 2004}, "source": [{"url": "https://wjbible.com/misc/manual/04_brochure.pdf", "note": "US market: WJ high-output PowerTech V8; 4701 cc; 265 hp."}]}
+        {"displacement_l": 4.7, "power_kw": 175, "fuel": "petrol", "years": {"start": 1999, "end": 2004}, "source": [{"url": "https://wjbible.com/engine.html", "note": "PowerTech: US market: WJ standard-output PowerTech V8; 4701 cc; 235 hp."}]},
+        {"displacement_l": 4.7, "power_kw": 198, "fuel": "petrol", "years": {"start": 2002, "end": 2004}, "source": [{"url": "https://wjbible.com/misc/manual/04_brochure.pdf", "note": "PowerTech HO: US market: WJ high-output PowerTech V8; 4701 cc; 265 hp."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD)."},
@@ -594,7 +594,7 @@
       "fuel": "petrol",
       "engines": [
         {"displacement_l": 3.7, "fuel": "petrol", "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/21311.shtml", "note": "EPA model year 2005 Grand Cherokee 2WD lists 3.7 L displacement."}]},
-        {"code": "PowerTech", "displacement_l": 4.7, "power_kw": 175, "fuel": "petrol", "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://www.cars.com/research/jeep-grand_cherokee-2005/specs/", "note": "US market: earlier 4.7 PowerTech V8; 4701 cc; 235 hp."}, {"url": "https://www.cars.com/research/jeep-grand_cherokee-2006/specs/", "note": "MY2006 Grand Cherokee specifications list the 235 hp 4.7 V8."}]},
+        {"displacement_l": 4.7, "power_kw": 175, "fuel": "petrol", "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://www.cars.com/research/jeep-grand_cherokee-2005/specs/", "note": "PowerTech: US market: earlier 4.7 PowerTech V8; 4701 cc; 235 hp."}, {"url": "https://www.cars.com/research/jeep-grand_cherokee-2006/specs/", "note": "MY2006 Grand Cherokee specifications list the 235 hp 4.7 V8."}]},
         {"displacement_l": 5.7, "fuel": "petrol", "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/21419.shtml", "note": "EPA model year 2005 Grand Cherokee 4WD lists 5.7 L displacement."}]},
         {"displacement_l": 6.1, "fuel": "petrol", "years": {"start": 2006, "end": 2010}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22652.shtml", "note": "EPA model year 2006 Grand Cherokee 4WD lists 6.1 L displacement."}]}
       ],
@@ -624,8 +624,8 @@
       "markets": ["us"],
       "fuel": "flex-fuel",
       "engines": [
-        {"code": "PowerTech", "displacement_l": 4.7, "power_kw": 175, "fuel": "flex-fuel", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=5699", "note": "US market: earlier flex-fuel 4.7 PowerTech V8; 4701 cc; 235 hp."}, {"url": "https://www.cars.com/research/jeep-grand_cherokee-2007/specs/", "note": "MY2007 Grand Cherokee specifications list the 235 hp 4.7 V8."}]},
-        {"code": "PowerTech dual-plug", "displacement_l": 4.7, "power_kw": 227, "fuel": "flex-fuel", "years": {"start": 2008, "end": 2009}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=6772", "note": "US market: redesigned dual-plug flex-fuel 4.7 PowerTech V8; 4701 cc; 305 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=9033", "note": "US market: Jeep lists the 4.7 V8 as an available flex-fuel engine for MY2009."}]}
+        {"displacement_l": 4.7, "power_kw": 175, "fuel": "flex-fuel", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=5699", "note": "PowerTech: US market: earlier flex-fuel 4.7 PowerTech V8; 4701 cc; 235 hp."}, {"url": "https://www.cars.com/research/jeep-grand_cherokee-2007/specs/", "note": "MY2007 Grand Cherokee specifications list the 235 hp 4.7 V8."}]},
+        {"displacement_l": 4.7, "power_kw": 227, "fuel": "flex-fuel", "years": {"start": 2008, "end": 2009}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=6772", "note": "PowerTech dual-plug: US market: redesigned dual-plug flex-fuel 4.7 PowerTech V8; 4701 cc; 305 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=9033", "note": "US market: Jeep lists the 4.7 V8 as an available flex-fuel engine for MY2009."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD)."},
@@ -672,7 +672,7 @@
       "markets": ["us"],
       "fuel": "diesel",
       "engines": [
-        {"code": "EcoDiesel", "displacement_l": 3.0, "power_kw": 179, "fuel": "diesel", "years": {"start": 2014, "end": 2016}, "source": [{"url": "https://www.auto-brochures.com/makes/Jeep/Grand%20Chrerokee/Jeep_US%20GrandCherokee_2014-1.pdf", "note": "US market: MY2014 brochure lists the VM Motori EcoDiesel V6; 2987 cc; 240 hp."}, {"url": "https://xr793.com/wp-content/uploads/2022/08/2015-Jeep-Grand-Cherokee-v2.pdf", "note": "US market: MY2015 customer brochure lists the EcoDiesel V6; 2987 cc; 240 hp."}, {"url": "https://www.jeep.com/assets/pdf/eBrochure-Jeep_Grand_Cherokee_2016.pdf", "note": "US market: MY2016 customer brochure lists the EcoDiesel V6; 2987 cc; 240 hp."}]}
+        {"displacement_l": 3.0, "power_kw": 179, "fuel": "diesel", "years": {"start": 2014, "end": 2016}, "source": [{"url": "https://www.auto-brochures.com/makes/Jeep/Grand%20Chrerokee/Jeep_US%20GrandCherokee_2014-1.pdf", "note": "EcoDiesel: US market: MY2014 brochure lists the VM Motori EcoDiesel V6; 2987 cc; 240 hp."}, {"url": "https://xr793.com/wp-content/uploads/2022/08/2015-Jeep-Grand-Cherokee-v2.pdf", "note": "US market: MY2015 customer brochure lists the EcoDiesel V6; 2987 cc; 240 hp."}, {"url": "https://www.jeep.com/assets/pdf/eBrochure-Jeep_Grand_Cherokee_2016.pdf", "note": "US market: MY2016 customer brochure lists the EcoDiesel V6; 2987 cc; 240 hp."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD)."},
@@ -686,7 +686,7 @@
       "markets": ["us"],
       "fuel": "diesel",
       "engines": [
-        {"code": "EcoDiesel", "displacement_l": 3.0, "power_kw": 179, "fuel": "diesel", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://tflcar.com/2018/06/grand-cherokee-ecodiesel-for-sale/", "note": "US market: dealer availability of the MY2018 EcoDiesel V6 after the certification delay; 2987 cc; 240 hp."}, {"url": "https://wk2jeeps.knoxgeex.com/pdf/2019_wk2_feature_availability.pdf", "note": "US market: the MY2019 Jeep feature guide lists the EcoDiesel V6 on Limited, Overland and Summit; 2987 cc; 240 hp."}, {"url": "https://carbuzz.com/diesel-powered-jeep-grand-cherokee-is-a-fantastic-buy/", "note": "US market: retrospective reporting corroborates actual MY2019 EcoDiesel deliveries; 2987 cc; 240 hp."}]}
+        {"displacement_l": 3.0, "power_kw": 179, "fuel": "diesel", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://tflcar.com/2018/06/grand-cherokee-ecodiesel-for-sale/", "note": "EcoDiesel: US market: dealer availability of the MY2018 EcoDiesel V6 after the certification delay; 2987 cc; 240 hp."}, {"url": "https://wk2jeeps.knoxgeex.com/pdf/2019_wk2_feature_availability.pdf", "note": "US market: the MY2019 Jeep feature guide lists the EcoDiesel V6 on Limited, Overland and Summit; 2987 cc; 240 hp."}, {"url": "https://carbuzz.com/diesel-powered-jeep-grand-cherokee-is-a-fantastic-buy/", "note": "US market: retrospective reporting corroborates actual MY2019 EcoDiesel deliveries; 2987 cc; 240 hp."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD)."},
@@ -744,9 +744,9 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "Hurricane HO", "displacement_l": 3.0, "power_kw": 380, "fuel": "petrol", "years": {"start": 2022, "end": 2024}, "source": [{"url": "https://www.caranddriver.com/jeep/grand-wagoneer-2022", "note": "US market: late-production limited-run high-output Hurricane twin-turbo six; 2993 cc; 510 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=23922", "note": "US market: high-output Hurricane twin-turbo six; 2993 cc; 510 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25500", "note": "US market: high-output Hurricane is standard across the MY2024 lineup; 2993 cc; 510 hp."}]},
-        {"code": "Hurricane HO", "displacement_l": 3.0, "power_kw": 403, "fuel": "petrol", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26034", "note": "US market: updated high-output Hurricane twin-turbo six; 2993 cc; 540 hp."}]},
-        {"code": "HEMI", "displacement_l": 6.4, "power_kw": 351, "fuel": "petrol", "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=23922", "note": "US market: Grand Wagoneer 6.4 HEMI V8; 6417 cc; 471 hp."}]}
+        {"displacement_l": 3.0, "power_kw": 380, "fuel": "petrol", "years": {"start": 2022, "end": 2024}, "source": [{"url": "https://www.caranddriver.com/jeep/grand-wagoneer-2022", "note": "Hurricane HO: US market: late-production limited-run high-output Hurricane twin-turbo six; 2993 cc; 510 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=23922", "note": "US market: high-output Hurricane twin-turbo six; 2993 cc; 510 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25500", "note": "US market: high-output Hurricane is standard across the MY2024 lineup; 2993 cc; 510 hp."}]},
+        {"displacement_l": 3.0, "power_kw": 403, "fuel": "petrol", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26034", "note": "Hurricane HO: US market: updated high-output Hurricane twin-turbo six; 2993 cc; 540 hp."}]},
+        {"displacement_l": 6.4, "power_kw": 351, "fuel": "petrol", "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=23922", "note": "HEMI: US market: Grand Wagoneer 6.4 HEMI V8; 6417 cc; 471 hp."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Wagoneer 2WD, Grand Wagoneer 4WD, Grand Wagoneer L 4WD)."},
@@ -761,7 +761,7 @@
       "fuel": "petrol",
       "engines": [
         {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2003, "end": 2005}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/19076.shtml", "note": "EPA model year 2003 Liberty/Cherokee 2WD lists 2.4 L displacement."}]},
-        {"code": "PowerTech", "displacement_l": 2.4, "power_kw": 112, "fuel": "petrol", "years": {"start": 2002, "end": 2002}, "source": [{"url": "https://www.cars.com/research/jeep-liberty-2002/specs/", "note": "US market: Liberty Sport 2.4 four-cylinder; 2429 cc; 150 hp."}]},
+        {"displacement_l": 2.4, "power_kw": 112, "fuel": "petrol", "years": {"start": 2002, "end": 2002}, "source": [{"url": "https://www.cars.com/research/jeep-liberty-2002/specs/", "note": "PowerTech: US market: Liberty Sport 2.4 four-cylinder; 2429 cc; 150 hp."}]},
         {"displacement_l": 3.7, "fuel": "petrol", "years": {"start": 2002, "end": 2007}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/18097.shtml", "note": "EPA model year 2002 Liberty 2WD lists 3.7 L displacement."}]}
       ],
       "source": [
@@ -776,7 +776,7 @@
       "markets": ["us"],
       "fuel": "diesel",
       "engines": [
-        {"code": "2.8 CRD", "displacement_l": 2.8, "power_kw": 119, "fuel": "diesel", "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://www.auto-brochures.com/makes/Jeep/Liberty/Jeep_US%20Liberty_2005.pdf", "note": "US market: Liberty customer brochure lists the 2.8 CRD; 2768 cc; 160 hp."}, {"url": "https://xr793.com/wp-content/uploads/2016/11/2006-Jeep-Liberty.pdf", "note": "The MY2006 US Liberty brochure lists the 160 hp 2.8 CRD."}]}
+        {"displacement_l": 2.8, "power_kw": 119, "fuel": "diesel", "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://www.auto-brochures.com/makes/Jeep/Liberty/Jeep_US%20Liberty_2005.pdf", "note": "2.8 CRD: US market: Liberty customer brochure lists the 2.8 CRD; 2768 cc; 160 hp."}, {"url": "https://xr793.com/wp-content/uploads/2016/11/2006-Jeep-Liberty.pdf", "note": "The MY2006 US Liberty brochure lists the 160 hp 2.8 CRD."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Liberty/Cherokee 4WD)."},
@@ -940,7 +940,7 @@
       "markets": ["us"],
       "fuel": "petrol-hybrid",
       "engines": [
-        {"code": "HEMI eTorque", "displacement_l": 5.7, "power_kw": 292, "fuel": "petrol-hybrid", "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=22579", "note": "US market: Jeep rates the Wagoneer V8 fitted with 48 V eTorque at 392 hp; 5654 cc."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=24299", "note": "US market: MY2023 Wagoneer 48 V eTorque specification; 5654 cc; 392 hp."}]}
+        {"displacement_l": 5.7, "power_kw": 292, "fuel": "petrol-hybrid", "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=22579", "note": "HEMI eTorque: US market: Jeep rates the Wagoneer V8 fitted with 48 V eTorque at 392 hp; 5654 cc."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=24299", "note": "US market: MY2023 Wagoneer 48 V eTorque specification; 5654 cc; 392 hp."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wagoneer 2WD, Wagoneer 4WD)."},
@@ -954,7 +954,7 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "Hurricane SO", "displacement_l": 3.0, "power_kw": 313, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=23703", "note": "US market: standard-output Hurricane twin-turbo six introduced for Wagoneer L; 2993 cc; 420 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26032", "note": "US market: standard-output Hurricane twin-turbo six; 2993 cc; 420 hp."}]}
+        {"displacement_l": 3.0, "power_kw": 313, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=23703", "note": "Hurricane SO: US market: standard-output Hurricane twin-turbo six introduced for Wagoneer L; 2993 cc; 420 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26032", "note": "US market: standard-output Hurricane twin-turbo six; 2993 cc; 420 hp."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wagoneer 2WD, Wagoneer 4WD, Wagoneer L 2WD)."},
@@ -1014,7 +1014,7 @@
       "fuel": "petrol",
       "engines": [
         {"code": "G", "displacement_l": 3.6, "power_kw": 209.0, "fuel": "petrol", "years": {"start": 2011, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk-facelift/234274/", "note": "ADAC technical data for Jeep Wrangler 3.6 V6 Sahara Automatik (11/12 - 04/16); 3604 cc; 209 kW maximum output; motor code G."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk-facelift/255057/", "note": "ADAC technical data for Jeep Wrangler 3.6 V6 Rubicon Automatik (04/16 - 01/18); 3604 cc; 209 kW maximum output; motor code G."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk-facelift/229737/", "note": "ADAC technical data for Jeep Wrangler 3.6 V6 Sport Automatik (09/11 - 11/12); 3604 cc; 209 kW maximum output; motor code G."}]},
-        {"code": "3.8", "displacement_l": 3.8, "power_kw": 146.0, "fuel": "petrol", "years": {"start": 2007, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk/208495/", "note": "ADAC technical data for Jeep Wrangler 3.8 Sport (04/07 - 02/11); 3778 cc; 146 kW maximum output; motor code 3.8."}]}
+        {"displacement_l": 3.8, "power_kw": 146.0, "fuel": "petrol", "years": {"start": 2007, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk/208495/", "note": "3.8: ADAC technical data for Jeep Wrangler 3.8 Sport (04/07 - 02/11); 3778 cc; 146 kW maximum output; motor code 3.8."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1105,7 +1105,7 @@
       "engines": [
         {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/41763.shtml", "note": "EPA model year 2020 Wrangler 4WD lists 2 L displacement."}]},
         {"displacement_l": 3.6, "fuel": "petrol", "years": {"start": 2018, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/39685.shtml", "note": "EPA model year 2018 New Wrangler Unlimited 4WD lists 3.6 L displacement."}]},
-        {"code": "HEMI", "displacement_l": 6.4, "power_kw": 350, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26168", "note": "US market: Wrangler Rubicon 392 HEMI V8 including the MY2025 Final Edition; 6417 cc; 470 hp."}, {"url": "https://terrein.nu/wp-content/uploads/2020/11/2021JeepWranglerRubicon392Specs.pdf", "note": "US market: Jeep Rubicon 392 launch technical specifications; 6417 cc; 470 hp."}]}
+        {"displacement_l": 6.4, "power_kw": 350, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26168", "note": "HEMI: US market: Wrangler Rubicon 392 HEMI V8 including the MY2025 Final Edition; 6417 cc; 470 hp."}, {"url": "https://terrein.nu/wp-content/uploads/2020/11/2021JeepWranglerRubicon392Specs.pdf", "note": "US market: Jeep Rubicon 392 launch technical specifications; 6417 cc; 470 hp."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wrangler 2dr 4WD, Wrangler 4WD, Wrangler 4dr 4WD)."},
@@ -1136,7 +1136,7 @@
       "markets": ["us"],
       "fuel": "diesel",
       "engines": [
-        {"code": "EcoDiesel Gen 3", "displacement_l": 3.0, "power_kw": 194, "fuel": "diesel", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=24327", "note": "US market: Jeep confirms the Wrangler EcoDiesel launch in MY2020 and final FarOut edition in MY2023; 2987 cc; 260 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=21339", "note": "US market: Jeep MY2020 Wrangler EcoDiesel customer launch; 2987 cc; 260 hp."}, {"url": "https://www.edmunds.com/jeep/wrangler/2023/diesel/features-specs/", "note": "US market: Wrangler four-door diesel specifications; 2987 cc; 260 hp."}]}
+        {"displacement_l": 3.0, "power_kw": 194, "fuel": "diesel", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=24327", "note": "EcoDiesel Gen 3: US market: Jeep confirms the Wrangler EcoDiesel launch in MY2020 and final FarOut edition in MY2023; 2987 cc; 260 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=21339", "note": "US market: Jeep MY2020 Wrangler EcoDiesel customer launch; 2987 cc; 260 hp."}, {"url": "https://www.edmunds.com/jeep/wrangler/2023/diesel/features-specs/", "note": "US market: Wrangler four-door diesel specifications; 2987 cc; 260 hp."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wrangler 4dr EcoDiesel 4WD, Wrangler Rubic 4dr EcoDiesel 4WD, Wrangler Unlimited 4WD)."},

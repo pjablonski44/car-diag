@@ -257,6 +257,72 @@ mod tests {
     }
 
     #[test]
+    fn catalog_codes_exclude_descriptive_labels() {
+        let label_like = |code: &str| {
+            code.split_whitespace().any(|word| {
+                matches!(
+                    word.to_ascii_uppercase().as_str(),
+                    "AKI" | "RON" | "PZEV" | "AWD" | "RWD" | "DOHC" | "SOHC"
+                ) || word.chars().all(|c| c.is_ascii_alphabetic())
+                    && word.bytes().filter(u8::is_ascii_lowercase).count() >= 2
+                    || word.trim_end_matches('L').split_once('.').is_some_and(
+                        |(whole, fraction)| {
+                            whole.len() == 1
+                                && fraction.len() == 1
+                                && whole
+                                    .bytes()
+                                    .chain(fraction.bytes())
+                                    .all(|c| c.is_ascii_digit())
+                        },
+                    )
+            })
+        };
+        for label in [
+            "Turbo",
+            "PowerTech",
+            "Enyaq 85x AWD",
+            "EJ25 DOHC",
+            "93 AKI",
+            "98 RON",
+            "5.7L",
+        ] {
+            assert!(label_like(label), "{label}");
+        }
+        for code in [
+            "ALH",
+            "K9K E6",
+            "112 945",
+            "642.980",
+            "DV5RCd",
+            "204D4",
+            "3D3(front);3D7(rear)",
+        ] {
+            assert!(!label_like(code), "{code}");
+        }
+        let dir = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog");
+        for file in fs::read_dir(dir).unwrap() {
+            let path = file.unwrap().path();
+            if path.extension().and_then(|ext| ext.to_str()) != Some("json") {
+                continue;
+            }
+            let catalog =
+                Catalog::load(&path).unwrap_or_else(|error| panic!("{}: {error}", path.display()));
+            for entry in catalog.entries {
+                for engine in entry.engines.into_iter().flatten() {
+                    if let Some(code) = engine.code {
+                        assert!(
+                            !label_like(&code),
+                            "{} {}: {code}",
+                            catalog.make,
+                            entry.model
+                        );
+                    }
+                }
+            }
+        }
+    }
+
+    #[test]
     fn loads_toyota_catalog() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/toyota.json");
         let catalog = Catalog::load(path).unwrap();
@@ -2009,17 +2075,37 @@ mod tests {
     }
 
     #[test]
-    fn tesla_motor_variants_cover_every_catalog_year() {
+    fn tesla_motor_variants_and_vin_notes_cover_catalog_years() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/tesla.json");
         let catalog = Catalog::load(path).unwrap();
         for entry in &catalog.entries {
-            let engines = entry.engines.as_ref().unwrap();
             for year in entry.years.start..=entry.years.end {
+                let note_only = entry.markets == [Market::Us]
+                    && match entry.model.as_str() {
+                        "Model 3" => year == 2021,
+                        "Model S" => matches!(year, 2017 | 2018 | 2020),
+                        "Model X" => (2016..=2021).contains(&year),
+                        "Model Y" => matches!(year, 2023 | 2025),
+                        _ => false,
+                    };
                 assert!(
-                    engines.iter().any(|engine| {
+                    entry.engines.iter().flatten().any(|engine| {
                         engine.displacement_l.is_none()
                             && (engine.years.start..=engine.years.end).contains(&year)
-                    }),
+                    }) || note_only
+                        && entry.source.iter().any(|source| {
+                            let Some((range, note)) = source
+                                .note
+                                .strip_prefix("MY")
+                                .and_then(|note| note.split_once(": "))
+                            else {
+                                return false;
+                            };
+                            let (start, end) = range.split_once('–').unwrap_or((range, range));
+                            note.starts_with("Tesla identifies VIN position 8")
+                                && (start.parse::<u16>().unwrap()..=end.parse::<u16>().unwrap())
+                                    .contains(&year)
+                        }),
                     "{:?} {} {year}",
                     entry.markets,
                     entry.model
@@ -2319,7 +2405,16 @@ mod tests {
                 engines(Market::Us, model, generation, fuel, year)
                     .iter()
                     .any(|e| e.displacement_l == Some(litres)
-                        && e.code.as_deref() == Some(code)
+                        && if code == "OM642" {
+                            e.code.as_deref() == Some(code)
+                        } else {
+                            e.code.is_none()
+                                && e.source.iter().any(|s| {
+                                    s.note
+                                        .strip_prefix(code)
+                                        .is_some_and(|note| note.starts_with(':'))
+                                })
+                        }
                         && e.power_kw == Some(kw)),
                 "{model} {generation} {year} {code}"
             );
@@ -2531,9 +2626,11 @@ mod tests {
             let actual = engines(Market::Us, model, generation, Fuel::Petrol, year);
             assert_eq!(actual.len(), expected.len(), "{model} {generation} {year}");
             for (litres, code, kw) in expected {
+                let family = code.split_once(' ').map_or(*code, |(family, _)| family);
                 assert!(
                     actual.iter().any(|e| e.displacement_l == Some(*litres)
-                        && e.code.as_deref() == Some(*code)
+                        && e.code.as_deref() == Some(family)
+                        && (family == *code || e.source.iter().any(|s| s.note.starts_with(code)))
                         && e.power_kw == Some(*kw)),
                     "{model} {generation} {year} {code} {kw}"
                 );
@@ -2814,7 +2911,8 @@ mod tests {
             assert!(
                 engines("Enyaq", "1. Generation", Fuel::Electric, 2025)
                     .iter()
-                    .any(|engine| engine.code.as_deref() == Some(drive)
+                    .any(|engine| engine.code.is_none()
+                        && engine.source.iter().any(|s| s.note.contains(drive))
                         && engine.displacement_l.is_none()
                         && engine.power_kw == Some(210.0)),
                 "{drive}"
@@ -3139,7 +3237,7 @@ mod tests {
         for (model, year, expected) in [
             ("Hummer EV Pickup", 2022, &[746.0][..]),
             ("Hummer EV Pickup", 2025, &[425.0, 746.0][..]),
-            ("Hummer EV SUV", 2024, &[425.0, 619.0, 619.0][..]),
+            ("Hummer EV SUV", 2024, &[425.0, 619.0][..]),
             ("Hummer EV SUV", 2025, &[425.0, 619.0][..]),
             ("Sierra EV", 2024, &[562.0][..]),
             ("Sierra EV", 2025, &[481.0, 567.0][..]),
@@ -3154,19 +3252,32 @@ mod tests {
             powers.sort_by(f64::total_cmp);
             assert_eq!(powers, expected, "{model} {year}");
         }
+        let suv = engines("Hummer EV SUV", "First generation", Fuel::Electric, 2024);
+        for label in ["Edition 1", "3X"] {
+            assert!(suv.iter().any(|e| {
+                e.code.is_none()
+                    && e.power_kw == Some(619.0)
+                    && e.source.iter().any(|s| s.note.contains(label))
+            }));
+        }
         for (model, first_year) in [("Sierra 1500", 2009), ("Yukon", 2008)] {
             for year in first_year..=2013 {
                 let variants = engines(model, "GMT900", Fuel::PetrolHybrid, year);
                 assert_eq!(variants.len(), 1, "{model} {year}");
-                assert_eq!(
-                    variants[0].code.as_deref(),
-                    Some("Two-mode Hybrid (gasoline V8 rating)")
-                );
+                assert!(variants[0].code.is_none());
+                assert!(variants[0]
+                    .source
+                    .iter()
+                    .any(|s| { s.note.starts_with("Two-mode Hybrid (gasoline V8 rating):") }));
                 assert_eq!(variants[0].power_kw, Some(248.0));
             }
         }
         let eassist = engines("Sierra 1500", "K2XX", Fuel::PetrolHybrid, 2018);
-        assert_eq!(eassist[0].code.as_deref(), Some("L8B eAssist"));
+        assert_eq!(eassist[0].code.as_deref(), Some("L8B"));
+        assert!(eassist[0]
+            .source
+            .iter()
+            .any(|s| s.note.starts_with("L8B eAssist:")));
         assert_eq!(eassist[0].power_kw, None);
     }
 
@@ -3367,25 +3478,36 @@ mod tests {
         for (year, expected) in [(2005, 110.0), (2006, 112.0), (2007, 110.0)] {
             let federal = mazda3("BK", year)
                 .into_iter()
-                .filter(|engine| engine.code.as_deref() == Some("MZR 2.0"))
+                .filter(|engine| {
+                    engine.code.is_none()
+                        && engine.source.iter().any(|s| s.note.starts_with("MZR 2.0:"))
+                })
                 .map(|engine| engine.power_kw.unwrap())
                 .collect::<Vec<_>>();
             assert_eq!(federal, [expected]);
         }
         assert!(mazda3("BK", 2006).iter().any(|engine| {
-            engine.code.as_deref() == Some("MZR 2.0 PZEV") && engine.power_kw == Some(108.0)
+            engine.code.is_none()
+                && engine.power_kw == Some(108.0)
+                && engine
+                    .source
+                    .iter()
+                    .any(|s| s.note.starts_with("MZR 2.0 PZEV:"))
         }));
-        let two_litre_codes = |generation, year| {
+        let two_litre_names = |generation, year| {
             mazda3(generation, year)
                 .into_iter()
                 .filter(|engine| engine.displacement_l == Some(2.0))
-                .map(|engine| engine.code.as_deref().unwrap())
+                .map(|engine| {
+                    assert!(engine.code.is_none());
+                    engine.source[0].note.split_once(": ").unwrap().0
+                })
                 .collect::<Vec<_>>()
         };
-        assert_eq!(two_litre_codes("BL", 2011), ["MZR 2.0"]);
-        assert_eq!(two_litre_codes("BL", 2012), ["MZR 2.0", "Skyactiv-G 2.0"]);
-        assert_eq!(two_litre_codes("BP", 2022), ["Skyactiv-G 2.0"]);
-        assert!(two_litre_codes("BP", 2023).is_empty());
+        assert_eq!(two_litre_names("BL", 2011), ["MZR 2.0"]);
+        assert_eq!(two_litre_names("BL", 2012), ["MZR 2.0", "Skyactiv-G 2.0"]);
+        assert_eq!(two_litre_names("BP", 2022), ["Skyactiv-G 2.0"]);
+        assert!(two_litre_names("BP", 2023).is_empty());
 
         use Fuel::{Electric, PetrolHybrid, PetrolPlugInHybrid};
         use Market::{Eu, Us};
@@ -3449,10 +3571,11 @@ mod tests {
                 .iter()
                 .find(|engine| engine.power_kw == Some(254.0))
                 .unwrap();
-            assert_eq!(
-                high_output.code.as_deref(),
-                Some("e-Skyactiv G 3.3 Turbo S")
-            );
+            assert!(high_output.code.is_none());
+            assert!(high_output
+                .source
+                .iter()
+                .any(|s| s.note.starts_with("e-Skyactiv G 3.3 Turbo S:")));
             assert!(high_output
                 .source
                 .iter()

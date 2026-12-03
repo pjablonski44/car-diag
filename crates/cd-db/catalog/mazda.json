@@ -98,9 +98,9 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "Lima 2.3", "displacement_l": 2.3, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.cars.com/research/mazda-b2300-1997/specs/", "note": "US B-Series model-specific retail specification; 2301 cc."}]},
-        {"code": "Vulcan 3.0", "displacement_l": 3.0, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.cars.com/research/mazda-b3000-1997/specs/", "note": "US B-Series model-specific retail specification; 2986 cc."}]},
-        {"code": "Cologne 4.0 OHV", "displacement_l": 4.0, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.cars.com/research/mazda-b4000-1997/specs/", "note": "US B-Series model-specific retail specification; 4015 cc."}]}
+        {"displacement_l": 2.3, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.cars.com/research/mazda-b2300-1997/specs/", "note": "Lima 2.3: US B-Series model-specific retail specification; 2301 cc."}]},
+        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.cars.com/research/mazda-b3000-1997/specs/", "note": "Vulcan 3.0: US B-Series model-specific retail specification; 2986 cc."}]},
+        {"displacement_l": 4.0, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.cars.com/research/mazda-b4000-1997/specs/", "note": "Cologne 4.0 OHV: US B-Series model-specific retail specification; 4015 cc."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. B2300/B3000/B4000 Pickup 2WD, B2300/B3000/B4000 Pickup 4WD)."},
@@ -114,11 +114,11 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "Lima 2.5", "displacement_l": 2.5, "fuel": "petrol", "years": {"start": 1998, "end": 2001}, "source": [{"url": "https://www.cars.com/research/mazda-b2500-2001/specs/", "note": "The B2500 remained in the early 2001 lineup; 2507 cc."}]},
-        {"code": "Duratec 2.3", "displacement_l": 2.3, "fuel": "petrol", "years": {"start": 2001, "end": 2009}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/04/Mazda-B-Series-2002-USA.pdf", "note": "B2300 2.3 DOHC replaces the older 2.5; 2261 cc."}]},
-        {"code": "Vulcan 3.0", "displacement_l": 3.0, "fuel": "petrol", "years": {"start": 1998, "end": 2008}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/04/Mazda-B-Series-2002-USA.pdf", "note": "Dedicated B3000 conventional-gasoline trim; E85 is documented separately; 2986 cc."}]},
-        {"code": "Cologne 4.0 OHV", "displacement_l": 4.0, "fuel": "petrol", "years": {"start": 1998, "end": 2000}, "source": [{"url": "https://www.cars.com/research/mazda-b4000-2000/specs/", "note": "The early B4000 uses the pushrod V6; 4015 cc."}]},
-        {"code": "Cologne 4.0 SOHC", "displacement_l": 4.0, "fuel": "petrol", "years": {"start": 2001, "end": 2009}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/04/Mazda-B-Series-2002-USA.pdf", "note": "The later B4000 uses the SOHC V6; 4015 cc."}]}
+        {"displacement_l": 2.5, "fuel": "petrol", "years": {"start": 1998, "end": 2001}, "source": [{"url": "https://www.cars.com/research/mazda-b2500-2001/specs/", "note": "Lima 2.5: The B2500 remained in the early 2001 lineup; 2507 cc."}]},
+        {"displacement_l": 2.3, "fuel": "petrol", "years": {"start": 2001, "end": 2009}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/04/Mazda-B-Series-2002-USA.pdf", "note": "Duratec 2.3: B2300 2.3 DOHC replaces the older 2.5; 2261 cc."}]},
+        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 1998, "end": 2008}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/04/Mazda-B-Series-2002-USA.pdf", "note": "Vulcan 3.0: Dedicated B3000 conventional-gasoline trim; E85 is documented separately; 2986 cc."}]},
+        {"displacement_l": 4.0, "fuel": "petrol", "years": {"start": 1998, "end": 2000}, "source": [{"url": "https://www.cars.com/research/mazda-b4000-2000/specs/", "note": "Cologne 4.0 OHV: The early B4000 uses the pushrod V6; 4015 cc."}]},
+        {"displacement_l": 4.0, "fuel": "petrol", "years": {"start": 2001, "end": 2009}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/04/Mazda-B-Series-2002-USA.pdf", "note": "Cologne 4.0 SOHC: The later B4000 uses the SOHC V6; 4015 cc."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 2500 2WD, B2300 2WD, B2500)."},
@@ -132,7 +132,7 @@
       "markets": ["us"],
       "fuel": "flex-fuel",
       "engines": [
-        {"code": "Vulcan 3.0 FFV", "displacement_l": 3.0, "fuel": "flex-fuel", "years": {"start": 2000, "end": 2003}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/19265.shtml", "note": "EPA identifies the B3000 FFV and explicit E85 use; 2986 cc."}]}
+        {"displacement_l": 3.0, "fuel": "flex-fuel", "years": {"start": 2000, "end": 2003}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/19265.shtml", "note": "Vulcan 3.0 FFV: EPA identifies the B3000 FFV and explicit E85 use; 2986 cc."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. B3000 (FFV) Ethanol 2WD, B3000 2WD FFV, B3000 FFV 2WD)."},
@@ -192,8 +192,8 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "Skyactiv-G 2.0", "displacement_l": 2.0, "power_kw": 109, "fuel": "petrol", "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://news.mazdausa.com/vehicles-2016-cx-3", "note": "US launch CX-3 Skyactiv-G 2.0 (146 hp); 1998 cc; 109 kW."}]},
-        {"code": "Skyactiv-G 2.0", "displacement_l": 2.0, "power_kw": 110, "fuel": "petrol", "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/vehicles-2021-cx-3", "note": "Refreshed US CX-3 output (148 hp); 1998 cc; 110 kW."}]}
+        {"displacement_l": 2.0, "power_kw": 109, "fuel": "petrol", "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://news.mazdausa.com/vehicles-2016-cx-3", "note": "Skyactiv-G 2.0: US launch CX-3 Skyactiv-G 2.0 (146 hp); 1998 cc; 109 kW."}]},
+        {"displacement_l": 2.0, "power_kw": 110, "fuel": "petrol", "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/vehicles-2021-cx-3", "note": "Skyactiv-G 2.0: Refreshed US CX-3 output (148 hp); 1998 cc; 110 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-3 2WD, CX-3 4WD)."},
@@ -237,10 +237,10 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 139, "fuel": "petrol", "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://news.mazdausa.com/2022-01-04-2022-Mazda-CX-30-Pricing-and-Packaging", "note": "Naturally aspirated CX-30 (186 hp); 2488 cc; 139 kW."}]},
-        {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 142, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-10-18-2023-Mazda-CX-30-Pricing-and-Packaging", "note": "Revised naturally aspirated CX-30 output from MY2023 (191 hp); 2488 cc; 142 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://filecache.mediaroom.com/mr5mr_mazdausa2/219460/download/2021-Mazda-CX-30-2.5-Turbo-Press-Kit.pdf", "note": "Turbo CX-30 on 93 AKI premium gasoline (250 hp); 2488 cc; 186 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-08-12-2025-Mazda-CX-30-Pricing-and-Packaging", "note": "Turbo CX-30 on 87 AKI regular gasoline (227 hp); 2488 cc; 169 kW."}]}
+        {"displacement_l": 2.5, "power_kw": 139, "fuel": "petrol", "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://news.mazdausa.com/2022-01-04-2022-Mazda-CX-30-Pricing-and-Packaging", "note": "Skyactiv-G 2.5: Naturally aspirated CX-30 (186 hp); 2488 cc; 139 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 142, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-10-18-2023-Mazda-CX-30-Pricing-and-Packaging", "note": "Skyactiv-G 2.5: Revised naturally aspirated CX-30 output from MY2023 (191 hp); 2488 cc; 142 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://filecache.mediaroom.com/mr5mr_mazdausa2/219460/download/2021-Mazda-CX-30-2.5-Turbo-Press-Kit.pdf", "note": "Skyactiv-G 2.5 Turbo: Turbo CX-30 on 93 AKI premium gasoline (250 hp); 2488 cc; 186 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-08-12-2025-Mazda-CX-30-Pricing-and-Packaging", "note": "Skyactiv-G 2.5 Turbo: Turbo CX-30 on 87 AKI regular gasoline (227 hp); 2488 cc; 169 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-30 2WD, CX-30 4WD)."},
@@ -337,8 +337,8 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "Skyactiv-G 2.0", "displacement_l": 2.0, "power_kw": 116, "fuel": "petrol", "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://portal.mazdausa.com/m176/MusaWeb/musa2/pdf/specs/2016_CX-5_Features_Specs.pdf", "note": "First-generation CX-5 2.0 gasoline, still available with manual gearbox in MY2016 (155 hp); 1998 cc; 116 kW."}]},
-        {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 137, "fuel": "petrol", "years": {"start": 2014, "end": 2016}, "source": [{"url": "https://news.mazdausa.com/download/2014-CX-5-Overview-FINAL.pdf", "note": "First-generation CX-5 2.5 gasoline added for MY2014 (184 hp); 2488 cc; 137 kW."}]}
+        {"displacement_l": 2.0, "power_kw": 116, "fuel": "petrol", "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://portal.mazdausa.com/m176/MusaWeb/musa2/pdf/specs/2016_CX-5_Features_Specs.pdf", "note": "Skyactiv-G 2.0: First-generation CX-5 2.0 gasoline, still available with manual gearbox in MY2016 (155 hp); 1998 cc; 116 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 137, "fuel": "petrol", "years": {"start": 2014, "end": 2016}, "source": [{"url": "https://news.mazdausa.com/download/2014-CX-5-Overview-FINAL.pdf", "note": "Skyactiv-G 2.5: First-generation CX-5 2.5 gasoline added for MY2014 (184 hp); 2488 cc; 137 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-5 2WD, CX-5 4WD)."},
@@ -352,10 +352,10 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 139, "fuel": "petrol", "years": {"start": 2017, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/vehicles-2025-cx-5", "note": "Second-generation CX-5 naturally aspirated 2.5 (187 hp); 2488 cc; 139 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/download/2019-Mazda-CX-5-Press-Kit-Spec-Deck.pdf", "note": "KF turbo introduced for MY2019, 93 AKI premium fuel rating (250 hp); 2488 cc; 186 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 191, "fuel": "petrol", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/vehicles-2025-cx-5", "note": "Revised 93 AKI premium fuel rating (256 hp); 2488 cc; 191 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/download/2019-Mazda-CX-5-Press-Kit-Spec-Deck.pdf", "note": "KF turbo 87 AKI regular fuel rating (227 hp); 2488 cc; 169 kW."}]}
+        {"displacement_l": 2.5, "power_kw": 139, "fuel": "petrol", "years": {"start": 2017, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/vehicles-2025-cx-5", "note": "Skyactiv-G 2.5: Second-generation CX-5 naturally aspirated 2.5 (187 hp); 2488 cc; 139 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/download/2019-Mazda-CX-5-Press-Kit-Spec-Deck.pdf", "note": "Skyactiv-G 2.5 Turbo: KF turbo introduced for MY2019, 93 AKI premium fuel rating (250 hp); 2488 cc; 186 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 191, "fuel": "petrol", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/vehicles-2025-cx-5", "note": "Skyactiv-G 2.5 Turbo: Revised 93 AKI premium fuel rating (256 hp); 2488 cc; 191 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/download/2019-Mazda-CX-5-Press-Kit-Spec-Deck.pdf", "note": "Skyactiv-G 2.5 Turbo: KF turbo 87 AKI regular fuel rating (227 hp); 2488 cc; 169 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-5 2WD, CX-5 4WD)."},
@@ -369,7 +369,7 @@
       "markets": ["us"],
       "fuel": "diesel",
       "engines": [
-        {"code": "Skyactiv-D 2.2", "displacement_l": 2.2, "power_kw": 125, "fuel": "diesel", "years": {"start": 2019, "end": 2019}, "source": [{"url": "https://news.mazdausa.com/download/2019-Mazda-CX5-Skyactiv_D-Vehicle-Press-Kit-071019.pdf", "note": "US Signature AWD diesel retail press kit; regular-market MY2019 only (168 hp); 2191 cc; 125 kW."}, {"url": "https://www.caranddriver.com/news/a35216165/mazda-cx-5-diesel-dead/", "note": "US retail reporting confirms the MY2019 CX-5 diesel and no later rollout."}]}
+        {"displacement_l": 2.2, "power_kw": 125, "fuel": "diesel", "years": {"start": 2019, "end": 2019}, "source": [{"url": "https://news.mazdausa.com/download/2019-Mazda-CX5-Skyactiv_D-Vehicle-Press-Kit-071019.pdf", "note": "Skyactiv-D 2.2: US Signature AWD diesel retail press kit; regular-market MY2019 only (168 hp); 2191 cc; 125 kW."}, {"url": "https://www.caranddriver.com/news/a35216165/mazda-cx-5-diesel-dead/", "note": "US retail reporting confirms the MY2019 CX-5 diesel and no later rollout."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-5 2WD, CX-5 4WD)."},
@@ -383,9 +383,9 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 139, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-02-22-Mazda-Announces-Pricing-and-Packaging-for-2023-CX-50", "note": "Naturally aspirated CX-50 (187 hp); 2488 cc; 139 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 191, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-02-22-Mazda-Announces-Pricing-and-Packaging-for-2023-CX-50", "note": "CX-50 turbo on 93 AKI premium gasoline (256 hp); 2488 cc; 191 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-02-22-Mazda-Announces-Pricing-and-Packaging-for-2023-CX-50", "note": "CX-50 turbo on 87 AKI regular gasoline (227 hp); 2488 cc; 169 kW."}]}
+        {"displacement_l": 2.5, "power_kw": 139, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-02-22-Mazda-Announces-Pricing-and-Packaging-for-2023-CX-50", "note": "Skyactiv-G 2.5: Naturally aspirated CX-50 (187 hp); 2488 cc; 139 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 191, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-02-22-Mazda-Announces-Pricing-and-Packaging-for-2023-CX-50", "note": "Skyactiv-G 2.5 Turbo: CX-50 turbo on 93 AKI premium gasoline (256 hp); 2488 cc; 191 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-02-22-Mazda-Announces-Pricing-and-Packaging-for-2023-CX-50", "note": "Skyactiv-G 2.5 Turbo: CX-50 turbo on 87 AKI regular gasoline (227 hp); 2488 cc; 169 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-50 4WD)."},
@@ -399,7 +399,7 @@
       "markets": ["us"],
       "fuel": "petrol-hybrid",
       "engines": [
-        {"code": "Toyota Hybrid System", "displacement_l": 2.5, "power_kw": 163, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-07-09-2025-CX-50-Pricing-and-Packaging", "note": "Mazda US combined output for the 2.5 Toyota-based hybrid system (219 hp); 2487 cc; 163 kW."}]}
+        {"displacement_l": 2.5, "power_kw": 163, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-07-09-2025-CX-50-Pricing-and-Packaging", "note": "Toyota Hybrid System: Mazda US combined output for the 2.5 Toyota-based hybrid system (219 hp); 2487 cc; 163 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-50 4WD)."},
@@ -467,8 +467,8 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "MZR 2.3 DISI Turbo", "displacement_l": 2.3, "power_kw": 182, "fuel": "petrol", "years": {"start": 2007, "end": 2012}, "source": [{"url": "https://news.mazdausa.com/download/2007-CX-7-Release.pdf", "note": "US CX-7 turbo gasoline engine (244 hp); 2261 cc; 182 kW."}]},
-        {"code": "MZR 2.5", "displacement_l": 2.5, "power_kw": 120, "fuel": "petrol", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://news.mazdausa.com/download/2010-CX-7-specs.pdf", "note": "Naturally aspirated CX-7 i gasoline engine from MY2010 (161 hp); 2488 cc; 120 kW."}]}
+        {"displacement_l": 2.3, "power_kw": 182, "fuel": "petrol", "years": {"start": 2007, "end": 2012}, "source": [{"url": "https://news.mazdausa.com/download/2007-CX-7-Release.pdf", "note": "MZR 2.3 DISI Turbo: US CX-7 turbo gasoline engine (244 hp); 2261 cc; 182 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 120, "fuel": "petrol", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://news.mazdausa.com/download/2010-CX-7-specs.pdf", "note": "MZR 2.5: Naturally aspirated CX-7 i gasoline engine from MY2010 (161 hp); 2488 cc; 120 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-7 2WD, CX-7 4WD)."},
@@ -482,8 +482,8 @@
       "markets": ["us"],
       "fuel": "petrol-hybrid",
       "engines": [
-        {"code": "e-Skyactiv G 3.3 Turbo", "displacement_l": 3.3, "power_kw": 209, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-02-21-Mazda-Announces-Pricing-and-Packaging-For-All-New-2025-Mazda-CX-70", "note": "Mazda rating for the 3.3 Turbo gasoline engine with 48 V assist; not inferred combined output (280 hp); 3283 cc; 209 kW."}]},
-        {"code": "e-Skyactiv G 3.3 Turbo S", "displacement_l": 3.3, "power_kw": 254, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-02-21-Mazda-Announces-Pricing-and-Packaging-For-All-New-2025-Mazda-CX-70", "note": "Mazda premium-fuel rating for the high-output gasoline engine; not inferred combined output (340 hp); 3283 cc; 254 kW."}, {"url": "https://www.mazdausa.com/static/manuals/2025/cx-70/contents/65280300.html", "note": "Mazda specifies 91 AKI or higher for maximum output of the high-power engine."}]}
+        {"displacement_l": 3.3, "power_kw": 209, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-02-21-Mazda-Announces-Pricing-and-Packaging-For-All-New-2025-Mazda-CX-70", "note": "e-Skyactiv G 3.3 Turbo: Mazda rating for the 3.3 Turbo gasoline engine with 48 V assist; not inferred combined output (280 hp); 3283 cc; 209 kW."}]},
+        {"displacement_l": 3.3, "power_kw": 254, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-02-21-Mazda-Announces-Pricing-and-Packaging-For-All-New-2025-Mazda-CX-70", "note": "e-Skyactiv G 3.3 Turbo S: Mazda premium-fuel rating for the high-output gasoline engine; not inferred combined output (340 hp); 3283 cc; 254 kW."}, {"url": "https://www.mazdausa.com/static/manuals/2025/cx-70/contents/65280300.html", "note": "Mazda specifies 91 AKI or higher for maximum output of the high-power engine."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-70 4WD)."},
@@ -497,7 +497,7 @@
       "markets": ["us"],
       "fuel": "petrol-plug-in-hybrid",
       "engines": [
-        {"code": "e-Skyactiv PHEV", "displacement_l": 2.5, "power_kw": 241, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-02-21-Mazda-Announces-Pricing-and-Packaging-For-All-New-2025-Mazda-CX-70", "note": "Mazda combined plug-in hybrid output using 91 AKI fuel (323 hp); 2488 cc; 241 kW."}]}
+        {"displacement_l": 2.5, "power_kw": 241, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-02-21-Mazda-Announces-Pricing-and-Packaging-For-All-New-2025-Mazda-CX-70", "note": "e-Skyactiv PHEV: Mazda combined plug-in hybrid output using 91 AKI fuel (323 hp); 2488 cc; 241 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-70 4WD PHEV)."},
@@ -537,8 +537,8 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "MZI 3.5", "displacement_l": 3.5, "power_kw": 196, "fuel": "petrol", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://news.mazdausa.com/download/2008-CX-9-Release.pdf", "note": "The initial CX-9 uses the 3.5 V6 (263 hp); 3496 cc; 196 kW."}]},
-        {"code": "MZI 3.7", "displacement_l": 3.7, "power_kw": 204, "fuel": "petrol", "years": {"start": 2008, "end": 2015}, "source": [{"url": "https://news.mazdausa.com/download/2008-CX-9-Release.pdf", "note": "MY2008 replaces the 3.5 with the 3.7 V6 (273 hp); 3726 cc; 204 kW."}]}
+        {"displacement_l": 3.5, "power_kw": 196, "fuel": "petrol", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://news.mazdausa.com/download/2008-CX-9-Release.pdf", "note": "MZI 3.5: The initial CX-9 uses the 3.5 V6 (263 hp); 3496 cc; 196 kW."}]},
+        {"displacement_l": 3.7, "power_kw": 204, "fuel": "petrol", "years": {"start": 2008, "end": 2015}, "source": [{"url": "https://news.mazdausa.com/download/2008-CX-9-Release.pdf", "note": "MZI 3.7: MY2008 replaces the 3.5 with the 3.7 V6 (273 hp); 3726 cc; 204 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-9 2WD, CX-9 4WD)."},
@@ -552,8 +552,8 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2016, "end": 2023}, "source": [{"url": "https://news.mazdausa.com/vehicles-2016-cx-9", "note": "Second generation changes to the 2.5 turbo; 93 AKI premium gasoline rating (250 hp); 2488 cc; 186 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2016, "end": 2023}, "source": [{"url": "https://news.mazdausa.com/vehicles-2016-cx-9", "note": "Second-generation CX-9 on 87 AKI regular gasoline (227 hp); 2488 cc; 169 kW."}]}
+        {"displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2016, "end": 2023}, "source": [{"url": "https://news.mazdausa.com/vehicles-2016-cx-9", "note": "Skyactiv-G 2.5 Turbo: Second generation changes to the 2.5 turbo; 93 AKI premium gasoline rating (250 hp); 2488 cc; 186 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2016, "end": 2023}, "source": [{"url": "https://news.mazdausa.com/vehicles-2016-cx-9", "note": "Skyactiv-G 2.5 Turbo: Second-generation CX-9 on 87 AKI regular gasoline (227 hp); 2488 cc; 169 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-9 2WD, CX-9 4WD)."},
@@ -567,8 +567,8 @@
       "markets": ["us"],
       "fuel": "petrol-hybrid",
       "engines": [
-        {"code": "e-Skyactiv G 3.3 Turbo", "displacement_l": 3.3, "power_kw": 209, "fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2023-02-07-Mazda-Announces-Pricing-and-Packaging-For-First-Ever-2024-Mazda-CX-90", "note": "Mazda rating for the 3.3 Turbo gasoline engine with 48 V assist; not inferred combined output (280 hp); 3283 cc; 209 kW."}, {"url": "https://news.mazdausa.com/2024-07-30-2025-Mazda-CX-90-Pricing-and-Packaging", "note": "Mazda rating for the 3.3 Turbo gasoline engine with 48 V assist; not inferred combined output (280 hp); 3283 cc; 209 kW."}]},
-        {"code": "e-Skyactiv G 3.3 Turbo S", "displacement_l": 3.3, "power_kw": 254, "fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2023-02-07-Mazda-Announces-Pricing-and-Packaging-For-First-Ever-2024-Mazda-CX-90", "note": "Mazda premium-fuel rating for the high-output gasoline engine; not inferred combined output (340 hp); 3283 cc; 254 kW."}, {"url": "https://news.mazdausa.com/2024-07-30-2025-Mazda-CX-90-Pricing-and-Packaging", "note": "Mazda 91 AKI premium-fuel rating for the high-output gasoline engine; not inferred combined output (340 hp); 3283 cc; 254 kW."}, {"url": "https://www.mazdausa.com/static/manuals/2024/cx-90/contents/65280300.html", "note": "Mazda specifies 91 AKI or higher for maximum output of the high-power engine."}]}
+        {"displacement_l": 3.3, "power_kw": 209, "fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2023-02-07-Mazda-Announces-Pricing-and-Packaging-For-First-Ever-2024-Mazda-CX-90", "note": "e-Skyactiv G 3.3 Turbo: Mazda rating for the 3.3 Turbo gasoline engine with 48 V assist; not inferred combined output (280 hp); 3283 cc; 209 kW."}, {"url": "https://news.mazdausa.com/2024-07-30-2025-Mazda-CX-90-Pricing-and-Packaging", "note": "Mazda rating for the 3.3 Turbo gasoline engine with 48 V assist; not inferred combined output (280 hp); 3283 cc; 209 kW."}]},
+        {"displacement_l": 3.3, "power_kw": 254, "fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2023-02-07-Mazda-Announces-Pricing-and-Packaging-For-First-Ever-2024-Mazda-CX-90", "note": "e-Skyactiv G 3.3 Turbo S: Mazda premium-fuel rating for the high-output gasoline engine; not inferred combined output (340 hp); 3283 cc; 254 kW."}, {"url": "https://news.mazdausa.com/2024-07-30-2025-Mazda-CX-90-Pricing-and-Packaging", "note": "Mazda 91 AKI premium-fuel rating for the high-output gasoline engine; not inferred combined output (340 hp); 3283 cc; 254 kW."}, {"url": "https://www.mazdausa.com/static/manuals/2024/cx-90/contents/65280300.html", "note": "Mazda specifies 91 AKI or higher for maximum output of the high-power engine."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-90 4WD)."},
@@ -582,7 +582,7 @@
       "markets": ["us"],
       "fuel": "petrol-plug-in-hybrid",
       "engines": [
-        {"code": "e-Skyactiv PHEV", "displacement_l": 2.5, "power_kw": 241, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2023-02-07-Mazda-Announces-Pricing-and-Packaging-For-First-Ever-2024-Mazda-CX-90", "note": "Mazda combined plug-in hybrid output using 91 AKI fuel (323 hp); 2488 cc; 241 kW."}, {"url": "https://news.mazdausa.com/2024-07-30-2025-Mazda-CX-90-Pricing-and-Packaging", "note": "Mazda combined plug-in hybrid output using 91 AKI fuel (323 hp); 2488 cc; 241 kW."}]}
+        {"displacement_l": 2.5, "power_kw": 241, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2023-02-07-Mazda-Announces-Pricing-and-Packaging-For-First-Ever-2024-Mazda-CX-90", "note": "e-Skyactiv PHEV: Mazda combined plug-in hybrid output using 91 AKI fuel (323 hp); 2488 cc; 241 kW."}, {"url": "https://news.mazdausa.com/2024-07-30-2025-Mazda-CX-90-Pricing-and-Packaging", "note": "Mazda combined plug-in hybrid output using 91 AKI fuel (323 hp); 2488 cc; 241 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-90 4WD, CX-90 4WD PHEV)."},
@@ -874,15 +874,15 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "MZR 2.0", "displacement_l": 2.0, "power_kw": 110, "fuel": "petrol", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://news.mazdausa.com/download/2004-MAZDA3-Spec-Sheet-final.pdf", "note": "MY2004 US federal 2.0 (148 hp); 1999 cc; 110 kW."}, {"url": "https://news.mazdausa.com/download/2005_MAZDA3-Spec-Sheet-FINAL.pdf", "note": "MY2005 US federal 2.0 (148 hp); 1999 cc; 110 kW."}]},
-        {"code": "MZR 2.0", "displacement_l": 2.0, "power_kw": 112, "fuel": "petrol", "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://news.mazdausa.com/download/SPECS-MAZDA3-06.pdf", "note": "MY2006 US federal Type-LFD 2.0 SAE net rating (150 hp); 1999 cc; 112 kW."}]},
-        {"code": "MZR 2.0", "displacement_l": 2.0, "power_kw": 110, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://news.mazdausa.com/download/2007-MAZDA3-Release.pdf", "note": "MY2007 US federal 2.0 (148 hp); 1999 cc; 110 kW."}, {"url": "https://news.mazdausa.com/download/2009-MAZDA3-Release.pdf", "note": "MY2009 US federal 2.0 (148 hp); 1999 cc; 110 kW."}]},
-        {"code": "MZR 2.3", "displacement_l": 2.3, "power_kw": 119, "fuel": "petrol", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://news.mazdausa.com/download/SPECS-MAZDA3-06.pdf", "note": "First-generation US Mazda3 federal 2.3 before the revised SAE rating (160 hp); 2261 cc; 119 kW."}]},
-        {"code": "MZR 2.0 PZEV", "displacement_l": 2.0, "power_kw": 108, "fuel": "petrol", "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://news.mazdausa.com/download/SPECS-MAZDA3-06.pdf", "note": "US Mazda3 2.0 in PZEV trim (145 hp); 1999 cc; 108 kW."}]},
-        {"code": "MZR 2.3 PZEV", "displacement_l": 2.3, "power_kw": 114, "fuel": "petrol", "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://news.mazdausa.com/download/SPECS-MAZDA3-06.pdf", "note": "US Mazda3 2.3 in PZEV trim (153 hp); 2261 cc; 114 kW."}]},
-        {"code": "MZR 2.0 PZEV", "displacement_l": 2.0, "power_kw": 107, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://news.mazdausa.com/download/2007-MAZDA3-Release.pdf", "note": "Revised SAE rating for the PZEV 2.0 (144 hp); 1999 cc; 107 kW."}]},
-        {"code": "MZR 2.3 PZEV", "displacement_l": 2.3, "power_kw": 113, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://news.mazdausa.com/download/2007-MAZDA3-Release.pdf", "note": "Revised SAE rating for the PZEV 2.3 (151 hp); 2261 cc; 113 kW."}]},
-        {"code": "MZR 2.3", "displacement_l": 2.3, "power_kw": 116, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://news.mazdausa.com/download/2007-MAZDA3-Release.pdf", "note": "Revised SAE rating for the federal 2.3 (156 hp); 2261 cc; 116 kW."}]}
+        {"displacement_l": 2.0, "power_kw": 110, "fuel": "petrol", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://news.mazdausa.com/download/2004-MAZDA3-Spec-Sheet-final.pdf", "note": "MZR 2.0: MY2004 US federal 2.0 (148 hp); 1999 cc; 110 kW."}, {"url": "https://news.mazdausa.com/download/2005_MAZDA3-Spec-Sheet-FINAL.pdf", "note": "MY2005 US federal 2.0 (148 hp); 1999 cc; 110 kW."}]},
+        {"displacement_l": 2.0, "power_kw": 112, "fuel": "petrol", "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://news.mazdausa.com/download/SPECS-MAZDA3-06.pdf", "note": "MZR 2.0: MY2006 US federal Type-LFD 2.0 SAE net rating (150 hp); 1999 cc; 112 kW."}]},
+        {"displacement_l": 2.0, "power_kw": 110, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://news.mazdausa.com/download/2007-MAZDA3-Release.pdf", "note": "MZR 2.0: MY2007 US federal 2.0 (148 hp); 1999 cc; 110 kW."}, {"url": "https://news.mazdausa.com/download/2009-MAZDA3-Release.pdf", "note": "MY2009 US federal 2.0 (148 hp); 1999 cc; 110 kW."}]},
+        {"displacement_l": 2.3, "power_kw": 119, "fuel": "petrol", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://news.mazdausa.com/download/SPECS-MAZDA3-06.pdf", "note": "MZR 2.3: First-generation US Mazda3 federal 2.3 before the revised SAE rating (160 hp); 2261 cc; 119 kW."}]},
+        {"displacement_l": 2.0, "power_kw": 108, "fuel": "petrol", "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://news.mazdausa.com/download/SPECS-MAZDA3-06.pdf", "note": "MZR 2.0 PZEV: US Mazda3 2.0 in PZEV trim (145 hp); 1999 cc; 108 kW."}]},
+        {"displacement_l": 2.3, "power_kw": 114, "fuel": "petrol", "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://news.mazdausa.com/download/SPECS-MAZDA3-06.pdf", "note": "MZR 2.3 PZEV: US Mazda3 2.3 in PZEV trim (153 hp); 2261 cc; 114 kW."}]},
+        {"displacement_l": 2.0, "power_kw": 107, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://news.mazdausa.com/download/2007-MAZDA3-Release.pdf", "note": "MZR 2.0 PZEV: Revised SAE rating for the PZEV 2.0 (144 hp); 1999 cc; 107 kW."}]},
+        {"displacement_l": 2.3, "power_kw": 113, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://news.mazdausa.com/download/2007-MAZDA3-Release.pdf", "note": "MZR 2.3 PZEV: Revised SAE rating for the PZEV 2.3 (151 hp); 2261 cc; 113 kW."}]},
+        {"displacement_l": 2.3, "power_kw": 116, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://news.mazdausa.com/download/2007-MAZDA3-Release.pdf", "note": "MZR 2.3: Revised SAE rating for the federal 2.3 (156 hp); 2261 cc; 116 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 3)."},
@@ -896,9 +896,9 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "MZR 2.0", "displacement_l": 2.0, "power_kw": 110, "fuel": "petrol", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://news.mazdausa.com/download/2012-Mazda3-Overview.pdf", "note": "BL Mazda3 retains the MZR in base models (148 hp); 1999 cc; 110 kW."}]},
-        {"code": "Skyactiv-G 2.0", "displacement_l": 2.0, "power_kw": 116, "fuel": "petrol", "years": {"start": 2012, "end": 2013}, "source": [{"url": "https://news.mazdausa.com/download/2012-Mazda3-Overview.pdf", "note": "MY2012 introduces Skyactiv-G alongside the older 2.0 MZR (155 hp); 1998 cc; 116 kW."}]},
-        {"code": "MZR 2.5", "displacement_l": 2.5, "power_kw": 125, "fuel": "petrol", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://news.mazdausa.com/download/2010-MAZDA3-Press-Release.pdf", "note": "Second-generation Mazda3 2.5 (167 hp); 2488 cc; 125 kW."}]}
+        {"displacement_l": 2.0, "power_kw": 110, "fuel": "petrol", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://news.mazdausa.com/download/2012-Mazda3-Overview.pdf", "note": "MZR 2.0: BL Mazda3 retains the MZR in base models (148 hp); 1999 cc; 110 kW."}]},
+        {"displacement_l": 2.0, "power_kw": 116, "fuel": "petrol", "years": {"start": 2012, "end": 2013}, "source": [{"url": "https://news.mazdausa.com/download/2012-Mazda3-Overview.pdf", "note": "Skyactiv-G 2.0: MY2012 introduces Skyactiv-G alongside the older 2.0 MZR (155 hp); 1998 cc; 116 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 125, "fuel": "petrol", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://news.mazdausa.com/download/2010-MAZDA3-Press-Release.pdf", "note": "MZR 2.5: Second-generation Mazda3 2.5 (167 hp); 2488 cc; 125 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 3, 3 DI 4-Door, 3 DI 5-Door)."},
@@ -912,8 +912,8 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "Skyactiv-G 2.0", "displacement_l": 2.0, "power_kw": 116, "fuel": "petrol", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://news.mazdausa.com/vehicles-2018-mazda3", "note": "Third-generation Mazda3 2.0 (155 hp); 1998 cc; 116 kW."}]},
-        {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 137, "fuel": "petrol", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://news.mazdausa.com/vehicles-2018-mazda3", "note": "Third-generation Mazda3 2.5 (184 hp); 2488 cc; 137 kW."}]}
+        {"displacement_l": 2.0, "power_kw": 116, "fuel": "petrol", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://news.mazdausa.com/vehicles-2018-mazda3", "note": "Skyactiv-G 2.0: Third-generation Mazda3 2.0 (155 hp); 1998 cc; 116 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 137, "fuel": "petrol", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://news.mazdausa.com/vehicles-2018-mazda3", "note": "Skyactiv-G 2.5: Third-generation Mazda3 2.5 (184 hp); 2488 cc; 137 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 3 4-Door, 3 5-Door)."},
@@ -927,11 +927,11 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "Skyactiv-G 2.0", "displacement_l": 2.0, "power_kw": 116, "fuel": "petrol", "years": {"start": 2021, "end": 2022}, "source": [{"url": "https://news.mazdausa.com/vehicles-2021-mazda3", "note": "The base 2.0 returned in MY2021; Mazda dropped it for MY2023 (155 hp); 1998 cc; 116 kW."}, {"url": "https://news.mazdausa.com/2022-08-16-2023-Mazda3-Pricing-and-Packaging", "note": "Mazda confirms the base engine changes to 2.5 L for MY2023."}]},
-        {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 139, "fuel": "petrol", "years": {"start": 2019, "end": 2022}, "source": [{"url": "https://news.mazdausa.com/vehicles-2021-mazda3", "note": "Early BP naturally aspirated 2.5 (186 hp); 2488 cc; 139 kW."}]},
-        {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 142, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-08-16-2023-Mazda3-Pricing-and-Packaging", "note": "Revised naturally aspirated output from MY2023 (191 hp); 2488 cc; 142 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-06-06-2025-Mazda3-Pricing-and-Packaging", "note": "BP turbo on 93 AKI premium gasoline (250 hp); 2488 cc; 186 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-06-06-2025-Mazda3-Pricing-and-Packaging", "note": "BP turbo on 87 AKI regular gasoline (227 hp); 2488 cc; 169 kW."}]}
+        {"displacement_l": 2.0, "power_kw": 116, "fuel": "petrol", "years": {"start": 2021, "end": 2022}, "source": [{"url": "https://news.mazdausa.com/vehicles-2021-mazda3", "note": "Skyactiv-G 2.0: The base 2.0 returned in MY2021; Mazda dropped it for MY2023 (155 hp); 1998 cc; 116 kW."}, {"url": "https://news.mazdausa.com/2022-08-16-2023-Mazda3-Pricing-and-Packaging", "note": "Mazda confirms the base engine changes to 2.5 L for MY2023."}]},
+        {"displacement_l": 2.5, "power_kw": 139, "fuel": "petrol", "years": {"start": 2019, "end": 2022}, "source": [{"url": "https://news.mazdausa.com/vehicles-2021-mazda3", "note": "Skyactiv-G 2.5: Early BP naturally aspirated 2.5 (186 hp); 2488 cc; 139 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 142, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-08-16-2023-Mazda3-Pricing-and-Packaging", "note": "Skyactiv-G 2.5: Revised naturally aspirated output from MY2023 (191 hp); 2488 cc; 142 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-06-06-2025-Mazda3-Pricing-and-Packaging", "note": "Skyactiv-G 2.5 Turbo: BP turbo on 93 AKI premium gasoline (250 hp); 2488 cc; 186 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-06-06-2025-Mazda3-Pricing-and-Packaging", "note": "Skyactiv-G 2.5 Turbo: BP turbo on 87 AKI regular gasoline (227 hp); 2488 cc; 169 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 3 4-Door 2WD, 3 4-Door 4WD, 3 5-Door 2WD)."},
@@ -1019,7 +1019,7 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "MZR 2.5", "displacement_l": 2.5, "power_kw": 117, "fuel": "petrol", "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://news.mazdausa.com/download/2012-MAZDA5-Specifications.pdf", "note": "Second-generation US Mazda5 2.5 (157 hp); 2488 cc; 117 kW."}]}
+        {"displacement_l": 2.5, "power_kw": 117, "fuel": "petrol", "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://news.mazdausa.com/download/2012-MAZDA5-Specifications.pdf", "note": "MZR 2.5: Second-generation US Mazda5 2.5 (157 hp); 2488 cc; 117 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 5)."},
@@ -1170,10 +1170,10 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 137, "fuel": "petrol", "years": {"start": 2014, "end": 2017}, "source": [{"url": "https://news.mazdausa.com/vehicles-2014-mazda6", "note": "Early third-generation Mazda6 naturally aspirated 2.5 (184 hp); 2488 cc; 137 kW."}]},
-        {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 139, "fuel": "petrol", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/download/2018-Mazda6-Fact-Sheet.pdf", "note": "Refreshed Mazda6 naturally aspirated 2.5 (187 hp); 2488 cc; 139 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/download/2018-Mazda6-Fact-Sheet.pdf", "note": "MY2018 introduces the 2.5 turbo; 93 AKI premium rating (250 hp); 2488 cc; 186 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/download/2018-Mazda6-Fact-Sheet.pdf", "note": "MY2018 Mazda6 turbo on 87 AKI regular gasoline (227 hp); 2488 cc; 169 kW."}]}
+        {"displacement_l": 2.5, "power_kw": 137, "fuel": "petrol", "years": {"start": 2014, "end": 2017}, "source": [{"url": "https://news.mazdausa.com/vehicles-2014-mazda6", "note": "Skyactiv-G 2.5: Early third-generation Mazda6 naturally aspirated 2.5 (184 hp); 2488 cc; 137 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 139, "fuel": "petrol", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/download/2018-Mazda6-Fact-Sheet.pdf", "note": "Skyactiv-G 2.5: Refreshed Mazda6 naturally aspirated 2.5 (187 hp); 2488 cc; 139 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/download/2018-Mazda6-Fact-Sheet.pdf", "note": "Skyactiv-G 2.5 Turbo: MY2018 introduces the 2.5 turbo; 93 AKI premium rating (250 hp); 2488 cc; 186 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/download/2018-Mazda6-Fact-Sheet.pdf", "note": "Skyactiv-G 2.5 Turbo: MY2018 Mazda6 turbo on 87 AKI regular gasoline (227 hp); 2488 cc; 169 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 6)."},
@@ -1187,8 +1187,8 @@
       "markets": ["eu"],
       "fuel": "electric",
       "engines": [
-        {"code": "EV 68.8 kWh", "power_kw": 190, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://de.mazda-press.com/news/2025/der-neue-mazda6e--kodo-design-bringt-elektrisches-fahren-in-form/", "note": "Mazda traction-motor rating for EV 68.8 kWh; 190 kW."}]},
-        {"code": "EV Long Range 80 kWh", "power_kw": 180, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://de.mazda-press.com/news/2025/der-neue-mazda6e--kodo-design-bringt-elektrisches-fahren-in-form/", "note": "Mazda traction-motor rating for EV Long Range 80 kWh; 180 kW."}]}
+        {"power_kw": 190, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://de.mazda-press.com/news/2025/der-neue-mazda6e--kodo-design-bringt-elektrisches-fahren-in-form/", "note": "EV 68.8 kWh: Mazda traction-motor rating for EV 68.8 kWh; 190 kW."}]},
+        {"power_kw": 180, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://de.mazda-press.com/news/2025/der-neue-mazda6e--kodo-design-bringt-elektrisches-fahren-in-form/", "note": "EV Long Range 80 kWh: Mazda traction-motor rating for EV Long Range 80 kWh; 180 kW."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/6/gn/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1202,7 +1202,7 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "1.8 Turbo", "displacement_l": 1.8, "power_kw": 133, "fuel": "petrol", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://news.mazdausa.com/download/LA-MAZDASPEED-MX-5-Miata-final.pdf", "note": "Mazdaspeed Miata turbo, not the naturally aspirated Miata engine (178 hp); 1839 cc; 133 kW."}]}
+        {"displacement_l": 1.8, "power_kw": 133, "fuel": "petrol", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://news.mazdausa.com/download/LA-MAZDASPEED-MX-5-Miata-final.pdf", "note": "1.8 Turbo: Mazdaspeed Miata turbo, not the naturally aspirated Miata engine (178 hp); 1839 cc; 133 kW."}]}
       ],
       "source": [
         {"url": "https://news.mazdausa.com/download/LA-MAZDASPEED-MX-5-Miata-final.pdf", "note": "Mazda announces the 2004 Mazdaspeed MX-5 Miata."},
@@ -1216,7 +1216,7 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "FS 2.0 Turbo", "displacement_l": 2.0, "power_kw": 127, "fuel": "petrol", "years": {"start": 2003, "end": 2003}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2021/11/Mazda-Protege-Mazdaspeed-2003-USA-.pdf", "note": "US Mazdaspeed Protegé turbocharged 2.0 (170 hp); 1991 cc; 127 kW."}]}
+        {"displacement_l": 2.0, "power_kw": 127, "fuel": "petrol", "years": {"start": 2003, "end": 2003}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2021/11/Mazda-Protege-Mazdaspeed-2003-USA-.pdf", "note": "FS 2.0 Turbo: US Mazdaspeed Protegé turbocharged 2.0 (170 hp); 1991 cc; 127 kW."}], "code": "FS"}
       ],
       "source": [
         {"url": "https://importarchive.com/brochure/mazdaprotege2003_03", "note": "Archived Mazda US brochure documents the 2003 Mazdaspeed Protegé."}
@@ -1229,7 +1229,7 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "MZR 2.3 DISI Turbo", "displacement_l": 2.3, "power_kw": 196, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://news.mazdausa.com/download/2007-MAZDASPEED3.pdf", "note": "US BK Mazdaspeed3 2.3 direct injection turbo (263 hp); 2261 cc; 196 kW."}]}
+        {"displacement_l": 2.3, "power_kw": 196, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://news.mazdausa.com/download/2007-MAZDASPEED3.pdf", "note": "MZR 2.3 DISI Turbo: US BK Mazdaspeed3 2.3 direct injection turbo (263 hp); 2261 cc; 196 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Speed 3)."},
@@ -1244,7 +1244,7 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "MZR 2.3 DISI Turbo", "displacement_l": 2.3, "power_kw": 196, "fuel": "petrol", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://news.mazdausa.com/vehicles-2013-mazdaspeed3", "note": "US BL Mazdaspeed3 2.3 direct injection turbo (263 hp); 2261 cc; 196 kW."}]}
+        {"displacement_l": 2.3, "power_kw": 196, "fuel": "petrol", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://news.mazdausa.com/vehicles-2013-mazdaspeed3", "note": "MZR 2.3 DISI Turbo: US BL Mazdaspeed3 2.3 direct injection turbo (263 hp); 2261 cc; 196 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Speed 3)."},
@@ -1258,8 +1258,8 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "MZR 2.3 DISI Turbo", "displacement_l": 2.3, "power_kw": 204, "fuel": "petrol", "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://news.mazdausa.com/download/SPECS-MAZDASPEED6-06.pdf", "note": "Mazda's MY2006 SAE net engine rating (274 hp); 2260 cc; 204 kW."}]},
-        {"code": "MZR 2.3 DISI Turbo", "displacement_l": 2.3, "power_kw": 201, "fuel": "petrol", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://news.mazdausa.com/download/2007-MAZDASPEED6-Release.pdf", "note": "Mazda's MY2007 release states 270 hp (201 kW), consistent with the specification deck's SAE net table rather than its highlights."}]}
+        {"displacement_l": 2.3, "power_kw": 204, "fuel": "petrol", "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://news.mazdausa.com/download/SPECS-MAZDASPEED6-06.pdf", "note": "MZR 2.3 DISI Turbo: Mazda's MY2006 SAE net engine rating (274 hp); 2260 cc; 204 kW."}]},
+        {"displacement_l": 2.3, "power_kw": 201, "fuel": "petrol", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://news.mazdausa.com/download/2007-MAZDASPEED6-Release.pdf", "note": "MZR 2.3 DISI Turbo: Mazda's MY2007 release states 270 hp (201 kW), consistent with the specification deck's SAE net table rather than its highlights."}]}
       ],
       "source": [
         {"url": "https://news.mazdausa.com/vehicles-2006-MazdaSpeed6", "note": "Mazda US documents the 2006 Mazdaspeed6."},
@@ -1360,7 +1360,7 @@
       "markets": ["eu"],
       "fuel": "electric",
       "engines": [
-        {"code": "e-Skyactiv EV", "power_kw": 107, "fuel": "electric", "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://fr.mazda-press.com/api/assets/download/1567bbf3-d541-463e-b8bc-78750d44aab5_Pdf?isDownload=false", "note": "Mazda traction-motor rating for e-Skyactiv EV; 107 kW."}]}
+        {"power_kw": 107, "fuel": "electric", "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://fr.mazda-press.com/api/assets/download/1567bbf3-d541-463e-b8bc-78750d44aab5_Pdf?isDownload=false", "note": "e-Skyactiv EV: Mazda traction-motor rating for e-Skyactiv EV; 107 kW."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-30/dr/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -1373,7 +1373,7 @@
       "markets": ["eu"],
       "fuel": "petrol-plug-in-hybrid",
       "engines": [
-        {"code": "e-Skyactiv R-EV (traction motor)", "displacement_l": 0.8, "power_kw": 125, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://media-assets.mazda.eu/raw/upload/mazdade/globalassets/pdfs/brochure/mx-30/21-07-2025_preisliste_2025_mazda-mx-30.pdf", "note": "Mazda rates the electric traction motor; the 830 cc rotary generates electricity and does not drive the wheels; 830 cc; 125 kW."}]}
+        {"displacement_l": 0.8, "power_kw": 125, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://media-assets.mazda.eu/raw/upload/mazdade/globalassets/pdfs/brochure/mx-30/21-07-2025_preisliste_2025_mazda-mx-30.pdf", "note": "e-Skyactiv R-EV (traction motor): Mazda rates the electric traction motor; the 830 cc rotary generates electricity and does not drive the wheels; 830 cc; 125 kW."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mazda/mx-30/dr/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -1386,7 +1386,7 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
-        {"code": "e-Skyactiv EV", "power_kw": 107, "fuel": "electric", "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://news.mazdausa.com/2021-04-14-All-New-Electrified-MX-30-Features-Mazdas-Great-Driving-Dynamics,1", "note": "Mazda traction-motor rating for e-Skyactiv EV; 107 kW."}]}
+        {"power_kw": 107, "fuel": "electric", "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://news.mazdausa.com/2021-04-14-All-New-Electrified-MX-30-Features-Mazdas-Great-Driving-Dynamics,1", "note": "e-Skyactiv EV: Mazda traction-motor rating for e-Skyactiv EV; 107 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. MX-30)."},
@@ -1490,8 +1490,8 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "Skyactiv-G 2.0", "displacement_l": 2.0, "power_kw": 116, "fuel": "petrol", "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://portal.mazdausa.com/m176/MusaWeb/musa2/pdf/specs/2016_Mazda_MX5_Features_Specs.pdf", "note": "Early ND Miata 2.0 (155 hp); 1998 cc; 116 kW."}]},
-        {"code": "Skyactiv-G 2.0", "displacement_l": 2.0, "power_kw": 135, "fuel": "petrol", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-12-05-2025-Mazda-MX-5-Miata-Pricing-and-Packaging", "note": "Revised ND 2.0 from MY2019 (181 hp); 1998 cc; 135 kW."}]}
+        {"displacement_l": 2.0, "power_kw": 116, "fuel": "petrol", "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://portal.mazdausa.com/m176/MusaWeb/musa2/pdf/specs/2016_Mazda_MX5_Features_Specs.pdf", "note": "Skyactiv-G 2.0: Early ND Miata 2.0 (155 hp); 1998 cc; 116 kW."}]},
+        {"displacement_l": 2.0, "power_kw": 135, "fuel": "petrol", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-12-05-2025-Mazda-MX-5-Miata-Pricing-and-Packaging", "note": "Skyactiv-G 2.0: Revised ND 2.0 from MY2019 (181 hp); 1998 cc; 135 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. MX-5)."},
@@ -1580,7 +1580,7 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "FS 2.0", "displacement_l": 2.0, "power_kw": 97, "fuel": "petrol", "years": {"start": 2002, "end": 2003}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/04/Mazda-Proteg%C3%A9-5-2003-USA.pdf", "note": "US Protegé5 hatchback naturally aspirated 2.0 (130 hp); 1991 cc; 97 kW."}]}
+        {"displacement_l": 2.0, "power_kw": 97, "fuel": "petrol", "years": {"start": 2002, "end": 2003}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/04/Mazda-Proteg%C3%A9-5-2003-USA.pdf", "note": "FS 2.0: US Protegé5 hatchback naturally aspirated 2.0 (130 hp); 1991 cc; 97 kW."}], "code": "FS"}
       ],
       "source": [
         {"url": "https://importarchive.com/brochure/mazdaprotege52002_01", "note": "Archived Mazda US brochure documents the 2002 Protegé5 hatchback."},
@@ -1609,10 +1609,10 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "13B-MSP RENESIS (manual)", "displacement_l": 1.3, "power_kw": 177, "fuel": "petrol", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://news.mazdausa.com/download/2005cur_rx8_specs.pdf", "note": "Early US RX-8 six-speed manual rotary rating (238 hp); 1308 cc; 177 kW."}]},
-        {"code": "13B-MSP RENESIS (automatic)", "displacement_l": 1.3, "power_kw": 147, "fuel": "petrol", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://news.mazdausa.com/download/2005cur_rx8_specs.pdf", "note": "Early US RX-8 four-speed automatic rotary rating (197 hp); 1308 cc; 147 kW."}]},
-        {"code": "13B-MSP RENESIS (manual)", "displacement_l": 1.3, "power_kw": 173, "fuel": "petrol", "years": {"start": 2006, "end": 2011}, "source": [{"url": "https://news.mazdausa.com/download/2007-RX-8-Spec.pdf", "note": "Later US RX-8 manual rotary rating (232 hp); 1308 cc; 173 kW."}]},
-        {"code": "13B-MSP RENESIS (automatic)", "displacement_l": 1.3, "power_kw": 158, "fuel": "petrol", "years": {"start": 2006, "end": 2011}, "source": [{"url": "https://news.mazdausa.com/download/2007-RX-8-Spec.pdf", "note": "Later US RX-8 six-speed automatic rotary rating (212 hp); 1308 cc; 158 kW."}]}
+        {"displacement_l": 1.3, "power_kw": 177, "fuel": "petrol", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://news.mazdausa.com/download/2005cur_rx8_specs.pdf", "note": "13B-MSP RENESIS (manual): Early US RX-8 six-speed manual rotary rating (238 hp); 1308 cc; 177 kW."}], "code": "13B-MSP"},
+        {"displacement_l": 1.3, "power_kw": 147, "fuel": "petrol", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://news.mazdausa.com/download/2005cur_rx8_specs.pdf", "note": "13B-MSP RENESIS (automatic): Early US RX-8 four-speed automatic rotary rating (197 hp); 1308 cc; 147 kW."}], "code": "13B-MSP"},
+        {"displacement_l": 1.3, "power_kw": 173, "fuel": "petrol", "years": {"start": 2006, "end": 2011}, "source": [{"url": "https://news.mazdausa.com/download/2007-RX-8-Spec.pdf", "note": "13B-MSP RENESIS (manual): Later US RX-8 manual rotary rating (232 hp); 1308 cc; 173 kW."}], "code": "13B-MSP"},
+        {"displacement_l": 1.3, "power_kw": 158, "fuel": "petrol", "years": {"start": 2006, "end": 2011}, "source": [{"url": "https://news.mazdausa.com/download/2007-RX-8-Spec.pdf", "note": "13B-MSP RENESIS (automatic): Later US RX-8 six-speed automatic rotary rating (212 hp); 1308 cc; 158 kW."}], "code": "13B-MSP"}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX-8)."},
@@ -1675,8 +1675,8 @@
       "markets": ["us"],
       "fuel": "petrol-hybrid",
       "engines": [
-        {"code": "2.3 Atkinson hybrid", "displacement_l": 2.3, "power_kw": 116, "fuel": "petrol-hybrid", "years": {"start": 2008, "end": 2008}, "source": [{"url": "https://www.wardsauto.com/news/archive-wards-mazda-tribute-hybrid-unveiled-in-detroit/769997/", "note": "Initial Tribute Hybrid combined rating; gasoline engine makes 133 hp (155 hp); 2261 cc; 116 kW."}]},
-        {"code": "2.5 Atkinson hybrid", "displacement_l": 2.5, "power_kw": 132, "fuel": "petrol-hybrid", "years": {"start": 2009, "end": 2011}, "source": [{"url": "https://news.mazdausa.com/download/2010-Mazda-Tribute-one-sheet_FINAL.pdf", "note": "Updated Tribute hybrid-electric powertrain rating (177 hp); 2488 cc; 132 kW."}, {"url": "https://news.mazdausa.com/download/2011-Mazda-Tribute-One-Sheet.pdf", "note": "Mazda US lists the 177 hp hybrid-electric powertrain in MY2011."}]}
+        {"displacement_l": 2.3, "power_kw": 116, "fuel": "petrol-hybrid", "years": {"start": 2008, "end": 2008}, "source": [{"url": "https://www.wardsauto.com/news/archive-wards-mazda-tribute-hybrid-unveiled-in-detroit/769997/", "note": "2.3 Atkinson hybrid: Initial Tribute Hybrid combined rating; gasoline engine makes 133 hp (155 hp); 2261 cc; 116 kW."}]},
+        {"displacement_l": 2.5, "power_kw": 132, "fuel": "petrol-hybrid", "years": {"start": 2009, "end": 2011}, "source": [{"url": "https://news.mazdausa.com/download/2010-Mazda-Tribute-one-sheet_FINAL.pdf", "note": "2.5 Atkinson hybrid: Updated Tribute hybrid-electric powertrain rating (177 hp); 2488 cc; 132 kW."}, {"url": "https://news.mazdausa.com/download/2011-Mazda-Tribute-One-Sheet.pdf", "note": "Mazda US lists the 177 hp hybrid-electric powertrain in MY2011."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Tribute Hybrid 2WD, Tribute Hybrid 4WD)."},

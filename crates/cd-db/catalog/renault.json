@@ -1228,8 +1228,8 @@
       "markets": ["eu"],
       "fuel": "electric",
       "engines": [
-        {"code": "EV40 130", "power_kw": 96, "fuel": "electric", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://presse.renault.de/der-neue-renault-megane-e-tech-electric-neue-dimension-der-elektromobilitat/?lang=deu", "note": "Renault traction-motor rating for Mégane EV40 130; 96 kW maximum output."}, {"url": "https://www.largus.fr/fiche-technique/Renault/Megane/V+BCB/2025/SUV+5+Portes/E-Tech+Electric+130ch+Equilibre+autonomie+urbaine+-25-2960158.html", "note": "French technical archive lists a July 2025 new-car price and November 2025 end of sale for this variant."}]},
-        {"code": "EV60 220", "power_kw": 160, "fuel": "electric", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://presse.renault.de/der-neue-renault-megane-e-tech-electric-neue-dimension-der-elektromobilitat/?lang=deu", "note": "Renault traction-motor rating for Mégane EV60 220; 160 kW maximum output."}]}
+        {"power_kw": 96, "fuel": "electric", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://presse.renault.de/der-neue-renault-megane-e-tech-electric-neue-dimension-der-elektromobilitat/?lang=deu", "note": "EV40 130: Renault traction-motor rating for Mégane EV40 130; 96 kW maximum output."}, {"url": "https://www.largus.fr/fiche-technique/Renault/Megane/V+BCB/2025/SUV+5+Portes/E-Tech+Electric+130ch+Equilibre+autonomie+urbaine+-25-2960158.html", "note": "French technical archive lists a July 2025 new-car price and November 2025 end of sale for this variant."}]},
+        {"power_kw": 160, "fuel": "electric", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://presse.renault.de/der-neue-renault-megane-e-tech-electric-neue-dimension-der-elektromobilitat/?lang=deu", "note": "EV60 220: Renault traction-motor rating for Mégane EV60 220; 160 kW maximum output."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/megane/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -1242,8 +1242,8 @@
       "markets": ["eu"],
       "fuel": "electric",
       "engines": [
-        {"code": "Urban Range", "power_kw": 90, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.renault.com/renault-4-e-tech-electric-disponible-a-la-commande-avec-deux-niveaux-dautonomie-pour-sadapter-a-tous-les-usages/?lang=fra", "note": "Renault traction-motor rating for R4 Urban Range; 90 kW maximum output."}]},
-        {"code": "Comfort Range", "power_kw": 110, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.renault.com/renault-4-e-tech-electric-disponible-a-la-commande-avec-deux-niveaux-dautonomie-pour-sadapter-a-tous-les-usages/?lang=fra", "note": "Renault traction-motor rating for R4 Comfort Range; 110 kW maximum output."}]}
+        {"power_kw": 90, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.renault.com/renault-4-e-tech-electric-disponible-a-la-commande-avec-deux-niveaux-dautonomie-pour-sadapter-a-tous-les-usages/?lang=fra", "note": "Urban Range: Renault traction-motor rating for R4 Urban Range; 90 kW maximum output."}]},
+        {"power_kw": 110, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.renault.com/renault-4-e-tech-electric-disponible-a-la-commande-avec-deux-niveaux-dautonomie-pour-sadapter-a-tous-les-usages/?lang=fra", "note": "Comfort Range: Renault traction-motor rating for R4 Comfort Range; 110 kW maximum output."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/r4/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -1256,9 +1256,9 @@
       "markets": ["eu"],
       "fuel": "electric",
       "engines": [
-        {"code": "Five", "power_kw": 70, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.renault.com/renault-5-e-tech-electric-une-gamme-desormais-complete-a-partir-de-20-680-euros/?lang=fra", "note": "Renault traction-motor rating for R5 Five; 70 kW maximum output."}]},
-        {"code": "Urban Range", "power_kw": 90, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://nl.media.renaultgroup.com/renault-5-e-tech-electric-met-40-kwh-batterij-nu-te-bestellen/", "note": "Renault traction-motor rating for R5 Urban Range; 90 kW maximum output."}, {"url": "https://www.largus.fr/fiche-technique/Renault/5/III/2024/Berline+5+Portes/E-Tech+Electrique+120ch+Techno+autonomie+urbaine-2902911.html", "note": "French new-car price archive dates this 90 kW model to November 2024."}]},
-        {"code": "Comfort Range", "power_kw": 110, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://media.renault.com/renault-5-e-tech-electric-the-electric-renaulutionary-pop-icon/?lang=eng", "note": "Renault traction-motor rating for R5 Comfort Range; 110 kW maximum output."}, {"url": "https://media.renaultgroup.com/in-2024-all-the-groups-brands-are-growing-thanks-to-10-launches/?lang=eng", "note": "Renault dates first retail sales to 2024."}]}
+        {"power_kw": 70, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.renault.com/renault-5-e-tech-electric-une-gamme-desormais-complete-a-partir-de-20-680-euros/?lang=fra", "note": "Five: Renault traction-motor rating for R5 Five; 70 kW maximum output."}]},
+        {"power_kw": 90, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://nl.media.renaultgroup.com/renault-5-e-tech-electric-met-40-kwh-batterij-nu-te-bestellen/", "note": "Urban Range: Renault traction-motor rating for R5 Urban Range; 90 kW maximum output."}, {"url": "https://www.largus.fr/fiche-technique/Renault/5/III/2024/Berline+5+Portes/E-Tech+Electrique+120ch+Techno+autonomie+urbaine-2902911.html", "note": "French new-car price archive dates this 90 kW model to November 2024."}]},
+        {"power_kw": 110, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://media.renault.com/renault-5-e-tech-electric-the-electric-renaulutionary-pop-icon/?lang=eng", "note": "Comfort Range: Renault traction-motor rating for R5 Comfort Range; 110 kW maximum output."}, {"url": "https://media.renaultgroup.com/in-2024-all-the-groups-brands-are-growing-thanks-to-10-launches/?lang=eng", "note": "Renault dates first retail sales to 2024."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/r5/iii/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1457,8 +1457,8 @@
       "markets": ["eu"],
       "fuel": "electric",
       "engines": [
-        {"code": "Comfort Range", "power_kw": 125, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://presse.renault.de/scenic-e-tech-electric-renault-erfindet-das-familienfahrzeug-neu/?lang=deu", "note": "Renault traction-motor rating for Scénic Comfort Range; 125 kW maximum output."}]},
-        {"code": "Long Range", "power_kw": 160, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://presse.renault.de/scenic-e-tech-electric-renault-erfindet-das-familienfahrzeug-neu/?lang=deu", "note": "Renault traction-motor rating for Scénic Long Range; 160 kW maximum output."}]}
+        {"power_kw": 125, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://presse.renault.de/scenic-e-tech-electric-renault-erfindet-das-familienfahrzeug-neu/?lang=deu", "note": "Comfort Range: Renault traction-motor rating for Scénic Comfort Range; 125 kW maximum output."}]},
+        {"power_kw": 160, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://presse.renault.de/scenic-e-tech-electric-renault-erfindet-das-familienfahrzeug-neu/?lang=deu", "note": "Long Range: Renault traction-motor rating for Scénic Long Range; 160 kW maximum output."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/scenic/v/", "note": "ADAC German-market series and dated fuel-variant listings."}
