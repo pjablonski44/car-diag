@@ -713,6 +713,22 @@ mod tests {
                 " °C",
                 40.0,
             ),
+            (
+                "volkswagen-id4-2023",
+                "climate",
+                0x2603,
+                "A/C compressor speed: ",
+                " rpm",
+                1200.0,
+            ),
+            (
+                "volkswagen-id4-2023",
+                "climate",
+                0x260a,
+                "Outside temperature from cabin sensor: ",
+                " °C",
+                22.0,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,
