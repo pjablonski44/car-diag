@@ -177,12 +177,11 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
-        {"code": "Edition 1", "power_kw": 746, "fuel": "electric", "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2023/apr/0421-hummer.html", "note": "GMC lists 1000 hp combined for the Edition 1 pickup. 1000 hp."}, {"url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2021/dec/1217-hummer.html", "note": "GMC identifies the first Edition 1 customer deliveries at the outset of MY2022."}]},
-        {"code": "3X", "power_kw": 746, "fuel": "electric", "years": {"start": 2023, "end": 2023}, "source": [{"url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2023/apr/0421-hummer.html", "note": "GMC specification for MY2023 tri-motor pickup. 1000 hp."}]},
-        {"code": "2X", "power_kw": 425, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://www.kbb.com/gmc/hummer-ev-pickup/2024/specs/", "note": "US MY2024 specifications list the two-motor 2X power rating. 570 hp."}]},
-        {"code": "3X", "power_kw": 746, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2023/jul/0713-hummerev3x.html", "note": "GMC identifies the MY2024 tri-motor configuration. 1000 hp."}, {"url": "https://www.kbb.com/gmc/hummer-ev-pickup/2024/specs/", "note": "US trim specifications corroborate the system output."}]},
-        {"code": "2X", "power_kw": 425, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.gmc.com/electric/previous-year/hummer-ev/pickup-truck", "note": "GMC rates the MY2025 two-motor system at up to 570 hp. 570 hp."}]},
-        {"code": "3X", "power_kw": 746, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.gmc.com/electric/previous-year/hummer-ev/pickup-truck", "note": "GMC maximum MY2025 tri-motor system output. 1000 hp."}]}
+        {"power_kw": 746, "fuel": "electric", "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2023/apr/0421-hummer.html", "note": "2022–2023: Edition 1: GMC lists 1000 hp combined for the Edition 1 pickup. 1000 hp."}, {"url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2021/dec/1217-hummer.html", "note": "2022–2023: GMC identifies the first Edition 1 customer deliveries at the outset of MY2022."}, {"url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2023/apr/0421-hummer.html", "note": "2023: 3X: GMC specification for MY2023 tri-motor pickup. 1000 hp."}]},
+        {"power_kw": 425, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://www.kbb.com/gmc/hummer-ev-pickup/2024/specs/", "note": "2X: US MY2024 specifications list the two-motor 2X power rating. 570 hp."}]},
+        {"power_kw": 746, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2023/jul/0713-hummerev3x.html", "note": "3X: GMC identifies the MY2024 tri-motor configuration. 1000 hp."}, {"url": "https://www.kbb.com/gmc/hummer-ev-pickup/2024/specs/", "note": "US trim specifications corroborate the system output."}]},
+        {"power_kw": 425, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.gmc.com/electric/previous-year/hummer-ev/pickup-truck", "note": "2X: GMC rates the MY2025 two-motor system at up to 570 hp. 570 hp."}]},
+        {"power_kw": 746, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.gmc.com/electric/previous-year/hummer-ev/pickup-truck", "note": "3X: GMC maximum MY2025 tri-motor system output. 1000 hp."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Hummer EV Pickup, Hummer EV Pickup 2M20, Hummer EV Pickup 2X)."},
@@ -198,11 +197,10 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
-        {"code": "3X", "power_kw": 619, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2023/apr/0421-hummer.html", "note": "GMC identifies the MY2024 tri-motor configuration. 830 hp."}, {"url": "https://www.kbb.com/gmc/hummer-ev-suv/2024/specs/", "note": "US trim specifications corroborate the system output."}]},
-        {"code": "Edition 1", "power_kw": 619, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2023/apr/0421-hummer.html", "note": "GMC specification for MY2024 Edition 1 SUV. 830 hp."}]},
-        {"code": "2X", "power_kw": 425, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2024-models/GMTH23CT000-2024-HUMMER-EV-SUV-FO-031924.pdf", "note": "The MY2024 GMC brochure rates the 20-module dual-motor SUV at 570 hp."}]},
-        {"code": "2X", "power_kw": 425, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.gmc.com/electric/previous-year/hummer-ev/suv", "note": "GMC rates the MY2025 two-motor system at up to 570 hp. 570 hp."}]},
-        {"code": "3X", "power_kw": 619, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.gmc.com/electric/previous-year/hummer-ev/suv", "note": "GMC maximum MY2025 tri-motor system output. 830 hp."}]}
+        {"power_kw": 619, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2023/apr/0421-hummer.html", "note": "2024: 3X: GMC identifies the MY2024 tri-motor configuration. 830 hp."}, {"url": "https://www.kbb.com/gmc/hummer-ev-suv/2024/specs/", "note": "2024: US trim specifications corroborate the system output."}, {"url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2023/apr/0421-hummer.html", "note": "2024: Edition 1: GMC specification for MY2024 Edition 1 SUV. 830 hp."}]},
+        {"power_kw": 425, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2024-models/GMTH23CT000-2024-HUMMER-EV-SUV-FO-031924.pdf", "note": "2X: The MY2024 GMC brochure rates the 20-module dual-motor SUV at 570 hp."}]},
+        {"power_kw": 425, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.gmc.com/electric/previous-year/hummer-ev/suv", "note": "2X: GMC rates the MY2025 two-motor system at up to 570 hp. 570 hp."}]},
+        {"power_kw": 619, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.gmc.com/electric/previous-year/hummer-ev/suv", "note": "3X: GMC maximum MY2025 tri-motor system output. 830 hp."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Hummer EV SUV, Hummer EV SUV 2M20, Hummer EV SUV 2X)."},
@@ -380,7 +378,7 @@
       "markets": ["us"],
       "fuel": "petrol-hybrid",
       "engines": [
-        {"code": "Parallel Hybrid Truck", "displacement_l": 5.3, "fuel": "petrol-hybrid", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.gmstc.com/wp-content/uploads/PDFs/GMC/Sierra/2004-07_Chev_Silverado_Sierra_PHT_FRG_v1.pdf", "note": "GM first-responder guide identifies the MY2004–2007 parallel hybrid truck, distinct from the later two-mode system. 5328 cc."}, {"url": "https://www.motortrend.com/reviews/gmc-sierra-hybrid", "note": "US MY2005 road test identifies the 5.3 V8."}]}
+        {"displacement_l": 5.3, "fuel": "petrol-hybrid", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.gmstc.com/wp-content/uploads/PDFs/GMC/Sierra/2004-07_Chev_Silverado_Sierra_PHT_FRG_v1.pdf", "note": "Parallel Hybrid Truck: GM first-responder guide identifies the MY2004–2007 parallel hybrid truck, distinct from the later two-mode system. 5328 cc."}, {"url": "https://www.motortrend.com/reviews/gmc-sierra-hybrid", "note": "US MY2005 road test identifies the 5.3 V8."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 15 Hybrid 2WD, Sierra 15 Hybrid 4WD)."},
@@ -428,7 +426,7 @@
       "markets": ["us"],
       "fuel": "petrol-hybrid",
       "engines": [
-        {"code": "Two-mode Hybrid (gasoline V8 rating)", "displacement_l": 6.0, "power_kw": 248, "fuel": "petrol-hybrid", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.centuryu.com/uploads/1/4/4/6/144698822/2009_sierra_hybrid.pdf", "note": "The US Sierra Hybrid brochure rates the 5967 cc gasoline V8 at 332 hp, not the combined system."}]}
+        {"displacement_l": 6.0, "power_kw": 248, "fuel": "petrol-hybrid", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.centuryu.com/uploads/1/4/4/6/144698822/2009_sierra_hybrid.pdf", "note": "Two-mode Hybrid (gasoline V8 rating): The US Sierra Hybrid brochure rates the 5967 cc gasoline V8 at 332 hp, not the combined system."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 15 Hybrid 2WD, Sierra 15 Hybrid 4WD)."},
@@ -472,7 +470,7 @@
       "markets": ["us"],
       "fuel": "petrol-hybrid",
       "engines": [
-        {"code": "L8B eAssist", "displacement_l": 5.3, "fuel": "petrol-hybrid", "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://www.automotiveworld.com/news/gmc-introduces-2016-sierra-eassist/", "note": "GMC introduces the 5.3 eAssist; the combustion rating and separate motor boost are not added. 5328 cc."}, {"url": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2018-models/03_pdfs/2018-gmc-sierra-ld-brochure-revapr2018.pdf", "note": "The US MY2018 brochure lists eAssist."}, {"url": "https://gmauthority.com/blog/gm/gm-engines/l8b/", "note": "Engine specifications identify the 5328 cc L8B."}]}
+        {"displacement_l": 5.3, "fuel": "petrol-hybrid", "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://www.automotiveworld.com/news/gmc-introduces-2016-sierra-eassist/", "note": "L8B eAssist: GMC introduces the 5.3 eAssist; the combustion rating and separate motor boost are not added. 5328 cc."}, {"url": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2018-models/03_pdfs/2018-gmc-sierra-ld-brochure-revapr2018.pdf", "note": "The US MY2018 brochure lists eAssist."}, {"url": "https://gmauthority.com/blog/gm/gm-engines/l8b/", "note": "Engine specifications identify the 5328 cc L8B."}], "code": "L8B"}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 15 Hybrid 2WD, Sierra 15 Hybrid 4WD)."},
@@ -578,7 +576,7 @@
       "markets": ["us"],
       "fuel": "petrol-hybrid",
       "engines": [
-        {"code": "Parallel Hybrid Truck", "displacement_l": 5.3, "fuel": "petrol-hybrid", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://www.gmstc.com/wp-content/uploads/PDFs/GMC/Sierra/2004-07_Chev_Silverado_Sierra_PHT_FRG_v1.pdf", "note": "GM first-responder guide identifies the MY2004–2007 parallel hybrid truck, distinct from the later two-mode system. 5328 cc."}, {"url": "https://www.motortrend.com/reviews/gmc-sierra-hybrid", "note": "US MY2005 road test identifies the 5.3 V8."}]}
+        {"displacement_l": 5.3, "fuel": "petrol-hybrid", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://www.gmstc.com/wp-content/uploads/PDFs/GMC/Sierra/2004-07_Chev_Silverado_Sierra_PHT_FRG_v1.pdf", "note": "Parallel Hybrid Truck: GM first-responder guide identifies the MY2004–2007 parallel hybrid truck, distinct from the later two-mode system. 5328 cc."}, {"url": "https://www.motortrend.com/reviews/gmc-sierra-hybrid", "note": "US MY2005 road test identifies the 5.3 V8."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra Classic 15 Hybrid 2WD, Sierra Classic 15 Hybrid 4WD)."},
@@ -652,9 +650,9 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
-        {"code": "Denali Edition 1", "power_kw": 562, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2024/apr/0416-sierra-ev.html", "note": "GMC's dual-motor system estimate in Max Power mode. 754 hp."}]},
-        {"code": "Denali Extended Range", "power_kw": 481, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://gmauthority.com/blog/2024/10/2025-gmc-sierra-ev-denali-now-available-pricing-and-range-announced/", "note": "The trim-specific GM figures reported at launch distinguish Extended Range from the 760 hp Max Range. 645 hp."}, {"url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2024/oct/1014-sierraev.html", "note": "GMC confirms both battery variants arrived at US dealers."}]},
-        {"code": "Denali Max Range", "power_kw": 567, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2024/oct/1014-sierraev.html", "note": "GMC launch specification for the dual-motor Max Range configuration in Max Power mode. 760 hp."}]}
+        {"power_kw": 562, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2024/apr/0416-sierra-ev.html", "note": "Denali Edition 1: GMC's dual-motor system estimate in Max Power mode. 754 hp."}]},
+        {"power_kw": 481, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://gmauthority.com/blog/2024/10/2025-gmc-sierra-ev-denali-now-available-pricing-and-range-announced/", "note": "Denali Extended Range: The trim-specific GM figures reported at launch distinguish Extended Range from the 760 hp Max Range. 645 hp."}, {"url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2024/oct/1014-sierraev.html", "note": "GMC confirms both battery variants arrived at US dealers."}]},
+        {"power_kw": 567, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2024/oct/1014-sierraev.html", "note": "Denali Max Range: GMC launch specification for the dual-motor Max Range configuration in Max Power mode. 760 hp."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra EV)."},
@@ -892,7 +890,7 @@
       "markets": ["us"],
       "fuel": "petrol-hybrid",
       "engines": [
-        {"code": "Two-mode Hybrid (gasoline V8 rating)", "displacement_l": 6.0, "power_kw": 248, "fuel": "petrol-hybrid", "years": {"start": 2008, "end": 2013}, "source": [{"url": "https://cdn.dealereprocess.org/cdn/brochures/gmc/2013-yukon.pdf", "note": "The US Yukon brochure lists the 5967 cc gasoline V8 at 332 hp, not the combined system."}, {"url": "https://www.allcarcentral.com/GMC-pdf/GMC_Yukon_hyb_2008_specs.pdf", "note": "GMC's MY2008 Yukon Hybrid specification lists 332 hp under the Vortec 6.0 V8 engine rating."}]}
+        {"displacement_l": 6.0, "power_kw": 248, "fuel": "petrol-hybrid", "years": {"start": 2008, "end": 2013}, "source": [{"url": "https://cdn.dealereprocess.org/cdn/brochures/gmc/2013-yukon.pdf", "note": "Two-mode Hybrid (gasoline V8 rating): The US Yukon brochure lists the 5967 cc gasoline V8 at 332 hp, not the combined system."}, {"url": "https://www.allcarcentral.com/GMC-pdf/GMC_Yukon_hyb_2008_specs.pdf", "note": "GMC's MY2008 Yukon Hybrid specification lists 332 hp under the Vortec 6.0 V8 engine rating."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon 1500 Hybrid 2WD, Yukon 1500 Hybrid 4WD, Yukon Denali 1500 Hybrid 4WD)."},
