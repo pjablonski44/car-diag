@@ -3358,6 +3358,10 @@ mod tests {
         assert_eq!(cx5("KF", 2019), [139.0, 169.0, 186.0]);
         assert_eq!(cx5("KF", 2022), [139.0, 169.0, 191.0]);
 
+        let mazdaspeed6 = |year| powers(Market::Us, "Mazdaspeed6", "GG", Fuel::Petrol, year);
+        assert_eq!(mazdaspeed6(2006), [204.0]);
+        assert_eq!(mazdaspeed6(2007), [201.0]);
+
         let mazda3 =
             |generation, year| engines(Market::Us, "Mazda3", generation, Fuel::Petrol, year);
         let two_litre_codes = |generation, year| {
