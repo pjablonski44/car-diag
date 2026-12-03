@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "renault-zoe-2017",
+  "vehicle": {
+    "make": "Renault",
+    "model": "Zoe",
+    "year": 2017,
+    "engine": "Battery electric"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb MY2017 Renault ZOE command support and captures: https://github.com/OBDb/Renault-ZOE/tree/5290904c384a27d8fe3a84aaad94c9f21058af43/tests/test_cases/2017. Motor, pack, market, and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "power-electronics",
+      "name": "Power electronics diagnostic endpoint",
+      "bus": "hs-can",
+      "request_id": 2020,
+      "response_id": 2028,
+      "dids": [
+        {
+          "did": 12803,
+          "description": "High-voltage battery voltage reported by the power electronics",
+          "hints": ["This is the power electronics reading, not a direct battery controller measurement."],
+          "source": "OBDb MY2017 capture: https://github.com/OBDb/Renault-ZOE/blob/5290904c384a27d8fe3a84aaad94c9f21058af43/tests/test_cases/2017/commands/7E4.7EC.223203.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "High-voltage battery voltage", "unit": "V", "offset": 0, "width": 2, "scale": 0.5, "bias": 0}
+          ]
+        },
+        {
+          "did": 12804,
+          "description": "High-voltage battery current reported by the power electronics",
+          "hints": ["Negative readings are valid; the source does not establish which direction represents charging."],
+          "source": "OBDb MY2017 capture: https://github.com/OBDb/Renault-ZOE/blob/5290904c384a27d8fe3a84aaad94c9f21058af43/tests/test_cases/2017/commands/7E4.7EC.223204.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "High-voltage battery current", "unit": "A", "offset": 0, "width": 2, "scale": 0.25, "bias": -8192}
+          ]
+        }
+      ]
+    }
+  ]
+}

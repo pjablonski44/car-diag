@@ -9,6 +9,7 @@ const MACH_E: &str = "ford-mustang-mach-e-2021";
 const EV6: &str = "kia-ev6-2022";
 const EQB: &str = "mercedes-benz-eqb-2024";
 const LEAF: &str = "nissan-leaf-2022";
+const ZOE: &str = "renault-zoe-2017";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -249,6 +250,28 @@ fn leaf_decodes_pinned_2022_meter_replies() {
     }
 }
 
+#[test]
+fn zoe_decodes_pinned_2017_power_electronics_replies() {
+    let voltage = "High-voltage battery voltage";
+    let current = "High-voltage battery current";
+    for (did, response, label, value, unit) in [
+        (0x3203, &b"7EC0562320302A2\r>"[..], voltage, 337.0, "V"),
+        (0x3203, &b"7EC056232030301\r>"[..], voltage, 384.5, "V"),
+        (0x3204, &b"7EC056232047DEA\r>"[..], current, -133.5, "A"),
+        (0x3204, &b"7EC056232047FFF\r>"[..], current, -0.25, "A"),
+        (0x3204, &b"7EC056232048000\r>"[..], current, 0.0, "A"),
+    ] {
+        assert_capture(
+            ZOE,
+            "power-electronics",
+            (0x7e4, 0x7ec),
+            did,
+            response,
+            &[(label, value, unit)],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -284,7 +307,7 @@ fn assert_capture(
 
 #[test]
 fn ev_overlays_reject_live_use_at_lookup_and_target_selection() {
-    for selector in [IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF] {
+    for selector in [IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF, ZOE] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error
             .to_string()

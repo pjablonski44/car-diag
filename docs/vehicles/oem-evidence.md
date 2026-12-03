@@ -140,6 +140,15 @@ The shared EV test replays two odometer and two multi-frame charge replies from 
 - **CLI:** `car-diag-cli --sim uds read 0E01 --overlay nissan-leaf-2022 --ecu meter`. Read `0E2D` for displayed charge.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `nissan-leaf-2022`, `meter`, and `0E01` or `0E2D`.
 
+## Seventh bundled overlay: 2017 Renault Zoe
+
+The [2017 Zoe overlay](../../crates/cd-db/overlays/renault-zoe-2017.json) uses physical 11-bit CAN `0x7E4 → 0x7EC` and UDS `0x22` only. The power electronics report high-voltage battery voltage via DID `3203` (raw ÷ 2 V) and current via DID `3204` (raw ÷ 4 − 8192 A). Both raw counts are unsigned 16-bit big-endian after the SID and DID echo. The [pinned OBDb signalset](https://github.com/OBDb/Renault-ZOE/blob/5290904c384a27d8fe3a84aaad94c9f21058af43/signalsets/v3/default.json) supplies both formulas, and the [MY2017 command support file](https://github.com/OBDb/Renault-ZOE/blob/5290904c384a27d8fe3a84aaad94c9f21058af43/tests/test_cases/2017/command_support.yaml) lists both addressed requests.
+
+The replay tests use five pinned MY2017 replies, including negative and zero current. The source does not identify the motor variant, battery pack, market, ECU software or diagnostic-port access conditions. The overlay is blocked outside simulation and does not imply support for other model years. The Zoe's other transports and pack-specific commands are not included. No hardware was tested by this project.
+
+- **CLI:** `car-diag-cli --sim uds read 3203 --overlay renault-zoe-2017 --ecu power-electronics`. Read `3204` for current.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `renault-zoe-2017`, `power-electronics`, and `3203` or `3204`.
+
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
 [gts]: https://www.techdoc-toyota.com/api/diagnostic-tools/resource/td4-assets/diagnostic-tools/software-file/7/GTS+%20Independent%20User%20Guide.pdf
