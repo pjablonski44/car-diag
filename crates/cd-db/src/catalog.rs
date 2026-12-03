@@ -471,6 +471,33 @@ mod tests {
     }
 
     #[test]
+    fn ford_e_series_v8s_become_flex_fuel_in_2009() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (year, fuel, expected) in [
+            (2008, Fuel::Petrol, &[168.0, 190.0, 227.0][..]),
+            (2008, Fuel::FlexFuel, &[][..]),
+            (2009, Fuel::Petrol, &[227.0][..]),
+            (2009, Fuel::FlexFuel, &[168.0, 190.0][..]),
+            (2010, Fuel::Petrol, &[227.0][..]),
+            (2010, Fuel::FlexFuel, &[168.0, 190.0][..]),
+        ] {
+            let mut outputs: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == "E-Series" && entry.markets == [Market::Us] && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .map(|engine| engine.power_kw.unwrap())
+                .collect();
+            outputs.sort_by(f64::total_cmp);
+            assert_eq!(outputs, expected, "{year} {fuel:?}");
+        }
+    }
+
+    #[test]
     fn ford_powertrain_variants_cover_every_catalog_year() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
         let catalog = Catalog::load(path).unwrap();
