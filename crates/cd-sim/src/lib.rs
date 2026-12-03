@@ -13,6 +13,8 @@ const EV_BATTERY_ECU: u16 = 0x7e4;
 const EQB_BATTERY_ECU: u16 = 0x7e5;
 const CORSA_BATTERY_ECU: u16 = 0x6b4;
 const CORSA_BATTERY_REPLY: u16 = 0x694;
+const PEUGEOT_208_ENGINE_ECU: u16 = 0x6a8;
+const PEUGEOT_208_ENGINE_REPLY: u16 = 0x688;
 const LEAF_METER_ECU: u16 = 0x743;
 const LEAF_METER_REPLY: u16 = 0x763;
 const SIERRA_BCM: u16 = 0x241;
@@ -241,6 +243,7 @@ impl Vehicle {
             let source = match id {
                 LEAF_METER_ECU => LEAF_METER_REPLY,
                 CORSA_BATTERY_ECU => CORSA_BATTERY_REPLY,
+                PEUGEOT_208_ENGINE_ECU => PEUGEOT_208_ENGINE_REPLY,
                 SIERRA_BCM => SIERRA_BCM_REPLY,
                 MEB_CLIMATE_ECU => MEB_CLIMATE_REPLY,
                 _ => id + 8,
@@ -263,6 +266,13 @@ impl Vehicle {
     }
 
     fn ecu(&mut self, id: u16, command: &str) -> Option<Vec<u8>> {
+        if id == PEUGEOT_208_ENGINE_ECU && self.preset != 53 {
+            return match command {
+                "22D421" => Some(vec![0x62, 0xd4, 0x21, 0x1d, 0x4c]),
+                "22D78A" => Some(vec![0x62, 0xd7, 0x8a, 0x06, 0xc0]),
+                _ => None,
+            };
+        }
         if id == MEB_CLIMATE_ECU && self.preset != 53 {
             return match command {
                 "222603" => Some(vec![0x62, 0x26, 0x03, 0x0c]),

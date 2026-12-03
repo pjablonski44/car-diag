@@ -248,6 +248,15 @@ The tests replay two MY2018 replies per DID. The source does not identify market
 - **CLI:** `car-diag-cli --sim uds read 2005 --overlay dacia-duster-2018 --ecu engine`; use `2007` for estimated oil temperature.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `dacia-duster-2018`, `engine`, and `2005` or `2007`.
 
+## Nineteenth bundled overlay: 2021 Peugeot 208
+
+The [2021 Peugeot 208 overlay](../../crates/cd-db/overlays/peugeot-208-2021.json) uses only UDS `0x22` reads at the physical CAN pair `0x6A8 → 0x688`. DID `D421` reports A/C pressure (unsigned 16-bit big-endian count ÷ 1,000, in bar). DID `D78A` reports service battery voltage (unsigned 16-bit big-endian count ÷ 128, in V). The [pinned Peugeot OBDb signalset](https://github.com/OBDb/peugeot-208/blob/bdb80348b89e7e88561d0c51eaf91af9b67944cc/signalsets/v3/default.json) defines both layouts, and [MY2021 command support](https://github.com/OBDb/peugeot-208/blob/bdb80348b89e7e88561d0c51eaf91af9b67944cc/tests/test_cases/2021/command_support.yaml) lists both addressed reads.
+
+The replay tests use two MY2021 Peugeot 208 single-frame replies per DID. The source does not identify market, trim, engine variant, ECU software, or diagnostic-port access. It does not establish applicability to the e-208 or to other Stellantis models. Live use is blocked, no hardware was tested, and no control operations were added.
+
+- **CLI:** `car-diag-cli --sim uds read D78A --overlay peugeot-208-2021 --ecu engine`; use `D421` for A/C pressure.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `peugeot-208-2021`, `engine`, and `D421` or `D78A`.
+
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
 [gts]: https://www.techdoc-toyota.com/api/diagnostic-tools/resource/td4-assets/diagnostic-tools/software-file/7/GTS+%20Independent%20User%20Guide.pdf

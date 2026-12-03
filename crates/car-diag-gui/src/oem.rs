@@ -605,6 +605,14 @@ mod tests {
                 " °C",
                 82.0,
             ),
+            (
+                "peugeot-208-2021",
+                "engine",
+                0xd78a,
+                "Service battery voltage: ",
+                " V",
+                13.5,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,
