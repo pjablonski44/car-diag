@@ -1746,6 +1746,22 @@ mod tests {
     }
 
     #[test]
+    fn mercedes_benz_rounds_1950_cc_diesels_up_to_two_litres() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/mercedes-benz.json");
+        let catalog = Catalog::load(path).unwrap();
+        let engines: Vec<_> = catalog
+            .entries
+            .iter()
+            .flat_map(|entry| entry.engines.iter().flatten())
+            .filter(|engine| engine.source.iter().any(|s| s.note.contains("1950 cc")))
+            .collect();
+        assert!(!engines.is_empty());
+        assert!(engines
+            .iter()
+            .all(|engine| engine.displacement_l == Some(2.0)));
+    }
+
+    #[test]
     fn mercedes_benz_engine_variants_preserve_sourced_years_and_outputs() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/mercedes-benz.json");
         let catalog = Catalog::load(path).unwrap();
