@@ -176,6 +176,15 @@ The replay tests use four MY2022 replies. The source does not identify the marke
 - **CLI:** `car-diag-cli --sim uds read 0917 --overlay mazda-cx5-2022 --ecu engine`. Read `0918` for the second sensor.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `mazda-cx5-2022`, `engine`, and `0917` or `0918`.
 
+## Eleventh bundled overlay: 2020 Jeep Wrangler
+
+The [2020 Wrangler overlay](../../crates/cd-db/overlays/jeep-wrangler-2020.json) uses only UDS `0x22` over physical 11-bit CAN `0x7E0 → 0x7E8`. DID `012B` reports modeled catalyst temperature in °C; DID `15D4` reports low-temperature charge-air coolant pump speed in rpm. Each value is an unscaled unsigned 16-bit big-endian count after the SID and DID echo. The [pinned OBDb signalset](https://github.com/OBDb/jeep-Wrangler/blob/0ca984b9ab562d34b3089fac08018701220d703c/signalsets/v3/default.json) supplies both decoders, and the [MY2020 command support file](https://github.com/OBDb/jeep-Wrangler/blob/0ca984b9ab562d34b3089fac08018701220d703c/tests/test_cases/2020/command_support.yaml) lists both addressed requests.
+
+The replay tests use four MY2020 replies. The source does not identify the market, engine variant, ECU software or gateway access conditions. The overlay is blocked outside simulation, does not bypass the gateway and does not imply support for other Wrangler years or engines. No hardware was tested by this project.
+
+- **CLI:** `car-diag-cli --sim uds read 012B --overlay jeep-wrangler-2020 --ecu engine`. Read `15D4` for pump speed.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `jeep-wrangler-2020`, `engine`, and `012B` or `15D4`.
+
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
 [gts]: https://www.techdoc-toyota.com/api/diagnostic-tools/resource/td4-assets/diagnostic-tools/software-file/7/GTS+%20Independent%20User%20Guide.pdf

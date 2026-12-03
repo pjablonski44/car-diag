@@ -13,6 +13,7 @@ const ZOE: &str = "renault-zoe-2017";
 const CORSA: &str = "opel-corsa-e-2020";
 const OUTBACK: &str = "subaru-outback-2013";
 const CX5: &str = "mazda-cx5-2022";
+const WRANGLER: &str = "jeep-wrangler-2020";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -338,6 +339,27 @@ fn cx5_decodes_pinned_2022_throttle_sensor_replies() {
     }
 }
 
+#[test]
+fn wrangler_decodes_pinned_2020_engine_replies() {
+    let temperature = "Modeled catalyst temperature";
+    let speed = "Charge-air coolant pump speed";
+    for (did, response, label, value, unit) in [
+        (0x012b, &b"7E80562012B01DF\r>"[..], temperature, 479.0, "°C"),
+        (0x012b, &b"7E80562012B01E0\r>"[..], temperature, 480.0, "°C"),
+        (0x15d4, &b"7E8056215D40510\r>"[..], speed, 1296.0, "rpm"),
+        (0x15d4, &b"7E8056215D416B0\r>"[..], speed, 5808.0, "rpm"),
+    ] {
+        assert_capture(
+            WRANGLER,
+            "engine",
+            (0x7e0, 0x7e8),
+            did,
+            response,
+            &[(label, value, unit)],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -374,7 +396,7 @@ fn assert_capture(
 #[test]
 fn capture_backed_overlays_reject_live_use_at_lookup_and_target_selection() {
     for selector in [
-        IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF, ZOE, CORSA, OUTBACK, CX5,
+        IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF, ZOE, CORSA, OUTBACK, CX5, WRANGLER,
     ] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error
