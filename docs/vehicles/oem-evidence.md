@@ -158,6 +158,15 @@ The source groups the Opel and Vauxhall Corsa-e and does not establish which bad
 - **CLI:** `car-diag-cli --sim uds read D410 --overlay opel-corsa-e-2020 --ecu hv-battery`. Read `D815` for voltage.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `opel-corsa-e-2020`, `hv-battery`, and `D410` or `D815`.
 
+## Ninth bundled overlay: 2013 Subaru Outback
+
+The [2013 Outback overlay](../../crates/cd-db/overlays/subaru-outback-2013.json) uses UDS `0x22` over physical 11-bit CAN `0x7E0 → 0x7E8`. DID `0005` reports engine coolant temperature and DID `10E7` reports engine oil temperature. Both decode the unsigned byte after the SID and DID echo as raw minus 40 °C. The [pinned OBDb signalset](https://github.com/OBDb/subaru-Outback/blob/14c186f045bcc6832cae70faa3a7ed912a0ae1f7/signalsets/v3/default.json) supplies the decoders; the [MY2013 command support file](https://github.com/OBDb/subaru-Outback/blob/14c186f045bcc6832cae70faa3a7ed912a0ae1f7/tests/test_cases/2013/command_support.yaml) lists both requests. This coolant DID is not the functional OBD-II Mode 01 PID.
+
+The replay tests use four MY2013 replies. The source does not identify the market, engine variant, ECU software or diagnostic-port access conditions. The overlay is blocked outside simulation and does not imply support for other Outback years or variants. No hardware was tested by this project.
+
+- **CLI:** `car-diag-cli --sim uds read 10E7 --overlay subaru-outback-2013 --ecu engine`. Read `0005` for coolant temperature.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `subaru-outback-2013`, `engine`, and `0005` or `10E7`.
+
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
 [gts]: https://www.techdoc-toyota.com/api/diagnostic-tools/resource/td4-assets/diagnostic-tools/software-file/7/GTS+%20Independent%20User%20Guide.pdf

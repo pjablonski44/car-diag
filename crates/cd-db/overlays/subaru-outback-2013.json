@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "subaru-outback-2013",
+  "vehicle": {
+    "make": "Subaru",
+    "model": "Outback",
+    "year": 2013,
+    "engine": "Engine variant unverified"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb MY2013 Subaru Outback captures: https://github.com/OBDb/subaru-Outback/tree/14c186f045bcc6832cae70faa3a7ed912a0ae1f7/tests/test_cases/2013. Market, engine variant and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "engine",
+      "name": "Engine diagnostic endpoint",
+      "bus": "hs-can",
+      "request_id": 2016,
+      "response_id": 2024,
+      "dids": [
+        {
+          "did": 5,
+          "description": "Engine coolant temperature",
+          "hints": ["This is the physically addressed UDS reading, not a functional OBD-II Mode 01 request."],
+          "source": "OBDb MY2013 capture: https://github.com/OBDb/subaru-Outback/blob/14c186f045bcc6832cae70faa3a7ed912a0ae1f7/tests/test_cases/2013/commands/7E0.7E8.220005.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Coolant temperature", "unit": "°C", "offset": 0, "width": 1, "scale": 1, "bias": -40}
+          ]
+        },
+        {
+          "did": 4327,
+          "description": "Engine oil temperature",
+          "hints": ["The reading is engine oil temperature, not transmission fluid temperature."],
+          "source": "OBDb MY2013 capture: https://github.com/OBDb/subaru-Outback/blob/14c186f045bcc6832cae70faa3a7ed912a0ae1f7/tests/test_cases/2013/commands/7E0.7E8.2210E7.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Engine oil temperature", "unit": "°C", "offset": 0, "width": 1, "scale": 1, "bias": -40}
+          ]
+        }
+      ]
+    }
+  ]
+}
