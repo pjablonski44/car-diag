@@ -1,0 +1,491 @@
+{
+  "version": 1,
+  "make": "Dacia",
+  "entries": [
+    {
+      "model": "Bigster",
+      "generation": "1. Generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "H5F A6", "displacement_l": 1.2, "power_kw": 96, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://presse.dacia.de/neuer-dacia-bigster-ab-sofort-im-handel-und-bereit-fur-probefahrten/?lang=deu", "note": "mild hybrid 130: Dacia Bigster launch specification; 48 V turbo petrol; 1199 cc; 96 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/bigster/1generation/338062/", "note": "ADAC lists H5F A6 as the engine code for mild hybrid 130."}]},
+        {"code": "H5F E6", "displacement_l": 1.2, "power_kw": 103, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.dacia.de/haeufig-gestellte-fragen-fahrzeuge/bigster/leistung.html", "note": "mild hybrid 140: Dacia Bigster mild-hybrid gasoline engine rating; 1199 cc; 103 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/bigster/1generation/338066/", "note": "ADAC lists H5F E6 as the engine code for mild hybrid 140."}]},
+        {"code": "H5P A2", "displacement_l": 1.8, "power_kw": 116, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.dacia.de/haeufig-gestellte-fragen-fahrzeuge/bigster/leistung.html", "note": "Hybrid 155: Dacia Bigster combined hybrid-system rating; 1789 cc; 116 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/bigster/1generation/338063/", "note": "ADAC lists H5P A2 as the engine code for Hybrid 155."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/bigster/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Dokker",
+      "generation": "1. Generation",
+      "years": {"start": 2012, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "K9K U8", "displacement_l": 1.5, "power_kw": 70.0, "fuel": "diesel", "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation-facelift/293886/", "note": "ADAC technical data for Dacia Dokker Blue dCi 95 Start&Stop Comfort (09/18 - 08/19); 1461 cc; 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation-facelift/302820/", "note": "ADAC technical data for Dacia Dokker Blue dCi 95 Comfort (08/19 - 11/20); 1461 cc; 70 kW."}]},
+        {"code": "K9K E8", "displacement_l": 1.5, "power_kw": 66.0, "fuel": "diesel", "years": {"start": 2012, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation/234782/", "note": "ADAC technical data for Dacia Dokker dCi 90 Lauréate (12/12 - 04/15); 1461 cc; 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation/251548/", "note": "ADAC technical data for Dacia Dokker dCi 90 Start&Stop Lauréate (12/15 - 03/17); 1461 cc; 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation-facelift/288136/", "note": "ADAC technical data for Dacia Dokker dCi 90 Start&Stop Comfort (03/17 - 08/18); 1461 cc; 66 kW."}]},
+        {"code": "K9K U8", "displacement_l": 1.5, "power_kw": 55.0, "fuel": "diesel", "years": {"start": 2012, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation/234785/", "note": "ADAC technical data for Dacia Dokker dCi 75 Lauréate (12/12 - 04/15); 1461 cc; 55 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation/249212/", "note": "ADAC technical data for Dacia Dokker dCi 75 Start&Stop Ambiance (07/15 - 03/17); 1461 cc; 55 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation-facelift/293885/", "note": "ADAC technical data for Dacia Dokker Blue dCi 75 Start&Stop Essential (09/18 - 08/19); 1461 cc; 55 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Dokker",
+      "generation": "1. Generation",
+      "years": {"start": 2012, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "H5H B4", "displacement_l": 1.3, "power_kw": 96.0, "fuel": "petrol", "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation-facelift/302819/", "note": "ADAC technical data for Dacia Dokker TCe 130 GPF Comfort (08/19 - 11/20); 1332 cc; 96 kW."}]},
+        {"code": "H5F F4", "displacement_l": 1.2, "power_kw": 85.0, "fuel": "petrol", "years": {"start": 2012, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation/234784/", "note": "ADAC technical data for Dacia Dokker TCe 115 Lauréate (12/12 - 04/15); 1197 cc; 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation/251547/", "note": "ADAC technical data for Dacia Dokker TCe 115 Start&Stop Lauréate (12/15 - 03/17); 1197 cc; 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation-facelift/288133/", "note": "ADAC technical data for Dacia Dokker TCe 115 Start&Stop Comfort (03/17 - 08/18); 1197 cc; 85 kW."}]},
+        {"code": "H5H B4", "displacement_l": 1.3, "power_kw": 75.0, "fuel": "petrol", "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation-facelift/302823/", "note": "ADAC technical data for Dacia Dokker TCe 100 GPF Comfort (08/19 - 06/20); 1332 cc; 75 kW."}]},
+        {"code": "H4M D7", "displacement_l": 1.6, "power_kw": 75.0, "fuel": "petrol", "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation/249208/", "note": "ADAC technical data for Dacia Dokker SCe 100 Start&Stop Ambiance (07/15 - 03/17); 1598 cc; 75 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation-facelift/288134/", "note": "ADAC technical data for Dacia Dokker SCe 100 Start&Stop Comfort (03/17 - 08/19); 1598 cc; 75 kW."}]},
+        {"code": "K7M A8", "displacement_l": 1.6, "power_kw": 61.0, "fuel": "petrol", "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation/234783/", "note": "ADAC technical data for Dacia Dokker 1.6 MPI 85 Ambiance (12/12 - 07/15); 1598 cc; 61 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/dokker/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Duster",
+      "generation": "1. Generation",
+      "years": {"start": 2010, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "K9K R8", "displacement_l": 1.5, "power_kw": 80.0, "fuel": "diesel", "years": {"start": 2013, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation-facelift/239159/", "note": "ADAC technical data for Dacia Duster dCi 110 FAP Prestige 4x4 (11/13 - 07/15); 1461 cc; 80 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation-facelift/249232/", "note": "ADAC technical data for Dacia Duster dCi 110 Start&Stop Prestige 4x4 (07/15 - 12/17); 1461 cc; 80 kW."}]},
+        {"code": "K9K E8", "displacement_l": 1.5, "power_kw": 66.0, "fuel": "diesel", "years": {"start": 2010, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation/225273/", "note": "ADAC technical data for Dacia Duster dCi 90 FAP Ambiance 4x2 (09/10 - 07/13); 1461 cc; 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation-facelift/239155/", "note": "ADAC technical data for Dacia Duster dCi 90 FAP Ice 4x2 (11/13 - 07/15); 1461 cc; 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation-facelift/254772/", "note": "ADAC technical data for Dacia Duster dCi 90 Start&Stop Ambiance 4x2 (04/16 - 12/17); 1461 cc; 66 kW."}]},
+        {"code": "K9K R8", "displacement_l": 1.5, "power_kw": 81.0, "fuel": "diesel", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation/225275/", "note": "ADAC technical data for Dacia Duster dCi 110 FAP Prestige 4x4 (09/10 - 11/13); 1461 cc; 81 kW."}]},
+        {"code": "K9K R8", "displacement_l": 1.5, "power_kw": 79.0, "fuel": "diesel", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation/225274/", "note": "ADAC technical data for Dacia Duster dCi 110 FAP Prestige 4x2 (09/10 - 11/13); 1461 cc; 79 kW."}]},
+        {"code": "K9K 87", "displacement_l": 1.5, "power_kw": 63.0, "fuel": "diesel", "years": {"start": 2010, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation/222620/", "note": "ADAC technical data for Dacia Duster dCi 85 Ambiance 4x2 (04/10 - 09/10); 1461 cc; 63 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Duster",
+      "generation": "1. Generation",
+      "years": {"start": 2010, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "engines": [
+        {"code": "K4M F6", "displacement_l": 1.6, "power_kw": 77.0, "fuel": "flex-fuel", "years": {"start": 2010, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation/225279/", "note": "ADAC technical data for Dacia Duster 1.6 16V 105 Prestige 4x2 (Ethanol-Betrieb) (09/10 - 05/11); 1598 cc; 77 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Duster",
+      "generation": "1. Generation",
+      "years": {"start": 2010, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "H5F F4", "displacement_l": 1.2, "power_kw": 92.0, "fuel": "petrol", "years": {"start": 2013, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation-facelift/239148/", "note": "ADAC technical data for Dacia Duster TCe 125 Prestige 4x2 (11/13 - 07/15); 1199 cc; 92 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation-facelift/246229/", "note": "ADAC technical data for Dacia Duster TCe 125 Start&Stop Prestige 4x4 (04/15 - 12/17); 1197 cc; 92 kW."}]},
+        {"code": "H4M D7", "displacement_l": 1.6, "power_kw": 84.0, "fuel": "petrol", "years": {"start": 2015, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation-facelift/249225/", "note": "ADAC technical data for Dacia Duster SCe 115 Start&Stop Prestige 4x4 (07/15 - 03/17); 1598 cc; 84 kW."}]},
+        {"code": "K4M A6", "displacement_l": 1.6, "power_kw": 77.0, "fuel": "petrol", "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation/225271/", "note": "ADAC technical data for Dacia Duster 1.6 16V 105 Prestige 4x4 (09/10 - 11/13); 1598 cc; 77 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation-facelift/239150/", "note": "ADAC technical data for Dacia Duster 1.6 16V 105 Prestige 4x4 (11/13 - 07/15); 1598 cc; 77 kW."}]},
+        {"code": "K4M F6", "displacement_l": 1.6, "power_kw": 77.0, "fuel": "petrol", "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation/225278/", "note": "ADAC technical data for Dacia Duster 1.6 16V 105 Prestige 4x2 (09/10 - 11/13); 1598 cc; 77 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation-facelift/239161/", "note": "ADAC technical data for Dacia Duster 1.6 16V 105 Prestige 4x2 (11/13 - 07/15); 1598 cc; 77 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Duster",
+      "generation": "2. Generation",
+      "years": {"start": 2018, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "K9K U8", "displacement_l": 1.5, "power_kw": 84.0, "fuel": "diesel", "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation-facelift/322700/", "note": "ADAC technical data for Dacia Duster Blue dCi 115 Extreme 4x4 (12/21 - 07/24); 1461 cc; 84 kW."}]},
+        {"code": "K9K U8", "displacement_l": 1.5, "power_kw": 85.0, "fuel": "diesel", "years": {"start": 2018, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation/295447/", "note": "ADAC technical data for Dacia Duster Blue dCi 115 Prestige 4WD (10/18 - 08/19); 1461 cc; 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation/316353/", "note": "ADAC technical data for Dacia Duster Blue dCi 115 Celebration 2WD (09/20 - 07/21); 1461 cc; 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation-facelift/322697/", "note": "ADAC technical data for Dacia Duster Blue dCi 115 Extreme (12/21 - 07/24); 1461 cc; 85 kW."}]},
+        {"code": "K9K G6", "displacement_l": 1.5, "power_kw": 80.0, "fuel": "diesel", "years": {"start": 2018, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation/285157/", "note": "ADAC technical data for Dacia Duster dCi 110 Prestige 4WD (01/18 - 08/18); 1461 cc; 80 kW."}]},
+        {"code": "K9K U8", "displacement_l": 1.5, "power_kw": 70.0, "fuel": "diesel", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation/293610/", "note": "ADAC technical data for Dacia Duster Blue dCi 95 Essential 2WD (09/18 - 08/19); 1461 cc; 70 kW."}]},
+        {"code": "K9K G6", "displacement_l": 1.5, "power_kw": 66.0, "fuel": "diesel", "years": {"start": 2018, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation/285151/", "note": "ADAC technical data for Dacia Duster dCi 90 Essential 2WD (01/18 - 08/18); 1461 cc; 66 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Duster",
+      "generation": "2. Generation",
+      "years": {"start": 2018, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "H5H E4", "displacement_l": 1.3, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2019, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation/299868/", "note": "ADAC technical data for Dacia Duster TCe 150 GPF Adventure 4WD (05/19 - 08/19); 1332 cc; 110 kW."}]},
+        {"code": "H5H E4", "displacement_l": 1.3, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation-facelift/322696/", "note": "ADAC technical data for Dacia Duster TCe 150 Extreme 4x4 (12/21 - 07/24); 1332 cc; 110 kW."}]},
+        {"code": "H5H E4", "displacement_l": 1.3, "power_kw": 96.0, "fuel": "petrol", "years": {"start": 2019, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation/299867/", "note": "ADAC technical data for Dacia Duster TCe 130 GPF Prestige 4WD (05/19 - 08/19); 1332 cc; 96 kW."}]},
+        {"code": "H5H E4", "displacement_l": 1.3, "power_kw": 96.0, "fuel": "petrol", "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation-facelift/322695/", "note": "ADAC technical data for Dacia Duster TCe 130 Extreme (12/21 - 07/24); 1332 cc; 96 kW."}]},
+        {"code": "H4D E4", "displacement_l": 1.0, "power_kw": 67.0, "fuel": "petrol", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation/316345/", "note": "ADAC technical data for Dacia Duster TCe 90 Comfort 2WD (09/20 - 07/21); 999 cc; 67 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation-facelift/321234/", "note": "ADAC technical data for Dacia Duster TCe 90 Essential (09/21 - 03/23); 999 cc; 67 kW."}]},
+        {"code": "H5H B4", "displacement_l": 1.3, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation/302878/", "note": "ADAC technical data for Dacia Duster TCe 150 GPF Adventure 4WD (08/19 - 05/20); 1332 cc; 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation/316349/", "note": "ADAC technical data for Dacia Duster TCe 150 GPF Celebration 2WD (09/20 - 07/21); 1332 cc; 110 kW."}]},
+        {"code": "H5H B4", "displacement_l": 1.3, "power_kw": 96.0, "fuel": "petrol", "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation/302876/", "note": "ADAC technical data for Dacia Duster TCe 130 GPF Prestige 4WD (08/19 - 12/20); 1332 cc; 96 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation/316348/", "note": "ADAC technical data for Dacia Duster TCe 130 GPF Celebration 2WD (09/20 - 07/21); 1332 cc; 96 kW."}]},
+        {"code": "H5F F4", "displacement_l": 1.2, "power_kw": 92.0, "fuel": "petrol", "years": {"start": 2018, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation/285150/", "note": "ADAC technical data for Dacia Duster TCe 125 Prestige 4WD (01/18 - 08/18); 1197 cc; 92 kW."}]},
+        {"code": "H4M D7", "displacement_l": 1.6, "power_kw": 84.0, "fuel": "petrol", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation/291796/", "note": "ADAC technical data for Dacia Duster SCe 115 Prestige 4WD (06/18 - 08/19); 1598 cc; 84 kW."}]},
+        {"code": "H4D B4", "displacement_l": 1.0, "power_kw": 74.0, "fuel": "petrol", "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation/302872/", "note": "ADAC technical data for Dacia Duster TCe 100 Comfort 2WD (08/19 - 09/20); 999 cc; 74 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Duster",
+      "generation": "3. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "H5F A6", "displacement_l": 1.2, "power_kw": 96, "fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://media.renault.at/__/41674.3ebce836.dl", "note": "mild hybrid 130: Dacia launch specification; TCe 130 is a 48 V mild hybrid; 1199 cc; 96 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/3generation/339605/", "note": "ADAC lists H5F A6 as the engine code for mild hybrid 130."}]},
+        {"code": "H4M C6", "displacement_l": 1.6, "power_kw": 104, "fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://media.renault.at/__/41674.3ebce836.dl", "note": "Hybrid 140: Dacia Austria combined hybrid-system rating; 1598 cc; 104 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/3generation/332540/", "note": "ADAC lists H4M C6 as the engine code for Hybrid 140."}]},
+        {"code": "H5F E6", "displacement_l": 1.2, "power_kw": 103, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.dacia.com/nouvelle-offre-moteurs-duster-et-bigster-tarifs-et-gamme/?lang=fra", "note": "mild hybrid 140: Dacia France scheduled December 2025 deliveries of the mild-hybrid turbo petrol; 1199 cc; 103 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/3generation/345060/", "note": "ADAC lists H5F E6 as the engine code for mild hybrid 140."}]},
+        {"code": "H5P A2", "displacement_l": 1.8, "power_kw": 116, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.dacia.com/nouvelle-offre-moteurs-duster-et-bigster-tarifs-et-gamme/?lang=fra", "note": "Hybrid 155: Dacia France scheduled December 2025 deliveries of the 116 kW combined hybrid system; 1789 cc; 116 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/3generation/345061/", "note": "ADAC lists H5P A2 as the engine code for Hybrid 155."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/duster/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://media.renault.at/__/41674.3ebce836.dl", "note": "Dacia identifies the launch TCe 130 as a 48 V mild hybrid."}
+      ]
+    },
+    {
+      "model": "Jogger",
+      "generation": "1. Generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "H5D C4", "displacement_l": 1.0, "power_kw": 81.0, "fuel": "petrol", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/jogger/1generation/322611/", "note": "ADAC technical data for Dacia Jogger TCe 110 Extreme+ (7-Sitzer) (03/22 - 04/24); 999 cc; 81 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/jogger/1generation/334734/", "note": "ADAC technical data for Dacia Jogger TCe 110 Extreme+ (7-Sitzer) (04/24 - 06/25); 999 cc; 81 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/jogger/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/jogger/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Jogger",
+      "generation": "1. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "H4M C6", "displacement_l": 1.6, "power_kw": 103, "fuel": "petrol-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/jogger/1generation/327139/", "note": "Hybrid 140: ADAC manufacturer specification for combined hybrid-system output; 1598 cc; 103 kW."}, {"url": "https://presse.dacia.de/der-dacia-jogger-das-beste-aus-drei-welten/?lang=deu", "note": "Dacia Germany confirms local introduction of the original Hybrid 140 in 2023."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/jogger/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/jogger/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Lodgy",
+      "generation": "1. Generation",
+      "years": {"start": 2012, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "K9K U8", "displacement_l": 1.5, "power_kw": 85.0, "fuel": "diesel", "years": {"start": 2018, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation-facelift/293618/", "note": "ADAC technical data for Dacia Lodgy Blue dCi 115 Comfort (5-Sitzer) (09/18 - 08/19); 1461 cc; 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation-facelift/302814/", "note": "ADAC technical data for Dacia Lodgy Blue dCi 115 Comfort (5-Sitzer) (08/19 - 09/20); 1461 cc; 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation-facelift/321347/", "note": "ADAC technical data for Dacia Lodgy Blue dCi 115 Comfort (7-Sitzer) (06/21 - 01/22); 1461 cc; 85 kW."}]},
+        {"code": "K9K R8", "displacement_l": 1.5, "power_kw": 80.0, "fuel": "diesel", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation/249198/", "note": "ADAC technical data for Dacia Lodgy dCi 110 Start&Stop Prestige (07/15 - 03/17); 1461 cc; 80 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation-facelift/288121/", "note": "ADAC technical data for Dacia Lodgy dCi 110 Start&Stop Comfort (5-Sitzer) (03/17 - 08/18); 1461 cc; 80 kW."}]},
+        {"code": "K9K U8", "displacement_l": 1.5, "power_kw": 70.0, "fuel": "diesel", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation-facelift/293617/", "note": "ADAC technical data for Dacia Lodgy Blue dCi 95 Essential (5-Sitzer) (09/18 - 08/19); 1461 cc; 70 kW."}]},
+        {"code": "K9K E8", "displacement_l": 1.5, "power_kw": 66.0, "fuel": "diesel", "years": {"start": 2012, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation/232025/", "note": "ADAC technical data for Dacia Lodgy 1.5 dCi 90 Lauréate (06/12 - 04/15); 1461 cc; 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation/254770/", "note": "ADAC technical data for Dacia Lodgy dCi 90 Start&Stop Ambiance (04/16 - 03/17); 1461 cc; 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation-facelift/288120/", "note": "ADAC technical data for Dacia Lodgy dCi 90 Start&Stop Essential (5-Sitzer) (03/17 - 08/18); 1461 cc; 66 kW."}]},
+        {"code": "K9K R8", "displacement_l": 1.5, "power_kw": 79.0, "fuel": "diesel", "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation/232026/", "note": "ADAC technical data for Dacia Lodgy 1.5 dCi 110 Prestige (06/12 - 07/15); 1461 cc; 79 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Lodgy",
+      "generation": "1. Generation",
+      "years": {"start": 2012, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "H5H E4", "displacement_l": 1.3, "power_kw": 96.0, "fuel": "petrol", "years": {"start": 2021, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation-facelift/321346/", "note": "ADAC technical data for Dacia Lodgy TCe 130 GPF Comfort (7-Sitzer) (06/21 - 01/22); 1332 cc; 96 kW."}]},
+        {"code": "H5H B4", "displacement_l": 1.3, "power_kw": 96.0, "fuel": "petrol", "years": {"start": 2019, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation-facelift/302813/", "note": "ADAC technical data for Dacia Lodgy TCe 130 GPF Comfort (5-Sitzer) (08/19 - 09/20); 1332 cc; 96 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation-facelift/316358/", "note": "ADAC technical data for Dacia Lodgy TCe 130 GPF Comfort (5-Sitzer) (09/20 - 01/22); 1332 cc; 96 kW."}]},
+        {"code": "H5F F4", "displacement_l": 1.2, "power_kw": 85.0, "fuel": "petrol", "years": {"start": 2012, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation/232024/", "note": "ADAC technical data for Dacia Lodgy 1.2 TCe 115 Prestige (09/12 - 07/15); 1197 cc; 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation/249195/", "note": "ADAC technical data for Dacia Lodgy TCe 115 Start&Stop Prestige (07/15 - 03/17); 1197 cc; 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation-facelift/288119/", "note": "ADAC technical data for Dacia Lodgy TCe 115 Start&Stop Comfort (5-Sitzer) (03/17 - 08/18); 1197 cc; 85 kW."}]},
+        {"code": "H5H E4", "displacement_l": 1.3, "power_kw": 75.0, "fuel": "petrol", "years": {"start": 2021, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation-facelift/321345/", "note": "ADAC technical data for Dacia Lodgy TCe 100 GPF Comfort (7-Sitzer) (06/21 - 01/22); 1332 cc; 75 kW."}]},
+        {"code": "H5H B4", "displacement_l": 1.3, "power_kw": 75.0, "fuel": "petrol", "years": {"start": 2019, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation-facelift/302812/", "note": "ADAC technical data for Dacia Lodgy TCe 100 GPF Comfort (5-Sitzer) (08/19 - 09/20); 1332 cc; 75 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation-facelift/316357/", "note": "ADAC technical data for Dacia Lodgy TCe 100 GPF Comfort (5-Sitzer) (09/20 - 01/22); 1332 cc; 75 kW."}]},
+        {"code": "H4M D7", "displacement_l": 1.6, "power_kw": 75.0, "fuel": "petrol", "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation/251555/", "note": "ADAC technical data for Dacia Lodgy SCe 100 Start&Stop Lauréate (12/15 - 03/17); 1598 cc; 75 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation-facelift/288118/", "note": "ADAC technical data for Dacia Lodgy SCe 100 Start&Stop Comfort (5-Sitzer) (03/17 - 08/19); 1598 cc; 75 kW."}]},
+        {"code": "K7M A8", "displacement_l": 1.6, "power_kw": 61.0, "fuel": "petrol", "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation/232022/", "note": "ADAC technical data for Dacia Lodgy 1.6 MPI 85 Lauréate (06/12 - 04/15); 1598 cc; 61 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/lodgy/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Logan",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "K4M F6", "displacement_l": 1.6, "power_kw": 77.0, "fuel": "petrol", "years": {"start": 2006, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/1generation/200772/", "note": "ADAC technical data for Dacia Logan 1.6 16V Prestige (09/06 - 07/08); 1598 cc; 77 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/1generation-facelift/214782/", "note": "ADAC technical data for Dacia Logan 1.6 16V Lauréate (07/08 - 06/10); 1598 cc; 77 kW."}]},
+        {"code": "K7M F7", "displacement_l": 1.6, "power_kw": 64.0, "fuel": "petrol", "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/1generation/203132/", "note": "ADAC technical data for Dacia Logan 1.6 Lauréate (06/05 - 07/08); 1598 cc; 64 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/1generation-facelift/214781/", "note": "ADAC technical data for Dacia Logan 1.6 Lauréate (07/08 - 06/10); 1598 cc; 64 kW."}]},
+        {"code": "K7J A7", "displacement_l": 1.4, "power_kw": 55.0, "fuel": "petrol", "years": {"start": 2005, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/1generation/203129/", "note": "ADAC technical data for Dacia Logan 1.4 Lauréate (06/05 - 07/08); 1390 cc; 55 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/1generation-facelift/214780/", "note": "ADAC technical data for Dacia Logan 1.4 Lauréate (07/08 - 12/09); 1390 cc; 55 kW."}]},
+        {"code": "D4F F7", "displacement_l": 1.1, "power_kw": 55.0, "fuel": "petrol", "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/1generation-facelift/221615/", "note": "ADAC technical data for Dacia Logan 1.2 16V Lauréate (12/09 - 06/10); 1149 cc; 55 kW."}]},
+        {"code": "K7J", "displacement_l": 1.4, "power_kw": 55, "fuel": "petrol", "years": {"start": 2004, "end": 2004}, "source": [{"url": "https://motofakty.pl/dacia-logan-juz-za-29-900-zl/ar/c4-16134225", "note": "Period Polish launch pricing lists the 1.4 MPI; 1390 cc; 55 kW."}]},
+        {"code": "K7M", "displacement_l": 1.6, "power_kw": 64, "fuel": "petrol", "years": {"start": 2004, "end": 2004}, "source": [{"url": "https://motofakty.pl/dacia-logan-juz-za-29-900-zl/ar/c4-16134225", "note": "Period Polish launch pricing lists the 1.6 MPI; 1598 cc; 64 kW."}]},
+        {"code": "K7M A8", "displacement_l": 1.6, "power_kw": 62, "fuel": "petrol", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.auto-wiki.org/dacia/logan/sd/logan-mcv-1-6-mpi-85-62-kw-29824/", "note": "Dated specification for conventional petrol Logan I MCV 1.6 MPI 85; 1598 cc; 62 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://motofakty.pl/dacia-logan-juz-za-29-900-zl/ar/c4-16134225", "note": "Period Polish market report gives launch pricing and petrol engines in 2004."},
+        {"url": "https://www.autobild.de/marken-modelle/dacia/logan-mcv/1/", "note": "The first-generation Logan MCV continued after the German sedan ended."}
+      ]
+    },
+    {
+      "model": "Logan",
+      "generation": "1. Generation",
+      "years": {"start": 2006, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "K9K 87", "displacement_l": 1.5, "power_kw": 63.0, "fuel": "diesel", "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/1generation/211594/", "note": "ADAC technical data for Dacia Logan 1.5 dCi Prestige (09/07 - 07/08); 1461 cc; 63 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/1generation-facelift/214786/", "note": "ADAC technical data for Dacia Logan 1.5 dCi Lauréate (07/08 - 06/10); 1461 cc; 63 kW."}]},
+        {"code": "K9K K7", "displacement_l": 1.5, "power_kw": 50.0, "fuel": "diesel", "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/1generation/205724/", "note": "ADAC technical data for Dacia Logan 1.5 dCi Lauréate (02/06 - 07/08); 1461 cc; 50 kW."}]},
+        {"code": "K9K E8", "displacement_l": 1.5, "power_kw": 65, "fuel": "diesel", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.auto-wiki.org/dacia/logan/sd/logan-mcv-1-5-dci-90-fap-laureate-ii-65-kw-29819/", "note": "Dated specification for Logan I MCV dCi 90 FAP; 1461 cc; 65 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.autobild.de/marken-modelle/dacia/logan-mcv/1/", "note": "The first-generation Logan MCV continued after the German sedan ended."}
+      ]
+    },
+    {
+      "model": "Logan",
+      "generation": "1. Generation",
+      "years": {"start": 2010, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "flex-fuel",
+      "obd2_from": 2010,
+      "engines": [
+        {"displacement_l": 1.6, "power_kw": 77, "fuel": "flex-fuel", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.autobild.de/marken-modelle/dacia/logan-mcv/1/", "note": "Auto Bild dates the 105 PS first-generation Logan MCV 1.6 16V Ethanol from November 2010 to April 2013; 1598 cc."}]}
+      ],
+      "source": [
+        {"url": "https://www.autobild.de/marken-modelle/dacia/logan-mcv/1/", "note": "German-market Logan MCV petrol/ethanol versions are listed as distinct trims from November 2010 to April 2013."}
+      ]
+    },
+    {
+      "model": "Logan",
+      "generation": "2. Generation",
+      "years": {"start": 2013, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "K9K U8", "displacement_l": 1.5, "power_kw": 70.0, "fuel": "diesel", "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/2generation-facelift/295479/", "note": "ADAC technical data for Dacia Logan MCV Blue dCi 95 Comfort (10/18 - 08/19); 1461 cc; 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/2generation-facelift/302887/", "note": "ADAC technical data for Dacia Logan MCV Blue dCi 95 Comfort (08/19 - 09/20); 1461 cc; 70 kW."}]},
+        {"code": "K9K E8", "displacement_l": 1.5, "power_kw": 66.0, "fuel": "diesel", "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/2generation/237970/", "note": "ADAC technical data for Dacia Logan MCV dCi 90 Prestige (07/13 - 07/15); 1461 cc; 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/2generation-facelift/263115/", "note": "ADAC technical data for Dacia Logan MCV dCi 90 Start&Stop Lauréate Easy-R (11/16 - 03/18); 1461 cc; 66 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Logan",
+      "generation": "2. Generation",
+      "years": {"start": 2013, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "H4B G4", "displacement_l": 0.9, "power_kw": 66.0, "fuel": "petrol", "years": {"start": 2013, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/2generation/237968/", "note": "ADAC technical data for Dacia Logan MCV TCe 90 Prestige (07/13 - 07/15); 898 cc; 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/2generation-facelift/263113/", "note": "ADAC technical data for Dacia Logan MCV TCe 90 Start&Stop Lauréate Easy-R (11/16 - 03/18); 898 cc; 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/2generation-facelift/302891/", "note": "ADAC technical data for Dacia Logan MCV TCe 90 Start&Stop Comfort (08/19 - 09/20); 898 cc; 66 kW."}]},
+        {"code": "B4D G4", "displacement_l": 1.0, "power_kw": 54.0, "fuel": "petrol", "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/2generation-facelift/263111/", "note": "ADAC technical data for Dacia Logan MCV SCe 75 Lauréate (11/16 - 03/18); 999 cc; 54 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/2generation-facelift/304476/", "note": "ADAC technical data for Dacia Logan MCV SCe 75 Comfort (09/19 - 09/20); 999 cc; 54 kW."}]},
+        {"code": "D4F F7", "displacement_l": 1.1, "power_kw": 55.0, "fuel": "petrol", "years": {"start": 2013, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/2generation/237966/", "note": "ADAC technical data for Dacia Logan MCV 1.2 16V 75 Lauréate (07/13 - 04/15); 1149 cc; 55 kW."}]},
+        {"code": "D4F F7", "displacement_l": 1.1, "power_kw": 54.0, "fuel": "petrol", "years": {"start": 2015, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/2generation/249169/", "note": "ADAC technical data for Dacia Logan MCV 1.2 16V 75 Celebration (07/15 - 04/16); 1149 cc; 54 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/logan/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Logan",
+      "generation": "3. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "B4D H4", "displacement_l": 1.0, "power_kw": 49, "fuel": "petrol", "years": {"start": 2020, "end": 2020}, "source": [{"url": "https://www.dacia.ro/noutati/produs/preturi-noile-modele-dacia.html", "note": "Dacia Romania launch lists the naturally aspirated petrol SCe; 999 cc; 49 kW."}, {"url": "https://uk.haynes.com/pages/maintenance-plans-car-dacia-logan", "note": "Haynes lists Logan III SCe 65 with engine identifier B4D-419 (H4)."}]},
+        {"code": "H4D E4", "displacement_l": 1.0, "power_kw": 67, "fuel": "petrol", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://cdn.group.renault.com/dac/ro/brosuri/Brosura-Logan-NBI-iunie-2022-297x210.pdf", "note": "Romanian Logan brochure specifies the conventional petrol TCe 90 from the launch range; 999 cc; 67 kW."}, {"url": "https://amg.ro/wp-content/uploads/2025/08/Fisa-produs-Logan-_1_septembrie_2025.pdf", "note": "Romanian Logan price list still offers the dedicated petrol TCe 90 in 2025; 999 cc; 67 kW."}, {"url": "https://www.dacia.ro/noutati/produs/preturi-noile-modele-dacia.html", "note": "Dacia Romania dates first deliveries of the conventional petrol TCe 90 to December 2020."}, {"url": "https://www.autocobalcescu.ro/dacia/oferta-stoc-logan-journey-tce-90-shiste-grey", "note": "Romanian Dacia dealer lists the petrol TCe 90 with November 2024 delivery."}, {"url": "https://uk.haynes.com/pages/maintenance-plans-car-dacia-logan", "note": "Haynes lists Logan III TCe 90 with engine identifier H4D-470 (E4)."}]}
+      ],
+      "source": [
+        {"url": "https://www.dacia.ro/noutati/produs/preturi-noile-modele-dacia.html", "note": "Dacia Romania lists the new Logan petrol engines and schedules first deliveries for December 2020."},
+        {"url": "https://amg.ro/wp-content/uploads/2025/08/Fisa-produs-Logan-_1_septembrie_2025.pdf", "note": "Romanian dealer price sheet lists the 2025 Logan TCe."}
+      ]
+    },
+    {
+      "model": "Logan Express",
+      "generation": "1. Generation",
+      "years": {"start": 2009, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "K9K", "displacement_l": 1.5, "power_kw": 50, "fuel": "diesel", "years": {"start": 2009, "end": 2011}, "source": [{"url": "https://www.autobild.de/marken-modelle/dacia/logan-express/", "note": "dCi 68: Auto Bild German-market logan-express trim dates; 1461 cc; 50 kW."}]},
+        {"code": "K9K", "displacement_l": 1.5, "power_kw": 63, "fuel": "diesel", "years": {"start": 2009, "end": 2011}, "source": [{"url": "https://www.autobild.de/marken-modelle/dacia/logan-express/", "note": "dCi 86: Auto Bild German-market logan-express trim dates; 1461 cc; 63 kW."}]},
+        {"code": "K9K", "displacement_l": 1.5, "power_kw": 55, "fuel": "diesel", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.autobild.de/marken-modelle/dacia/logan-express/", "note": "dCi 75 FAP: Auto Bild German-market logan-express trim dates; 1461 cc; 55 kW."}]}
+      ],
+      "source": [
+        {"url": "https://presse.dacia.de/preiswerte-nutzfahrzeuge-mit-viel-ladevolumen/", "note": "Dacia Germany announces the dCi Logan Express for March 2009."},
+        {"url": "https://www.autobild.de/marken-modelle/dacia/logan-express/", "note": "Auto Bild dates the German diesel van offerings through July 2012."}
+      ]
+    },
+    {
+      "model": "Logan Express",
+      "generation": "1. Generation",
+      "years": {"start": 2009, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "K7M", "displacement_l": 1.6, "power_kw": 64, "fuel": "petrol", "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.autobild.de/marken-modelle/dacia/logan-express/", "note": "Auto Bild dates the 87 PS 1.6 MPI trim through November 2010; 1598 cc; 64 kW."}]},
+        {"code": "K7J", "displacement_l": 1.4, "power_kw": 55, "fuel": "petrol", "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.autobild.de/marken-modelle/dacia/logan-express/", "note": "Auto Bild dates the conventional 1.4 MPI trim through November 2010; 1390 cc; 55 kW."}]},
+        {"code": "K7M 800", "displacement_l": 1.6, "power_kw": 62, "fuel": "petrol", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.meyermotoren.de/fahrzeuge/7192/dacia/logan_1_express_fs_/1_6_mpi_85", "note": "Meyer Motoren identifies the petrol Express 1.6 MPI 85; 1598 cc; 62 kW."}, {"url": "https://ahkupplungen.de/en/towbar-dacia-logan-i-60832.html", "note": "Model-specific fitment dates the conventional Express MPI 85 through December 2012."}]}
+      ],
+      "source": [
+        {"url": "https://presse.dacia.de/preiswerte-nutzfahrzeuge-mit-viel-ladevolumen/", "note": "Dacia Germany confirms the petrol Logan Express for March 2009."},
+        {"url": "https://www.autobild.de/marken-modelle/dacia/logan-express/", "note": "Auto Bild dates German MPI variants through November 2010."},
+        {"url": "https://www.meyermotoren.de/fahrzeuge/7192/dacia/logan_1_express_fs_/1_6_mpi_85", "note": "Conventional petrol 1.6 MPI 85 is distinct from LPG variants."}
+      ]
+    },
+    {
+      "model": "Logan Pick-Up",
+      "generation": "1. Generation",
+      "years": {"start": 2009, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "K9K", "displacement_l": 1.5, "power_kw": 50, "fuel": "diesel", "years": {"start": 2009, "end": 2011}, "source": [{"url": "https://www.autobild.de/marken-modelle/dacia/logan-pick-up/", "note": "dCi 68: Auto Bild German-market logan-pick-up trim dates; 1461 cc; 50 kW."}]},
+        {"code": "K9K", "displacement_l": 1.5, "power_kw": 63, "fuel": "diesel", "years": {"start": 2009, "end": 2011}, "source": [{"url": "https://www.autobild.de/marken-modelle/dacia/logan-pick-up/", "note": "dCi 86: Auto Bild German-market logan-pick-up trim dates; 1461 cc; 63 kW."}]},
+        {"code": "K9K", "displacement_l": 1.5, "power_kw": 55, "fuel": "diesel", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.autobild.de/marken-modelle/dacia/logan-pick-up/", "note": "dCi 75 FAP: Auto Bild German-market logan-pick-up trim dates; 1461 cc; 55 kW."}]},
+        {"code": "K9K", "displacement_l": 1.5, "power_kw": 65, "fuel": "diesel", "years": {"start": 2011, "end": 2012}, "source": [{"url": "https://www.encycarpedia.com/dacia/11-logan-pick-up-dci-90-fap", "note": "dCi 90 FAP: Logan Pick-Up higher-output particulate-filter diesel; 1461 cc; 65 kW."}]}
+      ],
+      "source": [
+        {"url": "https://presse.dacia.de/preiswerte-nutzfahrzeuge-mit-viel-ladevolumen/", "note": "Dacia Germany announces the dCi Logan Pick-Up for March 2009."},
+        {"url": "https://www.autobild.de/marken-modelle/dacia/logan-pick-up/", "note": "Auto Bild documents the diesel pickup and dated German-market variants."}
+      ]
+    },
+    {
+      "model": "Logan Pick-Up",
+      "generation": "1. Generation",
+      "years": {"start": 2009, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "K7M", "displacement_l": 1.6, "power_kw": 64, "fuel": "petrol", "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.autobild.de/marken-modelle/dacia/logan-pick-up/", "note": "Auto Bild dates the 87 PS 1.6 MPI trim through November 2010; 1598 cc; 64 kW."}]},
+        {"code": "K7M", "displacement_l": 1.6, "power_kw": 62, "fuel": "petrol", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.autobild.de/marken-modelle/dacia/logan-pick-up/", "note": "Auto Bild dates the 84 PS 1.6 MPI 85 trim from November 2010 through March 2012; 1598 cc; 62 kW."}]}
+      ],
+      "source": [
+        {"url": "https://presse.dacia.de/preiswerte-nutzfahrzeuge-mit-viel-ladevolumen/", "note": "Dacia Germany confirms the petrol Logan Pick-Up for March 2009."},
+        {"url": "https://www.autobild.de/marken-modelle/dacia/logan-pick-up/", "note": "Auto Bild dates the German 1.6 MPI pickup through March 2012."}
+      ]
+    },
+    {
+      "model": "Sandero",
+      "generation": "1. Generation",
+      "years": {"start": 2008, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "K9K E8", "displacement_l": 1.5, "power_kw": 65.0, "fuel": "diesel", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/1generation/226323/", "note": "ADAC technical data for Dacia Sandero 1.5 dCi 90 FAP Lauréate II (11/10 - 12/12); 1461 cc; 65 kW."}]},
+        {"code": "K9K 87", "displacement_l": 1.5, "power_kw": 63.0, "fuel": "diesel", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/1generation/213585/", "note": "ADAC technical data for Dacia Sandero 1.5 dCi Lauréate (11/08 - 11/10); 1461 cc; 63 kW."}]},
+        {"code": "K9K U8", "displacement_l": 1.5, "power_kw": 55.0, "fuel": "diesel", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/1generation/226322/", "note": "ADAC technical data for Dacia Sandero 1.5 dCi 75 FAP Lauréate II (11/10 - 12/12); 1461 cc; 55 kW."}]},
+        {"code": "K9K K7", "displacement_l": 1.5, "power_kw": 50.0, "fuel": "diesel", "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/1generation/221421/", "note": "ADAC technical data for Dacia Sandero 1.5 dCi Lauréate (12/09 - 11/10); 1461 cc; 50 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sandero",
+      "generation": "1. Generation",
+      "years": {"start": 2008, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "K7M J 7", "displacement_l": 1.6, "power_kw": 64.0, "fuel": "petrol", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/1generation/213583/", "note": "ADAC technical data for Dacia Sandero 1.6 Lauréate (06/08 - 12/09); 1598 cc; 64 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/1generation/221424/", "note": "ADAC technical data for Dacia Sandero 1.6 Lauréate (12/09 - 11/10); 1598 cc; 64 kW."}]},
+        {"code": "K7M A8", "displacement_l": 1.6, "power_kw": 62.0, "fuel": "petrol", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/1generation/226326/", "note": "ADAC technical data for Dacia Sandero 1.6 MPI 85 Lauréate II (11/10 - 12/12); 1598 cc; 62 kW."}]},
+        {"code": "K7J A7", "displacement_l": 1.4, "power_kw": 55.0, "fuel": "petrol", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/1generation/213582/", "note": "ADAC technical data for Dacia Sandero 1.4 (06/08 - 11/10); 1390 cc; 55 kW."}]},
+        {"code": "D4F F7", "displacement_l": 1.1, "power_kw": 55.0, "fuel": "petrol", "years": {"start": 2009, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/1generation/221423/", "note": "ADAC technical data for Dacia Sandero 1.2 16V Lauréate (12/09 - 10/10); 1149 cc; 55 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/1generation/226102/", "note": "ADAC technical data for Dacia Sandero 1.2 16V 75 Lauréate II (10/10 - 12/12); 1149 cc; 55 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sandero",
+      "generation": "2. Generation",
+      "years": {"start": 2013, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "K9K U8", "displacement_l": 1.5, "power_kw": 70.0, "fuel": "diesel", "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/2generation-facelift/295476/", "note": "ADAC technical data for Dacia Sandero Blue dCi 95 Comfort (10/18 - 08/19); 1461 cc; 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/2generation-facelift/302896/", "note": "ADAC technical data for Dacia Sandero Blue dCi 95 Comfort (08/19 - 09/20); 1461 cc; 70 kW."}]},
+        {"code": "K9K E8", "displacement_l": 1.5, "power_kw": 66.0, "fuel": "diesel", "years": {"start": 2018, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/2generation-facelift/288098/", "note": "ADAC technical data for Dacia Sandero dCi 90 Comfort Easy-R (03/18 - 07/18); 1461 cc; 66 kW."}]},
+        {"code": "K9K E6", "displacement_l": 1.5, "power_kw": 66.0, "fuel": "diesel", "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/2generation/234207/", "note": "ADAC technical data for Dacia Sandero dCi 90 Lauréate (01/13 - 04/15); 1461 cc; 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/2generation-facelift/263098/", "note": "ADAC technical data for Dacia Sandero dCi 90 Lauréate Easy-R (11/16 - 03/18); 1461 cc; 66 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sandero",
+      "generation": "2. Generation",
+      "years": {"start": 2013, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "H4D D4", "displacement_l": 1.0, "power_kw": 74.0, "fuel": "petrol", "years": {"start": 2020, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/2generation-facelift/310716/", "note": "ADAC technical data for Dacia Sandero TCe 100 Comfort (03/20 - 09/20); 999 cc; 74 kW."}]},
+        {"code": "H4B G4", "displacement_l": 0.9, "power_kw": 66.0, "fuel": "petrol", "years": {"start": 2013, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/2generation/234206/", "note": "ADAC technical data for Dacia Sandero TCe 90 Lauréate (01/13 - 04/15); 898 cc; 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/2generation-facelift/263096/", "note": "ADAC technical data for Dacia Sandero TCe 90 Lauréate Easy-R (11/16 - 03/18); 898 cc; 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/2generation-facelift/302897/", "note": "ADAC technical data for Dacia Sandero TCe 90 Comfort (08/19 - 03/20); 898 cc; 66 kW."}]},
+        {"code": "B4D G4", "displacement_l": 1.0, "power_kw": 54.0, "fuel": "petrol", "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/2generation-facelift/263094/", "note": "ADAC technical data for Dacia Sandero SCe 75 Lauréate (11/16 - 03/18); 999 cc; 54 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/2generation-facelift/304472/", "note": "ADAC technical data for Dacia Sandero SCe 75 Comfort (09/19 - 09/20); 999 cc; 54 kW."}]},
+        {"code": "D4F F7", "displacement_l": 1.1, "power_kw": 55.0, "fuel": "petrol", "years": {"start": 2013, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/2generation/234203/", "note": "ADAC technical data for Dacia Sandero 1.2 16V 75 Lauréate (01/13 - 04/15); 1149 cc; 55 kW."}]},
+        {"code": "D4F F7", "displacement_l": 1.1, "power_kw": 54.0, "fuel": "petrol", "years": {"start": 2015, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/2generation/251549/", "note": "ADAC technical data for Dacia Sandero 1.2 16V 75 Lauréate (12/15 - 11/16); 1149 cc; 54 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Sandero",
+      "generation": "3. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "B4D H4", "displacement_l": 1.0, "power_kw": 49.0, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/3generation/318326/", "note": "ADAC technical data for Dacia Sandero SCe 65 Essential (01/21 - 04/24); 999 cc; 49 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/3generation/334755/", "note": "ADAC technical data for Dacia Sandero SCe 65 Essential (04/24 - 12/25); 999 cc; 49 kW."}]},
+        {"code": "H4D E4", "displacement_l": 1.0, "power_kw": 67.0, "fuel": "petrol", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.dacia.ro/noutati/produs/preturi-noile-modele-dacia.html", "note": "Dacia Romania lists conventional TCe 90 at launch and dates first deliveries to December 2020; 999 cc; 67 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/3generation/318328/", "note": "ADAC technical data for Dacia Sandero TCe 90 Essential (01/21 - 04/24); 999 cc; 67 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/3generation/334778/", "note": "ADAC technical data for Dacia Sandero TCe 90 Journey CVT (04/24 - 12/25); 999 cc; 67 kW."}]},
+        {"code": "B4D H4", "displacement_l": 1.0, "power_kw": 49, "fuel": "petrol", "years": {"start": 2020, "end": 2020}, "source": [{"url": "https://www.dacia.ro/noutati/produs/preturi-noile-modele-dacia.html", "note": "Dacia Romania lists conventional SCe 65 at launch and dates first deliveries to December 2020; 999 cc; 49 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/sandero/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.dacia.ro/noutati/produs/preturi-noile-modele-dacia.html", "note": "Dacia Romania announces Sandero and Sandero Stepway petrol pricing and December 2020 deliveries."}
+      ]
+    },
+    {
+      "model": "Spring",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "engines": [
+        {"code": "4DB401", "power_kw": 33, "fuel": "electric", "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/spring/1generation/319933/", "note": "ADAC motor code and availability for Dacia Spring Electric 45 Comfort Plus (10/21 - 06/22); 33 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/spring/1generation/325575/", "note": "ADAC motor code and availability for Dacia Spring Electric 45 Essential (06/22 - 04/24); 33 kW."}, {"url": "https://media.dacia.com/dacia-spring-a-new-extreme-trim-and-brand-new-electric-65-engine/?lang=eng", "note": "Dacia confirms the 33 kW Electric 45 and the 48 kW Electric 65."}]},
+        {"code": "4DB403", "power_kw": 33, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/spring/1generation-facelift/333895/", "note": "ADAC motor code and availability for Dacia Spring electric 45 Expression (07/24 - 12/25); 33 kW."}, {"url": "https://media.dacia.com/dacia-spring-a-new-extreme-trim-and-brand-new-electric-65-engine/?lang=eng", "note": "Dacia confirms the 33 kW Electric 45 and the 48 kW Electric 65."}]},
+        {"code": "4DB403", "power_kw": 48, "fuel": "electric", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/spring/1generation/327043/", "note": "ADAC motor code and availability for Dacia Spring Electric 65 Extreme (05/23 - 04/24); 48 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/spring/1generation-facelift/333897/", "note": "ADAC motor code and availability for Dacia Spring electric 65 Extreme (07/24 - 12/25); 48 kW."}, {"url": "https://media.dacia.com/dacia-spring-a-new-extreme-trim-and-brand-new-electric-65-engine/?lang=eng", "note": "Dacia confirms the 33 kW Electric 45 and the 48 kW Electric 65."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/spring/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/dacia/spring/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    }
+  ]
+}
