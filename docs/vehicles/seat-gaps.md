@@ -1,0 +1,11 @@
+# SEAT catalog coverage and gaps
+
+SEAT is [rank 27](brands.md). The [catalog](../../crates/cd-db/catalog/seat.json) records EU availability and does not establish vehicle-level diagnostics.
+
+| Scope | Unresolved coverage or exclusion |
+| --- | --- |
+| EU national ranges | Years are calendar years. The [German ADAC inventory](https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/) is supplemented by Spanish and Dutch retail evidence, including the outgoing León 5F, the Toledo NH launch and the 2021 Alhambra 2.0 TDI. Coverage is not exhaustive by country, body, trim or model year. Factory LPG Altea, Ibiza and León remain outside the current fuel schema; TGI and EcoFuel CNG are listed separately from petrol. |
+| Body and brand boundaries | Altea XL, Freetrack, León ST and comparable bodies remain grouped under their source nameplates. SEAT-badged Cupra trims remain under SEAT; cars sold under the separate Cupra marque are excluded. |
+| Engine identifiers and output | Only documented identifiers are recorded; many technical listings give a family prefix or no code. A missing code is not evidence of a match to another engine or its ECU. León and Tarraco e-HYBRID ratings are combined system output. León eTSI mild-hybrid ratings are the published engine outputs, not the sum of engine and electrical-assist ratings. |
+| Inca and commercial OBD | ADAC documents the Inca 1.9 SDI Kombi through October 2004; this does not extend the closed van beyond its documented 2003 end. [Directive 98/69/EC](https://eur-lex.europa.eu/eli/dir/1998/69/oj/eng) distinguishes passenger vehicles from commercial configurations and classifies N1 subclasses by reference mass, not gross vehicle weight. The 2001 petrol and 2004 diesel catalog cutoffs are not proof of approval class, individual vehicle compliance, or supported diagnostic services. Check the vehicle’s approval category, reference mass and interface before assigning OBD applicability. |
+| Electric and US scope | The [Mii electric](https://www.seat.com/company/news/cars/mii-electric-unveil) has a 61 kW traction motor; that is not a charging rating or evidence of emissions OBD-II. Later registrations alone do not prove a longer factory sales range. No in-window US SEAT retail lineup was corroborated; private imports and VW Group siblings are excluded. |

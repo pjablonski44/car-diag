@@ -1,0 +1,943 @@
+{
+  "version": 1,
+  "make": "SEAT",
+  "entries": [
+    {
+      "model": "Alhambra",
+      "generation": "7M",
+      "years": {"start": 2004, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7m-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "diesel", "code": "ANU", "displacement_l": 1.9, "power_kw": 66, "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7m-facelift/999026/", "note": "ADAC technical data for SEAT Alhambra 1.9 TDI Reference (06/04–11/06): 1896 cc, 66 kW, engine code ANU."}]},
+        {"fuel": "diesel", "displacement_l": 1.9, "power_kw": 85, "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7m-facelift/278474/", "note": "ADAC technical data for SEAT Alhambra 1.9 TDI Best Of Sport Allrad (05/09–08/10): 1896 cc, 85 kW."}]},
+        {"fuel": "diesel", "code": "AUY", "displacement_l": 1.9, "power_kw": 85, "years": {"start": 2004, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7m-facelift/992450/", "note": "ADAC technical data for SEAT Alhambra 1.9 TDI Sport Allrad (07/00–11/06): 1896 cc, 85 kW, engine code AUY."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7m-facelift/208894/", "note": "ADAC technical data for SEAT Alhambra 1.9 TDI Sport Allrad (12/06–08/10): 1896 cc, 85 kW, engine code AUY."}]},
+        {"fuel": "diesel", "code": "BVK", "displacement_l": 1.9, "power_kw": 85, "years": {"start": 2004, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7m-facelift/999028/", "note": "ADAC technical data for SEAT Alhambra 1.9 TDI Reference Tiptronic (06/04–08/10): 1896 cc, 85 kW, engine code BVK."}]},
+        {"fuel": "diesel", "code": "ASZ", "displacement_l": 1.9, "power_kw": 96, "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7m-facelift/999038/", "note": "ADAC technical data for SEAT Alhambra 1.9 TDI Stylance (06/04–06/05): 1896 cc, 96 kW, engine code ASZ."}]},
+        {"fuel": "diesel", "code": "BTB", "displacement_l": 1.9, "power_kw": 110, "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7m-facelift/203388/", "note": "ADAC technical data for SEAT Alhambra 1.9 TDI Sport Edition (06/05–11/06): 1896 cc, 110 kW, engine code BTB."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 103, "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7m-facelift/278475/", "note": "ADAC technical data for SEAT Alhambra 2.0 TDI DPF Best Of Sport (05/09–08/10): 1968 cc, 103 kW."}]},
+        {"fuel": "diesel", "code": "BRT", "displacement_l": 2.0, "power_kw": 103, "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7m-facelift/205288/", "note": "ADAC technical data for SEAT Alhambra 2.0 TDI DPF Sport (12/05–08/10): 1968 cc, 103 kW, engine code BRT."}]}
+      ]
+    },
+    {
+      "model": "Alhambra",
+      "generation": "7M",
+      "years": {"start": 2001, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7m-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.8, "power_kw": 110, "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7m-facelift/278471/", "note": "ADAC technical data for SEAT Alhambra 1.8 20V T Best Of Sport (05/09–08/10): 1781 cc, 110 kW."}]},
+        {"fuel": "petrol", "code": "AWC", "displacement_l": 1.8, "power_kw": 110, "years": {"start": 2001, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7m-facelift/992444/", "note": "ADAC technical data for SEAT Alhambra 1.8 20V T Sport (07/00–08/10): 1781 cc, 110 kW, engine code AWC."}]},
+        {"fuel": "petrol", "code": "ATM", "displacement_l": 2.0, "power_kw": 85, "years": {"start": 2001, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7m-facelift/992443/", "note": "ADAC technical data for SEAT Alhambra 2.0 Stella Automatik (07/00–06/04): 1984 cc, 85 kW, engine code ATM."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7m-facelift/999022/", "note": "ADAC technical data for SEAT Alhambra 2.0 Reference (06/04–07/09): 1984 cc, 85 kW, engine code ATM."}]},
+        {"fuel": "petrol", "displacement_l": 2.8, "power_kw": 150, "years": {"start": 2001, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7m-facelift/992455/", "note": "ADAC technical data for SEAT Alhambra 2.8 V6 Signo Tiptronic (07/00–06/04): 2792 cc, 150 kW."}]},
+        {"fuel": "petrol", "code": "AYL", "displacement_l": 2.8, "power_kw": 150, "years": {"start": 2001, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7m-facelift/992454/", "note": "ADAC technical data for SEAT Alhambra 2.8 V6 Sport Allrad (07/00–07/09): 2792 cc, 150 kW, engine code AYL."}]}
+      ]
+    },
+    {
+      "model": "Alhambra",
+      "generation": "7N",
+      "years": {"start": 2010, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://coches.km77.com/seat/alhambra/en-madrid/3695758/se-vende-seat-alhambra-20-tdi-110kw-150cv-eco-ss-style-2021-20990-eur", "note": "Spanish retail documents a 2021 diesel beyond the German ADAC trim range."}
+      ],
+      "engines": [
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 85, "years": {"start": 2011, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n/228142/", "note": "ADAC technical data for SEAT Alhambra 2.0 TDI Ecomotive Style (05/11–04/15): 1968 cc, 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n-facelift/278392/", "note": "ADAC technical data for SEAT Alhambra 2.0 TDI Ecomotive Crono (06/15–05/16): 1968 cc, 85 kW."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 103, "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n/224480/", "note": "ADAC technical data for SEAT Alhambra 2.0 TDI Start&Stop Style DSG (10/10–04/15): 1968 cc, 103 kW."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 110, "years": {"start": 2015, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n-facelift/245836/", "note": "ADAC technical data for SEAT Alhambra 2.0 TDI Start&Stop Style 4Drive (06/15–08/18): 1968 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n-facelift/303975/", "note": "ADAC technical data for SEAT Alhambra 2.0 TDI FR-Line DSG (09/19–07/20): 1968 cc, 110 kW."}, {"url": "https://coches.km77.com/seat/alhambra/en-madrid/3695758/se-vende-seat-alhambra-20-tdi-110kw-150cv-eco-ss-style-2021-20990-eur", "note": "Spanish retail documents a 2021 1968 cc, 110 kW Alhambra 2.0 TDI."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 125, "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n/226492/", "note": "ADAC technical data for SEAT Alhambra 2.0 TDI Start&Stop Style DSG (11/10–08/13): 1968 cc, 125 kW."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 130, "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n/278466/", "note": "ADAC technical data for SEAT Alhambra 2.0 TDI Start&Stop Style Salsa DSG (12/12–12/13): 1968 cc, 130 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n/238161/", "note": "ADAC technical data for SEAT Alhambra 2.0 TDI Start&Stop Style DSG (08/13–04/15): 1968 cc, 130 kW."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 130, "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n-facelift/303981/", "note": "ADAC technical data for SEAT Alhambra 2.0 TDI FR-Line 4Drive DSG (7-Gang) (09/19–07/20): 1968 cc, 130 kW."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 135, "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n-facelift/245840/", "note": "ADAC technical data for SEAT Alhambra 2.0 TDI Start&Stop Style DSG (6-Gang) (06/15–08/18): 1968 cc, 135 kW."}]}
+      ]
+    },
+    {
+      "model": "Alhambra",
+      "generation": "7N",
+      "years": {"start": 2010, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 110, "years": {"start": 2010, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n/226490/", "note": "ADAC technical data for SEAT Alhambra 1.4 TSI Start&Stop Style DSG (11/10–04/15): 1390 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n-facelift/245824/", "note": "ADAC technical data for SEAT Alhambra 1.4 TSI Start&Stop Style DSG (06/15–08/18): 1395 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n-facelift/303969/", "note": "ADAC technical data for SEAT Alhambra 1.4 TSI FR-Line DSG (09/19–10/20): 1395 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n-facelift/317101/", "note": "ADAC technical data for SEAT Alhambra 1.4 TSI FR-Line DSG (10/20–01/22): 1395 cc, 110 kW."}]},
+        {"fuel": "petrol", "displacement_l": 2.0, "power_kw": 147, "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n/226491/", "note": "ADAC technical data for SEAT Alhambra 2.0 TSI Style DSG (11/10–04/15): 1984 cc, 147 kW."}]},
+        {"fuel": "petrol", "displacement_l": 2.0, "power_kw": 162, "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/alhambra/7n-facelift/245826/", "note": "ADAC technical data for SEAT Alhambra 2.0 TSI Start&Stop Style DSG (06/15–04/18): 1984 cc, 162 kW."}]}
+      ]
+    },
+    {
+      "model": "Altea",
+      "generation": "5P",
+      "years": {"start": 2004, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "diesel", "displacement_l": 1.6, "power_kw": 66, "years": {"start": 2011, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p-facelift/278329/", "note": "ADAC technical data for SEAT Altea 1.6 TDI Reference Copa (04/11–10/13): 1598 cc, 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p-facelift/239843/", "note": "ADAC technical data for SEAT Altea 1.6 TDI 4You (01/14–01/15): 1598 cc, 66 kW."}]},
+        {"fuel": "diesel", "displacement_l": 1.6, "power_kw": 77, "years": {"start": 2009, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p-facelift/221043/", "note": "ADAC technical data for SEAT Altea 1.6 TDI Ecomotive Style (12/09–12/13): 1598 cc, 77 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p-facelift/239845/", "note": "ADAC technical data for SEAT Altea 1.6 TDI Ecomotive 4You (01/14–01/15): 1598 cc, 77 kW."}]},
+        {"fuel": "diesel", "displacement_l": 1.9, "power_kw": 77, "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p-facelift/217963/", "note": "ADAC technical data for SEAT Altea 1.9 TDI Sport DSG (04/09–04/10): 1896 cc, 77 kW."}]},
+        {"fuel": "diesel", "code": "BXE", "displacement_l": 1.9, "power_kw": 77, "years": {"start": 2004, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p/998608/", "note": "ADAC technical data for SEAT Altea 1.9 TDI Stylance (06/04–12/06): 1896 cc, 77 kW, engine code BXE."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p/208891/", "note": "ADAC technical data for SEAT Altea 1.9 TDI DPF Reference Comfort (12/06–03/09): 1896 cc, 77 kW, engine code BXE."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 103, "years": {"start": 2004, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p/998610/", "note": "ADAC technical data for SEAT Altea 2.0 TDI Stylance DSG (06/04–12/06): 1968 cc, 103 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p/205275/", "note": "ADAC technical data for SEAT Altea 2.0 TDI DPF Stylance DSG (12/05–03/09): 1968 cc, 103 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p-facelift/224578/", "note": "ADAC technical data for SEAT Altea 2.0 TDI Style DSG (08/10–06/13): 1968 cc, 103 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p-facelift/239846/", "note": "ADAC technical data for SEAT Altea 2.0 TDI 4You (01/14–01/15): 1968 cc, 103 kW."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 125, "years": {"start": 2006, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p/205679/", "note": "ADAC technical data for SEAT Altea 2.0 TDI DPF FR (02/06–03/09): 1968 cc, 125 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p-facelift/217969/", "note": "ADAC technical data for SEAT Altea 2.0 TDI Sport (04/09–06/10): 1968 cc, 125 kW."}]}
+      ]
+    },
+    {
+      "model": "Altea",
+      "generation": "5P",
+      "years": {"start": 2004, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.2, "power_kw": 77, "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p-facelift/223931/", "note": "ADAC technical data for SEAT Altea 1.2 TSI Start&Stop Reference (06/10–07/15): 1197 cc, 77 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 63, "years": {"start": 2008, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p/217034/", "note": "ADAC technical data for SEAT Altea 1.4 Reference Comfort (12/08–03/09): 1390 cc, 63 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p-facelift/223936/", "note": "ADAC technical data for SEAT Altea 1.4 Reference (06/10–06/13): 1390 cc, 63 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 92, "years": {"start": 2008, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p/213457/", "note": "ADAC technical data for SEAT Altea 1.4 TSI Comfort Limited (02/08–03/09): 1390 cc, 92 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p-facelift/217952/", "note": "ADAC technical data for SEAT Altea 1.4 TSI Style (04/09–01/11): 1390 cc, 92 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p-facelift/278332/", "note": "ADAC technical data for SEAT Altea 1.4 TSI Style Copa (04/11–10/13): 1390 cc, 92 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p-facelift/239842/", "note": "ADAC technical data for SEAT Altea 1.4 TSI 4You (01/14–01/15): 1390 cc, 92 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.6, "power_kw": 75, "years": {"start": 2004, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p/998604/", "note": "ADAC technical data for SEAT Altea 1.6 Stylance (06/04–03/09): 1595 cc, 75 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p-facelift/217950/", "note": "ADAC technical data for SEAT Altea 1.6 Style (04/09–06/10): 1595 cc, 75 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.8, "power_kw": 118, "years": {"start": 2007, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p/210424/", "note": "ADAC technical data for SEAT Altea 1.8T FSI Stylance (05/07–03/09): 1798 cc, 118 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p-facelift/217955/", "note": "ADAC technical data for SEAT Altea 1.8 TSI Style DSG (04/09–12/13): 1798 cc, 118 kW."}]},
+        {"fuel": "petrol", "code": "BVY", "displacement_l": 2.0, "power_kw": 110, "years": {"start": 2004, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p/998606/", "note": "ADAC technical data for SEAT Altea 2.0 FSI Stylance Automatik (06/04–03/09): 1984 cc, 110 kW, engine code BVY."}]},
+        {"fuel": "petrol", "code": "BWA", "displacement_l": 2.0, "power_kw": 147, "years": {"start": 2006, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/altea/5p/208893/", "note": "ADAC technical data for SEAT Altea 2.0T FSI FR DSG (05/06–03/09): 1984 cc, 147 kW, engine code BWA."}]}
+      ]
+    },
+    {
+      "model": "Arona",
+      "generation": "KJ",
+      "years": {"start": 2019, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "cng", "displacement_l": 1.0, "power_kw": 66, "years": {"start": 2019, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj/302477/", "note": "ADAC technical data for SEAT Arona 1.0 TGI FR (07/19–09/20): 999 cc, 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj-facelift/321017/", "note": "ADAC technical data for SEAT Arona 1.0 TGI FR (06/21–01/23): 999 cc, 66 kW."}]}
+      ]
+    },
+    {
+      "model": "Arona",
+      "generation": "KJ",
+      "years": {"start": 2017, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "diesel", "displacement_l": 1.6, "power_kw": 70, "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj/284265/", "note": "ADAC technical data for SEAT Arona 1.6 TDI Xcellence (11/17–08/18): 1598 cc, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj/303963/", "note": "ADAC technical data for SEAT Arona 1.6 TDI Xcellence DSG (09/19–08/20): 1598 cc, 70 kW."}]},
+        {"fuel": "diesel", "displacement_l": 1.6, "power_kw": 85, "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj/295735/", "note": "ADAC technical data for SEAT Arona 1.6 TDI Beats (10/18–04/19): 1598 cc, 85 kW."}]}
+      ]
+    },
+    {
+      "model": "Arona",
+      "generation": "KJ",
+      "years": {"start": 2017, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 70, "years": {"start": 2017, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj/283521/", "note": "ADAC technical data for SEAT Arona 1.0 EcoTSI Xcellence (11/17–08/18): 999 cc, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj/302469/", "note": "ADAC technical data for SEAT Arona 1.0 TSI Xcellence (07/19–08/20): 999 cc, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj-facelift/320997/", "note": "ADAC technical data for SEAT Arona 1.0 TSI Style (06/21–02/24): 999 cc, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj-facelift/336802/", "note": "ADAC technical data for SEAT Arona 1.0 TSI Style (02/24–07/25): 999 cc, 70 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 81, "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj/317448/", "note": "ADAC technical data for SEAT Arona 1.0 TSI FR BEATS DSG (11/20–06/21): 999 cc, 81 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj-facelift/321010/", "note": "ADAC technical data for SEAT Arona 1.0 TSI FR DSG (06/21–02/24): 999 cc, 81 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 85, "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj/283526/", "note": "ADAC technical data for SEAT Arona 1.0 EcoTSI FR DSG (11/17–08/18): 999 cc, 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj/302476/", "note": "ADAC technical data for SEAT Arona 1.0 TSI FR DSG (07/19–10/20): 999 cc, 85 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 85, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj-facelift/336564/", "note": "ADAC technical data for SEAT Arona 1.0 TSI FR Anniversary Edition DSG (03/24–01/25): 999 cc, 85 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.5, "power_kw": 110, "years": {"start": 2017, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj/284262/", "note": "ADAC technical data for SEAT Arona 1.5 TSI Evo FR (11/17–08/18): 1498 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj/303958/", "note": "ADAC technical data for SEAT Arona 1.5 TSI FR (09/19–08/20): 1498 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj-facelift/321013/", "note": "ADAC technical data for SEAT Arona 1.5 TSI FR DSG (06/21–02/24): 1498 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arona/kj-facelift/336804/", "note": "ADAC technical data for SEAT Arona 1.5 TSI FR DSG (02/24–07/25): 1498 cc, 110 kW."}]}
+      ]
+    },
+    {
+      "model": "Arosa",
+      "generation": "6H",
+      "years": {"start": 2004, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arosa/6h-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "diesel", "displacement_l": 1.4, "power_kw": 55, "years": {"start": 2004, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arosa/6h-facelift/991067/", "note": "ADAC technical data for SEAT Arosa 1.4 TDI Stella (12/00–06/04): 1422 cc, 55 kW."}]}
+      ]
+    },
+    {
+      "model": "Arosa",
+      "generation": "6H",
+      "years": {"start": 2001, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arosa/6h-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 37, "years": {"start": 2001, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arosa/6h-facelift/991060/", "note": "ADAC technical data for SEAT Arosa 1.0 Stella (12/00–06/04): 999 cc, 37 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 44, "years": {"start": 2001, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arosa/6h-facelift/991062/", "note": "ADAC technical data for SEAT Arosa 1.4 Stella Automatik (12/00–06/04): 1390 cc, 44 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 74, "years": {"start": 2001, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/arosa/6h-facelift/991069/", "note": "ADAC technical data for SEAT Arosa 1.4 16V Sport (12/00–06/04): 1390 cc, 74 kW."}]}
+      ]
+    },
+    {
+      "model": "Ateca",
+      "generation": "5FP",
+      "years": {"start": 2016, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "diesel", "displacement_l": 1.6, "power_kw": 85, "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp/253978/", "note": "ADAC technical data for SEAT Ateca 1.6 TDI Ecomotive Style (08/16–08/18): 1598 cc, 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp/302222/", "note": "ADAC technical data for SEAT Ateca 1.6 TDI Xcellence DSG (07/19–01/20): 1598 cc, 85 kW."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 85, "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp-facelift/318166/", "note": "ADAC technical data for SEAT Ateca 2.0 TDI Xperience (11/20–06/23): 1968 cc, 85 kW."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 110, "years": {"start": 2016, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp/253981/", "note": "ADAC technical data for SEAT Ateca 2.0 TDI Xcellence 4Drive (08/16–05/18): 1968 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp/310427/", "note": "ADAC technical data for SEAT Ateca 2.0 TDI FR Black Edition 4Drive DSG (11/19–08/20): 1968 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp-facelift/318174/", "note": "ADAC technical data for SEAT Ateca 2.0 TDI FR DSG (11/20–04/24): 1968 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp-facelift/334121/", "note": "ADAC technical data for SEAT Ateca 2.0 TDI FR DSG (04/24–07/25): 1968 cc, 110 kW."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 140, "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp/253972/", "note": "ADAC technical data for SEAT Ateca 2.0 TDI Xcellence 4Drive DSG (08/16–08/18): 1968 cc, 140 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp/310421/", "note": "ADAC technical data for SEAT Ateca 2.0 TDI Black Edition 4Drive DSG (11/19–01/20): 1968 cc, 140 kW."}]}
+      ]
+    },
+    {
+      "model": "Ateca",
+      "generation": "5FP",
+      "years": {"start": 2016, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 81, "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp-facelift/318157/", "note": "ADAC technical data for SEAT Ateca 1.0 TSI Style (11/20–04/24): 999 cc, 81 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 85, "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp/253973/", "note": "ADAC technical data for SEAT Ateca 1.0 TSI Ecomotive Style (08/16–08/18): 999 cc, 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp/302209/", "note": "ADAC technical data for SEAT Ateca 1.0 TSI Style (07/19–08/20): 999 cc, 85 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 85, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp-facelift/334113/", "note": "ADAC technical data for SEAT Ateca 1.0 TSI Style Edition (04/24–01/25): 999 cc, 85 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 110, "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp/253977/", "note": "ADAC technical data for SEAT Ateca 1.4 EcoTSI Xcellence 4Drive DSG (6-Gang) (08/16–08/18): 1395 cc, 110 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.5, "power_kw": 110, "years": {"start": 2018, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp/295017/", "note": "ADAC technical data for SEAT Ateca 1.5 TSI ACT FR DSG (7-Gang) (10/18–07/19): 1498 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp-facelift/318162/", "note": "ADAC technical data for SEAT Ateca 1.5 TSI ACT FR (11/20–04/24): 1498 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp-facelift/334120/", "note": "ADAC technical data for SEAT Ateca 1.5 TSI ACT FR (04/24–07/25): 1498 cc, 110 kW."}]},
+        {"fuel": "petrol", "displacement_l": 2.0, "power_kw": 140, "years": {"start": 2017, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp/278749/", "note": "ADAC technical data for SEAT Ateca 2.0 TSI FR 4Drive DSG (05/17–08/18): 1984 cc, 140 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp/310424/", "note": "ADAC technical data for SEAT Ateca 2.0 TSI FR Black Edition 4Drive DSG (11/19–08/20): 1984 cc, 140 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ateca/5fp-facelift/319376/", "note": "ADAC technical data for SEAT Ateca 2.0 TSI FR 4Drive DSG (02/21–06/23): 1984 cc, 140 kW."}]}
+      ]
+    },
+    {
+      "model": "Córdoba",
+      "generation": "6K",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/cordoba/6k-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 44, "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/cordoba/6k-facelift-2/990336/", "note": "ADAC technical data for SEAT Cordoba 1.4 Stella (08/99–01/03): 1390 cc, 44 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 55, "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/cordoba/6k-facelift-2/990357/", "note": "ADAC technical data for SEAT Cordoba 1.4 16V Signo (08/99–01/03): 1390 cc, 55 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.6, "power_kw": 74, "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/cordoba/6k-facelift-2/990338/", "note": "ADAC technical data for SEAT Cordoba 1.6 Signo (08/99–01/03): 1595 cc, 74 kW."}]}
+      ]
+    },
+    {
+      "model": "Córdoba",
+      "generation": "6L",
+      "years": {"start": 2004, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/cordoba/6l/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "diesel", "code": "BNM", "displacement_l": 1.4, "power_kw": 51, "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/cordoba/6l/203367/", "note": "ADAC technical data for SEAT Cordoba 1.4 TDI Reference (06/05–12/08): 1422 cc, 51 kW, engine code BNM."}]},
+        {"fuel": "diesel", "code": "AMF", "displacement_l": 1.4, "power_kw": 55, "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/cordoba/6l/999019/", "note": "ADAC technical data for SEAT Cordoba 1.4 TDI Stylance (06/04–06/05): 1422 cc, 55 kW, engine code AMF."}]},
+        {"fuel": "diesel", "code": "BNV", "displacement_l": 1.4, "power_kw": 59, "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/cordoba/6l/203369/", "note": "ADAC technical data for SEAT Cordoba 1.4 TDI Reference (06/05–05/07): 1422 cc, 59 kW, engine code BNV."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/cordoba/6l/208884/", "note": "ADAC technical data for SEAT Cordoba 1.4 TDI DPF Fresh Plus (12/06–12/08): 1422 cc, 59 kW, engine code BNV."}]},
+        {"fuel": "diesel", "code": "ASY", "displacement_l": 1.9, "power_kw": 47, "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/cordoba/6l/999018/", "note": "ADAC technical data for SEAT Cordoba 1.9 SDI Stylance (06/04–06/05): 1896 cc, 47 kW, engine code ASY."}]},
+        {"fuel": "diesel", "code": "BMT", "displacement_l": 1.9, "power_kw": 74, "years": {"start": 2004, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/cordoba/6l/999013/", "note": "ADAC technical data for SEAT Cordoba 1.9 TDI Reference (06/04–05/07): 1896 cc, 74 kW, engine code BMT."}]},
+        {"fuel": "diesel", "code": "BLT", "displacement_l": 1.9, "power_kw": 96, "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/cordoba/6l/999021/", "note": "ADAC technical data for SEAT Cordoba 1.9 TDI Stylance (06/04–12/06): 1896 cc, 96 kW, engine code BLT."}]}
+      ]
+    },
+    {
+      "model": "Córdoba",
+      "generation": "6L",
+      "years": {"start": 2003, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/cordoba/6l/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "code": "BME", "displacement_l": 1.2, "power_kw": 47, "years": {"start": 2003, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/cordoba/6l/112328/", "note": "ADAC technical data for SEAT Cordoba 1.2 12V Signo (02/03–06/04): 1198 cc, 47 kW, engine code BME."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/cordoba/6l/999014/", "note": "ADAC technical data for SEAT Cordoba 1.2 12V Stylance (06/04–05/06): 1198 cc, 47 kW, engine code BME."}]},
+        {"fuel": "petrol", "code": "BXV", "displacement_l": 1.2, "power_kw": 51, "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/cordoba/6l/208879/", "note": "ADAC technical data for SEAT Cordoba 1.2 12V Fresh Plus (12/06–12/08): 1198 cc, 51 kW, engine code BXV."}]},
+        {"fuel": "petrol", "code": "BKY", "displacement_l": 1.4, "power_kw": 55, "years": {"start": 2003, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/cordoba/6l/112336/", "note": "ADAC technical data for SEAT Cordoba 1.4 16V Sport (02/03–05/06): 1390 cc, 55 kW, engine code BKY."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/cordoba/6l/999009/", "note": "ADAC technical data for SEAT Cordoba 1.4 16V Reference Automatik (06/04–02/08): 1390 cc, 55 kW, engine code BKY."}]},
+        {"fuel": "petrol", "code": "BXW", "displacement_l": 1.4, "power_kw": 63, "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/cordoba/6l/208881/", "note": "ADAC technical data for SEAT Cordoba 1.4 16V Fresh Plus (12/06–12/08): 1390 cc, 63 kW, engine code BXW."}]},
+        {"fuel": "petrol", "code": "BBZ", "displacement_l": 1.4, "power_kw": 74, "years": {"start": 2003, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/cordoba/6l/112337/", "note": "ADAC technical data for SEAT Cordoba 1.4 16V Sport (02/03–12/06): 1390 cc, 74 kW, engine code BBZ."}]},
+        {"fuel": "petrol", "code": "BTS", "displacement_l": 1.6, "power_kw": 77, "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/cordoba/6l/208888/", "note": "ADAC technical data for SEAT Cordoba 1.6 16V Reference (12/06–12/08): 1598 cc, 77 kW, engine code BTS."}]}
+      ]
+    },
+    {
+      "model": "Exeo",
+      "generation": "3R",
+      "years": {"start": 2009, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/exeo/3r-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/exeo/3r/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 88, "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/exeo/3r/219249/", "note": "ADAC technical data for SEAT Exeo 2.0 TDI Style (06/09–09/11): 1968 cc, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/exeo/3r-facelift/229506/", "note": "ADAC technical data for SEAT Exeo 2.0 TDI Reference (09/11–03/13): 1968 cc, 88 kW."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 105, "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/exeo/3r/217697/", "note": "ADAC technical data for SEAT Exeo 2.0 TDI Sport (03/09–09/11): 1968 cc, 105 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/exeo/3r-facelift/229520/", "note": "ADAC technical data for SEAT Exeo 2.0 TDI Sport (09/11–03/13): 1968 cc, 105 kW."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 125, "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/exeo/3r/217699/", "note": "ADAC technical data for SEAT Exeo 2.0 TDI Sport (03/09–09/11): 1968 cc, 125 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/exeo/3r-facelift/229521/", "note": "ADAC technical data for SEAT Exeo 2.0 TDI Sport (09/11–03/13): 1968 cc, 125 kW."}]}
+      ]
+    },
+    {
+      "model": "Exeo",
+      "generation": "3R",
+      "years": {"start": 2009, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/exeo/3r-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/exeo/3r/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.6, "power_kw": 75, "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/exeo/3r/217689/", "note": "ADAC technical data for SEAT Exeo 1.6 Style (03/09–08/10): 1595 cc, 75 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.8, "power_kw": 88, "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/exeo/3r/223817/", "note": "ADAC technical data for SEAT Exeo 1.8 TSI Style (05/10–09/11): 1798 cc, 88 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/exeo/3r-facelift/229504/", "note": "ADAC technical data for SEAT Exeo 1.8 TSI Reference (09/11–03/13): 1798 cc, 88 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.8, "power_kw": 110, "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/exeo/3r/217692/", "note": "ADAC technical data for SEAT Exeo 1.8T Sport (03/09–05/10): 1781 cc, 110 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.8, "power_kw": 118, "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/exeo/3r/223819/", "note": "ADAC technical data for SEAT Exeo 1.8 TSI Sport (05/10–09/11): 1798 cc, 118 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/exeo/3r-facelift/229516/", "note": "ADAC technical data for SEAT Exeo 1.8 TSI Sport (09/11–03/13): 1798 cc, 118 kW."}]},
+        {"fuel": "petrol", "displacement_l": 2.0, "power_kw": 147, "years": {"start": 2009, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/exeo/3r/221049/", "note": "ADAC technical data for SEAT Exeo 2.0 TFSI Sport (11/09–09/11): 1984 cc, 147 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/exeo/3r-facelift/229517/", "note": "ADAC technical data for SEAT Exeo 2.0 TFSI Sport (09/11–10/12): 1984 cc, 147 kW."}]},
+        {"fuel": "petrol", "displacement_l": 2.0, "power_kw": 155, "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/exeo/3r/223820/", "note": "ADAC technical data for SEAT Exeo 2.0 TFSI Sport (05/10–09/11): 1984 cc, 155 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/exeo/3r-facelift/229518/", "note": "ADAC technical data for SEAT Exeo 2.0 TFSI Sport (09/11–10/12): 1984 cc, 155 kW."}]}
+      ]
+    },
+    {
+      "model": "Ibiza",
+      "generation": "6J",
+      "years": {"start": 2008, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "diesel", "displacement_l": 1.2, "power_kw": 55, "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j/223802/", "note": "ADAC technical data for SEAT Ibiza SC 1.2 TDI E-Ecomotive Style (05/10–03/12): 1199 cc, 55 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j-facelift/231689/", "note": "ADAC technical data for SEAT Ibiza SC 1.2 TDI Ecomotive Style (03/12–06/15): 1199 cc, 55 kW."}]},
+        {"fuel": "diesel", "displacement_l": 1.4, "power_kw": 59, "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j/215782/", "note": "ADAC technical data for SEAT Ibiza SC 1.4 TDI Ecomotive (03/09–05/10): 1422 cc, 59 kW."}]},
+        {"fuel": "diesel", "code": "BMS", "displacement_l": 1.4, "power_kw": 59, "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j/214675/", "note": "ADAC technical data for SEAT Ibiza SC 1.4 TDI Style (06/08–05/10): 1422 cc, 59 kW, engine code BMS."}]},
+        {"fuel": "diesel", "displacement_l": 1.6, "power_kw": 66, "years": {"start": 2009, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j/219503/", "note": "ADAC technical data for SEAT Ibiza SC 1.6 TDI Style (07/09–03/12): 1598 cc, 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j-facelift/231690/", "note": "ADAC technical data for SEAT Ibiza SC 1.6 TDI Style (03/12–06/15): 1598 cc, 66 kW."}]},
+        {"fuel": "diesel", "displacement_l": 1.6, "power_kw": 77, "years": {"start": 2009, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j/221036/", "note": "ADAC technical data for SEAT Ibiza SC 1.6 TDI Sport (11/09–03/12): 1598 cc, 77 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j-facelift/231695/", "note": "ADAC technical data for SEAT Ibiza SC 1.6 TDI FR (03/12–06/15): 1598 cc, 77 kW."}]},
+        {"fuel": "diesel", "code": "BXJ", "displacement_l": 1.9, "power_kw": 66, "years": {"start": 2008, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j/278183/", "note": "ADAC technical data for SEAT Ibiza SC 1.9 TDI Color Edition Lumina Orange (12/08–06/09): 1896 cc, 66 kW, engine code BXJ."}]},
+        {"fuel": "diesel", "code": "BLS", "displacement_l": 1.9, "power_kw": 77, "years": {"start": 2008, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j/278185/", "note": "ADAC technical data for SEAT Ibiza SC 1.9 TDI Color Edition Galia Blau (12/08–10/09): 1896 cc, 77 kW, engine code BLS."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 105, "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j/221040/", "note": "ADAC technical data for SEAT Ibiza SC 2.0 TDI FR (03/10–03/12): 1968 cc, 105 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j-facelift/231696/", "note": "ADAC technical data for SEAT Ibiza SC 2.0 TDI FR (03/12–06/15): 1968 cc, 105 kW."}]}
+      ]
+    },
+    {
+      "model": "Ibiza",
+      "generation": "6J",
+      "years": {"start": 2008, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.2, "power_kw": 44, "years": {"start": 2009, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j/219501/", "note": "ADAC technical data for SEAT Ibiza SC 1.2 12V (07/09–03/12): 1198 cc, 44 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j-facelift/231674/", "note": "ADAC technical data for SEAT Ibiza SC 1.2 12V Reference (03/12–06/15): 1198 cc, 44 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.2, "power_kw": 51, "years": {"start": 2008, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j/214664/", "note": "ADAC technical data for SEAT Ibiza SC 1.2 12V Style (06/08–05/10): 1198 cc, 51 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j/223794/", "note": "ADAC technical data for SEAT Ibiza SC 1.2 12V Style (05/10–03/12): 1198 cc, 51 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j-facelift/231681/", "note": "ADAC technical data for SEAT Ibiza SC 1.2 12V Style (03/12–06/15): 1198 cc, 51 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.2, "power_kw": 77, "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j/223800/", "note": "ADAC technical data for SEAT Ibiza SC 1.2 TSI Sport DSG (05/10–03/12): 1197 cc, 77 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j-facelift/231693/", "note": "ADAC technical data for SEAT Ibiza SC 1.2 TSI FR DSG (03/12–06/15): 1197 cc, 77 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 63, "years": {"start": 2008, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j/214684/", "note": "ADAC technical data for SEAT Ibiza SC 1.4 16V Sport (06/08–05/10): 1390 cc, 63 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j/223796/", "note": "ADAC technical data for SEAT Ibiza SC 1.4 16V Sport (05/10–03/12): 1390 cc, 63 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j-facelift/231684/", "note": "ADAC technical data for SEAT Ibiza SC 1.4 16V Style (03/12–06/15): 1390 cc, 63 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 103, "years": {"start": 2014, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j-facelift/239838/", "note": "ADAC technical data for SEAT Ibiza SC 1.4 TSI ACT FR (01/14–06/15): 1395 cc, 103 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 110, "years": {"start": 2009, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j/219505/", "note": "ADAC technical data for SEAT Ibiza SC 1.4 TSI FR DSG (07/09–03/12): 1390 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j-facelift/231694/", "note": "ADAC technical data for SEAT Ibiza SC 1.4 TSI FR DSG (03/12–06/15): 1390 cc, 110 kW."}]},
+        {"fuel": "petrol", "code": "BTS", "displacement_l": 1.6, "power_kw": 77, "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6j/215695/", "note": "ADAC technical data for SEAT Ibiza SC 1.6 16V Sport DSG (09/08–05/10): 1598 cc, 77 kW, engine code BTS."}]}
+      ]
+    },
+    {
+      "model": "Ibiza",
+      "generation": "6K",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6k-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 37, "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6k-facelift-2/106811/", "note": "ADAC technical data for SEAT Ibiza 1.0 Freeze (3-Türer) (06/01–04/02): 999 cc, 37 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 44, "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6k-facelift-2/990363/", "note": "ADAC technical data for SEAT Ibiza 1.4 Signo (3-Türer) (08/99–04/02): 1390 cc, 44 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 55, "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6k-facelift-2/990365/", "note": "ADAC technical data for SEAT Ibiza 1.4 16V Signo (3-Türer) (08/99–04/02): 1390 cc, 55 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.6, "power_kw": 74, "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6k-facelift-2/990366/", "note": "ADAC technical data for SEAT Ibiza 1.6 Signo (3-Türer) (08/99–04/02): 1595 cc, 74 kW."}]}
+      ]
+    },
+    {
+      "model": "Ibiza",
+      "generation": "6L",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "diesel", "code": "BNM", "displacement_l": 1.4, "power_kw": 51, "years": {"start": 2005, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l/203358/", "note": "ADAC technical data for SEAT Ibiza 1.4 TDI Stylance (5-Türer) (06/05–01/06): 1422 cc, 51 kW, engine code BNM."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l-facelift/206967/", "note": "ADAC technical data for SEAT Ibiza 1.4 TDI Reference (5-Türer) (04/06–07/08): 1422 cc, 51 kW, engine code BNM."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l-facelift/215069/", "note": "ADAC technical data for SEAT Ibiza 1.4 TDI Best Of (5-Türer) (07/08–10/09): 1422 cc, 51 kW, engine code BNM."}]},
+        {"fuel": "diesel", "code": "AMF", "displacement_l": 1.4, "power_kw": 55, "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l/999004/", "note": "ADAC technical data for SEAT Ibiza 1.4 TDI Stylance (5-Türer) (06/04–06/05): 1422 cc, 55 kW, engine code AMF."}]},
+        {"fuel": "diesel", "code": "BNV", "displacement_l": 1.4, "power_kw": 59, "years": {"start": 2005, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l/203366/", "note": "ADAC technical data for SEAT Ibiza 1.4 TDI Sport (5-Türer) (06/05–01/06): 1422 cc, 59 kW, engine code BNV."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l-facelift/211696/", "note": "ADAC technical data for SEAT Ibiza 1.4 TDI Ecomotive (5-Türer) (09/07–01/09): 1422 cc, 59 kW, engine code BNV."}]},
+        {"fuel": "diesel", "code": "ASY", "displacement_l": 1.9, "power_kw": 47, "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l/999003/", "note": "ADAC technical data for SEAT Ibiza 1.9 SDI Stylance (5-Türer) (06/04–06/05): 1896 cc, 47 kW, engine code ASY."}]},
+        {"fuel": "diesel", "code": "BMT", "displacement_l": 1.9, "power_kw": 74, "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l/999005/", "note": "ADAC technical data for SEAT Ibiza 1.9 TDI Stylance (5-Türer) (06/04–01/06): 1896 cc, 74 kW, engine code BMT."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l-facelift/208369/", "note": "ADAC technical data for SEAT Ibiza 1.9 TDI DPF Sport Edition (5-Türer) (11/06–07/08): 1896 cc, 74 kW, engine code BMT."}]},
+        {"fuel": "diesel", "code": "BLT", "displacement_l": 1.9, "power_kw": 96, "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l/998526/", "note": "ADAC technical data for SEAT Ibiza 1.9 TDI FR (5-Türer) (03/04–04/06): 1896 cc, 96 kW, engine code BLT."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l-facelift/206972/", "note": "ADAC technical data for SEAT Ibiza 1.9 TDI FR (5-Türer) (04/06–07/08): 1896 cc, 96 kW, engine code BLT."}]}
+      ]
+    },
+    {
+      "model": "Ibiza",
+      "generation": "6L",
+      "years": {"start": 2002, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "code": "BBM", "displacement_l": 1.2, "power_kw": 44, "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l-facelift/210406/", "note": "ADAC technical data for SEAT Ibiza 1.2 6V Reference (5-Türer) (05/07–07/08): 1198 cc, 44 kW, engine code BBM."}]},
+        {"fuel": "petrol", "code": "BME", "displacement_l": 1.2, "power_kw": 47, "years": {"start": 2002, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l/995181/", "note": "ADAC technical data for SEAT Ibiza 1.2 12V Stella (5-Türer) (01/02–06/04): 1198 cc, 47 kW, engine code BME."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l/998999/", "note": "ADAC technical data for SEAT Ibiza 1.2 12V Stylance (5-Türer) (06/04–01/06): 1198 cc, 47 kW, engine code BME."}]},
+        {"fuel": "petrol", "code": "BXV", "displacement_l": 1.2, "power_kw": 51, "years": {"start": 2006, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l-facelift/206687/", "note": "ADAC technical data for SEAT Ibiza 1.2 12V Comfort Edition (5-Türer) (05/06–07/08): 1198 cc, 51 kW, engine code BXV."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l-facelift/215067/", "note": "ADAC technical data for SEAT Ibiza 1.2 12V Best Of (5-Türer) (07/08–10/09): 1198 cc, 51 kW, engine code BXV."}]},
+        {"fuel": "petrol", "code": "BKY", "displacement_l": 1.4, "power_kw": 55, "years": {"start": 2002, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l/109593/", "note": "ADAC technical data for SEAT Ibiza 1.4 16V Sport (5-Türer) (04/02–01/06): 1390 cc, 55 kW, engine code BKY."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l-facelift/206963/", "note": "ADAC technical data for SEAT Ibiza 1.4 16V Reference Automatik (5-Türer) (04/06–02/08): 1390 cc, 55 kW, engine code BKY."}]},
+        {"fuel": "petrol", "code": "BXW", "displacement_l": 1.4, "power_kw": 63, "years": {"start": 2006, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l-facelift/206699/", "note": "ADAC technical data for SEAT Ibiza 1.4 16V Comfort Edition (5-Türer) (05/06–07/08): 1390 cc, 63 kW, engine code BXW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l-facelift/215071/", "note": "ADAC technical data for SEAT Ibiza 1.4 16V Best Of (5-Türer) (07/08–10/09): 1390 cc, 63 kW, engine code BXW."}]},
+        {"fuel": "petrol", "code": "BBZ", "displacement_l": 1.4, "power_kw": 74, "years": {"start": 2002, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l/109595/", "note": "ADAC technical data for SEAT Ibiza 1.4 16V Sport (5-Türer) (04/02–01/06): 1390 cc, 74 kW, engine code BBZ."}]},
+        {"fuel": "petrol", "code": "BTS", "displacement_l": 1.6, "power_kw": 77, "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l-facelift/208878/", "note": "ADAC technical data for SEAT Ibiza 1.6 16V Sport Edition (5-Türer) (12/06–07/08): 1598 cc, 77 kW, engine code BTS."}]},
+        {"fuel": "petrol", "code": "BJX", "displacement_l": 1.8, "power_kw": 110, "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l/998524/", "note": "ADAC technical data for SEAT Ibiza 1.8 20V T FR (5-Türer) (03/04–04/06): 1781 cc, 110 kW, engine code BJX."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6l-facelift/206966/", "note": "ADAC technical data for SEAT Ibiza 1.8 20V T FR (5-Türer) (04/06–07/08): 1781 cc, 110 kW, engine code BJX."}]}
+      ]
+    },
+    {
+      "model": "Ibiza",
+      "generation": "6P",
+      "years": {"start": 2015, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6p-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0198-seat-ibiza-2008-2017-diesel-bericht.pdf", "note": "ADAC dates the final 6P diesel facelift through 2017."}
+      ],
+      "engines": [
+        {"fuel": "diesel", "displacement_l": 1.4, "power_kw": 55, "years": {"start": 2015, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6p-facelift-2/247276/", "note": "ADAC technical data for SEAT Ibiza SC 1.4 TDI Ecomotive Style (07/15–12/16): 1422 cc, 55 kW."}]},
+        {"fuel": "diesel", "displacement_l": 1.4, "power_kw": 66, "years": {"start": 2015, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6p-facelift-2/277962/", "note": "ADAC technical data for SEAT Ibiza SC 1.4 TDI Start&Stop Connect DSG (06/15–07/16): 1422 cc, 66 kW."}, {"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0198-seat-ibiza-2008-2017-diesel-bericht.pdf", "note": "ADAC documents the Ibiza 6J/6P through 2017, including the 1422 cc 66 kW 1.4 TDI from the last facelift."}]},
+        {"fuel": "diesel", "displacement_l": 1.4, "power_kw": 77, "years": {"start": 2015, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6p-facelift-2/277963/", "note": "ADAC technical data for SEAT Ibiza SC 1.4 TDI Start&Stop Connect (06/15–07/16): 1422 cc, 77 kW."}]}
+      ]
+    },
+    {
+      "model": "Ibiza",
+      "generation": "6P",
+      "years": {"start": 2015, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6p-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6p-facelift-2/247289/", "note": "ADAC dates the 1.2 TSI through April 2017."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 55, "years": {"start": 2015, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6p-facelift-2/277955/", "note": "ADAC technical data for SEAT Ibiza SC 1.0 Start&Stop Connect (06/15–07/16): 999 cc, 55 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 70, "years": {"start": 2015, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6p-facelift-2/277957/", "note": "ADAC technical data for SEAT Ibiza SC 1.0 EcoTSI Start&Stop Connect (06/15–07/16): 999 cc, 70 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 81, "years": {"start": 2015, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6p-facelift-2/277959/", "note": "ADAC technical data for SEAT Ibiza SC 1.0 EcoTSI Start&Stop Connect DSG (06/15–07/16): 999 cc, 81 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.2, "power_kw": 66, "years": {"start": 2015, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6p-facelift-2/247289/", "note": "ADAC technical data for SEAT Ibiza 1.2 TSI (07/15–04/17): 1197 cc, 66 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 110, "years": {"start": 2016, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/6p-facelift-2/250615/", "note": "ADAC technical data for SEAT Ibiza SC 1.4 TSI Start&Stop ACT FR (01/16–12/16): 1395 cc, 110 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.8, "power_kw": 141, "years": {"start": 2015, "end": 2017}, "source": [{"url": "https://www.autokostencheck.de/Seat/Seat-Ibiza/Ibiza/ibiza-cupra-1-8-6j_44732.html", "note": "German data date the final Ibiza Cupra’s 1798 cc 141 kW 1.8 TSI to 2015–2017."}]}
+      ]
+    },
+    {
+      "model": "Ibiza",
+      "generation": "KJ",
+      "years": {"start": 2017, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "cng", "displacement_l": 1.0, "power_kw": 66, "years": {"start": 2017, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/284273/", "note": "ADAC technical data for SEAT Ibiza 1.0 TGI Xcellence (Erdgasbetrieb) (10/17–08/18): 999 cc, 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/302462/", "note": "ADAC technical data for SEAT Ibiza 1.0 TGI Black Edition (07/19–08/20): 999 cc, 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj-facelift/321039/", "note": "ADAC technical data for SEAT Ibiza 1.0 TGI FR (06/21–01/23): 999 cc, 66 kW."}]}
+      ]
+    },
+    {
+      "model": "Ibiza",
+      "generation": "KJ",
+      "years": {"start": 2017, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "diesel", "displacement_l": 1.6, "power_kw": 59, "years": {"start": 2017, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/284276/", "note": "ADAC technical data for SEAT Ibiza 1.6 TDI Xcellence (10/17–08/18): 1598 cc, 59 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/295739/", "note": "ADAC technical data for SEAT Ibiza 1.6 TDI Beats (10/18–05/19): 1598 cc, 59 kW."}]},
+        {"fuel": "diesel", "displacement_l": 1.6, "power_kw": 70, "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/284279/", "note": "ADAC technical data for SEAT Ibiza 1.6 TDI FR (10/17–08/18): 1598 cc, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/302461/", "note": "ADAC technical data for SEAT Ibiza 1.6 TDI Black Edition (07/19–08/20): 1598 cc, 70 kW."}]},
+        {"fuel": "diesel", "displacement_l": 1.6, "power_kw": 85, "years": {"start": 2017, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/285115/", "note": "ADAC technical data for SEAT Ibiza 1.6 TDI FR (12/17–08/18): 1598 cc, 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/295742/", "note": "ADAC technical data for SEAT Ibiza 1.6 TDI Beats (10/18–04/19): 1598 cc, 85 kW."}]}
+      ]
+    },
+    {
+      "model": "Ibiza",
+      "generation": "KJ",
+      "years": {"start": 2017, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 48, "years": {"start": 2017, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/280137/", "note": "ADAC technical data for SEAT Ibiza 1.0 MPI (07/17–08/18): 999 cc, 48 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/296164/", "note": "ADAC technical data for SEAT Ibiza 1.0 MPI (12/18–05/19): 999 cc, 48 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 55, "years": {"start": 2017, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/276077/", "note": "ADAC technical data for SEAT Ibiza 1.0 MPI Xcellence (06/17–08/18): 999 cc, 55 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 59, "years": {"start": 2018, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/296168/", "note": "ADAC technical data for SEAT Ibiza 1.0 MPI Beats (12/18–07/19): 999 cc, 59 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/317464/", "note": "ADAC technical data for SEAT Ibiza 1.0 MPI FR BEATS (11/20–06/21): 999 cc, 59 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj-facelift/321020/", "note": "ADAC technical data for SEAT Ibiza 1.0 MPI Style (06/21–07/23): 999 cc, 59 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 59, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj-facelift/341968/", "note": "ADAC technical data for SEAT Ibiza 1.0 MPI Road Edition (07/25–11/25): 999 cc, 59 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 70, "years": {"start": 2017, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/276080/", "note": "ADAC technical data for SEAT Ibiza 1.0 EcoTSI Style (06/17–08/18): 999 cc, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/302458/", "note": "ADAC technical data for SEAT Ibiza 1.0 TSI Black Edition (07/19–10/20): 999 cc, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj-facelift/322514/", "note": "ADAC technical data for SEAT Ibiza 1.0 TSI FR Pro Black Edition (11/21–01/24): 999 cc, 70 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj-facelift/336808/", "note": "ADAC technical data for SEAT Ibiza 1.0 TSI FR (01/24–07/25): 999 cc, 70 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 81, "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/317467/", "note": "ADAC technical data for SEAT Ibiza 1.0 TSI FR BEATS DSG (11/20–06/21): 999 cc, 81 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj-facelift/322516/", "note": "ADAC technical data for SEAT Ibiza 1.0 TSI FR Pro Black Edition DSG (11/21–01/24): 999 cc, 81 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 85, "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/282465/", "note": "ADAC technical data for SEAT Ibiza 1.0 EcoTSI FR DSG (08/17–08/18): 999 cc, 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/302460/", "note": "ADAC technical data for SEAT Ibiza 1.0 TSI Black Edition DSG (07/19–09/20): 999 cc, 85 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 85, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj-facelift/336573/", "note": "ADAC technical data for SEAT Ibiza 1.0 TSI FR Black Edition DSG (03/24–07/25): 999 cc, 85 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.5, "power_kw": 110, "years": {"start": 2017, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/282466/", "note": "ADAC technical data for SEAT Ibiza 1.5 TSI FR (08/17–08/18): 1498 cc, 110 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.5, "power_kw": 110, "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj/317468/", "note": "ADAC technical data for SEAT Ibiza 1.5 TSI FR BEATS DSG (11/20–06/21): 1498 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj-facelift/322517/", "note": "ADAC technical data for SEAT Ibiza 1.5 TSI FR Pro Black Edition DSG (11/21–01/24): 1498 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/ibiza/kj-facelift/336567/", "note": "ADAC technical data for SEAT Ibiza 1.5 TSI FR Anniversary Edition DSG (03/24–01/25): 1498 cc, 110 kW."}]}
+      ]
+    },
+    {
+      "model": "Inca",
+      "generation": "9K",
+      "years": {"start": 2004, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/inca/9k/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/inca/9k/105237/", "note": "ADAC documents the 1.9 SDI Kombi through October 2004; catalog availability is not proof of approval class or OBD support."}
+      ],
+      "engines": [
+        {"fuel": "diesel", "displacement_l": 1.9, "power_kw": 47, "years": {"start": 2004, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/inca/9k/105237/", "note": "ADAC technical data for SEAT Inca 1.9 SDI Kombi (05/01–10/04): 1896 cc, 47 kW."}]}
+      ]
+    },
+    {
+      "model": "Inca",
+      "generation": "9K",
+      "years": {"start": 2001, "end": 2004},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/inca/9k/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 44, "years": {"start": 2001, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/inca/9k/105235/", "note": "ADAC technical data for SEAT Inca 1.4 Kombi (05/01–10/04): 1390 cc, 44 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 55, "years": {"start": 2001, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/inca/9k/105238/", "note": "ADAC technical data for SEAT Inca 1.4 Kombi (05/01–10/04): 1390 cc, 55 kW."}]}
+      ]
+    },
+    {
+      "model": "León",
+      "generation": "1M",
+      "years": {"start": 2004, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1m/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "diesel", "code": "ALH", "displacement_l": 1.9, "power_kw": 66, "years": {"start": 2004, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1m/990862/", "note": "ADAC technical data for SEAT Leon 1.9 TDI Signo (12/99–06/04): 1896 cc, 66 kW, engine code ALH."}]},
+        {"fuel": "diesel", "code": "AXR", "displacement_l": 1.9, "power_kw": 74, "years": {"start": 2006, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1m/205726/", "note": "ADAC technical data for SEAT Leon 1.9 TDI Torro (02/06–05/07): 1896 cc, 74 kW, engine code AXR."}]},
+        {"fuel": "diesel", "code": "ASV", "displacement_l": 1.9, "power_kw": 81, "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1m/999450/", "note": "ADAC technical data for SEAT Leon 1.9 TDI Pulso (06/04–10/05): 1896 cc, 81 kW, engine code ASV."}]},
+        {"fuel": "diesel", "code": "ASZ", "displacement_l": 1.9, "power_kw": 96, "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1m/999448/", "note": "ADAC technical data for SEAT Leon 1.9 TDI Pulso (06/04–10/05): 1896 cc, 96 kW, engine code ASZ."}]},
+        {"fuel": "diesel", "code": "ARL", "displacement_l": 1.9, "power_kw": 110, "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1m/110280/", "note": "ADAC technical data for SEAT Leon 1.9 TDI Top Sport (05/02–01/05): 1896 cc, 110 kW, engine code ARL."}]}
+      ]
+    },
+    {
+      "model": "León",
+      "generation": "1M",
+      "years": {"start": 2001, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1m/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "code": "BCA", "displacement_l": 1.4, "power_kw": 55, "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1m/990852/", "note": "ADAC technical data for SEAT Leon 1.4 16V Stella (12/99–10/05): 1390 cc, 55 kW, engine code BCA."}]},
+        {"fuel": "petrol", "displacement_l": 1.6, "power_kw": 74, "years": {"start": 2001, "end": 2001}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1m/990856/", "note": "ADAC technical data for SEAT Leon 1.6 Signo Automatik (12/99–02/01): 1595 cc, 74 kW."}]},
+        {"fuel": "petrol", "code": "BCB", "displacement_l": 1.6, "power_kw": 77, "years": {"start": 2001, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1m/103649/", "note": "ADAC technical data for SEAT Leon 1.6 16V Signo (11/00–06/04): 1598 cc, 77 kW, engine code BCB."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1m/995973/", "note": "ADAC technical data for SEAT Leon 1.6 16V Stella (06/03–10/05): 1598 cc, 77 kW, engine code BCB."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1m/205725/", "note": "ADAC technical data for SEAT Leon 1.6 16V Torro (02/06–05/07): 1598 cc, 77 kW, engine code BCB."}]},
+        {"fuel": "petrol", "displacement_l": 1.8, "power_kw": 92, "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1m/990858/", "note": "ADAC technical data for SEAT Leon 1.8 20V Sport (12/99–06/04): 1781 cc, 92 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1m/999447/", "note": "ADAC technical data for SEAT Leon 1.8 20V Pulso (06/04–10/05): 1781 cc, 92 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.8, "power_kw": 132, "years": {"start": 2001, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1m/990865/", "note": "ADAC technical data for SEAT Leon 1.8 20V T Sport Allrad (12/99–07/02): 1781 cc, 132 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1m/110278/", "note": "ADAC technical data for SEAT Leon 1.8 20V T Top Sport Allrad (05/02–06/04): 1781 cc, 132 kW."}]},
+        {"fuel": "petrol", "code": "AUQ", "displacement_l": 1.8, "power_kw": 132, "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1m/990859/", "note": "ADAC technical data for SEAT Leon 1.8 20V T Sport (12/99–07/02): 1781 cc, 132 kW, engine code AUQ."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1m/110277/", "note": "ADAC technical data for SEAT Leon 1.8 20V T Top Sport (05/02–01/05): 1781 cc, 132 kW, engine code AUQ."}]},
+        {"fuel": "petrol", "displacement_l": 2.8, "power_kw": 150, "years": {"start": 2002, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1m/110279/", "note": "ADAC technical data for SEAT Leon 2.8 V6 Top Sport Allrad (05/02–06/04): 2792 cc, 150 kW."}]}
+      ]
+    },
+    {
+      "model": "León",
+      "generation": "1P",
+      "years": {"start": 2005, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "diesel", "displacement_l": 1.6, "power_kw": 66, "years": {"start": 2011, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p-facelift/278274/", "note": "ADAC technical data for SEAT Leon 1.6 TDI Reference Copa (01/11–04/12): 1598 cc, 66 kW."}]},
+        {"fuel": "diesel", "displacement_l": 1.6, "power_kw": 77, "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p-facelift/222293/", "note": "ADAC technical data for SEAT Leon 1.6 TDI Style DSG (02/10–06/12): 1598 cc, 77 kW."}]},
+        {"fuel": "diesel", "displacement_l": 1.9, "power_kw": 77, "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p-facelift/218011/", "note": "ADAC technical data for SEAT Leon 1.9 TDI Sport DSG (04/09–08/10): 1896 cc, 77 kW."}]},
+        {"fuel": "diesel", "code": "BXE", "displacement_l": 1.9, "power_kw": 77, "years": {"start": 2005, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p/203554/", "note": "ADAC technical data for SEAT Leon 1.9 TDI Stylance (09/05–12/06): 1896 cc, 77 kW, engine code BXE."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p/210419/", "note": "ADAC technical data for SEAT Leon 1.9 TDI DPF Comfort Limited DSG (05/07–03/09): 1896 cc, 77 kW, engine code BXE."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 103, "years": {"start": 2005, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p/203559/", "note": "ADAC technical data for SEAT Leon 2.0 TDI DPF Stylance DSG (12/05–03/09): 1968 cc, 103 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p-facelift/224574/", "note": "ADAC technical data for SEAT Leon 2.0 TDI Style DSG (08/10–11/12): 1968 cc, 103 kW."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 123, "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p/278289/", "note": "ADAC technical data for SEAT Leon 2.0 TDI DPF ABT Sportsline B (10/05–03/06): 1968 cc, 123 kW."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 125, "years": {"start": 2006, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p/206711/", "note": "ADAC technical data for SEAT Leon 2.0 TDI DPF FR (05/06–03/09): 1968 cc, 125 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p-facelift/218018/", "note": "ADAC technical data for SEAT Leon 2.0 TDI FR DSG (04/09–06/12): 1968 cc, 125 kW."}]}
+      ]
+    },
+    {
+      "model": "León",
+      "generation": "1P",
+      "years": {"start": 2005, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.2, "power_kw": 77, "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p-facelift/224570/", "note": "ADAC technical data for SEAT Leon 1.2 TSI Ecomotive Style (08/10–11/12): 1197 cc, 77 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 63, "years": {"start": 2007, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p/210408/", "note": "ADAC technical data for SEAT Leon 1.4 Sport Limited (05/07–03/09): 1390 cc, 63 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p-facelift/224568/", "note": "ADAC technical data for SEAT Leon 1.4 Reference (08/10–11/12): 1390 cc, 63 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 92, "years": {"start": 2008, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p/217038/", "note": "ADAC technical data for SEAT Leon 1.4 TSI Comfort Limited (12/08–03/09): 1390 cc, 92 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p-facelift/218007/", "note": "ADAC technical data for SEAT Leon 1.4 TSI Sport (04/09–01/11): 1390 cc, 92 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p-facelift/278279/", "note": "ADAC technical data for SEAT Leon 1.4 TSI Style Copa (01/11–09/12): 1390 cc, 92 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.6, "power_kw": 75, "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p/203551/", "note": "ADAC technical data for SEAT Leon 1.6 Stylance (09/05–03/09): 1595 cc, 75 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p-facelift/217999/", "note": "ADAC technical data for SEAT Leon 1.6 Style (04/09–08/10): 1595 cc, 75 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.8, "power_kw": 118, "years": {"start": 2007, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p/210417/", "note": "ADAC technical data for SEAT Leon 1.8T FSI Comfort Limited (05/07–03/09): 1798 cc, 118 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p-facelift/218002/", "note": "ADAC technical data for SEAT Leon 1.8 TSI Style DSG (04/09–06/12): 1798 cc, 118 kW."}]},
+        {"fuel": "petrol", "code": "BVY", "displacement_l": 2.0, "power_kw": 110, "years": {"start": 2005, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p/203553/", "note": "ADAC technical data for SEAT Leon 2.0 FSI Stylance Automatik (09/05–03/09): 1984 cc, 110 kW, engine code BVY."}]},
+        {"fuel": "petrol", "code": "BWA", "displacement_l": 2.0, "power_kw": 136, "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p/203409/", "note": "ADAC technical data for SEAT Leon 2.0T FSI Stylance (09/05–05/06): 1984 cc, 136 kW, engine code BWA."}]},
+        {"fuel": "petrol", "displacement_l": 2.0, "power_kw": 147, "years": {"start": 2009, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p/278286/", "note": "ADAC technical data for SEAT Leon 2.0T FSI FR Limited DSG (01/09–03/09): 1984 cc, 147 kW."}]},
+        {"fuel": "petrol", "code": "BWA", "displacement_l": 2.0, "power_kw": 147, "years": {"start": 2005, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p/205422/", "note": "ADAC technical data for SEAT Leon 2.0T FSI FR (12/05–03/09): 1984 cc, 147 kW, engine code BWA."}]},
+        {"fuel": "petrol", "displacement_l": 2.0, "power_kw": 155, "years": {"start": 2009, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/1p-facelift/218015/", "note": "ADAC technical data for SEAT Leon 2.0 TFSI FR DSG (04/09–11/12): 1984 cc, 155 kW."}]}
+      ]
+    },
+    {
+      "model": "León",
+      "generation": "5F",
+      "years": {"start": 2014, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.anwb.nl/auto/informatie/seat/leon/iii-5f/9e56adb7-74a3-4353-af9d-d666a3896097", "note": "Dutch retail documents the 1.4 TGI from 2014."},
+        {"url": "https://www.km77.com/coches/seat/leon/2017/5-puertas/reference/leon-14-tgi-110-cv-startstop/datos", "note": "Spanish retail documents the 1.4 TGI through 2018."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f-facelift/296613/", "note": "ADAC dates the 1.5 TGI from December 2018."},
+        {"url": "https://www.km77.com/coches/seat/leon/2017/5-puertas/fr/leon-5p-15-tgi-96-kw-130-cv-startstop-fr/datos", "note": "Spanish retail documents the 1.5 TGI through 2020."}
+      ],
+      "engines": [
+        {"fuel": "cng", "displacement_l": 1.4, "power_kw": 81, "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.anwb.nl/auto/informatie/seat/leon/iii-5f/9e56adb7-74a3-4353-af9d-d666a3896097", "note": "ANWB documents the 1395 cc 81 kW 1.4 TGI CNG in 2014–2017."}, {"url": "https://www.km77.com/coches/seat/leon/2017/5-puertas/reference/leon-14-tgi-110-cv-startstop/datos", "note": "Spanish retail documents the facelift’s 1395 cc 81 kW 1.4 TGI CNG in 2016–2018."}]},
+        {"fuel": "cng", "displacement_l": 1.5, "power_kw": 96, "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f-facelift/296613/", "note": "ADAC technical data for SEAT León 1.5 TGI (12/18–05/19): 1498 cc, 96 kW."}, {"url": "https://www.km77.com/coches/seat/leon/2017/5-puertas/fr/leon-5p-15-tgi-96-kw-130-cv-startstop-fr/datos", "note": "Spanish retail documents the 1498 cc 96 kW 1.5 TGI CNG in 2019–2020."}]}
+      ]
+    },
+    {
+      "model": "León",
+      "generation": "5F",
+      "years": {"start": 2012, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0269-seat-leon-2012---2020-diesel-bericht.pdf", "note": "ADAC's used-car report covers the third-generation diesel León from 2012 through 2020."}
+      ],
+      "engines": [
+        {"fuel": "diesel", "displacement_l": 1.6, "power_kw": 66, "years": {"start": 2013, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f/235641/", "note": "ADAC technical data for SEAT Leon SC 1.6 TDI Reference (06/13–05/15): 1598 cc, 66 kW."}]},
+        {"fuel": "diesel", "displacement_l": 1.6, "power_kw": 77, "years": {"start": 2013, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f/237492/", "note": "ADAC technical data for SEAT Leon SC 1.6 TDI Start&Stop Reference DSG (06/13–05/15): 1598 cc, 77 kW."}]},
+        {"fuel": "diesel", "code": "CLHA", "displacement_l": 1.6, "power_kw": 77, "years": {"start": 2012, "end": 2012}, "source": [{"url": "https://www.automativ.de/preisvergleich-vw-golf-7-gegen-den-neuen-seat-leon-id-18877.html", "note": "German retail reports the 1598 cc 77 kW 1.6 TDI at the November 2012 launch."}, {"url": "https://www.vag-technique.fr/ext_files/ssp/seat/SSP_155_SEAT_Leon.pdf", "note": "SEAT’s service training document gives the 1598 cc 77 kW 1.6 TDI engine code CLHA."}]},
+        {"fuel": "diesel", "displacement_l": 1.6, "power_kw": 81, "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f/238875/", "note": "ADAC technical data for SEAT Leon SC 1.6 TDI Ecomotive Style (10/13–05/15): 1598 cc, 81 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f/278257/", "note": "ADAC technical data for SEAT Leon SC 1.6 TDI Ecomotive Connect (06/15–11/16): 1598 cc, 81 kW."}]},
+        {"fuel": "diesel", "displacement_l": 1.6, "power_kw": 85, "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f-facelift/263263/", "note": "ADAC technical data for SEAT Leon SC 1.6 TDI Start&Stop Style (11/16–05/18): 1598 cc, 85 kW."}, {"url": "https://www.km77.com/coches/seat/leon/2017/5-puertas/style/leon-5p-16-tdi-cr-85-kw-115-cv-startstop-style/datos", "note": "Spanish León 5F Style retail specifications date the 1598 cc, 85 kW 1.6 TDI to 2018–2020."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 110, "years": {"start": 2012, "end": 2018}, "source": [{"url": "https://www.automativ.de/preisvergleich-vw-golf-7-gegen-den-neuen-seat-leon-id-18877.html", "note": "German retail lists the 110 kW diesel among the initial three León engines; this output uses the 1968 cc 2.0 TDI."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f/235648/", "note": "ADAC technical data for SEAT Leon SC 2.0 TDI Start&Stop FR DSG (06/13–05/15): 1968 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f-facelift/263265/", "note": "ADAC technical data for SEAT Leon SC 2.0 TDI Start&Stop FR DSG (11/16–05/18): 1968 cc, 110 kW."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 135, "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f/238876/", "note": "ADAC technical data for SEAT Leon SC 2.0 TDI Start&Stop FR DSG (10/13–11/16): 1968 cc, 135 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f-facelift/263267/", "note": "ADAC technical data for SEAT Leon SC 2.0 TDI Start&Stop FR DSG (11/16–05/18): 1968 cc, 135 kW."}]}
+      ]
+    },
+    {
+      "model": "León",
+      "generation": "5F",
+      "years": {"start": 2012, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f/233666/", "note": "ADAC dates the 1.4 TSI to November 2012."},
+        {"url": "https://www.km77.com/coches/seat/leon/2017/5-puertas/fr-fast-edition/leon-5p-15-ecotsi-110-kw-150-cv-startstop-fr-fast-edition/datos", "note": "Spanish retail documents the outgoing 5F petrol FR Fast Edition through 2021, alongside the KL."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 85, "years": {"start": 2015, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f/247672/", "note": "ADAC technical data for SEAT Leon SC 1.0 TSI Ecomotive Style (05/15–11/16): 999 cc, 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f-facelift/263255/", "note": "ADAC technical data for SEAT Leon SC 1.0 TSI Ecomotive Style DSG (11/16–04/18): 999 cc, 85 kW."}, {"url": "https://www.anwb.nl/auto/informatie/seat/leon/iii-5f-1e-facelift/3ac04d58-1034-4eb1-9652-8284d92d9d62", "note": "ANWB dates the 999 cc 85 kW 1.0 TSI Style Ultimate Edition to 2019–2020."}]},
+        {"fuel": "petrol", "displacement_l": 1.2, "power_kw": 63, "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f/235630/", "note": "ADAC technical data for SEAT Leon SC 1.2 TSI Reference (06/13–05/14): 1197 cc, 63 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f/241026/", "note": "ADAC technical data for SEAT Leon SC 1.2 TSI Reference (05/14–11/16): 1197 cc, 63 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f-facelift/263251/", "note": "ADAC technical data for SEAT Leon SC 1.2 TSI Reference (11/16–05/18): 1197 cc, 63 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.2, "power_kw": 77, "years": {"start": 2013, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f/235633/", "note": "ADAC technical data for SEAT Leon SC 1.2 TSI Start&Stop Style DSG (06/13–05/14): 1197 cc, 77 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.2, "power_kw": 81, "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f/241029/", "note": "ADAC technical data for SEAT Leon SC 1.2 TSI Start&Stop Style DSG (05/14–11/16): 1197 cc, 81 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f-facelift/263256/", "note": "ADAC technical data for SEAT Leon SC 1.2 TSI Start&Stop Style (11/16–05/18): 1197 cc, 81 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 90, "years": {"start": 2012, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f/233666/", "note": "ADAC technical data for SEAT León 1.4 TSI (11/12–05/14): 1395 cc, 90 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 92, "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f/241031/", "note": "ADAC technical data for SEAT Leon SC 1.4 TSI Start&Stop FR (05/14–11/16): 1395 cc, 92 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f-facelift/263258/", "note": "ADAC technical data for SEAT Leon SC 1.4 TSI Start&Stop FR (11/16–05/18): 1395 cc, 92 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 103, "years": {"start": 2013, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f/235637/", "note": "ADAC technical data for SEAT Leon SC 1.4 TSI Start&Stop FR (06/13–05/14): 1395 cc, 103 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 110, "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f/241036/", "note": "ADAC technical data for SEAT Leon SC 1.4 TSI ACT Start&Stop FR DSG (05/14–11/16): 1395 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f-facelift/263260/", "note": "ADAC technical data for SEAT Leon SC 1.4 TSI ACT Start&Stop FR DSG (11/16–05/18): 1395 cc, 110 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.5, "power_kw": 96, "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f-facelift/293995/", "note": "ADAC technical data for SEAT León 1.5 TSI (09/18–08/19): 1498 cc, 96 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.5, "power_kw": 110, "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f-facelift/293991/", "note": "ADAC technical data for SEAT León 1.5 TSI (09/18–08/19): 1498 cc, 110 kW."}, {"url": "https://www.km77.com/coches/seat/leon/2017/5-puertas/fr-fast-edition/leon-5p-15-ecotsi-110-kw-150-cv-startstop-fr-fast-edition/datos", "note": "Spanish 5F FR Fast Edition retail specifications date the 1498 cc 110 kW 1.5 EcoTSI to 2020–2021."}]},
+        {"fuel": "petrol", "displacement_l": 1.8, "power_kw": 132, "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f/235638/", "note": "ADAC technical data for SEAT Leon SC 1.8 TSI Start&Stop FR (06/13–11/16): 1798 cc, 132 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f-facelift/263262/", "note": "ADAC technical data for SEAT Leon SC 1.8 TSI Start&Stop FR DSG (11/16–05/18): 1798 cc, 132 kW."}]},
+        {"fuel": "petrol", "displacement_l": 2.0, "power_kw": 195, "years": {"start": 2014, "end": 2016}, "source": [{"url": "https://wyborkierowcow.pl/danetechniczne/technical-data/seat/leon-seat/5f/leon-5f-cupra-sc-03-14-12-16/seat-leon-cupra-265-2014-2016-dane-techniczne/", "note": "Retail specifications list the SEAT-badged León Cupra 1984 cc 2.0 TSI at 195 kW in 2014–2016."}]},
+        {"fuel": "petrol", "displacement_l": 2.0, "power_kw": 206, "years": {"start": 2014, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f/239859/", "note": "ADAC technical data for SEAT León Cupra 280 (03/14–08/15): 1984 cc, 206 kW."}]},
+        {"fuel": "petrol", "displacement_l": 2.0, "power_kw": 213, "years": {"start": 2015, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f/250376/", "note": "ADAC technical data for SEAT León Cupra 290 (08/15–12/16): 1984 cc, 213 kW."}]},
+        {"fuel": "petrol", "displacement_l": 2.0, "power_kw": 213, "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.km77.com/coches/seat/leon/2017/5-puertas/cupra/leon-5p-20-tsi-213-kw-290-cv-dsg-7-startstop-cupra/datos", "note": "Retail specifications list the SEAT-badged León Cupra 1984 cc 2.0 TSI at 213 kW in 2018–2020."}]},
+        {"fuel": "petrol", "displacement_l": 2.0, "power_kw": 221, "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/5f-facelift/267018/", "note": "ADAC technical data for SEAT León Cupra 300 (04/17–05/18): 1984 cc, 221 kW."}, {"url": "https://www.km77.com/coches/seat/leon/2017/st/cupra/leon-st-20-tsi-221-kw-300-cv-4drive-dsg-7-startstop-cupra/datos", "note": "Retail specifications list the SEAT-badged León Cupra 1984 cc 2.0 TSI at 221 kW in 2018–2020."}]},
+        {"fuel": "petrol", "displacement_l": 2.0, "power_kw": 228, "years": {"start": 2017, "end": 2018}, "source": [{"url": "https://www.km77.com/coches/seat/leon/2017/5-puertas/cupra-r/leon-cupra-r-20-tsi-228-kw-310-cv/datos", "note": "Retail specifications list the SEAT-badged León Cupra 1984 cc 2.0 TSI at 228 kW in 2017–2018."}]}
+      ]
+    },
+    {
+      "model": "León",
+      "generation": "KL",
+      "years": {"start": 2021, "end": 2023},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "cng", "displacement_l": 1.5, "power_kw": 96, "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/321555/", "note": "ADAC technical data for SEAT Leon 1.5 TGI XCellence Plus DSG (09/21–01/23): 1498 cc, 96 kW."}]}
+      ]
+    },
+    {
+      "model": "León",
+      "generation": "KL",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 85, "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/318054/", "note": "ADAC technical data for SEAT Leon 2.0 TDI FR (11/20–07/24): 1968 cc, 85 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/337037/", "note": "ADAC technical data for SEAT Leon 2.0 TDI Style Edition (07/24–01/25): 1968 cc, 85 kW."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 110, "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/318057/", "note": "ADAC technical data for SEAT Leon 2.0 TDI FR DSG (11/20–07/24): 1968 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/337016/", "note": "ADAC technical data for SEAT Leon 2.0 TDI FR DSG (07/24–01/26): 1968 cc, 110 kW."}]}
+      ]
+    },
+    {
+      "model": "León",
+      "generation": "KL",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 66, "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/312277/", "note": "ADAC technical data for SEAT Leon 1.0 TSI Style (05/20–09/23): 999 cc, 66 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 81, "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/312282/", "note": "ADAC technical data for SEAT Leon 1.0 TSI FR (05/20–07/24): 999 cc, 81 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.5, "power_kw": 85, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/337005/", "note": "ADAC technical data for SEAT Leon 1.5 TSI FR (07/24–ongoing): 1498 cc, 85 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.5, "power_kw": 96, "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/318047/", "note": "ADAC technical data for SEAT Leon 1.5 TSI FR (11/20–11/23): 1498 cc, 96 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.5, "power_kw": 110, "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/318049/", "note": "ADAC technical data for SEAT Leon 1.5 TSI FR (11/20–07/24): 1498 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/337041/", "note": "ADAC technical data for SEAT Leon 1.5 TSI FR (07/24–ongoing): 1498 cc, 110 kW."}]},
+        {"fuel": "petrol", "displacement_l": 2.0, "power_kw": 140, "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/321151/", "note": "ADAC technical data for SEAT Leon 2.0 TSI FR Plus DSG (06/21–09/23): 1984 cc, 140 kW."}]}
+      ]
+    },
+    {
+      "model": "León",
+      "generation": "KL",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol-hybrid", "displacement_l": 1.0, "power_kw": 81, "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/321147/", "note": "ADAC technical data for SEAT Leon 1.0 eTSI FR Plus DSG (06/21–07/24): 999 cc, 81 kW."}]},
+        {"fuel": "petrol-hybrid", "displacement_l": 1.5, "power_kw": 85, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/337008/", "note": "ADAC technical data for SEAT Leon 1.5 eTSI FR DSG (07/24–11/26): 1498 cc, 85 kW."}]},
+        {"fuel": "petrol-hybrid", "displacement_l": 1.5, "power_kw": 110, "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/318051/", "note": "ADAC technical data for SEAT Leon 1.5 eTSI FR DSG (11/20–07/24): 1498 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/337036/", "note": "ADAC technical data for SEAT Leon 1.5 eTSI Style Edition DSG (07/24–01/25): 1498 cc, 110 kW."}]}
+      ]
+    },
+    {
+      "model": "León",
+      "generation": "KL",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol-plug-in-hybrid", "displacement_l": 1.4, "power_kw": 150, "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/316406/", "note": "ADAC technical data for SEAT Leon 1.4 e-HYBRID FR DSG (10/20–07/24): 1395 cc, 150 kW system output."}]},
+        {"fuel": "petrol-plug-in-hybrid", "displacement_l": 1.5, "power_kw": 150, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/leon/kl/337011/", "note": "ADAC technical data for SEAT Leon 1.5 e-HYBRID FR DSG (07/24–10/25): 1498 cc, 150 kW system output."}]}
+      ]
+    },
+    {
+      "model": "Mii",
+      "generation": "AA",
+      "years": {"start": 2012, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "cng",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/mii/aa/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "cng", "displacement_l": 1.0, "power_kw": 50, "years": {"start": 2012, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/mii/aa/277814/", "note": "ADAC technical data for SEAT Mii 1.0 Ecofuel Start&Stop Reference Salsa (Erdgasbetrieb) (3-Türer) (12/12–12/13): 999 cc, 50 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/mii/aa/235455/", "note": "ADAC technical data for SEAT Mii 1.0 Ecofuel Ecomotive Style (Erdgasbetrieb) (5-Türer) (02/13–05/15): 999 cc, 50 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/mii/aa/247581/", "note": "ADAC technical data for SEAT Mii 1.0 Ecofuel Start&Stop Chic (Erdgasbetrieb) (5-Türer) (05/15–08/18): 999 cc, 50 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/mii/aa/295229/", "note": "ADAC technical data for SEAT Mii 1.0 Ecofuel Start&Stop FR-Line (5-Türer) (10/18–06/19): 999 cc, 50 kW."}]}
+      ]
+    },
+    {
+      "model": "Mii",
+      "generation": "AA",
+      "years": {"start": 2019, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://observatorio.electrips.es/modelo/seat--mii-electric", "note": "ElecTrips reports 30 Spanish Mii electric registrations in 2019 from DGT microdata."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/mii-electric/", "note": "ADAC documents the German-market Mii electric at the start of 2020."},
+        {"url": "https://www.goingelectric.de/zulassungszahlen/seat-mii-electric/2021/", "note": "GoingElectric records 2021 German Mii electric registrations."},
+        {"url": "https://annualreport2021.volkswagenag.com/divisions/seat.html", "note": "Volkswagen Group reports Mii production in both 2020 and 2021."}
+      ],
+      "engines": [
+        {"fuel": "electric", "power_kw": 61, "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://mundoseat.seat.com/mediacenter_netstor/seat-media-center/global_site/img/PressKits/Mii-Electric/SEAT-Mii-electric-making-electrification-affordable.pdf", "note": "SEAT’s November 2019 press kit specifies 61 kW peak traction power."}, {"url": "https://observatorio.electrips.es/modelo/seat--mii-electric", "note": "DGT-based registration data confirms Spanish availability in 2019, independently of the introduction announcement."}]}
+      ]
+    },
+    {
+      "model": "Mii",
+      "generation": "AA",
+      "years": {"start": 2011, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.europapress.es/motor/coches-00640/noticia-seat-inicia-comercializacion-espana-nuevo-urbano-mii-20111116132713.html", "note": "Europa Press reported the start of Spanish retail sales in November 2011."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/mii/aa/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 44, "years": {"start": 2011, "end": 2011}, "source": [{"url": "https://www.km77.com/coches/seat/mii/2012/3-puertas/style/mii-10-12v-e-ecomotive-60-cv-style/datos", "note": "km77 lists the Spanish 2011 three-door Mii with 999 cc and 44 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 55, "years": {"start": 2011, "end": 2011}, "source": [{"url": "https://www.km77.com/coches/seat/mii/2012/3-puertas/style/mii-10-12v-75-cv/datos", "note": "km77 lists the Spanish 2011 three-door Mii with 999 cc and 55 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 44, "years": {"start": 2012, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/mii/aa/233062/", "note": "ADAC technical data for SEAT Mii 1.0 Style ASG (5-Türer) (06/12–05/15): 999 cc, 44 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/mii/aa/250872/", "note": "ADAC technical data for SEAT Mii 1.0 FR-Line (5-Türer) (10/15–08/18): 999 cc, 44 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/mii/aa/293087/", "note": "ADAC technical data for SEAT Mii 1.0 Start&Stop FR-Line (5-Türer) (08/18–06/19): 999 cc, 44 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 55, "years": {"start": 2012, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/mii/aa/233064/", "note": "ADAC technical data for SEAT Mii 1.0 Style ASG (5-Türer) (06/12–05/15): 999 cc, 55 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/mii/aa/250876/", "note": "ADAC technical data for SEAT Mii 1.0 Start&Stop FR-Line (5-Türer) (10/15–08/18): 999 cc, 55 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/mii/aa/293088/", "note": "ADAC technical data for SEAT Mii 1.0 Start&Stop FR-Line (5-Türer) (08/18–06/19): 999 cc, 55 kW."}]}
+      ]
+    },
+    {
+      "model": "Tarraco",
+      "generation": "KN",
+      "years": {"start": 2019, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/tarraco/kn/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 110, "years": {"start": 2019, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/tarraco/kn/302626/", "note": "ADAC technical data for SEAT Tarraco 2.0 TDI Xcellence 4Drive DSG (07/19–09/20): 1968 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/tarraco/kn/317159/", "note": "ADAC technical data for SEAT Tarraco 2.0 TDI Style (11/20–08/24): 1968 cc, 110 kW."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 140, "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/tarraco/kn/303957/", "note": "ADAC technical data for SEAT Tarraco 2.0 TDI Xcellence 4Drive DSG (09/19–09/20): 1968 cc, 140 kW."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 147, "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/tarraco/kn/315337/", "note": "ADAC technical data for SEAT Tarraco 2.0 TDI FR 4Drive DSG (09/20–04/23): 1968 cc, 147 kW."}]}
+      ]
+    },
+    {
+      "model": "Tarraco",
+      "generation": "KN",
+      "years": {"start": 2019, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/tarraco/kn/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.5, "power_kw": 110, "years": {"start": 2019, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/tarraco/kn/309086/", "note": "ADAC technical data for SEAT Tarraco 1.5 TSI ACT Xcellence DSG (11/19–09/20): 1498 cc, 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/tarraco/kn/315332/", "note": "ADAC technical data for SEAT Tarraco 1.5 TSI ACT FR DSG (09/20–08/24): 1498 cc, 110 kW."}]},
+        {"fuel": "petrol", "displacement_l": 2.0, "power_kw": 140, "years": {"start": 2019, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/tarraco/kn/302622/", "note": "ADAC technical data for SEAT Tarraco 2.0 TSI Xcellence 4Drive DSG (07/19–11/20): 1984 cc, 140 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/tarraco/kn/319893/", "note": "ADAC technical data for SEAT Tarraco 2.0 TSI FR 4Drive DSG (02/21–04/23): 1984 cc, 140 kW."}]},
+        {"fuel": "petrol", "displacement_l": 2.0, "power_kw": 180, "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/tarraco/kn/319895/", "note": "ADAC technical data for SEAT Tarraco 2.0 TSI FR 4Drive DSG (02/21–04/23): 1984 cc, 180 kW."}]}
+      ]
+    },
+    {
+      "model": "Tarraco",
+      "generation": "KN",
+      "years": {"start": 2021, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/tarraco/kn/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol-plug-in-hybrid", "displacement_l": 1.4, "power_kw": 180, "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/tarraco/kn/318843/", "note": "ADAC technical data for SEAT Tarraco 1.4 e-HYBRID FR DSG (01/21–08/24): 1395 cc, 180 kW system output."}]}
+      ]
+    },
+    {
+      "model": "Toledo",
+      "generation": "1M",
+      "years": {"start": 2004, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/1m/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "diesel", "code": "ASV", "displacement_l": 1.9, "power_kw": 81, "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/1m/997274/", "note": "ADAC technical data for SEAT Toledo 1.9 TDI Algado (10/03–01/05): 1896 cc, 81 kW, engine code ASV."}]},
+        {"fuel": "diesel", "code": "ASZ", "displacement_l": 1.9, "power_kw": 96, "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/1m/997275/", "note": "ADAC technical data for SEAT Toledo 1.9 TDI Algado (10/03–01/05): 1896 cc, 96 kW, engine code ASZ."}]},
+        {"fuel": "diesel", "code": "ARL", "displacement_l": 1.9, "power_kw": 110, "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/1m/997276/", "note": "ADAC technical data for SEAT Toledo 1.9 TDI Algado (10/03–01/05): 1896 cc, 110 kW, engine code ARL."}]}
+      ]
+    },
+    {
+      "model": "Toledo",
+      "generation": "1M",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/1m/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.6, "power_kw": 74, "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/1m/991071/", "note": "ADAC technical data for SEAT Toledo 1.6 Select (01/00–06/03): 1595 cc, 74 kW."}]},
+        {"fuel": "petrol", "code": "BCB", "displacement_l": 1.6, "power_kw": 77, "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/1m/988508/", "note": "ADAC technical data for SEAT Toledo 1.6 16V Stella (04/99–06/03): 1598 cc, 77 kW, engine code BCB."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/1m/997271/", "note": "ADAC technical data for SEAT Toledo 1.6 16V Algado (10/03–01/05): 1598 cc, 77 kW, engine code BCB."}]},
+        {"fuel": "petrol", "displacement_l": 1.8, "power_kw": 92, "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/1m/988515/", "note": "ADAC technical data for SEAT Toledo 1.8 20V Signo Automatik (04/99–10/03): 1781 cc, 92 kW."}]},
+        {"fuel": "petrol", "code": "AUQ", "displacement_l": 1.8, "power_kw": 132, "years": {"start": 2003, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/1m/997273/", "note": "ADAC technical data for SEAT Toledo 1.8 20V T Signo (10/03–01/05): 1781 cc, 132 kW, engine code AUQ."}]},
+        {"fuel": "petrol", "displacement_l": 2.3, "power_kw": 110, "years": {"start": 2001, "end": 2001}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/1m/988516/", "note": "ADAC technical data for SEAT Toledo 2.3 V5 Executive (04/99–06/01): 2324 cc, 110 kW."}]},
+        {"fuel": "petrol", "displacement_l": 2.3, "power_kw": 125, "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/1m/994378/", "note": "ADAC technical data for SEAT Toledo 2.3 V5 20V Executive (05/01–07/02): 2324 cc, 125 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/1m/110493/", "note": "ADAC technical data for SEAT Toledo 2.3 V5 20V Signo (05/02–10/03): 2324 cc, 125 kW."}]}
+      ]
+    },
+    {
+      "model": "Toledo",
+      "generation": "5P",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/5p/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "diesel", "code": "BXE", "displacement_l": 1.9, "power_kw": 77, "years": {"start": 2004, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/5p/200621/", "note": "ADAC technical data for SEAT Toledo 1.9 TDI Stylance (12/04–12/06): 1896 cc, 77 kW, engine code BXE."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/5p/206140/", "note": "ADAC technical data for SEAT Toledo 1.9 TDI DPF Stylance (04/06–10/09): 1896 cc, 77 kW, engine code BXE."}]},
+        {"fuel": "diesel", "displacement_l": 2.0, "power_kw": 103, "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/5p/200235/", "note": "ADAC technical data for SEAT Toledo 2.0 TDI Stylance DSG (12/04–12/06): 1968 cc, 103 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/5p/205283/", "note": "ADAC technical data for SEAT Toledo 2.0 TDI DPF Stylance DSG (12/05–12/08): 1968 cc, 103 kW."}]}
+      ]
+    },
+    {
+      "model": "Toledo",
+      "generation": "5P",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/5p/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.6, "power_kw": 75, "years": {"start": 2004, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/5p/200620/", "note": "ADAC technical data for SEAT Toledo 1.6 Stylance (12/04–10/09): 1595 cc, 75 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.8, "power_kw": 118, "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/5p/210429/", "note": "ADAC technical data for SEAT Toledo 1.8T FSI Stylance (05/07–12/08): 1798 cc, 118 kW."}]},
+        {"fuel": "petrol", "code": "BVY", "displacement_l": 2.0, "power_kw": 110, "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/5p/200234/", "note": "ADAC technical data for SEAT Toledo 2.0 FSI Stylance Automatik (12/04–12/08): 1984 cc, 110 kW, engine code BVY."}]}
+      ]
+    },
+    {
+      "model": "Toledo",
+      "generation": "NH",
+      "years": {"start": 2012, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.km77.com/coches/seat/toledo/2013/5-puertas/informacion", "note": "km77 documents the Spanish rollout in 2012 before the German listings."}
+      ],
+      "engines": [
+        {"fuel": "diesel", "displacement_l": 1.4, "power_kw": 66, "years": {"start": 2015, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/278317/", "note": "ADAC technical data for SEAT Toledo 1.4 TDI Start&Stop Connect DSG (06/15–07/16): 1422 cc, 66 kW."}]},
+        {"fuel": "diesel", "displacement_l": 1.6, "power_kw": 66, "years": {"start": 2013, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/238329/", "note": "ADAC technical data for SEAT Toledo 1.6 TDI Style DSG (08/13–05/15): 1598 cc, 66 kW."}]},
+        {"fuel": "diesel", "displacement_l": 1.6, "power_kw": 77, "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://mundoseat.seat.com/mediacenter_netstor/seat-media-center/global_site/documents/Toledo/en/Toledo-full-tech-spec-July-12-PR-EN.pdf", "note": "SEAT’s launch technical sheet lists 1598 cc and 77 kW; km77 documents the Spanish introduction in 2012."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/235324/", "note": "ADAC technical data for SEAT Toledo 1.6 TDI Start&Stop Style (03/13–05/15): 1598 cc, 77 kW."}]},
+        {"fuel": "diesel", "displacement_l": 1.6, "power_kw": 85, "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/247427/", "note": "ADAC technical data for SEAT Toledo 1.6 TDI Start&Stop Style (05/15–08/18): 1598 cc, 85 kW."}]}
+      ]
+    },
+    {
+      "model": "Toledo",
+      "generation": "NH",
+      "years": {"start": 2012, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.km77.com/coches/seat/toledo/2013/5-puertas/informacion", "note": "km77 documents the Spanish rollout in 2012 before the German listings."},
+        {"url": "https://www.km77.com/coches/seat/toledo/2013/5-puertas/reference-edition/toledo-reference-edition-10-tsi-70-kw-95-cv-startstop2/datos", "note": "km77 dates the Spanish retail Reference Edition through 2019."}
+      ],
+      "engines": [
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 70, "years": {"start": 2017, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/282315/", "note": "ADAC technical data for SEAT Toledo 1.0 TSI Start&Stop FR-Line (05/17–08/18): 999 cc, 70 kW."}, {"url": "https://www.km77.com/coches/seat/toledo/2013/5-puertas/reference-edition/toledo-reference-edition-10-tsi-70-kw-95-cv-startstop2/datos", "note": "km77 Spanish retail data lists the 999 cc, 70 kW Reference Edition for 2018–2019."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 81, "years": {"start": 2017, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/282319/", "note": "ADAC technical data for SEAT Toledo 1.0 TSI Start&Stop FR-Line (05/17–08/18): 999 cc, 81 kW."}, {"url": "https://www.km77.com/coches/seat/toledo/2013/5-puertas/style-edition/toledo-style-edition-10-tsi-81-kw-110-cv-startstop2/datos", "note": "km77 Spanish retail data lists the 999 cc, 81 kW Style Edition for 2018–2019."}]},
+        {"fuel": "petrol", "displacement_l": 1.2, "power_kw": 55, "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://mundoseat.seat.com/mediacenter_netstor/seat-media-center/global_site/documents/Toledo/en/Toledo-full-tech-spec-July-12-PR-EN.pdf", "note": "SEAT’s launch technical sheet lists 1198 cc and 55 kW; km77 documents the Spanish introduction in 2012."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/235317/", "note": "ADAC technical data for SEAT Toledo 1.2 (03/13–05/15): 1198 cc, 55 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.2, "power_kw": 63, "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://mundoseat.seat.com/mediacenter_netstor/seat-media-center/global_site/documents/Toledo/en/Toledo-full-tech-spec-July-12-PR-EN.pdf", "note": "SEAT’s launch technical sheet lists 1197 cc and 63 kW; km77 documents the Spanish introduction in 2012."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/238325/", "note": "ADAC technical data for SEAT Toledo 1.2 TSI Style (08/13–05/15): 1197 cc, 63 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.2, "power_kw": 66, "years": {"start": 2015, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/247420/", "note": "ADAC technical data for SEAT Toledo 1.2 TSI Style (05/15–08/17): 1197 cc, 66 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.2, "power_kw": 77, "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://mundoseat.seat.com/mediacenter_netstor/seat-media-center/global_site/documents/Toledo/en/Toledo-full-tech-spec-July-12-PR-EN.pdf", "note": "SEAT’s launch technical sheet lists 1197 cc and 77 kW; km77 documents the Spanish introduction in 2012."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/235320/", "note": "ADAC technical data for SEAT Toledo 1.2 TSI Start&Stop Style (03/13–05/15): 1197 cc, 77 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.2, "power_kw": 81, "years": {"start": 2015, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/247422/", "note": "ADAC technical data for SEAT Toledo 1.2 TSI Start&Stop Style (05/15–08/17): 1197 cc, 81 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 90, "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://mundoseat.seat.com/mediacenter_netstor/seat-media-center/global_site/documents/Toledo/en/Toledo-full-tech-spec-July-12-PR-EN.pdf", "note": "SEAT’s launch technical sheet lists 1390 cc and 90 kW; km77 documents the Spanish introduction in 2012."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/235322/", "note": "ADAC technical data for SEAT Toledo 1.4 TSI Style DSG (03/13–05/15): 1390 cc, 90 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.4, "power_kw": 92, "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/toledo/nh/247423/", "note": "ADAC technical data for SEAT Toledo 1.4 TSI Start&Stop Style DSG (05/15–08/18): 1395 cc, 92 kW."}]}
+      ]
+    }
+  ]
+}
