@@ -612,7 +612,7 @@
       "markets": ["eu"],
       "fuel": "electric",
       "engines": [
-        {"fuel": "electric", "power_kw": 85, "years": {"start": 2014, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/vii/240387/", "note": "German 85 kW e-Golf from 2014; the original motor was superseded in 2017."}]},
+        {"fuel": "electric", "power_kw": 85, "years": {"start": 2014, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/vii/240387/", "note": "ADAC dates the German 85 kW e-Golf through October 2016."}, {"url": "https://www.largus.fr/fiche-technique/Volkswagen/E-Golf/Vii/2017/Berline+5+Portes/115+5p-1324248.html", "note": "L’Argus lists the outgoing 85 kW e-Golf on the French market through February 2017."}]},
         {"fuel": "electric", "power_kw": 100, "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/golf/vii-facelift/266575/", "note": "German 100 kW e-Golf from April 2017; Volkswagen records the end of e-Golf production in 2020."}]}
       ],
       "source": [
