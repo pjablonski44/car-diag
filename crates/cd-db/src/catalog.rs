@@ -3749,10 +3749,24 @@ mod tests {
     }
 
     #[test]
-    fn loads_volvo_catalog() {
+    fn volvo_powertrain_variants_cover_every_catalog_year() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/volvo.json");
         let catalog = Catalog::load(path).unwrap();
         assert_eq!(catalog.make, "Volvo");
+        for entry in &catalog.entries {
+            let engines = entry.engines.as_ref().unwrap();
+            for year in entry.years.start..=entry.years.end {
+                assert!(
+                    engines
+                        .iter()
+                        .any(|engine| (engine.years.start..=engine.years.end).contains(&year)),
+                    "{} {:?} {:?} {year}",
+                    entry.model,
+                    entry.markets,
+                    entry.fuel
+                );
+            }
+        }
         for (market, model, fuel, year) in [
             (Market::Eu, "V60", Fuel::DieselPlugInHybrid, 2013),
             (Market::Eu, "V60 Cross Country", Fuel::DieselHybrid, 2022),
@@ -3768,6 +3782,33 @@ mod tests {
                     && (entry.years.start..=entry.years.end).contains(&year)
             }));
         }
+        let powers = |market, model, fuel, year| {
+            catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model && entry.markets.contains(&market) && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .filter_map(|engine| engine.power_kw)
+                .collect::<Vec<_>>()
+        };
+        assert_eq!(
+            powers(Market::Us, "EX30", Fuel::Electric, 2025),
+            vec![315.0]
+        );
+        assert_eq!(
+            powers(Market::Us, "C40 Recharge", Fuel::Electric, 2023),
+            vec![300.0]
+        );
+        assert!(powers(Market::Us, "C40 Recharge", Fuel::Electric, 2024).contains(&185.0));
+        assert!(!catalog
+            .entries
+            .iter()
+            .any(|entry| { entry.markets.contains(&Market::Us) && entry.model == "EC40" }));
+        assert!(powers(Market::Eu, "V60", Fuel::DieselPlugInHybrid, 2018).contains(&212.0));
+        assert!(powers(Market::Us, "V60", Fuel::PetrolPlugInHybrid, 2024).contains(&339.0));
     }
 
     #[test]
