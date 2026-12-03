@@ -2625,6 +2625,24 @@ mod tests {
             2015
         )
         .is_empty());
+        for (year, expected) in [
+            (2008, &["EJ20"][..]),
+            (2009, &["EJ20"][..]),
+            (2010, &["EJ20"][..]),
+            (2011, &["EJ20", "FB20"][..]),
+            (2012, &["FB20"][..]),
+            (2013, &["FB20"][..]),
+        ] {
+            let mut codes: Vec<_> = engines(Market::Eu, "Forester", "III", Fuel::Petrol, year)
+                .iter()
+                .filter(|engine| {
+                    engine.displacement_l == Some(2.0) && engine.power_kw == Some(110.0)
+                })
+                .filter_map(|engine| engine.code.as_deref())
+                .collect();
+            codes.sort_unstable();
+            assert_eq!(codes, expected, "EU Forester 2.0X {year}");
+        }
         assert!(catalog
             .entries
             .iter()
