@@ -2833,6 +2833,7 @@ mod tests {
             );
         }
         for (model, generation, year, displacement, power, expected) in [
+            ("Fabia", "1. Generation", 2004, 1.9, 74.0, &["ATD"][..]),
             (
                 "Fabia",
                 "1. Generation",
@@ -2841,6 +2842,7 @@ mod tests {
                 74.0,
                 &["ATD", "AXR"][..],
             ),
+            ("Fabia", "1. Generation", 2006, 1.9, 74.0, &["AXR"][..]),
             (
                 "Karoq",
                 "1. Generation",
