@@ -4850,6 +4850,14 @@ mod tests {
         );
         assert!(specs("Grand Vitara XL-7", Market::Eu, Diesel, 2003).is_empty());
         assert!(specs("Grand Vitara XL-7", Market::Us, Petrol, 2004).is_empty());
+        assert_eq!(
+            specs("Esteem", Market::Us, Petrol, 1997),
+            [(None, Some(1.6), Some(73.0))]
+        );
+        assert_eq!(
+            specs("Esteem", Market::Us, Petrol, 1998),
+            [(None, Some(1.6), Some(71.0))]
+        );
         assert!(specs("Esteem", Market::Us, Petrol, 1999)
             .iter()
             .all(|spec| spec.1 != Some(2.0)));
