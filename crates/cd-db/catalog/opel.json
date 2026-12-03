@@ -826,11 +826,11 @@
     {
       "model": "Frontera",
       "generation": "3. Generation",
-      "years": {"start": 2025, "end": 2025},
+      "years": {"start": 2024, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
       "engines": [
-        {"code": "ZY01", "fuel": "electric", "power_kw": 83, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/frontera/3generation/336235/", "note": "ADAC lists ZY01 and 83 kW for the 44 kWh Frontera Electric; Opel dates the German dealer premiere to May 2025."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/frontera/3generation/341326/", "note": "ADAC lists the same motor code and 83 kW for the 54 kWh Extended Range variant from July 2025."}]}
+        {"code": "ZY01", "fuel": "electric", "power_kw": 83, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/frontera/3generation/336235/", "note": "ADAC lists ZY01 and 83 kW for the 44 kWh Frontera Electric."}, {"url": "https://www.autouncle.de/de/d/230789262-gebraucht-2024-opel-frontera-edition-113-ps", "note": "German used-vehicle listing records the 83 kW Frontera Electric Edition first registered in December 2024, before the May 2025 German dealer premiere."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/frontera/3generation/341326/", "note": "ADAC lists the same motor code and 83 kW for the 54 kWh Extended Range variant from July 2025."}]}
       ],
       "source": [
         {"url": "https://www.media.stellantis.com/em-en/opel/press/opel-is-electric-dealership-debut-for-new-opel-grandland-electric", "note": "Opel identifies the electric Frontera in its European range."},
@@ -1438,7 +1438,7 @@
     {
       "model": "Vectra",
       "generation": "C",
-      "years": {"start": 2003, "end": 2008},
+      "years": {"start": 2002, "end": 2008},
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
@@ -1448,7 +1448,7 @@
         {"code": "Z18XE", "displacement_l": 1.8, "fuel": "petrol", "power_kw": 90, "years": {"start": 2003, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vectra/c/995074/", "note": "ADAC technical data (05/03–08/05) for Opel Vectra GTS 1.8 list 1796 cc, code Z18XE, 90 kW."}]},
         {"code": "Z18XER", "displacement_l": 1.8, "fuel": "petrol", "power_kw": 103, "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vectra/c-facelift/205138/", "note": "ADAC technical data (12/05–09/08) for Opel Vectra 1.8 list 1796 cc, code Z18XER, 103 kW."}]},
         {"code": "Z20NET", "displacement_l": 2.0, "fuel": "petrol", "power_kw": 129, "years": {"start": 2003, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vectra/c-facelift/203575/", "note": "ADAC technical data (09/05–06/07) for Opel Vectra 2.0 Turbo GTS list 1998 cc, code Z20NET, 129 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vectra/c/995670/", "note": "ADAC technical data (05/03–08/05) for Opel Vectra GTS 2.0 Turbo list 1998 cc, code Z20NET, 129 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vectra/c-facelift/210712/", "note": "ADAC technical data (06/07–09/08) for Opel Vectra 2.0 Turbo Cosmo Plus list 1998 cc, code Z20NET, 129 kW."}]},
-        {"code": "Z22SE", "displacement_l": 2.2, "fuel": "petrol", "power_kw": 108, "years": {"start": 2003, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vectra/c/995076/", "note": "ADAC technical data (05/03–02/04) for Opel Vectra GTS 2.2 list 2198 cc, code Z22SE, 108 kW."}]},
+        {"code": "Z22SE", "displacement_l": 2.2, "fuel": "petrol", "power_kw": 108, "years": {"start": 2002, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vectra/c/995076/", "note": "ADAC technical data (05/03–02/04) for Opel Vectra GTS 2.2 list 2198 cc, code Z22SE, 108 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vectra/c/995068/", "note": "ADAC dates the 2198 cc, 108 kW Vectra C 2.2 petrol saloon to January 2002."}, {"url": "https://www.maresia.eu/en/dismantling-car/opel/vectra/7188147", "note": "The parts listing identifies the 2198 cc, 108 kW Vectra C 2.2 saloon as Z22SE."}]},
         {"code": "Z22YH", "displacement_l": 2.2, "fuel": "petrol", "power_kw": 114, "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vectra/c-facelift/203566/", "note": "ADAC technical data (09/05–06/07) for Opel Vectra 2.2 direct list 2198 cc, code Z22YH, 114 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vectra/c-facelift/210710/", "note": "ADAC technical data (06/07–09/08) for Opel Vectra 2.2 direct Cosmo Plus list 2198 cc, code Z22YH, 114 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vectra/c/998125/", "note": "ADAC technical data (02/04–08/05) for Opel Vectra GTS 2.2 direct list 2198 cc, code Z22YH, 114 kW."}]},
         {"code": "Z28NET", "displacement_l": 2.8, "fuel": "petrol", "power_kw": 169, "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vectra/c-facelift/203578/", "note": "ADAC technical data (09/05–11/06) for Opel Vectra 2.8 V6 Turbo GTS list 2792 cc, code Z28NET, 169 kW."}]},
         {"code": "Z28NET", "displacement_l": 2.8, "fuel": "petrol", "power_kw": 184, "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vectra/c-facelift/208816/", "note": "ADAC technical data (11/06–06/07) for Opel Vectra 2.8 V6 Turbo GTS list 2792 cc, code Z28NET, 184 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/vectra/c-facelift/210713/", "note": "ADAC technical data (06/07–09/08) for Opel Vectra 2.8 V6 Turbo Cosmo Plus list 2792 cc, code Z28NET, 184 kW."}]},

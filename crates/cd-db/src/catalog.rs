@@ -4029,6 +4029,11 @@ mod tests {
             [157.0, 170.0, 239.0]
         );
         assert_eq!(powers("Vivaro", "C", Fuel::HydrogenFuelCell, 2021), [100.0]);
+        assert_eq!(
+            powers("Frontera", "3. Generation", Fuel::Electric, 2024),
+            [83.0]
+        );
+        assert_eq!(powers("Vectra", "C", Fuel::Petrol, 2002), [108.0]);
 
         for (model, generation, fuel, year, code, litres, kw) in [
             ("Astra", "G", Fuel::Petrol, 2009, None, 1.4, 66.0),
