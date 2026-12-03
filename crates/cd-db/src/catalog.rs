@@ -1677,9 +1677,9 @@ mod tests {
         }
 
         for (model, generation, fuel, year, power) in [
-            ("Ceed", "ED", Fuel::Diesel, 2013, 85.0),
-            ("Ceed", "ED", Fuel::Diesel, 2013, 94.0),
-            ("Ceed", "ED", Fuel::Petrol, 2013, 92.0),
+            ("Ceed", "ED", Fuel::Diesel, 2012, 85.0),
+            ("Ceed", "ED", Fuel::Diesel, 2012, 94.0),
+            ("Ceed", "ED", Fuel::Petrol, 2012, 92.0),
             ("Sportage", "QL", Fuel::Diesel, 2021, 85.0),
             ("Sportage", "QL", Fuel::Diesel, 2022, 85.0),
         ] {
@@ -1696,6 +1696,27 @@ mod tests {
                 }),
                 "{model} {generation} {year} {power} kW"
             );
+        }
+
+        for fuel in [Fuel::Diesel, Fuel::Petrol] {
+            for (model, generation, year, expected) in [
+                ("Ceed", "ED", 2012, true),
+                ("Ceed", "ED", 2013, false),
+                ("Ceed", "JD", 2013, true),
+                ("ProCeed", "ED", 2013, true),
+            ] {
+                assert_eq!(
+                    catalog.entries.iter().any(|entry| {
+                        entry.markets == [Market::Eu]
+                            && entry.model == model
+                            && entry.generation == generation
+                            && entry.fuel == fuel
+                            && (entry.years.start..=entry.years.end).contains(&year)
+                    }),
+                    expected,
+                    "{model} {generation} {fuel:?} {year}"
+                );
+            }
         }
 
         let mut sorento: Vec<_> = catalog

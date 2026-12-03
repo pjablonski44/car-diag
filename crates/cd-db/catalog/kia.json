@@ -247,36 +247,36 @@
     {
       "model": "Ceed",
       "generation": "ED",
-      "years": {"start": 2007, "end": 2013},
+      "years": {"start": 2007, "end": 2012},
       "markets": ["eu"],
       "fuel": "diesel",
       "engines": [
         {"displacement_l": 1.6, "power_kw": 66, "fuel": "diesel", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0306-kia-ceed-2007-2013-diesel-bericht.pdf", "note": "ADAC model history and specifications list this 66 kW conventional cee’d variant."}]},
-        {"displacement_l": 1.6, "power_kw": 85, "fuel": "diesel", "years": {"start": 2007, "end": 2013}, "source": [{"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0306-kia-ceed-2007-2013-diesel-bericht.pdf", "note": "ADAC model history and specifications list this 85 kW conventional cee’d variant."}, {"url": "https://www.autosmotor.de/kia-ceed-typ-ed-1-generation-2006-2013-zahnriemen-oder-steuerkette-70120", "note": "The ED engine table lists the 1582 cc, 85 kW CRDi through 2013."}]},
-        {"displacement_l": 1.6, "power_kw": 94, "fuel": "diesel", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0306-kia-ceed-2007-2013-diesel-bericht.pdf", "note": "ADAC model history and specifications list this 94 kW conventional cee’d variant."}, {"url": "https://www.autosmotor.de/kia-ceed-typ-ed-1-generation-2006-2013-zahnriemen-oder-steuerkette-70120", "note": "The ED engine table lists the 1582 cc, 94 kW CRDi for 2010–2013."}]},
+        {"displacement_l": 1.6, "power_kw": 85, "fuel": "diesel", "years": {"start": 2007, "end": 2012}, "source": [{"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0306-kia-ceed-2007-2013-diesel-bericht.pdf", "note": "ADAC model history and specifications list this 85 kW conventional cee’d variant."}]},
+        {"displacement_l": 1.6, "power_kw": 94, "fuel": "diesel", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0306-kia-ceed-2007-2013-diesel-bericht.pdf", "note": "ADAC model history and specifications list this 94 kW conventional cee’d variant."}]},
         {"displacement_l": 2, "power_kw": 103, "fuel": "diesel", "years": {"start": 2007, "end": 2012}, "source": [{"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0306-kia-ceed-2007-2013-diesel-bericht.pdf", "note": "ADAC model history and specifications list this 103 kW conventional cee’d variant."}]}
       ],
       "source": [
-        {"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0306-kia-ceed-2007-2013-diesel-bericht.pdf", "note": "ADAC documents the first-generation cee'd diesel hatchback and wagon."},
-        {"url": "https://www.autobild.de/marken-modelle/kia/ceed/generation-1-2006/", "note": "Auto Bild dates ED hatchback production through March 2013."}
+        {"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0306-kia-ceed-2007-2013-diesel-bericht.pdf", "note": "ADAC documents the first-generation cee'd diesel hatchback and wagon and dates their replacement to 2012."},
+        {"url": "https://www.kia.sk/svc/stream/media/o-spolocnosti/vyrocne-spravy/annual-reports/Annual%20report%20ENG%20final%202012", "note": "Kia Slovakia dates second-generation five-door and wagon production to 2012."}
       ]
     },
     {
       "model": "Ceed",
       "generation": "ED",
-      "years": {"start": 2007, "end": 2013},
+      "years": {"start": 2007, "end": 2012},
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
         {"displacement_l": 1.4, "power_kw": 66, "fuel": "petrol", "years": {"start": 2011, "end": 2012}, "source": [{"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0305-kia-ceed-2007-2013-benziner-bericht.pdf", "note": "ADAC model history and specifications list this 66 kW conventional cee’d variant."}]},
         {"displacement_l": 1.4, "power_kw": 80, "fuel": "petrol", "years": {"start": 2007, "end": 2011}, "source": [{"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0305-kia-ceed-2007-2013-benziner-bericht.pdf", "note": "ADAC model history and specifications list this 80 kW conventional cee’d variant."}]},
         {"displacement_l": 1.6, "power_kw": 90, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0305-kia-ceed-2007-2013-benziner-bericht.pdf", "note": "ADAC model history and specifications list this 90 kW conventional cee’d variant."}]},
-        {"displacement_l": 1.6, "power_kw": 92, "fuel": "petrol", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0305-kia-ceed-2007-2013-benziner-bericht.pdf", "note": "ADAC model history and specifications list this 92 kW conventional cee’d variant."}, {"url": "https://www.autosmotor.de/kia-ceed-typ-ed-1-generation-2006-2013-zahnriemen-oder-steuerkette-70120", "note": "The ED engine table lists the 1591 cc, 92 kW CVVT through 2013."}]},
+        {"displacement_l": 1.6, "power_kw": 92, "fuel": "petrol", "years": {"start": 2009, "end": 2012}, "source": [{"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0305-kia-ceed-2007-2013-benziner-bericht.pdf", "note": "ADAC model history and specifications list this 92 kW conventional cee’d variant."}]},
         {"displacement_l": 2, "power_kw": 105, "fuel": "petrol", "years": {"start": 2007, "end": 2012}, "source": [{"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0305-kia-ceed-2007-2013-benziner-bericht.pdf", "note": "ADAC model history and specifications list this 105 kW conventional cee’d variant."}]}
       ],
       "source": [
-        {"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0305-kia-ceed-2007-2013-benziner-bericht.pdf", "note": "ADAC documents the first-generation cee'd petrol hatchback and wagon."},
-        {"url": "https://www.autobild.de/marken-modelle/kia/ceed/generation-1-2006/", "note": "Auto Bild dates ED hatchback production through March 2013."}
+        {"url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0305-kia-ceed-2007-2013-benziner-bericht.pdf", "note": "ADAC documents the first-generation cee'd petrol hatchback and wagon and dates their replacement to 2012."},
+        {"url": "https://www.kia.sk/svc/stream/media/o-spolocnosti/vyrocne-spravy/annual-reports/Annual%20report%20ENG%20final%202012", "note": "Kia Slovakia dates second-generation five-door and wagon production to 2012."}
       ]
     },
     {
