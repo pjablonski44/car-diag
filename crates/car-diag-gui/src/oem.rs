@@ -509,6 +509,14 @@ mod tests {
                 65.0,
             ),
             ("nissan-leaf-2022", "meter", 0x0e2d, charge, " %", 68.0),
+            (
+                "renault-zoe-2017",
+                "power-electronics",
+                0x3204,
+                "High-voltage battery current: ",
+                " A",
+                -10.0,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,
