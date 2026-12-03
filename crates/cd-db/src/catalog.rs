@@ -3109,6 +3109,15 @@ mod tests {
         );
         assert_eq!(limited[0].code.as_deref(), Some("LLT"));
         assert_eq!(limited[0].power_kw, Some(210.0));
+        for year in [2007, 2008] {
+            assert!(engines("Yukon XL", "GMT900", Fuel::Petrol, year)
+                .iter()
+                .any(|engine| {
+                    engine.code.as_deref() == Some("L92")
+                        && engine.displacement_l == Some(6.2)
+                        && engine.power_kw == Some(283.0)
+                }));
+        }
         for (model, year) in [("Sierra 1500", 1999), ("Yukon", 2000), ("Yukon XL", 2000)] {
             assert!(engines(model, "GMT800", Fuel::Petrol, year)
                 .iter()
