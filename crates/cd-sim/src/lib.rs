@@ -11,6 +11,8 @@ const TPMS: u16 = 0x750;
 const MS_MODULE: u16 = 0x760;
 const EV_BATTERY_ECU: u16 = 0x7e4;
 const EQB_BATTERY_ECU: u16 = 0x7e5;
+const CORSA_BATTERY_ECU: u16 = 0x6b4;
+const CORSA_BATTERY_REPLY: u16 = 0x694;
 const LEAF_METER_ECU: u16 = 0x743;
 const LEAF_METER_REPLY: u16 = 0x763;
 
@@ -234,6 +236,7 @@ impl Vehicle {
         for id in targets {
             let source = match id {
                 LEAF_METER_ECU => LEAF_METER_REPLY,
+                CORSA_BATTERY_ECU => CORSA_BATTERY_REPLY,
                 _ => id + 8,
             };
             if self.filter.is_some_and(|filter| filter != source) {
@@ -254,6 +257,13 @@ impl Vehicle {
     }
 
     fn ecu(&mut self, id: u16, command: &str) -> Option<Vec<u8>> {
+        if id == CORSA_BATTERY_ECU && self.preset != 53 {
+            return match command {
+                "22D410" => Some(vec![0x62, 0xd4, 0x10, 0x75, 0x00]),
+                "22D815" => Some(vec![0x62, 0xd8, 0x15, 0x18, 0x00]),
+                _ => None,
+            };
+        }
         if id == LEAF_METER_ECU && self.preset != 53 {
             return match command {
                 "220E01" => Some(vec![0x62, 0x0e, 0x01, 0x00, 0xd4, 0x31]),

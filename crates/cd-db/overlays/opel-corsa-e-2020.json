@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "opel-corsa-e-2020",
+  "vehicle": {
+    "make": "Opel",
+    "model": "Corsa-e",
+    "year": 2020,
+    "engine": "Battery electric"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb MY2020 Vauxhall/Opel Corsa-e captures: https://github.com/OBDb/VauxhallOpel-Corsa-e/tree/361c8038247726d5e66dc94e6bc65b6d127917dd/tests/test_cases/2020. Capture badge, market, pack revision and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "hv-battery",
+      "name": "High-voltage battery diagnostic endpoint",
+      "bus": "hs-can",
+      "request_id": 1716,
+      "response_id": 1684,
+      "dids": [
+        {
+          "did": 54288,
+          "description": "Calibrated high-voltage battery state of charge",
+          "hints": ["The source labels this reading calibrated but does not establish that it matches the dashboard."],
+          "source": "OBDb MY2020 capture: https://github.com/OBDb/VauxhallOpel-Corsa-e/blob/361c8038247726d5e66dc94e6bc65b6d127917dd/tests/test_cases/2020/commands/6B4.694.22D410%7Cfc%3D1.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Calibrated state of charge", "unit": "%", "offset": 0, "width": 2, "scale": 0.001953125, "bias": 0}
+          ]
+        },
+        {
+          "did": 55317,
+          "description": "High-voltage battery voltage",
+          "hints": ["This is pack voltage, not an individual cell voltage."],
+          "source": "OBDb MY2020 capture: https://github.com/OBDb/VauxhallOpel-Corsa-e/blob/361c8038247726d5e66dc94e6bc65b6d127917dd/tests/test_cases/2020/commands/6B4.694.22D815%7Cfc%3D1.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "High-voltage battery voltage", "unit": "V", "offset": 0, "width": 2, "scale": 0.0625, "bias": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}

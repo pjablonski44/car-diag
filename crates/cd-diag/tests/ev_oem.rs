@@ -10,6 +10,7 @@ const EV6: &str = "kia-ev6-2022";
 const EQB: &str = "mercedes-benz-eqb-2024";
 const LEAF: &str = "nissan-leaf-2022";
 const ZOE: &str = "renault-zoe-2017";
+const CORSA: &str = "opel-corsa-e-2020";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -272,6 +273,27 @@ fn zoe_decodes_pinned_2017_power_electronics_replies() {
     }
 }
 
+#[test]
+fn corsa_e_decodes_pinned_2020_battery_replies() {
+    let charge = "Calibrated state of charge";
+    let voltage = "High-voltage battery voltage";
+    for (did, response, label, value, unit) in [
+        (0xd410, &b"6940562D41028D0\r>"[..], charge, 20.40625, "%"),
+        (0xd410, &b"6940562D4102902\r>"[..], charge, 20.50391, "%"),
+        (0xd815, &b"6940562D8151774\r>"[..], voltage, 375.25, "V"),
+        (0xd815, &b"6940562D81517A1\r>"[..], voltage, 378.0625, "V"),
+    ] {
+        assert_capture(
+            CORSA,
+            "hv-battery",
+            (0x6b4, 0x694),
+            did,
+            response,
+            &[(label, value, unit)],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -307,7 +329,7 @@ fn assert_capture(
 
 #[test]
 fn ev_overlays_reject_live_use_at_lookup_and_target_selection() {
-    for selector in [IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF, ZOE] {
+    for selector in [IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF, ZOE, CORSA] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error
             .to_string()
