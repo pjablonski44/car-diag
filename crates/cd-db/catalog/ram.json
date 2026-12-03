@@ -8,8 +8,11 @@
       "years": {"start": 2019, "end": 2019},
       "markets": ["eu"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 5.7, "fuel": "flex-fuel", "years": {"start": 2019, "end": 2019}, "source": [{"url": "https://flotte.at/news/5547-der-dodge-bio-ram", "note": "AEC E85-converted HEMI V8; no separate rating on E85 verified; 5654 cc."}]}
+      ],
       "source": [
-        {"url": "https://www.aecsolutions.com/press/aec-introduces-exclusive-new-bioethanol-system-for-2019-ram-1500-dt-models-2/", "note": "AEC's January 2019 release documents the official importer's E85 conversion, not a factory powertrain."}
+        {"url": "https://flotte.at/news/5547-der-dodge-bio-ram", "note": "February 2019 reporting identifies the AEC E85 conversion for the European DT; this was not a factory powertrain."}
       ]
     },
     {
@@ -18,6 +21,11 @@
       "years": {"start": 2019, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 5.7, "power_kw": 295, "fuel": "petrol", "years": {"start": 2019, "end": 2024}, "source": [{"url": "https://www.aeceurope.com/wp-content/uploads/2022/10/AEC-2022-Ram-1500-Brochure_EN.pdf", "note": "Official importer conventional HEMI V8 rating; 5654 cc; 295 kW."}, {"url": "https://www.newswire.com/news/ram-trucks-imported-by-aec-to-europe-are-all-wltp-compliant-and-are-20716524", "note": "AEC announces WLTP-approved MY2019 Ram 1500 imports."}]},
+        {"displacement_l": 3.0, "power_kw": 313, "fuel": "petrol", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://kwauto.com/de/ram-1500/", "note": "Hurricane twin-turbo standard output petrol I6; 2993 cc; 313 kW."}, {"url": "https://kwauto.com/news/2025ram1500introduction/", "note": "KW Auto announced European ordering in July 2024."}, {"url": "https://www.media.stellantis.com/em-en/ram/press/ram-trucks-introduces-the-new-ram-1500-in-europe", "note": "Ram confirms the European launch of the two Hurricane variants in October 2024."}]},
+        {"displacement_l": 3.0, "power_kw": 403, "fuel": "petrol", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://kwauto.com/de/ram-1500/", "note": "Hurricane twin-turbo high output petrol I6; 2993 cc; 403 kW."}, {"url": "https://kwauto.com/news/2025ram1500introduction/", "note": "KW Auto announced European ordering in July 2024."}, {"url": "https://www.media.stellantis.com/em-en/ram/press/ram-trucks-introduces-the-new-ram-1500-in-europe", "note": "Ram confirms the European launch of the two Hurricane variants in October 2024."}]}
+      ],
       "source": [
         {"url": "https://www.aecsolutions.com/press/ram-trucks-imported-by-aec-to-europe-are-all-wltp-compliant-and-are-available-for-customers-2/", "note": "Official importer AEC documents the HEMI MY2019 Ram 1500 offered in Europe."},
         {"url": "https://www.aeceurope.com/wp-content/uploads/2022/10/AEC-2022-Ram-1500-Brochure_EN.pdf", "note": "AEC's European 2022 brochure documents petrol HEMI variants."},
@@ -30,6 +38,10 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 5.7, "power_kw": 295, "fuel": "petrol-hybrid", "years": {"start": 2022, "end": 2024}, "source": [{"url": "https://www.aeceurope.com/wp-content/uploads/2022/10/AEC-2022-Ram-1500-Brochure_EN.pdf", "note": "AEC HEMI V8 with 48 V eTorque; 295 kW is the combustion-engine rating, not added motor output; 5654 cc; 295 kW."}, {"url": "https://www.media.stellantis.com/de-de/ram/press/ram-bringt-den-ram-1500-3-6-etorque-pentastar-v6-nach-kontinental-europa", "note": "Ram Germany confirms the existing HEMI eTorque when the V6 was added in 2023."}]},
+        {"displacement_l": 3.6, "power_kw": 227, "fuel": "petrol-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.media.stellantis.com/de-de/ram/press/ram-bringt-den-ram-1500-3-6-etorque-pentastar-v6-nach-kontinental-europa", "note": "European Pentastar V6 eTorque engine rating, not added motor output; 3604 cc; 227 kW."}, {"url": "https://www.media.stellantis.com/em-en/ram/press/ram-trucks-introduces-the-new-ram-1500-in-europe", "note": "Ram confirms the V6 eTorque continues in the updated European range."}]}
+      ],
       "source": [
         {"url": "https://www.aeceurope.com/wp-content/uploads/2022/10/AEC-2022-Ram-1500-Brochure_EN.pdf", "note": "AEC's 2022 European brochure lists available HEMI eTorque mild-hybrid technology."},
         {"url": "https://www.media.stellantis.com/em-en/ram/press/ram-announces-the-european-launch-of-the-3-6-liter-pentastar-v-6-engine-with-etorque-mild-hybrid-system", "note": "Ram announces the Pentastar eTorque in Europe in 2023."},
@@ -42,6 +54,10 @@
       "years": {"start": 2010, "end": 2018},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 4.7, "power_kw": 231, "fuel": "flex-fuel", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=9294&fIId=8939", "note": "PowerTech 4.7 flex-fuel V8 (310 hp); 4701 cc; 231 kW."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA lists the 4.7 with E85 capability through MY2013."}]},
+        {"displacement_l": 3.6, "power_kw": 227, "fuel": "flex-fuel", "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/global/pdf/brochure/2018-Ram-Retail-Brand-Server.pdf", "note": "DS Pentastar V6 in the flex-fuel configuration (305 hp); 3604 cc; 227 kW."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA lists this flex-fuel configuration from MY2013."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "The EPA US dataset lists 2010–2012 Dodge Ram 1500 Pickup configurations with gasoline or E85."},
         {"url": "https://www.cars.com/research/ram-1500/", "note": "US nameplate and series history."},
@@ -54,6 +70,12 @@
       "years": {"start": 2010, "end": 2018},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.7, "power_kw": 160, "fuel": "petrol", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=11407&mid=2", "note": "PowerTech / Magnum 3.7 conventional V6 (215 hp); 3701 cc; 160 kW."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=9294&fIId=8939", "note": "The 2010 press kit confirms the launch rating in horsepower."}]},
+        {"displacement_l": 5.7, "power_kw": 291, "fuel": "petrol", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=9294&fIId=8939", "note": "Early DS HEMI V8 (390 hp); 5654 cc; 291 kW."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=11407&mid=2", "note": "The MY2012 US press kit continues the 390 hp rating."}]},
+        {"displacement_l": 5.7, "power_kw": 295, "fuel": "petrol", "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=12166&mid=1", "note": "Updated DS HEMI V8 (395 hp); 5654 cc; 295 kW."}, {"url": "https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/global/pdf/brochure/2018-Ram-Retail-Brand-Server.pdf", "note": "Ram’s final DS brochure retains the 395 hp HEMI."}]},
+        {"displacement_l": 3.6, "power_kw": 227, "fuel": "petrol", "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=12166&mid=1", "note": "DS Pentastar V6 in a separately listed conventional-petrol configuration (305 hp); 3604 cc; 227 kW."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA lists gasoline-only 3.6 configurations, separate from the flex-fuel label, through MY2016."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 1500 2WD, 1500 4WD, 1500 HFE 2WD)."},
         {"url": "https://www.cars.com/research/ram-1500/", "note": "US nameplate and series history."},
@@ -67,6 +89,9 @@
       "years": {"start": 2014, "end": 2018},
       "markets": ["us"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 3.0, "power_kw": 179, "fuel": "diesel", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=14497&fIId=14486", "note": "DS 3.0 VM Motori EcoDiesel V6 (240 hp); 2988 cc; 179 kW."}, {"url": "https://www.ramtrucks.com/assets/pdf/brochures/2017_Ram_Retail_Brand_Saver.pdf", "note": "US brochure lists the MY2017 diesel."}, {"url": "https://www.cheersandgears.com/articles/news/ram-trucks/2017-ram-1500-ecodiesels-are-hitting-dealers-r4572/", "note": "MY2017 US dealer arrivals were reported after the delayed release."}, {"url": "https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/global/pdf/brochure/2018-Ram-Retail-Brand-Server.pdf", "note": "Ram US lists the diesel in the MY2018 range."}, {"url": "https://static.nhtsa.gov/odi/rcl/2019/RCMN-19V757-5848.pdf", "note": "FCA dealer campaign identifies delivered DS EcoDiesel pickups across MY2014–2019."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 1500 2WD, 1500 4WD, 1500 HFE 2WD)."},
         {"url": "https://www.cars.com/research/ram-1500/", "note": "US nameplate and series history."}
@@ -75,12 +100,16 @@
     {
       "model": "1500",
       "generation": "DT",
-      "years": {"start": 2019, "end": 2023},
+      "years": {"start": 2019, "end": 2022},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "EZH", "displacement_l": 5.7, "power_kw": 295, "fuel": "petrol", "years": {"start": 2019, "end": 2022}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=18753", "note": "Conventional DT HEMI V8, without eTorque (395 hp); 5654 cc; 295 kW."}, {"url": "https://media.stellantisnorthamerica.com/pdf.do?id=22878", "note": "The MY2022 fact sheet identifies both versions of the V8."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 1500 2WD, 1500 4WD)."},
-        {"url": "https://www.cars.com/research/ram-1500/", "note": "US nameplate and series history."}
+        {"url": "https://www.cars.com/research/ram-1500/", "note": "US nameplate and series history."},
+        {"url": "https://media.stellantisnorthamerica.com/pdf.do?id=22878", "note": "US MY2022 fact sheet still offers both HEMI calibrations; the MY2023 retail brochure lists the V8 with eTorque."}
       ]
     },
     {
@@ -89,6 +118,10 @@
       "years": {"start": 2019, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "ERG", "displacement_l": 3.6, "power_kw": 227, "fuel": "petrol-hybrid", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=18758", "note": "DT 48 V Pentastar eTorque gasoline-engine rating, not combined output (305 hp); 3604 cc; 227 kW."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25459", "note": "The engine remains in the US MY2025 range."}]},
+        {"code": "EZL", "displacement_l": 5.7, "power_kw": 295, "fuel": "petrol-hybrid", "years": {"start": 2019, "end": 2024}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=18758", "note": "DT 48 V HEMI eTorque gasoline-engine rating, not combined output (395 hp); 5654 cc; 295 kW."}, {"url": "https://media.stellantisnorthamerica.com/pdf.do?id=25190", "note": "The MY2024 fact sheet retains the 395 hp rating."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 1500 2WD, 1500 4WD, 1500 HFE 2WD)."},
         {"url": "https://www.cars.com/research/ram-1500/", "note": "US nameplate and series history."}
@@ -100,6 +133,9 @@
       "years": {"start": 2020, "end": 2023},
       "markets": ["us"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "EXH", "displacement_l": 3.0, "power_kw": 194, "fuel": "diesel", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=21142", "note": "Third-generation 3.0 VM Motori EcoDiesel V6 (260 hp); 2987 cc; 194 kW."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=24274", "note": "Ram confirms final US MY2023 customer orders and January 2023 production end."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 1500 2WD, 1500 4WD, 1500 HFE 2WD)."},
         {"url": "https://www.cars.com/research/ram-1500/", "note": "US nameplate and series history."}
@@ -111,6 +147,10 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.0, "power_kw": 313, "fuel": "petrol", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25459", "note": "Hurricane twin-turbo standard output petrol I6 (420 hp); 2993 cc; 313 kW."}]},
+        {"displacement_l": 3.0, "power_kw": 403, "fuel": "petrol", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25459", "note": "Hurricane twin-turbo high output petrol I6 (540 hp); 2993 cc; 403 kW."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 1500 2WD, 1500 4WD, 1500 HO 4WD)."},
         {"url": "https://www.cars.com/research/ram-1500/", "note": "US nameplate and series history."}
@@ -119,11 +159,16 @@
     {
       "model": "1500 Classic",
       "generation": "DS",
-      "years": {"start": 2018, "end": 2018},
+      "years": {"start": 2018, "end": 2020},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 5.7, "power_kw": 295, "fuel": "petrol", "years": {"start": 2018, "end": 2018}, "source": [{"url": "https://www.media.stellantis.com/em-en/fiat-professional/press/ram-at-the-2018-international-motor-show-in-hanover", "note": "European Ram 1500 SLT Classic HEMI V8 (395 hp); 5654 cc; 295 kW."}]},
+        {"displacement_l": 5.7, "power_kw": 295, "fuel": "petrol", "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.readkong.com/page/ram-1500-classic-laramie-2020-9324028", "note": "AEC Ram 1500 Classic Laramie HEMI V8; 5654 cc; 295 kW."}]}
+      ],
       "source": [
-        {"url": "https://www.media.stellantis.com/em-en/fiat-professional/press/ram-at-the-2018-international-motor-show-in-hanover", "note": "Ram announces September 2018 European sales of the HEMI Ram 1500 SLT Classic."}
+        {"url": "https://www.media.stellantis.com/em-en/fiat-professional/press/ram-at-the-2018-international-motor-show-in-hanover", "note": "Ram announces September 2018 European sales of the HEMI Ram 1500 SLT Classic."},
+        {"url": "https://www.readkong.com/page/ram-1500-classic-laramie-2020-9324028", "note": "AEC documents the European DS Classic through its MY2020 Laramie offering."}
       ]
     },
     {
@@ -132,6 +177,9 @@
       "years": {"start": 2019, "end": 2019},
       "markets": ["us"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 3.0, "power_kw": 179, "fuel": "diesel", "years": {"start": 2019, "end": 2019}, "source": [{"url": "https://cdn.dealereprocess.org/cdn/brochures/ram/2019-rampickup1500classic.pdf", "note": "DS Classic EcoDiesel V6 independent of the newer DT (240 hp); 2988 cc; 179 kW."}, {"url": "https://static.nhtsa.gov/odi/rcl/2019/RCMN-19V757-5848.pdf", "note": "FCA US confirms MY2019 DS production and dealer inventory subject to stop sale."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 1500 Classic 2WD, 1500 Classic 4WD)."},
         {"url": "https://www.cars.com/research/ram-1500_classic/", "note": "US nameplate and series history."}
@@ -143,6 +191,9 @@
       "years": {"start": 2019, "end": 2019},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 3.6, "power_kw": 227, "fuel": "flex-fuel", "years": {"start": 2019, "end": 2019}, "source": [{"url": "https://cdn.dealereprocess.org/cdn/brochures/ram/2019-rampickup1500classic.pdf", "note": "Classic Pentastar V6 expressly listed as flex-fuel (305 hp); 3604 cc; 227 kW."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 1500 Classic 2WD, 1500 Classic 4WD)."},
         {"url": "https://www.cars.com/research/ram-1500_classic/", "note": "US nameplate and series history."}
@@ -154,6 +205,10 @@
       "years": {"start": 2019, "end": 2024},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 5.7, "power_kw": 295, "fuel": "petrol", "years": {"start": 2019, "end": 2024}, "source": [{"url": "https://cdn.dealereprocess.org/cdn/brochures/ram/2019-rampickup1500classic.pdf", "note": "Conventional DS Classic HEMI V8 (395 hp); 5654 cc; 295 kW."}]},
+        {"displacement_l": 3.6, "power_kw": 227, "fuel": "petrol", "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "Conventional DS Classic Pentastar V6, listed as regular petrol from MY2020 (305 hp); 3604 cc; 227 kW."}, {"url": "https://cdn.dealereprocess.org/cdn/brochures/ram/2019-rampickup1500classic.pdf", "note": "Ram lists the DS Classic Pentastar hardware and 305 hp rating."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 1500 Classic 2WD, 1500 Classic 4WD)."},
         {"url": "https://www.cars.com/research/ram-1500_classic/", "note": "US nameplate and series history."}
@@ -165,6 +220,9 @@
       "years": {"start": 2021, "end": 2023},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 6.2, "power_kw": 523, "fuel": "petrol", "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://www.aeceurope.com/wp-content/uploads/2022/10/AEC-2022-Ram-1500-Brochure_EN.pdf", "note": "European supercharged TRX HEMI V8; 6166 cc; 523 kW."}]}
+      ],
       "source": [
         {"url": "https://www.aecsolutions.com/press/aec-dodge-and-ram-aec-launches-new-2021-ram-1500-trx-for-european-market-2/", "note": "Official importer AEC documents arrival of the petrol TRX for the European market in 2021."},
         {"url": "https://www.aeceurope.com/wp-content/uploads/2022/10/AEC-2022-Ram-1500-Brochure_EN.pdf", "note": "AEC lists the supercharged HEMI TRX in its 2022 European brochure."},
@@ -177,6 +235,9 @@
       "years": {"start": 2021, "end": 2024},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 6.2, "power_kw": 523, "fuel": "petrol", "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25237", "note": "US supercharged TRX HEMI V8 (702 hp); 6166 cc; 523 kW."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 1500 TRX 4WD)."},
         {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25237", "note": "US nameplate and series history."}
@@ -188,6 +249,9 @@
       "years": {"start": 2012, "end": 2015},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 3.6, "power_kw": 211, "fuel": "flex-fuel", "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=11414&mid=299", "note": "C/V Pentastar V6 (283 hp); 3604 cc; 211 kW."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA identifies the E85-capable configuration."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. C/V, C/V Cargo Van, C/V Tradesman)."},
         {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=11414&mid=299", "note": "US nameplate and series history."}
@@ -199,6 +263,9 @@
       "years": {"start": 2014, "end": 2015},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.6, "power_kw": 211, "fuel": "petrol", "years": {"start": 2014, "end": 2015}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=11414&mid=299", "note": "C/V Pentastar V6 (283 hp); 3604 cc; 211 kW."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA lists separate gasoline-only C/V records in MY2014–2015."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. C/V, C/V Tradesman)."},
         {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=11414&mid=299", "note": "US nameplate and series history."}
@@ -210,6 +277,9 @@
       "years": {"start": 2015, "end": 2022},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.4, "power_kw": 133, "fuel": "petrol", "years": {"start": 2015, "end": 2022}, "source": [{"url": "https://www.ramtrucks.com/assets/pdf/brochures/MY15_Ram_Commercial_Spec_Insert_eBrochure.pdf", "note": "ProMaster City Tigershark MultiAir2 gasoline I4 (178 hp); 2360 cc; 133 kW."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=23416", "note": "Ram confirms the 178 hp engine and Class 1 compact van in MY2022."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Promaster City)."},
         {"url": "https://www.cars.com/research/ram-promaster_city/", "note": "US nameplate and series history."}
@@ -221,8 +291,181 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"power_kw": 200, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25617", "note": "Ram electric drive module system rating, not charge rate or battery capacity; 200 kW."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26188", "note": "Ram specifies 200 kW for both MY2025 production body configurations."}]}
+      ],
       "source": [
         {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26616", "note": "Ram's US 2025 cargo van announcement confirms the 2024 step van and two 2025 cargo versions."}
+      ]
+    },
+    {
+      "model": "2500",
+      "generation": "Fourth generation",
+      "years": {"start": 2010, "end": 2018},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "obd2_from": 2010,
+      "engines": [
+        {"code": "ETJ", "displacement_l": 6.7, "power_kw": 261, "fuel": "diesel", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=9294&fIId=8947", "note": "Early 6.7 Cummins turbo diesel I6; 6690 cc; 261 kW."}, {"url": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10217426-9999.pdf", "note": "Ram lists ETJ for MY2010–2012 2500/3500 pickups."}]},
+        {"code": "ETK", "displacement_l": 6.7, "power_kw": 261, "fuel": "diesel", "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.ramtrucks.com/assets/pdf/brochures/ram_2500_3500.pdf", "note": "6.7 Cummins turbo diesel I6 with G56 manual (350 hp); 6690 cc; 261 kW."}, {"url": "https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/brochure/download-brochure/18MY%20Ram%20HD%20Catalog_eBrochure.pdf", "note": "US brochure retains the manual diesel calibration."}]},
+        {"code": "ETK", "displacement_l": 6.7, "power_kw": 276, "fuel": "diesel", "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.ramtrucks.com/assets/pdf/brochures/ram_2500_3500.pdf", "note": "6.7 Cummins turbo diesel I6 with 68RFE automatic (370 hp); 6690 cc; 276 kW."}, {"url": "https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/brochure/download-brochure/18MY%20Ram%20HD%20Catalog_eBrochure.pdf", "note": "US brochure retains the standard automatic diesel calibration."}]}
+      ],
+      "source": [
+        {"url": "https://www.ramtrucks.com/assets/pdf/brochures/US-15MY%20Ram%2025_3500%20HD%20Catalog_eBrochure.pdf", "note": "Ram specifies complete 2500 pickup configurations (Class 2b, up to 10,000 lb GVWR), separate from chassis cabs."},
+        {"url": "https://www.govinfo.gov/content/pkg/CFR-2014-title40-vol19/pdf/CFR-2014-title40-vol19-sec86-1806-05.pdf", "note": "Federal emissions-OBD rules for complete vehicles at or below 14,000 lb GVWR; not a diagnostic capability claim."},
+        {"url": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10217426-9999.pdf", "note": "Ram’s readiness bulletin covers 2010–2012 6.7 L complete pickups."}
+      ]
+    },
+    {
+      "model": "2500",
+      "generation": "Fourth generation",
+      "years": {"start": 2010, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "obd2_from": 2010,
+      "engines": [
+        {"code": "EZC", "displacement_l": 5.7, "power_kw": 286, "fuel": "petrol", "years": {"start": 2010, "end": 2018}, "source": [{"url": "https://www.ramtrucks.com/assets/pdf/brochures/ram_2500_3500.pdf", "note": "Standard-output heavy-duty HEMI V8 (383 hp); 5654 cc; 286 kW."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=9294&fIId=8947", "note": "Ram confirms the MY2010 2500 engine."}, {"url": "https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/brochure/download-brochure/18MY%20Ram%20HD%20Catalog_eBrochure.pdf", "note": "US brochure confirms the later 383 hp configuration."}]},
+        {"code": "ESA", "displacement_l": 6.4, "power_kw": 306, "fuel": "petrol", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.ramtrucks.com/assets/pdf/brochures/14MY_Ram_Commercial_eBrochure.pdf", "note": "Heavy-duty pickup HEMI V8 (410 hp); 6417 cc; 306 kW."}, {"url": "https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/brochure/download-brochure/18MY%20Ram%20HD%20Catalog_eBrochure.pdf", "note": "US brochure retains the 410 hp calibration."}]}
+      ],
+      "source": [
+        {"url": "https://www.ramtrucks.com/assets/pdf/brochures/US-15MY%20Ram%2025_3500%20HD%20Catalog_eBrochure.pdf", "note": "Ram specifies complete 2500 pickup configurations (Class 2b, up to 10,000 lb GVWR), separate from chassis cabs."},
+        {"url": "https://www.govinfo.gov/content/pkg/CFR-2014-title40-vol19/pdf/CFR-2014-title40-vol19-sec86-1806-05.pdf", "note": "Federal emissions-OBD rules for complete vehicles at or below 14,000 lb GVWR; not a diagnostic capability claim."}
+      ]
+    },
+    {
+      "model": "2500",
+      "generation": "Fifth generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "obd2_from": 2019,
+      "engines": [
+        {"displacement_l": 6.7, "power_kw": 276, "fuel": "diesel", "years": {"start": 2019, "end": 2024}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=20519&mid=1", "note": "Redesigned Cummins turbo diesel I6, standard output (370 hp); 6690 cc; 276 kW."}, {"url": "https://www.cummins.com/en-na/engines/products/cummins-67l-turbo-diesel-2021", "note": "Cummins confirms the 370 hp standard engine in both models."}]},
+        {"displacement_l": 6.7, "power_kw": 321, "fuel": "diesel", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/print.do?id=26529&title=", "note": "New high-output Cummins turbo diesel I6 available on both pickups (430 hp); 6690 cc; 321 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/towing/towing-capacity-guide/brochure/my25_Ram_HD_Customer_TowPayChart_3.65.pdf", "note": "Ram specifies complete 2500 pickup configurations (Class 2b/3, up to 11,040 lb GVWR in MY2025), separate from chassis cabs."},
+        {"url": "https://www.ecfr.gov/current/title-40/section-86.1806-17", "note": "Federal emissions-OBD rules for complete vehicles at or below 14,000 lb GVWR; not a diagnostic capability claim."}
+      ]
+    },
+    {
+      "model": "2500",
+      "generation": "Fifth generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "obd2_from": 2019,
+      "engines": [
+        {"displacement_l": 6.4, "power_kw": 306, "fuel": "petrol", "years": {"start": 2019, "end": 2024}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=20519&mid=1", "note": "2019 redesign heavy-duty HEMI V8 (410 hp); 6417 cc; 306 kW."}, {"url": "https://media.stellantisnorthamerica.com/pdf.do?id=25191", "note": "Ram confirms the 410 hp rating for MY2024."}]},
+        {"displacement_l": 6.4, "power_kw": 302, "fuel": "petrol", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/print.do?id=26529&title=", "note": "Revised heavy-duty HEMI V8 (405 hp); 6417 cc; 302 kW."}, {"url": "https://www.autoevolution.com/pdf/news_attachements/2025-ram-hd-goes-live-with-new-cummins-i6-new-diesel-specific-torqueflite-auto-245198.pdf", "note": "Ram technical specifications list 6417 cc for the HEMI."}]}
+      ],
+      "source": [
+        {"url": "https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/towing/towing-capacity-guide/brochure/my25_Ram_HD_Customer_TowPayChart_3.65.pdf", "note": "Ram specifies complete 2500 pickup configurations (Class 2b/3, up to 11,040 lb GVWR in MY2025), separate from chassis cabs."},
+        {"url": "https://www.ecfr.gov/current/title-40/section-86.1806-17", "note": "Federal emissions-OBD rules for complete vehicles at or below 14,000 lb GVWR; not a diagnostic capability claim."}
+      ]
+    },
+    {
+      "model": "3500",
+      "generation": "Fourth generation",
+      "years": {"start": 2010, "end": 2018},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "obd2_from": 2010,
+      "engines": [
+        {"code": "ETJ", "displacement_l": 6.7, "power_kw": 261, "fuel": "diesel", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=9294&fIId=8947", "note": "Early 6.7 Cummins turbo diesel I6; 6690 cc; 261 kW."}, {"url": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10217426-9999.pdf", "note": "Ram lists ETJ for MY2010–2012 2500/3500 pickups."}]},
+        {"code": "ETK", "displacement_l": 6.7, "power_kw": 261, "fuel": "diesel", "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.ramtrucks.com/assets/pdf/brochures/ram_2500_3500.pdf", "note": "6.7 Cummins turbo diesel I6 with G56 manual (350 hp); 6690 cc; 261 kW."}, {"url": "https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/brochure/download-brochure/18MY%20Ram%20HD%20Catalog_eBrochure.pdf", "note": "US brochure retains the manual diesel calibration."}]},
+        {"code": "ETK", "displacement_l": 6.7, "power_kw": 276, "fuel": "diesel", "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.ramtrucks.com/assets/pdf/brochures/ram_2500_3500.pdf", "note": "6.7 Cummins turbo diesel I6 with 68RFE automatic (370 hp); 6690 cc; 276 kW."}, {"url": "https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/brochure/download-brochure/18MY%20Ram%20HD%20Catalog_eBrochure.pdf", "note": "US brochure retains the standard automatic diesel calibration."}]},
+        {"displacement_l": 6.7, "power_kw": 287, "fuel": "diesel", "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.ramtrucks.com/assets/pdf/brochures/ram_2500_3500.pdf", "note": "6.7 Cummins high-output turbo diesel I6 with Aisin automatic; 3500 only (385 hp); 6690 cc; 287 kW."}, {"url": "https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/brochure/download-brochure/18MY%20Ram%20HD%20Catalog_eBrochure.pdf", "note": "US brochure retains the pickup high-output rating."}]}
+      ],
+      "source": [
+        {"url": "https://www.ramtrucks.com/assets/pdf/brochures/US-15MY%20Ram%2025_3500%20HD%20Catalog_eBrochure.pdf", "note": "Ram specifies complete 3500 pickup configurations (Class 3, up to 14,000 lb GVWR by configuration), separate from chassis cabs."},
+        {"url": "https://www.govinfo.gov/content/pkg/CFR-2014-title40-vol19/pdf/CFR-2014-title40-vol19-sec86-1806-05.pdf", "note": "Federal emissions-OBD rules for complete vehicles at or below 14,000 lb GVWR; not a diagnostic capability claim."},
+        {"url": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10217426-9999.pdf", "note": "Ram’s readiness bulletin covers 2010–2012 6.7 L complete pickups."}
+      ]
+    },
+    {
+      "model": "3500",
+      "generation": "Fourth generation",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "obd2_from": 2013,
+      "engines": [
+        {"code": "EZC", "displacement_l": 5.7, "power_kw": 286, "fuel": "petrol", "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.ramtrucks.com/assets/pdf/brochures/ram_2500_3500.pdf", "note": "Standard-output heavy-duty HEMI V8 (383 hp); 5654 cc; 286 kW."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=9294&fIId=8947", "note": "Ram confirms the MY2010 2500 engine."}, {"url": "https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/brochure/download-brochure/18MY%20Ram%20HD%20Catalog_eBrochure.pdf", "note": "US brochure confirms the later 383 hp configuration."}]},
+        {"code": "ESA", "displacement_l": 6.4, "power_kw": 306, "fuel": "petrol", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.ramtrucks.com/assets/pdf/brochures/14MY_Ram_Commercial_eBrochure.pdf", "note": "Heavy-duty pickup HEMI V8 (410 hp); 6417 cc; 306 kW."}, {"url": "https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/brochure/download-brochure/18MY%20Ram%20HD%20Catalog_eBrochure.pdf", "note": "US brochure retains the 410 hp calibration."}]},
+        {"code": "ESA", "displacement_l": 6.4, "power_kw": 276, "fuel": "petrol", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.ramtrucks.com/assets/pdf/brochures/14MY_Ram_Commercial_eBrochure.pdf", "note": "Lower-output HEMI V8 on the 3500 Mega Cab (370 hp); 6417 cc; 276 kW."}, {"url": "https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/global/pdf/brochure/2018-Ram-Retail-Brand-Server.pdf", "note": "Ram lists the 370 hp Mega Cab calibration in the later pickup brochure."}]}
+      ],
+      "source": [
+        {"url": "https://www.ramtrucks.com/assets/pdf/brochures/US-15MY%20Ram%2025_3500%20HD%20Catalog_eBrochure.pdf", "note": "Ram specifies complete 3500 pickup configurations (Class 3, up to 14,000 lb GVWR by configuration), separate from chassis cabs."},
+        {"url": "https://www.govinfo.gov/content/pkg/CFR-2014-title40-vol19/pdf/CFR-2014-title40-vol19-sec86-1806-05.pdf", "note": "Federal emissions-OBD rules for complete vehicles at or below 14,000 lb GVWR; not a diagnostic capability claim."}
+      ]
+    },
+    {
+      "model": "3500",
+      "generation": "Fifth generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "obd2_from": 2019,
+      "engines": [
+        {"displacement_l": 6.7, "power_kw": 276, "fuel": "diesel", "years": {"start": 2019, "end": 2024}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=20519&mid=1", "note": "Redesigned Cummins turbo diesel I6, standard output (370 hp); 6690 cc; 276 kW."}, {"url": "https://www.cummins.com/en-na/engines/products/cummins-67l-turbo-diesel-2021", "note": "Cummins confirms the 370 hp standard engine in both models."}]},
+        {"displacement_l": 6.7, "power_kw": 298, "fuel": "diesel", "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=20519&mid=1", "note": "Redesigned Cummins turbo diesel I6, 3500 high output (400 hp); 6690 cc; 298 kW."}]},
+        {"displacement_l": 6.7, "power_kw": 313, "fuel": "diesel", "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.cummins.com/en-na/engines/products/cummins-67l-turbo-diesel-2021", "note": "Upgraded 3500-only Cummins high-output engine; 6690 cc; 313 kW."}, {"url": "https://media.stellantisnorthamerica.com/pdf.do?id=25191", "note": "MY2024 fact sheet retains the 1,075 lb-ft high-output configuration."}]},
+        {"displacement_l": 6.7, "power_kw": 321, "fuel": "diesel", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/print.do?id=26529&title=", "note": "New high-output Cummins turbo diesel I6 available on both pickups (430 hp); 6690 cc; 321 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/towing/towing-capacity-guide/brochure/my25_Ram_HD_Customer_TowPayChart_3.65.pdf", "note": "Ram specifies complete 3500 pickup configurations (Class 3, up to 14,000 lb GVWR by configuration), separate from chassis cabs."},
+        {"url": "https://www.ecfr.gov/current/title-40/section-86.1806-17", "note": "Federal emissions-OBD rules for complete vehicles at or below 14,000 lb GVWR; not a diagnostic capability claim."}
+      ]
+    },
+    {
+      "model": "3500",
+      "generation": "Fifth generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "obd2_from": 2019,
+      "engines": [
+        {"displacement_l": 6.4, "power_kw": 306, "fuel": "petrol", "years": {"start": 2019, "end": 2024}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=20519&mid=1", "note": "2019 redesign heavy-duty HEMI V8 (410 hp); 6417 cc; 306 kW."}, {"url": "https://media.stellantisnorthamerica.com/pdf.do?id=25191", "note": "Ram confirms the 410 hp rating for MY2024."}]},
+        {"displacement_l": 6.4, "power_kw": 302, "fuel": "petrol", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/print.do?id=26529&title=", "note": "Revised heavy-duty HEMI V8 (405 hp); 6417 cc; 302 kW."}, {"url": "https://www.autoevolution.com/pdf/news_attachements/2025-ram-hd-goes-live-with-new-cummins-i6-new-diesel-specific-torqueflite-auto-245198.pdf", "note": "Ram technical specifications list 6417 cc for the HEMI."}]}
+      ],
+      "source": [
+        {"url": "https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/towing/towing-capacity-guide/brochure/my25_Ram_HD_Customer_TowPayChart_3.65.pdf", "note": "Ram specifies complete 3500 pickup configurations (Class 3, up to 14,000 lb GVWR by configuration), separate from chassis cabs."},
+        {"url": "https://www.ecfr.gov/current/title-40/section-86.1806-17", "note": "Federal emissions-OBD rules for complete vehicles at or below 14,000 lb GVWR; not a diagnostic capability claim."}
+      ]
+    },
+    {
+      "model": "ProMaster",
+      "generation": "VF",
+      "years": {"start": 2014, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "obd2_from": 2014,
+      "engines": [
+        {"displacement_l": 3.6, "power_kw": 209, "fuel": "petrol", "years": {"start": 2014, "end": 2021}, "source": [{"url": "https://downloads.regulations.gov/NHTSA-2018-0067-12498/attachment_4.pdf", "note": "Original ProMaster Pentastar V6 calibration (280 hp); 3604 cc; 209 kW."}, {"url": "https://www.ramtrucks.com/assets/pdf/brochures/2014_ram_promaster.pdf", "note": "MY2014 launch brochure specifies the 280 hp version."}, {"url": "https://www.caranddriver.com/ram/promaster-2021", "note": "Period review confirms 280 hp in MY2021."}]},
+        {"displacement_l": 3.6, "power_kw": 206, "fuel": "petrol", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/towing/towing-capacity-guide/brochure/MY25_Ram_ProMasterICE_PayloadTowing_v1.5.pdf", "note": "Next-generation ProMaster Pentastar V6 calibration (276 hp); 3604 cc; 206 kW."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=22963", "note": "Ram dates the updated Pentastar and nine-speed transmission to MY2022."}]}
+      ],
+      "source": [
+        {"url": "https://www.ramtrucks.com/assets/pdf/brochures/2014_ram_promaster.pdf", "note": "Ram introduced complete ProMaster cargo and windowed vans for MY2014."},
+        {"url": "https://www.ramtrucks.com/content/dam/fca-brands/na/ramtrucks/en_us/towing/towing-capacity-guide/brochure/MY25_Ram_ProMasterICE_PayloadTowing_v1.5.pdf", "note": "Ram lists completed vans at 8,550–9,350 lb GVWR; cutaways are not counted."},
+        {"url": "https://www.govinfo.gov/content/pkg/CFR-2014-title40-vol19/pdf/CFR-2014-title40-vol19-sec86-1806-05.pdf", "note": "The emissions-OBD rule for complete vehicles up to 14,000 lb GVWR applies to these Class 2b vans."},
+        {"url": "https://www.ecfr.gov/current/title-40/section-86.1806-17", "note": "The MY2017-and-later vehicle rule retains emissions OBD."}
+      ]
+    },
+    {
+      "model": "ProMaster",
+      "generation": "VF",
+      "years": {"start": 2014, "end": 2017},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "obd2_from": 2014,
+      "engines": [
+        {"code": "EXG", "displacement_l": 3.0, "power_kw": 130, "fuel": "diesel", "years": {"start": 2014, "end": 2017}, "source": [{"url": "https://downloads.regulations.gov/NHTSA-2018-0067-12498/attachment_4.pdf", "note": "Iveco-derived inline-four EcoDiesel, not the 1500 EcoDiesel V6 (174 hp); 2998 cc; 130 kW."}, {"url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10243213-9999.pdf", "note": "FCA identifies EXG in the US MY2014–2016 complete-vehicle emissions campaign."}, {"url": "https://www.cars.com/research/ram-promaster_2500-2017/specs/", "note": "US MY2017 trim data lists the 174 hp diesel offering."}, {"url": "https://www.abram-motors.com/pre-owned-cars/detail/2017-Ram-ProMaster-Cargo-Van/932740", "note": "A US dealer records a sold MY2017 complete cargo van equipped with the 174 hp diesel."}]}
+      ],
+      "source": [
+        {"url": "https://www.ramtrucks.com/assets/pdf/brochures/2014_ram_promaster.pdf", "note": "US brochure lists the 3.0 L EcoDiesel option for complete vans."},
+        {"url": "https://downloads.regulations.gov/NHTSA-2018-0067-12498/attachment_4.pdf", "note": "Ram specifies MY2017 engine availability by completed van configuration, with GVWR from 8550 to 9350 lb."},
+        {"url": "https://www.govinfo.gov/content/pkg/CFR-2014-title40-vol19/pdf/CFR-2014-title40-vol19-sec86-1806-05.pdf", "note": "The emissions-OBD rule for complete vehicles up to 14,000 lb GVWR applies to these Class 2b vans."}
       ]
     }
   ]
