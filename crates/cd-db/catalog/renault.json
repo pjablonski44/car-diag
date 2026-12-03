@@ -164,7 +164,7 @@
     {
       "model": "Clio",
       "generation": "II",
-      "years": {"start": 2001, "end": 2005},
+      "years": {"start": 2001, "end": 2008},
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
@@ -172,27 +172,32 @@
         {"code": "D4F G7", "displacement_l": 1.1, "power_kw": 55.0, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii-facelift-2/106890/", "note": "ADAC technical data for Renault Clio 1.2 16V Authentique (5-Türer) (10/03 - 09/05); motor code D4F G7; 1149 cc; 55 kW maximum output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii-facelift/106904/", "note": "ADAC technical data for Renault Clio 1.2 16V Privilège (5-Türer) (07/01 - 10/03); motor code D4F G7; 1149 cc; 55 kW maximum output."}]},
         {"displacement_l": 1.4, "power_kw": 55.0, "fuel": "petrol", "years": {"start": 2001, "end": 2001}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii/991091/", "note": "ADAC technical data for Renault Clio 1.4 RXE Automatik (5-Türer) (01/00 - 01/01); 1390 cc; 55 kW maximum output."}]},
         {"code": "K4J C7", "displacement_l": 1.4, "power_kw": 72.0, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii-facelift/277664/", "note": "ADAC technical data for Renault Clio 1.4 16V Initiale Automatik (5-Türer) (10/01 - 10/03); motor code K4J C7; 1390 cc; 72 kW maximum output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii-facelift-2/999789/", "note": "ADAC technical data for Renault Clio 1.4 16V Privilège Automatik (5-Türer) (07/04 - 09/05); motor code K4J C7; 1390 cc; 72 kW maximum output."}]},
-        {"code": "K4M B7", "displacement_l": 1.6, "power_kw": 79.0, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii-facelift/277663/", "note": "ADAC technical data for Renault Clio 1.6 16V Initiale Automatik (5-Türer) (10/01 - 10/03); motor code K4M B7; 1598 cc; 79 kW maximum output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii-facelift-2/999794/", "note": "ADAC technical data for Renault Clio 1.6 16V Dynamique (5-Türer) (07/04 - 09/05); motor code K4M B7; 1598 cc; 79 kW maximum output."}]}
+        {"code": "K4M B7", "displacement_l": 1.6, "power_kw": 79.0, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii-facelift/277663/", "note": "ADAC technical data for Renault Clio 1.6 16V Initiale Automatik (5-Türer) (10/01 - 10/03); motor code K4M B7; 1598 cc; 79 kW maximum output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii-facelift-2/999794/", "note": "ADAC technical data for Renault Clio 1.6 16V Dynamique (5-Türer) (07/04 - 09/05); motor code K4M B7; 1598 cc; 79 kW maximum output."}]},
+        {"displacement_l": 1.1, "power_kw": 43, "fuel": "petrol", "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.largus.fr/fiche-technique/Renault/Clio+Campus/II+B-C65/2007/Berline+5+Portes/12+60ch+Authentique+5p-899463.html", "note": "French Campus 1.2 60 specifications: 1149 cc and 43 kW; priced July 2006 and on sale through July 2009."}]},
+        {"displacement_l": 1.1, "power_kw": 55, "fuel": "petrol", "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.largus.fr/fiche-technique/Renault/Clio+Campus/Ii+Bc65/2007/Berline+3+Portes/12+16v+75+Dynamique+3p-899470.html", "note": "French Campus 1.2 16V specifications: 1149 cc and 55 kW; priced July 2006 and on sale through June 2008."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
-        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.largus.fr/fiche-technique/Renault/Clio+Campus.html", "note": "French L'argus Campus series and annual trim listings supplement the German Clio II listings for 2006–2008."}
       ]
     },
     {
       "model": "Clio",
       "generation": "II",
-      "years": {"start": 2004, "end": 2005},
+      "years": {"start": 2004, "end": 2008},
       "markets": ["eu"],
       "fuel": "diesel",
       "engines": [
         {"code": "K9K A7", "displacement_l": 1.5, "power_kw": 48.0, "fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii-facelift-2/277578/", "note": "ADAC technical data for Renault Clio 1.5 dCi Tech'Run (5-Türer) (04/04 - 09/05); motor code K9K A7; 1461 cc; 48 kW maximum output."}]},
         {"code": "K9K B7", "displacement_l": 1.5, "power_kw": 60.0, "fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii-facelift-2/999805/", "note": "ADAC technical data for Renault Clio 1.5 dCi Privilège (5-Türer) (07/04 - 09/05); motor code K9K B7; 1461 cc; 60 kW maximum output."}]},
-        {"code": "K9K E7", "displacement_l": 1.5, "power_kw": 74.0, "fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii-facelift-2/277581/", "note": "ADAC technical data for Renault Clio 1.5 dCi Tech'Run (5-Türer) (04/04 - 09/05); motor code K9K E7; 1461 cc; 74 kW maximum output."}]}
+        {"code": "K9K E7", "displacement_l": 1.5, "power_kw": 74.0, "fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii-facelift-2/277581/", "note": "ADAC technical data for Renault Clio 1.5 dCi Tech'Run (5-Türer) (04/04 - 09/05); motor code K9K E7; 1461 cc; 74 kW maximum output."}]},
+        {"displacement_l": 1.5, "power_kw": 48, "fuel": "diesel", "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.largus.fr/fiche-technique/Renault/Clio+Campus/II+B-C65/2008/Berline+5+Portes/15+dCi+65ch+Authentique+5p-943217.html", "note": "French Campus dCi 65 specifications: 1461 cc and 48 kW; priced April 2007 and on sale through July 2009."}, {"url": "https://www.planeterenault.com/1-gamme/1694-anciennes/4862-clio-2-campus/", "note": "Period French reporting identifies the 1.5 dCi 65 in the 2006 Campus range."}]}
       ],
       "source": [
-        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/clio/ii-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.largus.fr/fiche-technique/Renault/Clio+Campus.html", "note": "French L'argus Campus series and annual trim listings supplement the German Clio II listings for 2006–2008."}
       ]
     },
     {

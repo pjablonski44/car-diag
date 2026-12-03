@@ -2947,6 +2947,10 @@ mod tests {
                     && engine.power_kw == Some(103.0)));
         }
         assert_eq!(outputs("Captur", "II", Fuel::PetrolHybrid, 2020), [103.0]);
+        for year in 2006..=2008 {
+            assert_eq!(outputs("Clio", "II", Fuel::Petrol, year), [43.0, 55.0]);
+            assert_eq!(outputs("Clio", "II", Fuel::Diesel, year), [48.0]);
+        }
         assert!(!outputs("Captur", "II", Fuel::Petrol, 2020).contains(&103.0));
         for (model, generation) in [("Captur", "II"), ("Symbioz", "1. Generation")] {
             assert!(engines(model, generation, Fuel::PetrolHybrid, 2025)
