@@ -4189,6 +4189,13 @@ mod tests {
             ("C5 Aircross", Fuel::PetrolPlugInHybrid, 2021, &[165.0]),
             ("DS 5", Fuel::DieselHybrid, 2014, &[147.0]),
             ("C4 SpaceTourer", Fuel::Diesel, 2022, &[]),
+            (
+                "Grand C4 SpaceTourer",
+                Fuel::Diesel,
+                2018,
+                &[73.0, 88.0, 96.0, 110.0, 120.0],
+            ),
+            ("Grand C4 SpaceTourer", Fuel::Petrol, 2018, &[96.0, 121.0]),
             ("Grand C4 SpaceTourer", Fuel::Diesel, 2022, &[96.0]),
             ("Grand C4 SpaceTourer", Fuel::Petrol, 2022, &[96.0]),
             ("Jumper", Fuel::Cng, 2004, &[71.0]),
