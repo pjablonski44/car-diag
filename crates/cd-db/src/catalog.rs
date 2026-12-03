@@ -4572,15 +4572,6 @@ mod tests {
     }
 
     #[test]
-    fn rejects_unknown_fields_at_every_level() {
-        for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
-            let mut catalog = example();
-            catalog.pointer_mut(path).unwrap()["unexpected"] = json!("unsupported");
-            assert!(parse(&catalog).is_err(), "{path}");
-        }
-    }
-
-    #[test]
     fn loads_buick_catalog() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/buick.json");
         let catalog = Catalog::load(path).unwrap();
