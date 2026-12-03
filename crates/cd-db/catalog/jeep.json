@@ -8,6 +8,10 @@
       "years": {"start": 2023, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"code": "ZK02", "power_kw": 115.0, "fuel": "electric", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/avenger/1generation/331129/", "note": "ADAC technical data for Jeep Avenger Elektro Summit (12/23 - 09/26); 115 kW maximum output; motor code ZK02."}]},
+        {"code": "ZKW", "power_kw": 115.0, "fuel": "electric", "years": {"start": 2023, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/avenger/1generation/328561/", "note": "ADAC technical data for Jeep Avenger Elektro Summit+ (05/23 - 12/23); 115 kW maximum output; motor code ZKW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/avenger/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -18,6 +22,9 @@
       "years": {"start": 2023, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.2, "power_kw": 74, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://ecomento.de/2023/07/20/jeep-bietet-avenger-in-deutschland-doch-nicht-nur-als-elektroauto-an/", "note": "German launch reporting lists the 1.2-litre petrol with 74 kW."}, {"url": "https://www.media.stellantis.com/de-de/jeep/press/jeep-avenger-im-modelljahr-2025-ab-sofort-bestellbar", "note": "Stellantis Germany lists the 1.2 GSE T3 petrol with 74 kW in MY2025."}]}
+      ],
       "source": [
         {"url": "https://ecomento.de/2023/07/20/jeep-bietet-avenger-in-deutschland-doch-nicht-nur-als-elektroauto-an/", "note": "Period reporting documents 2023 German availability of the Avenger petrol model."},
         {"url": "https://www.media.stellantis.com/de-de/jeep/press/jeep-avenger-im-modelljahr-2025-ab-sofort-bestellbar", "note": "Stellantis Germany confirms that the Avenger petrol remains listed for 2025."}
@@ -29,6 +36,10 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.media.stellantis.com/de-de/jeep/press/elektrifizierter-avenger-kleinster-jeep-als-hybrid-ab-27-000-euro-bestellbar", "note": "Stellantis Germany lists the 1.2-litre e-Hybrid. The 74 kW combustion rating is not added to the motor rating."}]},
+        {"displacement_l": 1.2, "power_kw": 107, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.media.stellantis.com/de-de/jeep/press/der-jeep-avenger-4xe-debuetiert-auf-der-strasse", "note": "The production Avenger 4xe hybrid is rated at 107 kW combined."}]}
+      ],
       "source": [
         {"url": "https://www.media.stellantis.com/de-de/jeep/press/elektrifizierter-avenger-kleinster-jeep-als-hybrid-ab-27-000-euro-bestellbar", "note": "Stellantis Germany opened orders for Avenger e-Hybrid in 2024."},
         {"url": "https://www.media.stellantis.com/de-de/jeep/press/der-jeep-avenger-4xe-debuetiert-auf-der-strasse", "note": "Stellantis Germany documents the non-plug-in Avenger 4xe with two electric motors in 2025."}
@@ -40,6 +51,9 @@
       "years": {"start": 2001, "end": 2001},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.0, "power_kw": 135.0, "fuel": "petrol", "years": {"start": 2001, "end": 2001}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/j-xj-facelift/106546/", "note": "ADAC technical data for Jeep Cherokee 4.0 Limited Automatik (10/00 - 09/01); 3956 cc; 135 kW maximum output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/j-xj-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -50,6 +64,11 @@
       "years": {"start": 2001, "end": 2008},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.4, "power_kw": 108.0, "fuel": "petrol", "years": {"start": 2001, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kj-facelift/201550/", "note": "ADAC technical data for Jeep Cherokee 2.4 Sport (12/04 - 01/06); 2429 cc; 108 kW maximum output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kj/108233/", "note": "ADAC technical data for Jeep Cherokee 2.4 Sport Touring-Package (10/01 - 01/03); 2429 cc; 108 kW maximum output."}]},
+        {"code": "K", "displacement_l": 3.7, "power_kw": 150.0, "fuel": "petrol", "years": {"start": 2003, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kj-facelift/201551/", "note": "ADAC technical data for Jeep Cherokee 3.7 Limited Automatik (12/04 - 06/08); 3700 cc; 150 kW maximum output; motor code K."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kj/997615/", "note": "ADAC technical data for Jeep Cherokee 3.7 Limited Automatik (12/03 - 12/04); 3700 cc; 150 kW maximum output; motor code K."}]},
+        {"displacement_l": 3.7, "power_kw": 155.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kj/108236/", "note": "ADAC technical data for Jeep Cherokee 3.7 Limited Automatik (10/01 - 12/03); 3700 cc; 155 kW maximum output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kj-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kj/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -61,6 +80,11 @@
       "years": {"start": 2004, "end": 2008},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 2.5, "power_kw": 105.0, "fuel": "diesel", "years": {"start": 2004, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kj/108235/", "note": "ADAC technical data for Jeep Cherokee 2.5 CRD Limited (10/01 - 12/04); 2499 cc; 105 kW maximum output."}]},
+        {"displacement_l": 2.8, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2004, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kj/111985/", "note": "ADAC technical data for Jeep Cherokee 2.8 CRD Limited Automatik (01/03 - 12/04); 2776 cc; 110 kW maximum output."}]},
+        {"code": "54C-A5", "displacement_l": 2.8, "power_kw": 120.0, "fuel": "diesel", "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kj-facelift/201559/", "note": "ADAC technical data for Jeep Cherokee 2.8 CRD Limited Automatik (12/04 - 06/08); 2776 cc; 120 kW maximum output; motor code 54C-A5."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kj-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kj/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -72,6 +96,9 @@
       "years": {"start": 2008, "end": 2011},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "52C", "displacement_l": 2.8, "power_kw": 130.0, "fuel": "diesel", "years": {"start": 2008, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kk/214712/", "note": "ADAC technical data for Jeep Cherokee 2.8 CRD Limited Exclusive Automatik (07/08 - 02/11); 2777 cc; 130 kW maximum output; motor code 52C."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kk/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -82,6 +109,13 @@
       "years": {"start": 2014, "end": 2021},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "Y", "displacement_l": 2.0, "power_kw": 103.0, "fuel": "diesel", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kl/249590/", "note": "ADAC technical data for Jeep Cherokee 2.0 MultiJet Limited (07/15 - 08/18); 1956 cc; 103 kW maximum output; motor code Y."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kl/240696/", "note": "ADAC technical data for Jeep Cherokee 2.0 MultiJet Limited Active Drive I (07/14 - 07/15); 1956 cc; 103 kW maximum output; motor code Y."}]},
+        {"code": "Y", "displacement_l": 2.0, "power_kw": 125.0, "fuel": "diesel", "years": {"start": 2014, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kl/242783/", "note": "ADAC technical data for Jeep Cherokee 2.0 MultiJet Limited Active Drive II Automatik (08/14 - 07/15); 1956 cc; 125 kW maximum output; motor code Y."}]},
+        {"code": "LAU61", "displacement_l": 2.2, "power_kw": 136.0, "fuel": "diesel", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kl/249586/", "note": "ADAC technical data for Jeep Cherokee 2.2 MultiJet Longitude Active Drive I Automatik (07/15 - 08/18); 2184 cc; 136 kW maximum output; motor code LAU61."}]},
+        {"code": "55280575", "displacement_l": 2.2, "power_kw": 143.0, "fuel": "diesel", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kl-facelift/313747/", "note": "ADAC technical data for Jeep Cherokee 2.2 MultiJet Overland Active Drive I Automatik (09/19 - 12/21); 2184 cc; 143 kW maximum output; motor code 55280575."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kl-facelift/295011/", "note": "ADAC technical data for Jeep Cherokee 2.2 MultiJet Overland Active Drive II Automatik (10/18 - 08/19); 2174 cc; 143 kW maximum output; motor code 55280575."}]},
+        {"code": "LAU61", "displacement_l": 2.2, "power_kw": 147.0, "fuel": "diesel", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kl/249588/", "note": "ADAC technical data for Jeep Cherokee 2.2 MultiJet Limited Active Drive II Automatik (07/15 - 08/18); 2184 cc; 147 kW maximum output; motor code LAU61."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kl-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kl/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -93,6 +127,10 @@
       "years": {"start": 2014, "end": 2020},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "N", "displacement_l": 2.0, "power_kw": 200.0, "fuel": "petrol", "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kl-facelift/313750/", "note": "ADAC technical data for Jeep Cherokee 2.0 T-GDI Overland Active Drive I Automatik (09/19 - 09/20); 1995 cc; 200 kW maximum output; motor code N."}]},
+        {"code": "X", "displacement_l": 3.2, "power_kw": 200.0, "fuel": "petrol", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kl/249591/", "note": "ADAC technical data for Jeep Cherokee 3.2 V6 Pentastar Trailhawk Active Drive Lock Automatik (07/15 - 08/18); 3239 cc; 200 kW maximum output; motor code X."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kl/240693/", "note": "ADAC technical data for Jeep Cherokee 3.2 V6 Pentastar Trailhawk Active Drive Lock Automatik (07/14 - 07/15); 3239 cc; 200 kW maximum output; motor code X."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kl-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/cherokee/kl/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -104,6 +142,10 @@
       "years": {"start": 1996, "end": 2001},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.5, "fuel": "petrol", "years": {"start": 1996, "end": 2000}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13146.shtml", "note": "EPA model year 1996 Cherokee 2WD lists 2.5 L displacement."}]},
+        {"displacement_l": 4.0, "fuel": "petrol", "years": {"start": 1996, "end": 2001}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13147.shtml", "note": "EPA model year 1996 Cherokee 2WD lists 4 L displacement."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Cherokee 2WD, Cherokee 4WD)."},
         {"url": "https://www.cars.com/research/jeep-cherokee/", "note": "US nameplate and series history."}
@@ -115,6 +157,12 @@
       "years": {"start": 2014, "end": 2023},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2019, "end": 2023}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/39892.shtml", "note": "EPA model year 2019 Cherokee FWD lists 2 L displacement."}]},
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2014, "end": 2021}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/34377.shtml", "note": "EPA model year 2014 Cherokee FWD lists 2.4 L displacement."}]},
+        {"code": "Tigershark MultiAir2", "displacement_l": 2.4, "power_kw": 134, "fuel": "petrol", "years": {"start": 2023, "end": 2023}, "source": [{"url": "https://www.caranddriver.com/news/a42362030/2023-jeep-cherokee-lineup-reduced/", "note": "US market: 2.4 four-cylinder returned for the final Cherokee model year; 2360 cc; 180 hp."}]},
+        {"displacement_l": 3.2, "fuel": "petrol", "years": {"start": 2014, "end": 2022}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/34376.shtml", "note": "EPA model year 2014 Cherokee FWD lists 3.2 L displacement."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Cherokee 4WD, Cherokee 4WD Active Drive II, Cherokee FWD)."},
         {"url": "https://www.cars.com/research/jeep-cherokee/", "note": "US nameplate and series history."}
@@ -126,6 +174,9 @@
       "years": {"start": 2015, "end": 2018},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 2.4, "fuel": "flex-fuel", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/35391.shtml", "note": "EPA model year 2015 Cherokee FWD lists 2.4 L displacement."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Cherokee 4WD, Cherokee FWD)."},
         {"url": "https://www.cars.com/research/jeep-cherokee/", "note": "US nameplate and series history."}
@@ -137,6 +188,9 @@
       "years": {"start": 2006, "end": 2010},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "642.980", "displacement_l": 3.0, "power_kw": 160.0, "fuel": "diesel", "years": {"start": 2006, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/commander/wh/206478/", "note": "ADAC technical data for Jeep Commander 3.0 CRD Limited Automatik (05/06 - 11/10); 2987 cc; 160 kW maximum output; motor code 642.980."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/commander/wh/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -147,6 +201,10 @@
       "years": {"start": 2006, "end": 2009},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "661", "displacement_l": 4.7, "power_kw": 170.0, "fuel": "petrol", "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/commander/wh/207760/", "note": "ADAC technical data for Jeep Commander 4.7 Sport Automatik (09/06 - 05/08); 4701 cc; 170 kW maximum output; motor code 661."}]},
+        {"code": "5.7L", "displacement_l": 5.7, "power_kw": 240.0, "fuel": "petrol", "years": {"start": 2006, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/commander/wh/206476/", "note": "ADAC technical data for Jeep Commander 5.7 Limited Automatik (05/06 - 05/08); 5654 cc; 240 kW maximum output; motor code 5.7L."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/commander/wh/214272/", "note": "ADAC technical data for Jeep Commander 5.7 Overland Automatik (05/08 - 05/09); 5654 cc; 240 kW maximum output; motor code 5.7L."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/commander/wh/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -157,6 +215,11 @@
       "years": {"start": 2006, "end": 2010},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.7, "fuel": "petrol", "years": {"start": 2006, "end": 2010}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22416.shtml", "note": "EPA model year 2006 Commander 2WD lists 3.7 L displacement."}]},
+        {"code": "PowerTech", "displacement_l": 4.7, "power_kw": 175, "fuel": "petrol", "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://www.cars.com/research/jeep-commander-2006/specs/", "note": "US market: earlier 4.7 PowerTech V8; 4701 cc; 235 hp."}]},
+        {"displacement_l": 5.7, "fuel": "petrol", "years": {"start": 2006, "end": 2010}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22418.shtml", "note": "EPA model year 2006 Commander 2WD lists 5.7 L displacement."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Commander 2WD, Commander 4WD)."},
         {"url": "https://www.cars.com/research/jeep-commander/", "note": "US nameplate and series history."}
@@ -168,6 +231,10 @@
       "years": {"start": 2007, "end": 2009},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"code": "PowerTech", "displacement_l": 4.7, "power_kw": 175, "fuel": "flex-fuel", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=5826", "note": "US market: earlier flex-fuel 4.7 PowerTech V8; 4701 cc; 235 hp."}, {"url": "https://www.cars.com/research/jeep-commander-2007/specs/", "note": "MY2007 Commander specifications list the 235 hp 4.7 V8."}]},
+        {"code": "PowerTech dual-plug", "displacement_l": 4.7, "power_kw": 227, "fuel": "flex-fuel", "years": {"start": 2008, "end": 2009}, "source": [{"url": "https://www.auto-brochures.com/makes/Jeep/Commander/Jeep_US%20Commander_2008.pdf", "note": "US market: redesigned dual-plug flex-fuel 4.7 PowerTech V8; 4701 cc; 305 hp."}, {"url": "https://autocatalogarchive.com/wp-content/uploads/2017/03/Jeep-Commander-2009-USA.pdf", "note": "US market: MY2009 customer brochure lists the 305 hp 4.7 flex-fuel V8; 4701 cc; 305 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Commander 2WD, Commander 4WD)."},
         {"url": "https://www.cars.com/research/jeep-commander/", "note": "US nameplate and series history."}
@@ -179,6 +246,10 @@
       "years": {"start": 2006, "end": 2016},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "A", "displacement_l": 2.0, "power_kw": 115.0, "fuel": "petrol", "years": {"start": 2011, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/pk-facelift/228233/", "note": "ADAC technical data for Jeep Compass 2.0 Limited 4x2 (05/11 - 07/13); 1998 cc; 115 kW maximum output; motor code A."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/pk-facelift/238115/", "note": "ADAC technical data for Jeep Compass 2.0 North 4x2 (07/13 - 04/15); 1998 cc; 115 kW maximum output; motor code A."}]},
+        {"code": "K", "displacement_l": 2.4, "power_kw": 125.0, "fuel": "petrol", "years": {"start": 2006, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/pk/207759/", "note": "ADAC technical data for Jeep Compass 2.4 Limited CVT-Automatik (11/06 - 06/10); 2359 cc; 125 kW maximum output; motor code K."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/pk-facelift/238116/", "note": "ADAC technical data for Jeep Compass 2.4 Limited 4x4 Automatik (07/13 - 12/16); 2359 cc; 125 kW maximum output; motor code K."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/pk-facelift/228239/", "note": "ADAC technical data for Jeep Compass 2.4 Limited 4x4 CVT (05/11 - 07/13); 2359 cc; 125 kW maximum output; motor code K."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/pk-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/pk/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -190,6 +261,11 @@
       "years": {"start": 2007, "end": 2015},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "BYL", "displacement_l": 2.0, "power_kw": 103.0, "fuel": "diesel", "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/pk/209816/", "note": "ADAC technical data for Jeep Compass 2.0 CRD Limited (04/07 - 06/10); 1968 cc; 103 kW maximum output; motor code BYL."}]},
+        {"code": "651 925", "displacement_l": 2.1, "power_kw": 100.0, "fuel": "diesel", "years": {"start": 2011, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/pk-facelift/228236/", "note": "ADAC technical data for Jeep Compass 2.2 CRD Limited 4x2 (05/11 - 04/15); 2143 cc; 100 kW maximum output; motor code 651 925."}]},
+        {"code": "651 925", "displacement_l": 2.1, "power_kw": 120.0, "fuel": "diesel", "years": {"start": 2011, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/pk-facelift/228238/", "note": "ADAC technical data for Jeep Compass 2.2 CRD Limited 4x4 (05/11 - 04/15); 2143 cc; 120 kW maximum output; motor code 651 925."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/pk-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/pk/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -201,6 +277,12 @@
       "years": {"start": 2017, "end": 2022},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "55280444", "displacement_l": 1.6, "power_kw": 88.0, "fuel": "diesel", "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/309022/", "note": "ADAC technical data for Jeep Compass 1.6 Multijet 120 Limited (11/19 - 07/20); 1598 cc; 88 kW maximum output; motor code 55280444."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/276014/", "note": "ADAC technical data for Jeep Compass 1.6 Multijet 120 Limited (07/17 - 08/18); 1598 cc; 88 kW maximum output; motor code 55280444."}]},
+        {"code": "46346020", "displacement_l": 1.6, "power_kw": 96.0, "fuel": "diesel", "years": {"start": 2021, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx-facelift/320140/", "note": "ADAC technical data for Jeep Compass 1.6 Multi-Jet S (04/21 - 03/22); 1598 cc; 96 kW maximum output; motor code 46346020."}]},
+        {"code": "55284064", "displacement_l": 2.0, "power_kw": 103.0, "fuel": "diesel", "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/309024/", "note": "ADAC technical data for Jeep Compass 2.0 Multijet 140 Limited AWD Automatik (11/19 - 07/20); 1956 cc; 103 kW maximum output; motor code 55284064."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/276016/", "note": "ADAC technical data for Jeep Compass 2.0 Multijet 140 Limited AWD Automatik (07/17 - 08/18); 1956 cc; 103 kW maximum output; motor code 55284064."}]},
+        {"code": "55283099", "displacement_l": 2.0, "power_kw": 125.0, "fuel": "diesel", "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/309026/", "note": "ADAC technical data for Jeep Compass 2.0 Multijet 170 Trailhawk AWD Automatik (11/19 - 07/20); 1956 cc; 125 kW maximum output; motor code 55283099."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/276010/", "note": "ADAC technical data for Jeep Compass 2.0 Multijet 170 Trailhawk AWD Automatik (07/17 - 08/18); 1956 cc; 125 kW maximum output; motor code 55283099."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -212,6 +294,12 @@
       "years": {"start": 2017, "end": 2022},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "55282328", "displacement_l": 1.3, "power_kw": 96.0, "fuel": "petrol", "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx-facelift/320127/", "note": "ADAC technical data for Jeep Compass 1.3 GSE T4 Limited (04/21 - 03/22); 1332 cc; 96 kW maximum output; motor code 55282328."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/313862/", "note": "ADAC technical data for Jeep Compass 1.3 T-GDI Limited (07/20 - 04/21); 1332 cc; 96 kW maximum output; motor code 55282328."}]},
+        {"code": "55282328", "displacement_l": 1.3, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2020, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/313865/", "note": "ADAC technical data for Jeep Compass 1.3 T-GDI S DCT (07/20 - 04/21); 1332 cc; 110 kW maximum output; motor code 55282328."}]},
+        {"code": "55263624", "displacement_l": 1.4, "power_kw": 103.0, "fuel": "petrol", "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/309020/", "note": "ADAC technical data for Jeep Compass 1.4 Multiair 140 Limited (11/19 - 07/20); 1368 cc; 103 kW maximum output; motor code 55263624."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/276012/", "note": "ADAC technical data for Jeep Compass 1.4 Multiair 140 Limited (07/17 - 08/18); 1368 cc; 103 kW maximum output; motor code 55263624."}]},
+        {"code": "55263623", "displacement_l": 1.4, "power_kw": 125.0, "fuel": "petrol", "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/309021/", "note": "ADAC technical data for Jeep Compass 1.4 Multiair 170 Limited AWD Automatik (11/19 - 07/20); 1368 cc; 125 kW maximum output; motor code 55263623."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/276005/", "note": "ADAC technical data for Jeep Compass 1.4 Multiair 170 Limited AWD Automatik (07/17 - 08/18); 1368 cc; 125 kW maximum output; motor code 55263623."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -223,6 +311,10 @@
       "years": {"start": 2020, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"code": "46337540", "displacement_l": 1.3, "power_kw": 140.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx-facelift/322633/", "note": "ADAC technical data for Jeep Compass 1.3 T4 PHEV Limited 4xe Automatik (12/21 - 01/24); 1332 cc; 140 kW maximum output; motor code 46337540."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx-facelift/337132/", "note": "ADAC technical data for Jeep Compass 1.3 T4 PHEV Altitude 4xe Automatik (08/24 - 10/25); 1332 cc; 140 kW maximum output; motor code 46337540."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/313866/", "note": "ADAC technical data for Jeep Compass 1.3 T-GDI Plug-In Hybrid Limited 4xe Automatik (07/20 - 04/21); 1332 cc; 140 kW maximum output; motor code 46337540."}]},
+        {"code": "46337540", "displacement_l": 1.3, "power_kw": 177.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx-facelift/320132/", "note": "ADAC technical data for Jeep Compass 1.3 T4 PHEV S 4xe Automatik (04/21 - 01/24); 1332 cc; 177 kW maximum output; motor code 46337540."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx-facelift/337135/", "note": "ADAC technical data for Jeep Compass 1.3 T4 PHEV Summit 4xe Automatik (08/24 - 10/25); 1332 cc; 177 kW maximum output; motor code 46337540."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/313868/", "note": "ADAC technical data for Jeep Compass 1.3 T-GDI Plug-In Hybrid Trailhawk 4xe Automatik (07/20 - 04/21); 1332 cc; 177 kW maximum output; motor code 46337540."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -234,6 +326,9 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "46347813", "displacement_l": 1.5, "power_kw": 96.0, "fuel": "petrol-hybrid", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx-facelift/324059/", "note": "ADAC technical data for Jeep Compass 1.5 GSE T4 48V e-Hybrid S DKG (03/22 - 01/24); 1469 cc; 96 kW maximum output; motor code 46347813."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx-facelift/332246/", "note": "ADAC technical data for Jeep Compass 1.5 GSE T4 48V e-Hybrid Summit DKG (01/24 - 10/25); 1469 cc; 96 kW maximum output; motor code 46347813."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/mx-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -244,6 +339,9 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"code": "ZK03", "power_kw": 157.0, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/3generation/340298/", "note": "ADAC technical data for Jeep Compass Elektro (74 kWh) First Edition (ab 10/25); 157 kW maximum output; motor code ZK03."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -254,6 +352,9 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "HN09", "displacement_l": 1.2, "power_kw": 107.0, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/3generation/340297/", "note": "ADAC technical data for Jeep Compass 1.2 e-Hybrid First Edition DCT6 (ab 10/25); 1199 cc; 107 kW maximum output; motor code HN09."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/compass/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -264,6 +365,10 @@
       "years": {"start": 2007, "end": 2017},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2007, "end": 2017}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23989.shtml", "note": "EPA model year 2007 Compass 2WD lists 2 L displacement."}]},
+        {"code": "World Gas Engine", "displacement_l": 2.4, "power_kw": 128, "fuel": "petrol", "years": {"start": 2007, "end": 2017}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=17585", "note": "US market: first-generation Compass 2.4 dual-VVT four-cylinder; 2360 cc; 172 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Compass 2WD, Compass 4WD, Compass FWD)."},
         {"url": "https://www.cars.com/research/jeep-compass/", "note": "US nameplate and series history."}
@@ -275,6 +380,10 @@
       "years": {"start": 2017, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "power_kw": 149, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26016", "note": "US market: Compass 2.0 turbo; replaces the 2.4 for MY2023; 1995 cc; 200 hp."}]},
+        {"code": "Tigershark MultiAir2", "displacement_l": 2.4, "power_kw": 134, "fuel": "petrol", "years": {"start": 2017, "end": 2022}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=17952", "note": "US market: second-generation Compass 2.4 MultiAir2 four-cylinder; 2360 cc; 180 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Compass 4WD, Compass FWD)."},
         {"url": "https://en.wikipedia.org/wiki/Jeep_Compass", "note": "US nameplate and series history."},
@@ -287,6 +396,9 @@
       "years": {"start": 2021, "end": 2024},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "M", "displacement_l": 3.0, "power_kw": 194.0, "fuel": "diesel", "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/gladiator/jt/319523/", "note": "ADAC technical data for Jeep Gladiator 3.0 V6 Multijet Overland Automatik (02/21 - 05/23); 2987 cc; 194 kW maximum output; motor code M."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/gladiator/jt/328558/", "note": "ADAC technical data for Jeep Gladiator 3.0 V6 Multijet Farout Final Edition Automatik (05/23 - 11/24); 2987 cc; 194 kW maximum output; motor code M."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/gladiator/jt/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -297,6 +409,9 @@
       "years": {"start": 2020, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "Pentastar", "displacement_l": 3.6, "power_kw": 213, "fuel": "petrol", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26089", "note": "US market: Gladiator 3.6 Pentastar V6; 3604 cc; 285 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Gladiator 4WD, Gladiator Pickup 4WD)."},
         {"url": "https://www.cars.com/research/jeep-gladiator/", "note": "US nameplate and series history."}
@@ -308,6 +423,9 @@
       "years": {"start": 2021, "end": 2023},
       "markets": ["us"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "EcoDiesel Gen 3", "displacement_l": 3.0, "power_kw": 194, "fuel": "diesel", "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25104", "note": "US market: Jeep confirms the Gladiator EcoDiesel launch in MY2021 and final FarOut edition in MY2023; 2987 cc; 260 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=21845", "note": "US market: MY2021 Gladiator EcoDiesel customer launch; 2987 cc; 260 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=24124", "note": "US market: MY2023 Gladiator EcoDiesel specification; 2987 cc; 260 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Gladiator EcoDiesel 4WD, Gladiator Rubic EcoDiesel 4WD, Gladiator Rubicon EcoDiesel 4WD)."},
         {"url": "https://www.cars.com/research/jeep-gladiator/", "note": "US nameplate and series history."}
@@ -319,6 +437,13 @@
       "years": {"start": 2001, "end": 2005},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.0, "power_kw": 140.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wj/988548/", "note": "ADAC technical data for Jeep Grand Cherokee 4.0 Laredo Automatik (05/01 - 01/03); 3960 cc; 140 kW maximum output."}]},
+        {"displacement_l": 4.7, "power_kw": 162.0, "fuel": "petrol", "years": {"start": 2001, "end": 2001}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wj/107545/", "note": "ADAC technical data for Jeep Grand Cherokee 4.7 60th Anniversary Automatik (08/01 - 12/01); 4701 cc; 162 kW maximum output."}]},
+        {"displacement_l": 4.7, "power_kw": 164.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wj/106525/", "note": "ADAC technical data for Jeep Grand Cherokee 4.7 Limited Automatik (05/01 - 12/03); 4701 cc; 164 kW maximum output."}]},
+        {"displacement_l": 4.7, "power_kw": 167.0, "fuel": "petrol", "years": {"start": 2003, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wj/997617/", "note": "ADAC technical data for Jeep Grand Cherokee 4.7 Limited Automatik (12/03 - 06/05); 4701 cc; 167 kW maximum output."}]},
+        {"displacement_l": 4.7, "power_kw": 190.0, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wj/108575/", "note": "ADAC technical data for Jeep Grand Cherokee 4.7 High Output Overland Automatik (12/01 - 06/05); 4701 cc; 190 kW maximum output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wj/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -329,6 +454,9 @@
       "years": {"start": 2004, "end": 2005},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 2.7, "power_kw": 120.0, "fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wj/288600/", "note": "ADAC technical data for Jeep Grand Cherokee 2.7 CRD Final Edition Automatik (10/04 - 06/05); 2685 cc; 120 kW maximum output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wj/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -339,6 +467,9 @@
       "years": {"start": 2005, "end": 2010},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "642.980", "displacement_l": 3.0, "power_kw": 160.0, "fuel": "diesel", "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh-facelift/211987/", "note": "ADAC technical data for Jeep Grand Cherokee 3.0 CRD Overland Automatik (10/07 - 12/10); 2987 cc; 160 kW maximum output; motor code 642.980."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh/202578/", "note": "ADAC technical data for Jeep Grand Cherokee 3.0 CRD Limited Automatik (06/05 - 11/06); 2987 cc; 160 kW maximum output; motor code 642.980."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -350,6 +481,12 @@
       "years": {"start": 2005, "end": 2010},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "661", "displacement_l": 4.7, "power_kw": 170.0, "fuel": "petrol", "years": {"start": 2005, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh/203053/", "note": "ADAC technical data for Jeep Grand Cherokee 4.7 Limited Automatik (06/05 - 10/07); 4701 cc; 170 kW maximum output; motor code 661."}]},
+        {"code": "5.7L", "displacement_l": 5.7, "power_kw": 240.0, "fuel": "petrol", "years": {"start": 2005, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh/202576/", "note": "ADAC technical data for Jeep Grand Cherokee 5.7 Limited Automatik (06/05 - 10/07); 5654 cc; 240 kW maximum output; motor code 5.7L."}]},
+        {"code": "5.7L", "displacement_l": 5.7, "power_kw": 259.0, "fuel": "petrol", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh-facelift/216097/", "note": "ADAC technical data for Jeep Grand Cherokee 5.7 V8 Overland Automatik (11/08 - 12/10); 5654 cc; 259 kW maximum output; motor code 5.7L."}]},
+        {"code": "6.1", "displacement_l": 6.1, "power_kw": 313.0, "fuel": "petrol", "years": {"start": 2006, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh-facelift/211988/", "note": "ADAC technical data for Jeep Grand Cherokee SRT-8 Automatik (10/07 - 12/10); 6063 cc; 313 kW maximum output; motor code 6.1."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh/207189/", "note": "ADAC technical data for Jeep Grand Cherokee SRT-8 Automatik (07/06 - 10/07); 6063 cc; 313 kW maximum output; motor code 6.1."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wh/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -361,6 +498,9 @@
       "years": {"start": 2010, "end": 2016},
       "markets": ["eu"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"code": "G", "displacement_l": 3.6, "power_kw": 210.0, "fuel": "flex-fuel", "years": {"start": 2010, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift/236334/", "note": "ADAC technical data for Jeep Grand Cherokee 3.6 V6 Flexfuel Summit Automatik (Benzinbetrieb) (06/13 - 04/16); 3604 cc; 210 kW maximum output; motor code G."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2/227282/", "note": "ADAC technical data for Jeep Grand Cherokee 3.6 V6 Flexfuel Overland Automatik (Benzinbetrieb) (12/10 - 06/13); 3604 cc; 210 kW maximum output; motor code G."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -372,6 +512,12 @@
       "years": {"start": 2010, "end": 2019},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "G", "displacement_l": 3.6, "power_kw": 213.0, "fuel": "petrol", "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/267931/", "note": "ADAC technical data for Jeep Grand Cherokee 3.6 V6 Summit Automatik (01/17 - 08/18); 3604 cc; 213 kW maximum output; motor code G."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift/255056/", "note": "ADAC technical data for Jeep Grand Cherokee 3.6 V6 Summit Automatik (04/16 - 12/16); 3604 cc; 213 kW maximum output; motor code G."}]},
+        {"code": "5.7L", "displacement_l": 5.7, "power_kw": 259.0, "fuel": "petrol", "years": {"start": 2010, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift/236321/", "note": "ADAC technical data for Jeep Grand Cherokee 5.7 V8 Summit Automatik (06/13 - 12/16); 5654 cc; 259 kW maximum output; motor code 5.7L."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2/227283/", "note": "ADAC technical data for Jeep Grand Cherokee 5.7 V8 Overland Automatik (12/10 - 06/13); 5654 cc; 259 kW maximum output; motor code 5.7L."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/267926/", "note": "ADAC technical data for Jeep Grand Cherokee 5.7 V8 Summit Automatik (01/17 - 08/18); 5654 cc; 259 kW maximum output; motor code 5.7L."}]},
+        {"code": "6.2L", "displacement_l": 6.2, "power_kw": 522.0, "fuel": "petrol", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/296862/", "note": "ADAC technical data for Jeep Grand Cherokee 6.2 V8 Trackhawk Automatik (01/19 - 12/19); 6166 cc; 522 kW maximum output; motor code 6.2L."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/288687/", "note": "ADAC technical data for Jeep Grand Cherokee 6.2 V8 Trackhawk Automatik (05/18 - 08/18); 6166 cc; 522 kW maximum output; motor code 6.2L."}]},
+        {"code": "6.4L", "displacement_l": 6.4, "power_kw": 344.0, "fuel": "petrol", "years": {"start": 2012, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift/236322/", "note": "ADAC technical data for Jeep Grand Cherokee 6.4 V8 SRT Automatik (06/13 - 12/16); 6417 cc; 344 kW maximum output; motor code 6.4L."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/267927/", "note": "ADAC technical data for Jeep Grand Cherokee 6.4 V8 SRT Automatik (01/17 - 08/18); 6417 cc; 344 kW maximum output; motor code 6.4L."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2/232923/", "note": "ADAC technical data for Jeep Grand Cherokee 6.4 V8 SRT Automatik (06/12 - 06/13); 6417 cc; 344 kW maximum output; motor code 6.4L."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/296861/", "note": "ADAC technical data for Jeep Grand Cherokee 6.4 V8 SRT Automatik (01/19 - 12/19); 6417 cc; 344 kW maximum output; motor code 6.4L."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -384,6 +530,11 @@
       "years": {"start": 2011, "end": 2021},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "VM63D", "displacement_l": 3.0, "power_kw": 140.0, "fuel": "diesel", "years": {"start": 2011, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift/236323/", "note": "ADAC technical data for Jeep Grand Cherokee 3.0 V6 MultiJet Laredo Automatik (06/13 - 04/15); 2987 cc; 140 kW maximum output; motor code VM63D."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2/228242/", "note": "ADAC technical data for Jeep Grand Cherokee 3.0 V6 CRD Laredo Automatik (05/11 - 06/13); 2987 cc; 140 kW maximum output; motor code VM63D."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/290761/", "note": "ADAC technical data for Jeep Grand Cherokee 3.0 V6 MultiJet Laredo Automatik (04/18 - 01/19); 2987 cc; 140 kW maximum output; motor code VM63D."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/267933/", "note": "ADAC technical data for Jeep Grand Cherokee 3.0 V6 MultiJet Laredo Automatik (01/17 - 04/18); 2987 cc; 140 kW maximum output; motor code VM63D."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift/246230/", "note": "ADAC technical data for Jeep Grand Cherokee 3.0 V6 MultiJet Laredo Automatik (04/15 - 12/16); 2987 cc; 140 kW maximum output; motor code VM63D."}]},
+        {"code": "VM23D", "displacement_l": 3.0, "power_kw": 177.0, "fuel": "diesel", "years": {"start": 2011, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2/228244/", "note": "ADAC technical data for Jeep Grand Cherokee 3.0 V6 CRD Overland Automatik (05/11 - 06/13); 2987 cc; 177 kW maximum output; motor code VM23D."}]},
+        {"code": "VM63D", "displacement_l": 3.0, "power_kw": 184.0, "fuel": "diesel", "years": {"start": 2013, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/309031/", "note": "ADAC technical data for Jeep Grand Cherokee 3.0 V6 MultiJet Summit Automatik (11/19 - 08/21); 2987 cc; 184 kW maximum output; motor code VM63D."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift/236326/", "note": "ADAC technical data for Jeep Grand Cherokee 3.0 V6 MultiJet Summit Automatik (06/13 - 04/15); 2987 cc; 184 kW maximum output; motor code VM63D."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/267923/", "note": "ADAC technical data for Jeep Grand Cherokee 3.0 V6 MultiJet Summit Automatik (01/17 - 04/18); 2987 cc; 184 kW maximum output; motor code VM63D."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift/246233/", "note": "ADAC technical data for Jeep Grand Cherokee 3.0 V6 MultiJet Summit Automatik (04/15 - 12/16); 2987 cc; 184 kW maximum output; motor code VM63D."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wk2-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -396,6 +547,9 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"code": "6", "displacement_l": 2.0, "power_kw": 280.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wl/324916/", "note": "ADAC technical data for Jeep Grand Cherokee 2.0 T-GDI Plug-in-Hybrid Summit Reserve 4xe Automatik (07/22 - 08/24); 1995 cc; 280 kW maximum output; motor code 6."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wl/337139/", "note": "ADAC technical data for Jeep Grand Cherokee 2.0 T-GDI Plug-in-Hybrid Summit Reserve 4xe Automatik (08/24 - 09/26); 1995 cc; 280 kW maximum output; motor code 6."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/grand-cherokee/wl/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -406,6 +560,11 @@
       "years": {"start": 1996, "end": 1998},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.0, "fuel": "petrol", "years": {"start": 1996, "end": 1998}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13149.shtml", "note": "EPA model year 1996 Grand Cherokee 2WD lists 4 L displacement."}]},
+        {"displacement_l": 5.2, "fuel": "petrol", "years": {"start": 1996, "end": 1998}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13206.shtml", "note": "EPA model year 1996 Grand Cherokee 4WD lists 5.2 L displacement."}]},
+        {"displacement_l": 5.9, "fuel": "petrol", "years": {"start": 1998, "end": 1998}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/14746.shtml", "note": "EPA model year 1998 Grand Cherokee 4WD lists 5.9 L displacement."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD)."},
         {"url": "https://www.cars.com/research/jeep-grand_cherokee/", "note": "US nameplate and series history."}
@@ -417,6 +576,11 @@
       "years": {"start": 1999, "end": 2004},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.0, "fuel": "petrol", "years": {"start": 1999, "end": 2004}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/15475.shtml", "note": "EPA model year 1999 Grand Cherokee 2WD lists 4 L displacement."}]},
+        {"code": "PowerTech", "displacement_l": 4.7, "power_kw": 175, "fuel": "petrol", "years": {"start": 1999, "end": 2004}, "source": [{"url": "https://wjbible.com/engine.html", "note": "US market: WJ standard-output PowerTech V8; 4701 cc; 235 hp."}]},
+        {"code": "PowerTech HO", "displacement_l": 4.7, "power_kw": 198, "fuel": "petrol", "years": {"start": 2002, "end": 2004}, "source": [{"url": "https://wjbible.com/misc/manual/04_brochure.pdf", "note": "US market: WJ high-output PowerTech V8; 4701 cc; 265 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD)."},
         {"url": "https://www.cars.com/research/jeep-grand_cherokee/", "note": "US nameplate and series history."}
@@ -428,6 +592,12 @@
       "years": {"start": 2005, "end": 2010},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.7, "fuel": "petrol", "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/21311.shtml", "note": "EPA model year 2005 Grand Cherokee 2WD lists 3.7 L displacement."}]},
+        {"code": "PowerTech", "displacement_l": 4.7, "power_kw": 175, "fuel": "petrol", "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://www.cars.com/research/jeep-grand_cherokee-2005/specs/", "note": "US market: earlier 4.7 PowerTech V8; 4701 cc; 235 hp."}, {"url": "https://www.cars.com/research/jeep-grand_cherokee-2006/specs/", "note": "MY2006 Grand Cherokee specifications list the 235 hp 4.7 V8."}]},
+        {"displacement_l": 5.7, "fuel": "petrol", "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/21419.shtml", "note": "EPA model year 2005 Grand Cherokee 4WD lists 5.7 L displacement."}]},
+        {"displacement_l": 6.1, "fuel": "petrol", "years": {"start": 2006, "end": 2010}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22652.shtml", "note": "EPA model year 2006 Grand Cherokee 4WD lists 6.1 L displacement."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD, Grand Cherokee SRT8 AWD)."},
         {"url": "https://www.cars.com/research/jeep-grand_cherokee/", "note": "US nameplate and series history."}
@@ -439,6 +609,9 @@
       "years": {"start": 2007, "end": 2008},
       "markets": ["us"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "OM642", "displacement_l": 3.0, "power_kw": 160, "fuel": "diesel", "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=5263", "note": "US market: Jeep introduces the Mercedes-built CRD V6 for MY2007; 2987 cc; 215 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=6772", "note": "US market: the MY2008 Grand Cherokee release lists the 3.0 CRD V6 on Limited and Overland; 2987 cc; 215 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD)."},
         {"url": "https://www.cars.com/research/jeep-grand_cherokee/", "note": "US nameplate and series history."}
@@ -450,6 +623,10 @@
       "years": {"start": 2007, "end": 2009},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"code": "PowerTech", "displacement_l": 4.7, "power_kw": 175, "fuel": "flex-fuel", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=5699", "note": "US market: earlier flex-fuel 4.7 PowerTech V8; 4701 cc; 235 hp."}, {"url": "https://www.cars.com/research/jeep-grand_cherokee-2007/specs/", "note": "MY2007 Grand Cherokee specifications list the 235 hp 4.7 V8."}]},
+        {"code": "PowerTech dual-plug", "displacement_l": 4.7, "power_kw": 227, "fuel": "flex-fuel", "years": {"start": 2008, "end": 2009}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=6772", "note": "US market: redesigned dual-plug flex-fuel 4.7 PowerTech V8; 4701 cc; 305 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=9033", "note": "US market: Jeep lists the 4.7 V8 as an available flex-fuel engine for MY2009."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD)."},
         {"url": "https://www.cars.com/research/jeep-grand_cherokee/", "note": "US nameplate and series history."}
@@ -461,6 +638,9 @@
       "years": {"start": 2011, "end": 2015},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 3.6, "fuel": "flex-fuel", "years": {"start": 2011, "end": 2015}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/30186.shtml", "note": "EPA model year 2011 Grand Cherokee 2WD lists 3.6 L displacement."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD)."},
         {"url": "https://www.cars.com/research/jeep-grand_cherokee/", "note": "US nameplate and series history."}
@@ -472,6 +652,13 @@
       "years": {"start": 2011, "end": 2022},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.6, "fuel": "petrol", "years": {"start": 2011, "end": 2011}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/34760.shtml", "note": "EPA model year 2011 Grand Cherokee 2WD lists 3.6 L displacement."}]},
+        {"displacement_l": 3.6, "fuel": "petrol", "years": {"start": 2016, "end": 2022}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/37209.shtml", "note": "EPA model year 2016 Grand Cherokee 2WD lists 3.6 L displacement."}]},
+        {"displacement_l": 5.7, "fuel": "petrol", "years": {"start": 2011, "end": 2021}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/30185.shtml", "note": "EPA model year 2011 Grand Cherokee 2WD lists 5.7 L displacement."}]},
+        {"displacement_l": 6.2, "fuel": "petrol", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/39523.shtml", "note": "EPA model year 2018 Grand Cherokee TrackHawk 4WD lists 6.2 L displacement."}]},
+        {"displacement_l": 6.4, "fuel": "petrol", "years": {"start": 2012, "end": 2021}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/31522.shtml", "note": "EPA model year 2012 Grand Cherokee SRT8 4WD lists 6.4 L displacement."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD, Grand Cherokee SRT 4WD)."},
         {"url": "https://motorillustrated.com/both-the-wk-and-wl-2022-jeep-grand-cherokee-will-be-on-sale-at-the-time/91369/", "note": "US nameplate and series history."},
@@ -484,6 +671,9 @@
       "years": {"start": 2014, "end": 2016},
       "markets": ["us"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "EcoDiesel", "displacement_l": 3.0, "power_kw": 179, "fuel": "diesel", "years": {"start": 2014, "end": 2016}, "source": [{"url": "https://www.auto-brochures.com/makes/Jeep/Grand%20Chrerokee/Jeep_US%20GrandCherokee_2014-1.pdf", "note": "US market: MY2014 brochure lists the VM Motori EcoDiesel V6; 2987 cc; 240 hp."}, {"url": "https://xr793.com/wp-content/uploads/2022/08/2015-Jeep-Grand-Cherokee-v2.pdf", "note": "US market: MY2015 customer brochure lists the EcoDiesel V6; 2987 cc; 240 hp."}, {"url": "https://www.jeep.com/assets/pdf/eBrochure-Jeep_Grand_Cherokee_2016.pdf", "note": "US market: MY2016 customer brochure lists the EcoDiesel V6; 2987 cc; 240 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD)."},
         {"url": "https://www.cars.com/research/jeep-grand_cherokee/", "note": "US nameplate and series history."}
@@ -495,6 +685,9 @@
       "years": {"start": 2018, "end": 2019},
       "markets": ["us"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "EcoDiesel", "displacement_l": 3.0, "power_kw": 179, "fuel": "diesel", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://tflcar.com/2018/06/grand-cherokee-ecodiesel-for-sale/", "note": "US market: dealer availability of the MY2018 EcoDiesel V6 after the certification delay; 2987 cc; 240 hp."}, {"url": "https://wk2jeeps.knoxgeex.com/pdf/2019_wk2_feature_availability.pdf", "note": "US market: the MY2019 Jeep feature guide lists the EcoDiesel V6 on Limited, Overland and Summit; 2987 cc; 240 hp."}, {"url": "https://carbuzz.com/diesel-powered-jeep-grand-cherokee-is-a-fantastic-buy/", "note": "US market: retrospective reporting corroborates actual MY2019 EcoDiesel deliveries; 2987 cc; 240 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD)."},
         {"url": "https://www.cars.com/research/jeep-grand_cherokee/", "note": "US nameplate and series history."}
@@ -506,6 +699,10 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.6, "fuel": "petrol", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/44856.shtml", "note": "EPA model year 2022 Grand Cherokee 2WD lists 3.6 L displacement."}]},
+        {"displacement_l": 5.7, "fuel": "petrol", "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/44674.shtml", "note": "EPA model year 2022 Grand Cherokee 4WD lists 5.7 L displacement."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 2WD, Grand Cherokee 4WD)."},
         {"url": "https://www.cars.com/research/jeep-grand_cherokee/", "note": "US nameplate and series history."}
@@ -517,6 +714,9 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"displacement_l": 2.0, "power_kw": 280, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=23144", "note": "US market: Grand Cherokee 4xe combined output; 1995 cc; 375 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25141", "note": "US market: Grand Cherokee 4xe combined output; 1995 cc; 375 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26336", "note": "US market: Grand Cherokee 4xe combined output; 1995 cc; 375 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee 4xe)."},
         {"url": "https://www.cars.com/research/jeep-grand_cherokee/", "note": "US nameplate and series history."}
@@ -528,6 +728,10 @@
       "years": {"start": 2021, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.6, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/43761.shtml", "note": "EPA model year 2021 Grand Cherokee L 2WD lists 3.6 L displacement."}]},
+        {"displacement_l": 5.7, "fuel": "petrol", "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/43968.shtml", "note": "EPA model year 2021 Grand Cherokee L 4WD lists 5.7 L displacement."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Cherokee L 2WD, Grand Cherokee L 4WD)."},
         {"url": "https://www.cars.com/research/jeep-grand_cherokee_l/", "note": "US nameplate and series history."}
@@ -539,6 +743,11 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "Hurricane HO", "displacement_l": 3.0, "power_kw": 380, "fuel": "petrol", "years": {"start": 2022, "end": 2024}, "source": [{"url": "https://www.caranddriver.com/jeep/grand-wagoneer-2022", "note": "US market: late-production limited-run high-output Hurricane twin-turbo six; 2993 cc; 510 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=23922", "note": "US market: high-output Hurricane twin-turbo six; 2993 cc; 510 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25500", "note": "US market: high-output Hurricane is standard across the MY2024 lineup; 2993 cc; 510 hp."}]},
+        {"code": "Hurricane HO", "displacement_l": 3.0, "power_kw": 403, "fuel": "petrol", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26034", "note": "US market: updated high-output Hurricane twin-turbo six; 2993 cc; 540 hp."}]},
+        {"code": "HEMI", "displacement_l": 6.4, "power_kw": 351, "fuel": "petrol", "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=23922", "note": "US market: Grand Wagoneer 6.4 HEMI V8; 6417 cc; 471 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Wagoneer 2WD, Grand Wagoneer 4WD, Grand Wagoneer L 4WD)."},
         {"url": "https://www.cars.com/research/jeep-grand_wagoneer/", "note": "US nameplate and series history."}
@@ -550,6 +759,11 @@
       "years": {"start": 2002, "end": 2007},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2003, "end": 2005}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/19076.shtml", "note": "EPA model year 2003 Liberty/Cherokee 2WD lists 2.4 L displacement."}]},
+        {"code": "PowerTech", "displacement_l": 2.4, "power_kw": 112, "fuel": "petrol", "years": {"start": 2002, "end": 2002}, "source": [{"url": "https://www.cars.com/research/jeep-liberty-2002/specs/", "note": "US market: Liberty Sport 2.4 four-cylinder; 2429 cc; 150 hp."}]},
+        {"displacement_l": 3.7, "fuel": "petrol", "years": {"start": 2002, "end": 2007}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/18097.shtml", "note": "EPA model year 2002 Liberty 2WD lists 3.7 L displacement."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Liberty 2WD, Liberty 4WD, Liberty/Cherokee 2WD)."},
         {"url": "https://www.cars.com/research/jeep-liberty/", "note": "US nameplate and series history."}
@@ -561,6 +775,9 @@
       "years": {"start": 2005, "end": 2006},
       "markets": ["us"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "2.8 CRD", "displacement_l": 2.8, "power_kw": 119, "fuel": "diesel", "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://www.auto-brochures.com/makes/Jeep/Liberty/Jeep_US%20Liberty_2005.pdf", "note": "US market: Liberty customer brochure lists the 2.8 CRD; 2768 cc; 160 hp."}, {"url": "https://xr793.com/wp-content/uploads/2016/11/2006-Jeep-Liberty.pdf", "note": "The MY2006 US Liberty brochure lists the 160 hp 2.8 CRD."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Liberty/Cherokee 4WD)."},
         {"url": "https://www.cars.com/research/jeep-liberty/", "note": "US nameplate and series history."}
@@ -572,6 +789,9 @@
       "years": {"start": 2008, "end": 2012},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.7, "fuel": "petrol", "years": {"start": 2008, "end": 2012}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/24615.shtml", "note": "EPA model year 2008 Liberty 2WD lists 3.7 L displacement."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Liberty 2WD, Liberty 4WD)."},
         {"url": "https://www.cars.com/research/jeep-liberty/", "note": "US nameplate and series history."}
@@ -583,6 +803,10 @@
       "years": {"start": 2008, "end": 2011},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "BYL", "displacement_l": 2.0, "power_kw": 103.0, "fuel": "diesel", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/patriot/pk/212676/", "note": "ADAC technical data for Jeep Patriot 2.0 CRD Limited (01/08 - 06/10); 1968 cc; 103 kW maximum output; motor code BYL."}]},
+        {"code": "651 925", "displacement_l": 2.1, "power_kw": 120.0, "fuel": "diesel", "years": {"start": 2010, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/patriot/pk/223945/", "note": "ADAC technical data for Jeep Patriot 2.2 CRD Limited (06/10 - 02/11); 2143 cc; 120 kW maximum output; motor code 651 925."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/patriot/pk/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -593,6 +817,9 @@
       "years": {"start": 2008, "end": 2011},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "K", "displacement_l": 2.4, "power_kw": 125.0, "fuel": "petrol", "years": {"start": 2008, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/patriot/pk/212674/", "note": "ADAC technical data for Jeep Patriot 2.4 Limited CVT-Automatik (01/08 - 02/11); 2359 cc; 125 kW maximum output; motor code K."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/patriot/pk/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -603,6 +830,10 @@
       "years": {"start": 2007, "end": 2017},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2007, "end": 2017}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23990.shtml", "note": "EPA model year 2007 Patriot 2WD lists 2 L displacement."}]},
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2007, "end": 2017}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23809.shtml", "note": "EPA model year 2007 Patriot 4WD lists 2.4 L displacement."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Patriot 2WD, Patriot 4WD, Patriot FWD)."},
         {"url": "https://www.cars.com/research/jeep-patriot/", "note": "US nameplate and series history."}
@@ -614,6 +845,13 @@
       "years": {"start": 2014, "end": 2022},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "55260384", "displacement_l": 1.6, "power_kw": 70.0, "fuel": "diesel", "years": {"start": 2017, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu/282994/", "note": "ADAC technical data for Jeep Renegade 1.6 Multijet Sport (03/17 - 08/18); 1598 cc; 70 kW maximum output; motor code 55260384."}]},
+        {"code": "55280444", "displacement_l": 1.6, "power_kw": 88.0, "fuel": "diesel", "years": {"start": 2014, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu/242214/", "note": "ADAC technical data for Jeep Renegade 1.6 Multijet Limited (10/14 - 08/18); 1598 cc; 88 kW maximum output; motor code 55280444."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/308431/", "note": "ADAC technical data for Jeep Renegade 1.6 MultiJet Longitude Automatik (11/19 - 08/20); 1598 cc; 88 kW maximum output; motor code 55280444."}]},
+        {"code": "46346020", "displacement_l": 1.6, "power_kw": 96.0, "fuel": "diesel", "years": {"start": 2021, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/318648/", "note": "ADAC technical data for Jeep Renegade 1.6 MultiJet S (01/21 - 03/22); 1598 cc; 96 kW maximum output; motor code 46346020."}]},
+        {"code": "55284064", "displacement_l": 2.0, "power_kw": 103.0, "fuel": "diesel", "years": {"start": 2014, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu/242216/", "note": "ADAC technical data for Jeep Renegade 2.0 Multijet Limited Active Drive Low Automatik (10/14 - 08/18); 1956 cc; 103 kW maximum output; motor code 55284064."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/308433/", "note": "ADAC technical data for Jeep Renegade 2.0 MultiJet Limited Active Drive Low Automatik (11/19 - 08/20); 1956 cc; 103 kW maximum output; motor code 55284064."}]},
+        {"code": "55283099", "displacement_l": 2.0, "power_kw": 125.0, "fuel": "diesel", "years": {"start": 2014, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu/242210/", "note": "ADAC technical data for Jeep Renegade 2.0 Multijet Trailhawk Active Drive Low Automatik (10/14 - 08/18); 1956 cc; 125 kW maximum output; motor code 55283099."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/308434/", "note": "ADAC technical data for Jeep Renegade 2.0 MultiJet Trailhawk Active Drive Low Automatik (11/19 - 08/20); 1956 cc; 125 kW maximum output; motor code 55283099."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -625,6 +863,14 @@
       "years": {"start": 2014, "end": 2022},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "55282151", "displacement_l": 1.0, "power_kw": 88.0, "fuel": "petrol", "years": {"start": 2018, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/317854/", "note": "ADAC technical data for Jeep Renegade 1.0 T-GDI Limited (10/20 - 03/22); 999 cc; 88 kW maximum output; motor code 55282151."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/293072/", "note": "ADAC technical data for Jeep Renegade 1.0 T-GDI Limited (09/18 - 08/19); 999 cc; 88 kW maximum output; motor code 55282151."}]},
+        {"code": "55282328", "displacement_l": 1.3, "power_kw": 110.0, "fuel": "petrol", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/317857/", "note": "ADAC technical data for Jeep Renegade 1.3 T-GDI S DCT (10/20 - 12/21); 1332 cc; 110 kW maximum output; motor code 55282328."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/293074/", "note": "ADAC technical data for Jeep Renegade 1.3 T-GDI Limited Automatik (09/18 - 08/19); 1332 cc; 110 kW maximum output; motor code 55282328."}]},
+        {"code": "55282328", "displacement_l": 1.3, "power_kw": 132.0, "fuel": "petrol", "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/308429/", "note": "ADAC technical data for Jeep Renegade 1.3 T-GDI Limited Active Drive Automatik (11/19 - 08/20); 1332 cc; 132 kW maximum output; motor code 55282328."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/293075/", "note": "ADAC technical data for Jeep Renegade 1.3 T-GDI Limited Active Drive Automatik (09/18 - 08/19); 1332 cc; 132 kW maximum output; motor code 55282328."}]},
+        {"code": "55263624", "displacement_l": 1.4, "power_kw": 103.0, "fuel": "petrol", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu/242213/", "note": "ADAC technical data for Jeep Renegade 1.4 Multiair Limited (10/14 - 08/18); 1368 cc; 103 kW maximum output; motor code 55263624."}]},
+        {"code": "55263623", "displacement_l": 1.4, "power_kw": 125.0, "fuel": "petrol", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu/242206/", "note": "ADAC technical data for Jeep Renegade 1.4 Multiair Limited Active Drive Automatik (10/14 - 08/18); 1368 cc; 125 kW maximum output; motor code 55263623."}]},
+        {"code": "55263842", "displacement_l": 1.6, "power_kw": 81.0, "fuel": "petrol", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu/242211/", "note": "ADAC technical data for Jeep Renegade 1.6 E-torQ Longitude (10/14 - 08/18); 1598 cc; 81 kW maximum output; motor code 55263842."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -636,6 +882,10 @@
       "years": {"start": 2020, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"code": "46337540", "displacement_l": 1.3, "power_kw": 140.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/313869/", "note": "ADAC technical data for Jeep Renegade 1.3 T4 PHEV Limited 4xe Automatik (07/20 - 02/24); 1332 cc; 140 kW maximum output; motor code 46337540."}]},
+        {"code": "46337540", "displacement_l": 1.3, "power_kw": 177.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/313871/", "note": "ADAC technical data for Jeep Renegade 1.3 T4 PHEV Trailhawk 4xe Automatik (07/20 - 02/24); 1332 cc; 177 kW maximum output; motor code 46337540."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/337234/", "note": "ADAC technical data for Jeep Renegade 1.3 T4 PHEV North Star 4xe Automatik (10/24 - 10/25); 1332 cc; 177 kW maximum output; motor code 46337540."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -646,6 +896,9 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "46347813", "displacement_l": 1.5, "power_kw": 96.0, "fuel": "petrol-hybrid", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/326252/", "note": "ADAC technical data for Jeep Renegade 1.5 GSE T4 48V e-Hybrid S-Edition DKG (09/22 - 02/24); 1469 cc; 96 kW maximum output; motor code 46347813."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/337233/", "note": "ADAC technical data for Jeep Renegade 1.5 GSE T4 48V e-Hybrid North Star DKG (10/24 - 10/25); 1469 cc; 96 kW maximum output; motor code 46347813."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/renegade/bu-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -656,6 +909,9 @@
       "years": {"start": 2015, "end": 2018},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 2.4, "fuel": "flex-fuel", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/36037.shtml", "note": "EPA model year 2015 Renegade 2WD lists 2.4 L displacement."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Renegade 2WD)."},
         {"url": "https://www.cars.com/research/jeep-renegade/", "note": "US nameplate and series history."}
@@ -667,6 +923,11 @@
       "years": {"start": 2015, "end": 2023},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "petrol", "years": {"start": 2019, "end": 2023}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/41303.shtml", "note": "EPA model year 2019 Renegade 2WD lists 1.3 L displacement."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/36124.shtml", "note": "EPA model year 2015 Renegade 2WD lists 1.4 L displacement."}]},
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2015, "end": 2021}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/36108.shtml", "note": "EPA model year 2015 Renegade 4WD lists 2.4 L displacement."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Renegade 2WD, Renegade 4WD, Renegade Trailhawk 4WD)."},
         {"url": "https://www.cars.com/research/jeep-renegade/", "note": "US nameplate and series history."}
@@ -678,6 +939,9 @@
       "years": {"start": 2022, "end": 2023},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "HEMI eTorque", "displacement_l": 5.7, "power_kw": 292, "fuel": "petrol-hybrid", "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=22579", "note": "US market: Jeep rates the Wagoneer V8 fitted with 48 V eTorque at 392 hp; 5654 cc."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=24299", "note": "US market: MY2023 Wagoneer 48 V eTorque specification; 5654 cc; 392 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wagoneer 2WD, Wagoneer 4WD)."},
         {"url": "https://www.cars.com/research/jeep-wagoneer/", "note": "US nameplate and series history."}
@@ -689,6 +953,9 @@
       "years": {"start": 2023, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "Hurricane SO", "displacement_l": 3.0, "power_kw": 313, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=23703", "note": "US market: standard-output Hurricane twin-turbo six introduced for Wagoneer L; 2993 cc; 420 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26032", "note": "US market: standard-output Hurricane twin-turbo six; 2993 cc; 420 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wagoneer 2WD, Wagoneer 4WD, Wagoneer L 2WD)."},
         {"url": "https://www.cars.com/research/jeep-wagoneer/", "note": "US nameplate and series history."}
@@ -700,6 +967,10 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"power_kw": 373, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26584", "note": "US market: Wagoneer S Limited combined output; 500 hp."}]},
+        {"power_kw": 447, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://blog.stellantisnorthamerica.com/2024/05/30/introducing-the-all-new-all-electric-2024-jeep-wagoneer-s-jeep-brands-first-global-battery-electric-suv/", "note": "US market: Wagoneer S Launch Edition combined output; 600 hp."}, {"url": "https://www.jeep.com/wagoneer-s/specs.launch-edition.html", "note": "US market: Wagoneer S Launch Edition combined output; 600 hp."}, {"url": "https://www.caranddriver.com/jeep/wagoneer-s-2025", "note": "US market: MY2025 Launch Edition specifications corroborate the combined rating; 600 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wagoneer S AWD (Falken tire), Wagoneer S AWD (Pirelli tire))."},
         {"url": "https://blog.stellantisnorthamerica.com/2024/05/30/introducing-the-all-new-all-electric-2024-jeep-wagoneer-s-jeep-brands-first-global-battery-electric-suv/", "note": "US nameplate and series history."}
@@ -711,6 +982,11 @@
       "years": {"start": 2001, "end": 2007},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.4, "power_kw": 105.0, "fuel": "petrol", "years": {"start": 2003, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/tj/201561/", "note": "ADAC technical data for Jeep Wrangler Hard Top 2.4 Sport (12/04 - 03/07); 2429 cc; 105 kW maximum output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/tj/111987/", "note": "ADAC technical data for Jeep Wrangler Hard Top 2.4 Sport (01/03 - 12/04); 2429 cc; 105 kW maximum output."}]},
+        {"displacement_l": 2.5, "power_kw": 87.0, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/tj/986597/", "note": "ADAC technical data for Jeep Wrangler 2.5 Sport (07/98 - 01/03); 2464 cc; 87 kW maximum output."}]},
+        {"displacement_l": 4.0, "power_kw": 130.0, "fuel": "petrol", "years": {"start": 2001, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/tj/201565/", "note": "ADAC technical data for Jeep Wrangler Dual Top 4.0 Sahara Automatik (12/04 - 03/07); 3960 cc; 130 kW maximum output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/tj/990192/", "note": "ADAC technical data for Jeep Wrangler 4.0 Sahara (08/99 - 12/04); 3960 cc; 130 kW maximum output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/tj/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -721,6 +997,10 @@
       "years": {"start": 2007, "end": 2018},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "50C", "displacement_l": 2.8, "power_kw": 130.0, "fuel": "diesel", "years": {"start": 2007, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk/216092/", "note": "ADAC technical data for Jeep Wrangler 2.8 CRD Rubicon Automatik (11/08 - 02/11); 2777 cc; 130 kW maximum output; motor code 50C."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk/208504/", "note": "ADAC technical data for Jeep Wrangler 2.8 CRD DPF Rubicon Automatik (04/07 - 11/08); 2777 cc; 130 kW maximum output; motor code 50C."}]},
+        {"code": "VM11D", "displacement_l": 2.8, "power_kw": 147.0, "fuel": "diesel", "years": {"start": 2011, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk-facelift/227288/", "note": "ADAC technical data for Jeep Wrangler 2.8 CRD Rubicon Automatik (02/11 - 09/16); 2777 cc; 147 kW maximum output; motor code VM11D."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk-facelift/283797/", "note": "ADAC technical data for Jeep Wrangler 2.8 CRD Rubicon Automatik (09/16 - 07/18); 2777 cc; 147 kW maximum output; motor code VM11D."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -732,6 +1012,10 @@
       "years": {"start": 2007, "end": 2018},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "G", "displacement_l": 3.6, "power_kw": 209.0, "fuel": "petrol", "years": {"start": 2011, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk-facelift/234274/", "note": "ADAC technical data for Jeep Wrangler 3.6 V6 Sahara Automatik (11/12 - 04/16); 3604 cc; 209 kW maximum output; motor code G."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk-facelift/255057/", "note": "ADAC technical data for Jeep Wrangler 3.6 V6 Rubicon Automatik (04/16 - 01/18); 3604 cc; 209 kW maximum output; motor code G."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk-facelift/229737/", "note": "ADAC technical data for Jeep Wrangler 3.6 V6 Sport Automatik (09/11 - 11/12); 3604 cc; 209 kW maximum output; motor code G."}]},
+        {"code": "3.8", "displacement_l": 3.8, "power_kw": 146.0, "fuel": "petrol", "years": {"start": 2007, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk/208495/", "note": "ADAC technical data for Jeep Wrangler 3.8 Sport (04/07 - 02/11); 3778 cc; 146 kW maximum output; motor code 3.8."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jk/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -743,6 +1027,9 @@
       "years": {"start": 2018, "end": 2020},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "U", "displacement_l": 2.1, "power_kw": 147.0, "fuel": "diesel", "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jl/309040/", "note": "ADAC technical data for Jeep Wrangler 2.2 CRDi Rubicon Automatik (11/19 - 12/20); 2143 cc; 147 kW maximum output; motor code U."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jl/292980/", "note": "ADAC technical data for Jeep Wrangler 2.2 CRDi Rubicon Automatik (08/18 - 08/19); 2143 cc; 147 kW maximum output; motor code U."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jl/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -753,6 +1040,10 @@
       "years": {"start": 2018, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "N", "displacement_l": 2.0, "power_kw": 199.0, "fuel": "petrol", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jl/292982/", "note": "ADAC technical data for Jeep Wrangler 2.0 T-GDI Rubicon Automatik (08/18 - 08/19); 1995 cc; 199 kW maximum output; motor code N."}]},
+        {"code": "N", "displacement_l": 2.0, "power_kw": 200.0, "fuel": "petrol", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jl-facelift/346960/", "note": "ADAC technical data for Jeep Wrangler Unlimited 2.0 T-GDI Rubicon Automatik (08/24 - 09/26); 1995 cc; 200 kW maximum output; motor code N."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jl/319520/", "note": "ADAC technical data for Jeep Wrangler 2.0 T-GDI 80th Anniversary Automatik (02/21 - 03/22); 1995 cc; 200 kW maximum output; motor code N."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jl/309034/", "note": "ADAC technical data for Jeep Wrangler 2.0 T-GDI Rubicon Automatik (11/19 - 12/20); 1995 cc; 200 kW maximum output; motor code N."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jl-facelift/330706/", "note": "ADAC technical data for Jeep Wrangler Unlimited 2.0 T-GDI Rubicon Automatik (11/23 - 08/24); 1995 cc; 200 kW maximum output; motor code N."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jl-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jl/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -764,6 +1055,10 @@
       "years": {"start": 2021, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"displacement_l": 2.0, "power_kw": 280, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2021, "end": 2022}, "source": [{"url": "https://www.media.stellantis.com/de-de/jeep/press/neuer-jeep-wrangler-4xe-von-sofort-an-bestellbar", "note": "Stellantis Germany lists the 2.0 T-GDI Wrangler 4xe with 280 kW combined."}, {"url": "https://www.media.stellantis.com/de-de/jeep/press/jeep-wrangler-4xe-mit-attraktiven-neuen-funktionen-fuer-das-modelljahr-2022", "note": "Stellantis Germany lists the 2.0 T-GDI Wrangler 4xe with 280 kW combined."}]},
+        {"code": "6", "displacement_l": 2.0, "power_kw": 280.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jl-facelift/337145/", "note": "ADAC technical data for Jeep Wrangler Unlimited 2.0 T-GDI Plug-in-Hybrid Rubicon 4xe Automatik (08/24 - 07/25); 1995 cc; 280 kW maximum output; motor code 6."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jl-facelift/330708/", "note": "ADAC technical data for Jeep Wrangler Unlimited 2.0 T-GDI Plug-in-Hybrid Rubicon 4xe Automatik (11/23 - 08/24); 1995 cc; 280 kW maximum output; motor code 6."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/jeep/wrangler/jl-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.media.stellantis.com/de-de/jeep/press/neuer-jeep-wrangler-4xe-von-sofort-an-bestellbar", "note": "Stellantis Germany opened orders for the Wrangler 4xe in 2021."},
@@ -776,6 +1071,11 @@
       "years": {"start": 1997, "end": 2006},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2003, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/19191.shtml", "note": "EPA model year 2003 Wrangler/TJ 4WD lists 2.4 L displacement."}]},
+        {"displacement_l": 2.5, "fuel": "petrol", "years": {"start": 1997, "end": 2002}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/29389.shtml", "note": "EPA model year 1997 Wrangler 4WD lists 2.5 L displacement."}]},
+        {"displacement_l": 4.0, "fuel": "petrol", "years": {"start": 1997, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/29391.shtml", "note": "EPA model year 1997 Wrangler 4WD lists 4 L displacement."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wrangler 4WD, Wrangler/TJ 4WD)."},
         {"url": "https://www.cars.com/research/jeep-wrangler/", "note": "US nameplate and series history."}
@@ -787,6 +1087,10 @@
       "years": {"start": 2007, "end": 2018},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.6, "fuel": "petrol", "years": {"start": 2012, "end": 2018}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/32001.shtml", "note": "EPA model year 2012 Wrangler 4WD lists 3.6 L displacement."}]},
+        {"displacement_l": 3.8, "fuel": "petrol", "years": {"start": 2007, "end": 2011}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23745.shtml", "note": "EPA model year 2007 Wrangler 2WD lists 3.8 L displacement."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wrangler 2WD, Wrangler 4WD, Wrangler Unlimited 4WD)."},
         {"url": "https://www.cars.com/research/jeep-wrangler/", "note": "US nameplate and series history."}
@@ -798,6 +1102,11 @@
       "years": {"start": 2018, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/41763.shtml", "note": "EPA model year 2020 Wrangler 4WD lists 2 L displacement."}]},
+        {"displacement_l": 3.6, "fuel": "petrol", "years": {"start": 2018, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/39685.shtml", "note": "EPA model year 2018 New Wrangler Unlimited 4WD lists 3.6 L displacement."}]},
+        {"code": "HEMI", "displacement_l": 6.4, "power_kw": 350, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26168", "note": "US market: Wrangler Rubicon 392 HEMI V8 including the MY2025 Final Edition; 6417 cc; 470 hp."}, {"url": "https://terrein.nu/wp-content/uploads/2020/11/2021JeepWranglerRubicon392Specs.pdf", "note": "US market: Jeep Rubicon 392 launch technical specifications; 6417 cc; 470 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wrangler 2dr 4WD, Wrangler 4WD, Wrangler 4dr 4WD)."},
         {"url": "https://media.stellantisnorthamerica.com/print.do?id=18667", "note": "US nameplate and series history."},
@@ -810,6 +1119,10 @@
       "years": {"start": 2018, "end": 2023},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 2.0, "fuel": "petrol-hybrid", "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/40092.shtml", "note": "EPA model year 2018 New Wrangler 4WD lists 2 L displacement."}]},
+        {"displacement_l": 3.6, "fuel": "petrol-hybrid", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/41678.shtml", "note": "EPA model year 2020 Wrangler Unlimited 4WD lists 3.6 L displacement."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wrangler 2dr 4WD, Wrangler 4WD, Wrangler 4dr 4WD)."},
         {"url": "https://media.stellantisnorthamerica.com/print.do?id=18667", "note": "US nameplate and series history."},
@@ -822,6 +1135,9 @@
       "years": {"start": 2020, "end": 2023},
       "markets": ["us"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "EcoDiesel Gen 3", "displacement_l": 3.0, "power_kw": 194, "fuel": "diesel", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=24327", "note": "US market: Jeep confirms the Wrangler EcoDiesel launch in MY2020 and final FarOut edition in MY2023; 2987 cc; 260 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=21339", "note": "US market: Jeep MY2020 Wrangler EcoDiesel customer launch; 2987 cc; 260 hp."}, {"url": "https://www.edmunds.com/jeep/wrangler/2023/diesel/features-specs/", "note": "US market: Wrangler four-door diesel specifications; 2987 cc; 260 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wrangler 4dr EcoDiesel 4WD, Wrangler Rubic 4dr EcoDiesel 4WD, Wrangler Unlimited 4WD)."},
         {"url": "https://www.cars.com/research/jeep-wrangler/", "note": "US nameplate and series history."}
@@ -833,6 +1149,9 @@
       "years": {"start": 2021, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"displacement_l": 2.0, "power_kw": 280, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=21962", "note": "US market: Wrangler 4xe combined output; 1995 cc; 375 hp."}, {"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26168", "note": "US market: Wrangler 4xe combined output; 1995 cc; 375 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Wrangler 4dr 4xe)."},
         {"url": "https://www.cars.com/research/jeep-wrangler/", "note": "US nameplate and series history."}
