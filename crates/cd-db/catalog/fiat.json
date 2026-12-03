@@ -5,14 +5,16 @@
     {
       "model": "124 Spider",
       "generation": "NF",
-      "years": {"start": 2016, "end": 2018},
+      "years": {"start": 2016, "end": 2019},
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
-        {"code": "55253268", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 103, "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/124-spider/nf/263626/", "note": "ADAC technical data (11/16–08/18) for Fiat 124 Spider 1.4 Multiair Turbo Lusso Automatik list 1368 cc, code 55253268, 103 kW."}]}
+        {"code": "55253268", "displacement_l": 1.4, "fuel": "petrol", "power_kw": 103, "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/124-spider/nf/263626/", "note": "ADAC technical data (11/16–08/18) for Fiat 124 Spider 1.4 Multiair Turbo Lusso Automatik list 1368 cc, code 55253268, 103 kW."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 103, "years": {"start": 2019, "end": 2019}, "source": [{"url": "https://www.largus.fr/fiche-technique/Fiat/124+Spider/II/2019/Cabriolet+2+Portes/14+MultiAir+140ch+S-Design+Euro+6d-2057928.html", "note": "L’argus documents the French 1368 cc MultiAir S-Design at 103 kW (140 PS) through October 2019."}]}
       ],
       "source": [
-        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/124-spider/nf/", "note": "ADAC German-market series and dated fuel-variant listings."}
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/124-spider/nf/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.largus.fr/fiche-technique/Fiat/124+Spider/II/2019/Cabriolet+2+Portes/14+MultiAir+140ch+S-Design+Euro+6d-2057928.html", "note": "L’argus dates French retail availability through October 2019."}
       ]
     },
     {

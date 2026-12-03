@@ -4285,6 +4285,8 @@ mod tests {
         };
         for (market, model, fuel, year, expected) in [
             (Us, "124 Spider", Petrol, 2020, &[119.0, 122.0][..]),
+            (Eu, "124 Spider", Petrol, 2019, &[103.0]),
+            (Eu, "124 Spider", Petrol, 2020, &[]),
             (Us, "500", Petrol, 2017, &[75.0]),
             (Us, "500", Petrol, 2018, &[101.0]),
             (Us, "500 Abarth", Petrol, 2014, &[119.0]),
