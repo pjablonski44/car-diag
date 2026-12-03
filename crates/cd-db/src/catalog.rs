@@ -1347,6 +1347,8 @@ mod tests {
         }
         for (model, fuel, year, power) in [
             ("IONIQ", Fuel::PetrolPlugInHybrid, 2022, 104.0),
+            ("IONIQ 5", Fuel::Electric, 2024, 448.0),
+            ("IONIQ 5", Fuel::Electric, 2025, 448.0),
             ("IONIQ 5", Fuel::Electric, 2025, 239.0),
             ("IONIQ 9", Fuel::Electric, 2025, 315.0),
             ("ix35 Fuel Cell", Fuel::HydrogenFuelCell, 2015, 100.0),
