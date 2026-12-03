@@ -1,0 +1,1607 @@
+{
+  "version": 1,
+  "make": "Lexus",
+  "entries": [
+    {
+      "model": "CT",
+      "generation": "A10",
+      "years": {"start": 2011, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "2ZR-FXE", "displacement_l": 1.8, "power_kw": 100.0, "fuel": "petrol-hybrid", "years": {"start": 2011, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ct/a10/225765/", "note": "ADAC technical data for Lexus CT 200h Impression Automatik (03/11 - 10/12); 1798 cc; 100 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ct/a10/225764/", "note": "ADAC technical data for Lexus CT 200h Dynamic Automatik (03/11 - 02/12); 1798 cc; 100 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ct/a10/225767/", "note": "ADAC technical data for Lexus CT 200h Executive Automatik (03/11 - 02/14); 1798 cc; 100 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ct/a10/225768/", "note": "ADAC technical data for Lexus CT 200h Automatik (03/11 - 02/14); 1798 cc; 100 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ct/a10-facelift-2/302858/", "note": "ADAC technical data for Lexus CT 200h Automatik (01/19 - 08/19); 1798 cc; 100 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ct/a10-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ct/a10-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ct/a10/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "CT",
+      "generation": "First generation",
+      "years": {"start": 2011, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "2ZR-FXE", "displacement_l": 1.8, "power_kw": 100, "fuel": "petrol-hybrid", "years": {"start": 2011, "end": 2017}, "source": [{"url": "https://pressroom.lexus.com/2017-lexus-ct-200h-hybrid-trailblazer-epa-estimated-42-mpg-combined/", "note": "US CT 200h combined output (134 hp); 1798 cc; 100 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CT 200h)."},
+        {"url": "https://www.cars.com/research/lexus-ct_200h/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "ES",
+      "generation": "XZ1",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "A25A-FXS", "displacement_l": 2.5, "power_kw": 160.0, "fuel": "petrol-hybrid", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/es/xz1/313756/", "note": "ADAC technical data for Lexus ES 300h Luxury Automatik (11/19 - 08/21); 2487 cc; 160 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/es/xz1/297093/", "note": "ADAC technical data for Lexus ES 300h Luxury Automatik (03/19 - 11/19); 2487 cc; 160 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/es/xz1/313755/", "note": "ADAC technical data for Lexus ES 300h F Sport Automatik (11/19 - 08/21); 2487 cc; 160 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/es/xz1/297092/", "note": "ADAC technical data for Lexus ES 300h F Sport Automatik (03/19 - 11/19); 2487 cc; 160 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/es/xz1-facelift/339413/", "note": "ADAC technical data for Lexus ES 300h Business Automatik (09/24 - 08/26); 2487 cc; 160 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/es/xz1-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/es/xz1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "ES",
+      "generation": "Second generation",
+      "years": {"start": 1996, "end": 1996},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 1996, "end": 1996}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12738.shtml", "note": "EPA model year 1996 ES 300 lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ES 300)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "ES",
+      "generation": "Third generation",
+      "years": {"start": 1997, "end": 2001},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 1997, "end": 2001}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13478.shtml", "note": "EPA model year 1997 ES 300 lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/16651.shtml", "note": "EPA model year 2001 ES 300 lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ES 300)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "ES",
+      "generation": "Fourth generation",
+      "years": {"start": 2002, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 2002, "end": 2003}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/17711.shtml", "note": "EPA model year 2002 ES 300 lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/18675.shtml", "note": "EPA model year 2003 ES 300 lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.3, "fuel": "petrol", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/19769.shtml", "note": "EPA model year 2004 ES 330 lists 3.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/21976.shtml", "note": "EPA model year 2006 ES 330 lists 3.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ES 300, ES 330)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "ES",
+      "generation": "Fifth generation",
+      "years": {"start": 2007, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "2GR-FE", "displacement_l": 3.5, "power_kw": 203, "fuel": "petrol", "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://pressroom.lexus.com/2010-lexus-es-350-debuts-new-styling-luxury-features-and-electronics/", "note": "US ES 350 V6 (272 hp); 3456 cc; 203 kW."}]},
+        {"code": "2GR-FE", "displacement_l": 3.5, "power_kw": 200, "fuel": "petrol", "years": {"start": 2011, "end": 2012}, "source": [{"url": "https://pressroom.lexus.com/2012-lexus-es350-luxury-fuel/", "note": "US ES 350 V6 (268 hp); 3456 cc; 200 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ES 350)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "ES",
+      "generation": "Sixth generation",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "2GR-FE", "displacement_l": 3.5, "power_kw": 200, "fuel": "petrol", "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://pressroom.lexus.com/2018-lexus-es-350-standard-luxury-comfort/", "note": "US ES 350 V6 (268 hp); 3456 cc; 200 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ES 350)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "ES",
+      "generation": "Sixth generation",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "2AR-FXE", "displacement_l": 2.5, "power_kw": 149, "fuel": "petrol-hybrid", "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://pressroom.lexus.com/2018-lexus-es-300h-hits-mark-efficiency-luxury/", "note": "US ES 300h combined output (200 hp); 2494 cc; 149 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ES 300h)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "ES",
+      "generation": "Seventh generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "A25A-FKS", "displacement_l": 2.5, "power_kw": 151, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/vehicle/2025-lexus-es/", "note": "US ES 250 AWD (203 hp); 2487 cc; 151 kW."}]},
+        {"code": "2GR-FKS", "displacement_l": 3.5, "power_kw": 225, "fuel": "petrol", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/pricing-epa-mileage-figures-announced-for-all-new-seventh-generation-lexus-es-sedan/", "note": "US ES 350 (302 hp); 3456 cc; 225 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ES 250 AWD, ES 350, ES 350 F Sport)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "ES",
+      "generation": "Seventh generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "A25A-FXS", "displacement_l": 2.5, "power_kw": 160, "fuel": "petrol-hybrid", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/pricing-epa-mileage-figures-announced-for-all-new-seventh-generation-lexus-es-sedan/", "note": "US ES 300h combined output (215 hp); 2487 cc; 160 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ES 300h)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "S16",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "2JZ-GE", "displacement_l": 3.0, "power_kw": 161, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://media.lexus.co.uk/lexus-gs430-gs300-the-appeal-of-the-drivers-car/", "note": "GS 300 straight-six; 2997 cc; 161 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s16/985479/", "note": "ADAC technical data for Lexus GS 300 Automatik (11/00 - 06/05); 2997 cc; 161 kW."}]},
+        {"code": "3UZ-FE", "displacement_l": 4.3, "power_kw": 208, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://media.lexus.co.uk/lexus-gs430-gs300-the-appeal-of-the-drivers-car/", "note": "GS 430 V8; 4293 cc; 208 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s16/107620/", "note": "ADAC technical data for Lexus GS 430 Automatik (11/00 - 06/05); 4293 cc; 208 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s16/993347/", "note": "ADAC technical data for Lexus GS 430 Automatik (11/00 - 09/01); 4293 cc; 208 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s16/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "S19",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "1UR-FSE", "displacement_l": 4.6, "power_kw": 255.0, "fuel": "petrol", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19-facelift/212286/", "note": "ADAC technical data for Lexus GS 460 Luxury Automatik (01/08 - 03/10); 4608 cc; 255 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19-facelift/212285/", "note": "ADAC technical data for Lexus GS 460 Automatik (01/08 - 03/10); 4608 cc; 255 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19-facelift-2/222869/", "note": "ADAC technical data for Lexus GS 460 Luxury Automatik (03/10 - 11/10); 4608 cc; 255 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19-facelift-2/222868/", "note": "ADAC technical data for Lexus GS 460 Automatik (03/10 - 11/10); 4608 cc; 255 kW."}]},
+        {"code": "3GR-FSE", "displacement_l": 3.0, "power_kw": 183.0, "fuel": "petrol", "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://media.lexus.co.uk/vehicles/gs-300-430-460-archive-2005/", "note": "European GS 300 V6; 2995 cc; 183 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19/202445/", "note": "ADAC technical data for Lexus GS 300 Luxury Automatik (06/05 - 01/08); 2995 cc; 183 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19/202444/", "note": "ADAC technical data for Lexus GS 300 Executive Automatik (06/05 - 01/08); 2995 cc; 183 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19/200669/", "note": "ADAC technical data for Lexus GS 300 Automatik (06/05 - 01/08); 2995 cc; 183 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19-facelift-2/222865/", "note": "ADAC technical data for Lexus GS 300 Automatik (03/10 - 11/10); 2995 cc; 183 kW."}]},
+        {"code": "3UZ-FE", "displacement_l": 4.3, "power_kw": 208, "fuel": "petrol", "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://media.lexus.co.uk/vehicles/gs-300-430-460-archive-2005/", "note": "European GS 430 V8; 4293 cc; 208 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19/202446/", "note": "ADAC technical data for Lexus GS 430 Luxury Automatik (06/05 - 01/08); 4293 cc; 208 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19/200670/", "note": "ADAC technical data for Lexus GS 430 Automatik (06/05 - 01/08); 4293 cc; 208 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "S19",
+      "years": {"start": 2006, "end": 2012},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "2GR-FSE", "displacement_l": 3.5, "power_kw": 254.0, "fuel": "petrol-hybrid", "years": {"start": 2006, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19/206770/", "note": "ADAC technical data for Lexus GS 450h Luxury Automatik (05/06 - 01/08); 3456 cc; 254 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19/205202/", "note": "ADAC technical data for Lexus GS 450h Automatik (05/06 - 01/08); 3456 cc; 254 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19-facelift/212288/", "note": "ADAC technical data for Lexus GS 450h Luxury Automatik (01/08 - 03/10); 3456 cc; 254 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19-facelift/212287/", "note": "ADAC technical data for Lexus GS 450h Automatik (01/08 - 03/10); 3456 cc; 254 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19-facelift-2/222870/", "note": "ADAC technical data for Lexus GS 450h Automatik (03/10 - 11/10); 3456 cc; 254 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/s19/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "L10",
+      "years": {"start": 2012, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "4GR-FSE", "displacement_l": 2.5, "power_kw": 154, "fuel": "petrol", "years": {"start": 2012, "end": 2013}, "source": [{"url": "https://newsroom.lexus.eu/2011-the-new-lexus-gs-2012-engines-and-transmissions/", "note": "European GS 250 V6; 2499 cc; 154 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "L10",
+      "years": {"start": 2012, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "2GR-FXE", "displacement_l": 3.5, "power_kw": 254.0, "fuel": "petrol-hybrid", "years": {"start": 2012, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10/232998/", "note": "ADAC technical data for Lexus GS 450h Luxury Automatik (06/12 - 09/15); 3456 cc; 254 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10/232997/", "note": "ADAC technical data for Lexus GS 450h F Sport Automatik (06/12 - 09/15); 3456 cc; 254 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10/232996/", "note": "ADAC technical data for Lexus GS 450h Executive Automatik (06/12 - 09/15); 3456 cc; 254 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10/232995/", "note": "ADAC technical data for Lexus GS 450h Automatik (06/12 - 09/15); 3456 cc; 254 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10-facelift/250728/", "note": "ADAC technical data for Lexus GS 450h Automatik (08/15 - 08/18); 3456 cc; 254 kW."}]},
+        {"code": "2AR-FSE", "displacement_l": 2.5, "power_kw": 164.0, "fuel": "petrol-hybrid", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10/239490/", "note": "ADAC technical data for Lexus GS 300h Luxury Automatik (01/14 - 09/15); 2494 cc; 164 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10/239489/", "note": "ADAC technical data for Lexus GS 300h F Sport Automatik (01/14 - 09/15); 2494 cc; 164 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10/239488/", "note": "ADAC technical data for Lexus GS 300h Executive Automatik (01/14 - 09/15); 2494 cc; 164 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10/239487/", "note": "ADAC technical data for Lexus GS 300h Automatik (01/14 - 09/15); 2494 cc; 164 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10-facelift/250724/", "note": "ADAC technical data for Lexus GS 300h Automatik (08/15 - 08/18); 2494 cc; 164 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "L10",
+      "years": {"start": 2016, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "8AR-FTS", "displacement_l": 2.0, "power_kw": 180, "fuel": "petrol", "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://newsroom.lexus.eu/press-kit---lexus-gs/", "note": "European GS 200t turbo; 1998 cc; 180 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10-facelift/264808/", "note": "ADAC technical data for Lexus GS 200t Luxury Automatik (11/16 - 05/18); 1998 cc; 180 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10-facelift/264807/", "note": "ADAC technical data for Lexus GS 200t F Sport Automatik (11/16 - 05/18); 1998 cc; 180 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10-facelift/264806/", "note": "ADAC technical data for Lexus GS 200t Executive Automatik (11/16 - 05/18); 1998 cc; 180 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10-facelift/264805/", "note": "ADAC technical data for Lexus GS 200t Automatik (11/16 - 05/18); 1998 cc; 180 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/gs/l10-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12833.shtml", "note": "EPA model year 1996 GS 300 lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/13571.shtml", "note": "EPA model year 1997 GS 300 lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GS 300)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "Second generation",
+      "years": {"start": 1998, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 1998, "end": 2005}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/14326.shtml", "note": "EPA model year 1998 GS 300/GS 400 lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20894.shtml", "note": "EPA model year 2005 GS 300/GS 430 lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 4.0, "fuel": "petrol", "years": {"start": 1998, "end": 2000}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/14327.shtml", "note": "EPA model year 1998 GS 300/GS 400 lists 4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/15921.shtml", "note": "EPA model year 2000 GS 300/GS 400 lists 4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 4.3, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/16786.shtml", "note": "EPA model year 2001 GS 300/GS 430 lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20895.shtml", "note": "EPA model year 2005 GS 300/GS 430 lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GS 300/GS 400, GS 300/GS 430)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "Third generation",
+      "years": {"start": 2006, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "2GR-FSE", "displacement_l": 3.5, "power_kw": 226, "fuel": "petrol", "years": {"start": 2007, "end": 2011}, "source": [{"url": "https://pressroom.lexus.com/2010-gs-sedans-receive-technology-updates/", "note": "US GS 350 V6 (303 hp); 3456 cc; 226 kW."}]},
+        {"code": "1UR-FSE", "displacement_l": 4.6, "power_kw": 255, "fuel": "petrol", "years": {"start": 2008, "end": 2011}, "source": [{"url": "https://pressroom.lexus.com/2010-gs-sedans-receive-technology-updates/", "note": "US GS 460 V8 (342 hp); 4608 cc; 255 kW."}]},
+        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/21977.shtml", "note": "EPA model year 2006 GS 300 4WD lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 4.3, "fuel": "petrol", "years": {"start": 2006, "end": 2007}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/21979.shtml", "note": "EPA model year 2006 GS 300/GS 430 lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23582.shtml", "note": "EPA model year 2007 GS 430 lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GS 300 4WD, GS 300/GS 430, GS 350)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "Third generation",
+      "years": {"start": 2007, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "2GR-FSE", "displacement_l": 3.5, "power_kw": 254, "fuel": "petrol-hybrid", "years": {"start": 2007, "end": 2011}, "source": [{"url": "https://pressroom.lexus.com/gs-450h-offers-v8-like-performance-with-low-emissions/", "note": "US GS 450h combined output (340 hp); 3456 cc; 254 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GS 450h)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "Fourth generation",
+      "years": {"start": 2013, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "2GR-FSE", "displacement_l": 3.5, "power_kw": 228, "fuel": "petrol", "years": {"start": 2013, "end": 2015}, "source": [{"url": "https://pressroom.lexus.com/lexus-allnew-2013-gs350-august2012/", "note": "US GS 350 V6 (306 hp); 3456 cc; 228 kW."}]},
+        {"code": "2GR-FKS", "displacement_l": 3.5, "power_kw": 232, "fuel": "petrol", "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://pressroom.lexus.com/luxury-handling-sharper-edge-the-2018-lexus-gs/", "note": "US GS 350 V6 (311 hp); 3456 cc; 232 kW."}]},
+        {"code": "8AR-FTS", "displacement_l": 2.0, "power_kw": 180, "fuel": "petrol", "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://pressroom.lexus.com/luxury-handling-sharper-edge-the-2018-lexus-gs/", "note": "US GS 200t / GS 300 turbo (241 hp); 1998 cc; 180 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GS 200t, GS 200t F Sport, GS 300)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GS",
+      "generation": "Fourth generation",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "2GR-FXE", "displacement_l": 3.5, "power_kw": 252, "fuel": "petrol-hybrid", "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://pressroom.lexus.com/lexus-2013-gs450h-august2012/", "note": "US GS 450h combined output (338 hp); 3456 cc; 252 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GS 450h)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GS F",
+      "generation": "L10",
+      "years": {"start": 2016, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "2UR-GSE", "displacement_l": 5.0, "power_kw": 351, "fuel": "petrol", "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://media.lexus.co.uk/wp-content/uploads/sites/3/2021/06/1502794419170814MLEXUSGSFTECHNICALSPECIFICATIONS.pdf", "note": "GS F naturally aspirated V8; 4969 cc; 351 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/test/lexus-gs-f-v8/technische-daten/", "note": "The German GS F road test documents the production V8 model."},
+        {"url": "https://newsroom.lexus.eu/2018-lexus-celebrates-the-10th-anniversary-of-its-f-marque/", "note": "Lexus Europe confirms the GS F in its 2018 performance range."}
+      ]
+    },
+    {
+      "model": "GS F",
+      "generation": "First generation",
+      "years": {"start": 2016, "end": 2020},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "2UR-GSE", "displacement_l": 5.0, "power_kw": 348, "fuel": "petrol", "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://pressroom.lexus.com/2018-lexus-gs-f-rips-around-track-pure-lexus-luxury/", "note": "US GS F V8 (467 hp); 4969 cc; 348 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GS F)."},
+        {"url": "https://www.cars.com/research/lexus-gs_f/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GX",
+      "generation": "First generation",
+      "years": {"start": 2003, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.7, "fuel": "petrol", "years": {"start": 2003, "end": 2009}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/19200.shtml", "note": "EPA model year 2003 GX 470 lists 4.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/26190.shtml", "note": "EPA model year 2009 GX 470 lists 4.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GX 470)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GX",
+      "generation": "Second generation",
+      "years": {"start": 2010, "end": 2023},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "1UR-FE", "displacement_l": 4.6, "power_kw": 224, "fuel": "petrol", "years": {"start": 2010, "end": 2023}, "source": [{"url": "https://pressroom.lexus.com/lexus-introduces-second-generation-gx-460-luxury-suv-for-2010/", "note": "US GX 460 V8 (301 hp); 4608 cc; 224 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GX 460)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GX",
+      "generation": "Third generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "V35A-FTS", "displacement_l": 3.4, "power_kw": 260, "fuel": "petrol", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/lexus-gx-rides-high-into-2025-on-and-off-the-trails/", "note": "US GX 550 twin-turbo V6 (349 hp); 3445 cc; 260 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GX 550)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "HS",
+      "generation": "First generation",
+      "years": {"start": 2010, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "2AZ-FXE", "displacement_l": 2.4, "power_kw": 139, "fuel": "petrol-hybrid", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://pressroom.lexus.com/2012-lexus-hs-250h-product-specs/", "note": "US HS 250h combined output (187 hp); 2362 cc; 139 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. HS 250h)."},
+        {"url": "https://www.cars.com/research/lexus-hs_250h/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "IS",
+      "generation": "XE1",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "1G-FE", "displacement_l": 2.0, "power_kw": 114, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://media.lexus.co.uk/lexus-announces-pricing-of-the-much-awaited-is300-and-enhanced-specification-for-is200/", "note": "IS 200 straight-six; 1988 cc; 114 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe1/989385/", "note": "ADAC technical data for Lexus IS 200 Sport Automatik (04/99 - 10/01); 1988 cc; 114 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe1/989384/", "note": "ADAC technical data for Lexus IS 200 Sport (04/99 - 10/01); 1988 cc; 114 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe1/989383/", "note": "ADAC technical data for Lexus IS 200 Automatik (04/99 - 11/05); 1988 cc; 114 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe1/989376/", "note": "ADAC technical data for Lexus IS 200 (04/99 - 11/05); 1988 cc; 114 kW."}]},
+        {"code": "2JZ-GE", "displacement_l": 3.0, "power_kw": 157, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://media.lexus.co.uk/vehicles/is-300-archive-2001/", "note": "IS 300 straight-six; 2997 cc; 157 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe1/108213/", "note": "ADAC technical data for Lexus IS 300 Automatik (10/01 - 11/05); 2997 cc; 157 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "IS",
+      "generation": "XE2",
+      "years": {"start": 2005, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"code": "2AD-FHV", "displacement_l": 2.2, "power_kw": 130.0, "fuel": "diesel", "years": {"start": 2005, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2/204902/", "note": "ADAC technical data for Lexus IS 220d DPF Luxury (12/05 - 11/08); 2231 cc; 130 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2/204901/", "note": "ADAC technical data for Lexus IS 220d DPF Sport (12/05 - 11/08); 2231 cc; 130 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2/203912/", "note": "ADAC technical data for Lexus IS 220d DPF (12/05 - 11/08); 2231 cc; 130 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2-facelift/216659/", "note": "ADAC technical data for Lexus IS 220d Luxury (11/08 - 11/10); 2231 cc; 130 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2-facelift/221860/", "note": "ADAC technical data for Lexus IS 220d F Sport (01/10 - 11/10); 2231 cc; 130 kW."}]},
+        {"code": "2AD-FTV", "displacement_l": 2.2, "power_kw": 110.0, "fuel": "diesel", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2-facelift-2/226220/", "note": "ADAC technical data for Lexus IS 200d Luxury (11/10 - 06/13); 2231 cc; 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2-facelift-2/226218/", "note": "ADAC technical data for Lexus IS 200d F Sport (11/10 - 06/13); 2231 cc; 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2-facelift-2/226216/", "note": "ADAC technical data for Lexus IS 200d Executive (11/10 - 06/13); 2231 cc; 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2-facelift-2/226214/", "note": "ADAC technical data for Lexus IS 200d (11/10 - 06/13); 2231 cc; 110 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "IS",
+      "generation": "XE2",
+      "years": {"start": 2005, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "4GR-FSE", "displacement_l": 2.5, "power_kw": 153.0, "fuel": "petrol", "years": {"start": 2005, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2/204900/", "note": "ADAC technical data for Lexus IS 250 Luxury Automatik (12/05 - 11/08); 2500 cc; 153 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2/204898/", "note": "ADAC technical data for Lexus IS 250 Luxury (12/05 - 11/08); 2500 cc; 153 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2/204899/", "note": "ADAC technical data for Lexus IS 250 Sport Automatik (12/05 - 11/08); 2500 cc; 153 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2/204897/", "note": "ADAC technical data for Lexus IS 250 Sport (12/05 - 11/08); 2500 cc; 153 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2-facelift/221859/", "note": "ADAC technical data for Lexus IS 250 F Sport Automatik (01/10 - 11/10); 2500 cc; 153 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "IS",
+      "generation": "XE3",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "8AR-FTS", "displacement_l": 2.0, "power_kw": 180.0, "fuel": "petrol", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3/251022/", "note": "ADAC technical data for Lexus IS 200t Luxury Automatik (11/15 - 12/16); 1998 cc; 180 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3/251021/", "note": "ADAC technical data for Lexus IS 200t F Sport Automatik (11/15 - 12/16); 1998 cc; 180 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3/251020/", "note": "ADAC technical data for Lexus IS 200t Executive Automatik (11/15 - 12/16); 1998 cc; 180 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3/251019/", "note": "ADAC technical data for Lexus IS 200t Automatik (11/15 - 12/16); 1998 cc; 180 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3-facelift/266552/", "note": "ADAC technical data for Lexus IS 200t Automatik (12/16 - 05/18); 1998 cc; 180 kW."}]},
+        {"code": "4GR-FSE", "displacement_l": 2.5, "power_kw": 153.0, "fuel": "petrol", "years": {"start": 2013, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3/237399/", "note": "ADAC technical data for Lexus IS 250 Luxury Automatik (06/13 - 03/15); 2500 cc; 153 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3/237398/", "note": "ADAC technical data for Lexus IS 250 F Sport Automatik (06/13 - 03/15); 2500 cc; 153 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3/237393/", "note": "ADAC technical data for Lexus IS 250 Executive Automatik (06/13 - 03/15); 2500 cc; 153 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3/237396/", "note": "ADAC technical data for Lexus IS 250 Automatik (06/13 - 03/15); 2500 cc; 153 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "IS",
+      "generation": "XE3",
+      "years": {"start": 2013, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "2AR-FSE", "displacement_l": 2.5, "power_kw": 164.0, "fuel": "petrol-hybrid", "years": {"start": 2013, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3/237395/", "note": "ADAC technical data for Lexus IS 300h Luxury Automatik (06/13 - 09/15); 2494 cc; 164 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3/237397/", "note": "ADAC technical data for Lexus IS 300h Executive Automatik (06/13 - 09/15); 2494 cc; 164 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3/237392/", "note": "ADAC technical data for Lexus IS 300h Automatik (06/13 - 09/15); 2494 cc; 164 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3/237394/", "note": "ADAC technical data for Lexus IS 300h F Sport Automatik (06/13 - 09/15); 2494 cc; 164 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3-facelift/304477/", "note": "ADAC technical data for Lexus IS 300h Automatik (09/19 - 09/21); 2494 cc; 164 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/is/xe3/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "IS",
+      "generation": "First generation",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "2JZ-GE", "displacement_l": 3.0, "power_kw": 160, "fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://pressroom.lexus.com/album/2001-2005-lexus-is-300-first-1st-generation/", "note": "US IS 300 straight-six (215 hp); 2997 cc; 160 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. IS 300)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "IS",
+      "generation": "Second generation",
+      "years": {"start": 2006, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "4GR-FSE", "displacement_l": 2.5, "power_kw": 152, "fuel": "petrol", "years": {"start": 2006, "end": 2013}, "source": [{"url": "https://pressroom.lexus.com/fun-drive-lexus-is-sport-sedan-2013/", "note": "US IS 250 V6 (204 hp); 2499 cc; 152 kW."}]},
+        {"code": "2GR-FSE", "displacement_l": 3.5, "power_kw": 228, "fuel": "petrol", "years": {"start": 2006, "end": 2013}, "source": [{"url": "https://pressroom.lexus.com/fun-drive-lexus-is-sport-sedan-2013/", "note": "US IS 350 V6 (306 hp); 3456 cc; 228 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. IS 250, IS 250 AWD, IS 250/IS 250C)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "IS",
+      "generation": "Third generation",
+      "years": {"start": 2014, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "4GR-FSE", "displacement_l": 2.5, "power_kw": 152, "fuel": "petrol", "years": {"start": 2014, "end": 2015}, "source": [{"url": "https://pressroom.lexus.com/2015-lexus-is-250-350-product-specs/", "note": "US IS 250 V6 (204 hp); 2499 cc; 152 kW."}]},
+        {"code": "2GR-FSE", "displacement_l": 3.5, "power_kw": 228, "fuel": "petrol", "years": {"start": 2014, "end": 2017}, "source": [{"url": "https://pressroom.lexus.com/lexus-restyles-2017-is350-is200-sedan-bolsters-safety-tech/", "note": "US IS 350 V6 (306 hp); 3456 cc; 228 kW."}]},
+        {"code": "2GR-FSE", "displacement_l": 3.5, "power_kw": 190, "fuel": "petrol", "years": {"start": 2016, "end": 2017}, "source": [{"url": "https://pressroom.lexus.com/lexus-restyles-2017-is350-is200-sedan-bolsters-safety-tech/", "note": "US IS 300 AWD V6 (255 hp); 3456 cc; 190 kW."}]},
+        {"code": "8AR-FTS", "displacement_l": 2.0, "power_kw": 180, "fuel": "petrol", "years": {"start": 2016, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/2025-lexus-is-a-silver-anniversary-with-flare/", "note": "US IS 200t / IS 300 turbo (241 hp); 1998 cc; 180 kW."}]},
+        {"code": "2GR-FKS", "displacement_l": 3.5, "power_kw": 194, "fuel": "petrol", "years": {"start": 2018, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/lexus-2018-is-sporty-design-exhilarating-ride/", "note": "US IS 300 AWD V6 (260 hp); 3456 cc; 194 kW."}]},
+        {"code": "2GR-FKS", "displacement_l": 3.5, "power_kw": 232, "fuel": "petrol", "years": {"start": 2018, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/lexus-2018-is-sporty-design-exhilarating-ride/", "note": "US IS 350 V6 (311 hp); 3456 cc; 232 kW."}]},
+        {"code": "2UR-GSE", "displacement_l": 5.0, "power_kw": 352, "fuel": "petrol", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/2022-lexus-is-500-f-sport-performance-the-is-sports-sedan-unleashed/", "note": "US IS 500 V8 (472 hp); 4969 cc; 352 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. IS 200t, IS 250, IS 250 AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "IS C",
+      "generation": "First generation",
+      "years": {"start": 2010, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "4GR-FSE", "displacement_l": 2.5, "power_kw": 152, "fuel": "petrol", "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://pressroom.lexus.com/lexus-is-convertible-presents-stylish-performance-and-uncompromised-ride-quality/", "note": "US IS 250C (204 hp); 2499 cc; 152 kW."}]},
+        {"code": "2GR-FSE", "displacement_l": 3.5, "power_kw": 228, "fuel": "petrol", "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://pressroom.lexus.com/lexus-is-convertible-presents-stylish-performance-and-uncompromised-ride-quality/", "note": "US IS 350C (306 hp); 3456 cc; 228 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA groups the 2010–2013 IS 250C and IS 350C with their sedan counterparts."},
+        {"url": "https://pressroom.lexus.com/2015-lexus-is-250c-350c-product-specs/", "note": "US nameplate and series history."},
+        {"url": "https://pressroom.lexus.com/2015-lexus-isc-double-life/", "note": "Lexus identifies the US IS retractable-hardtop range."}
+      ]
+    },
+    {
+      "model": "IS F",
+      "generation": "First generation",
+      "years": {"start": 2008, "end": 2014},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "2UR-GSE", "displacement_l": 5.0, "power_kw": 310, "fuel": "petrol", "years": {"start": 2008, "end": 2014}, "source": [{"url": "https://pressroom.lexus.com/2014-lexus-is-f-sedan-thrilling-driving-experience/", "note": "US IS F V8 (416 hp); 4969 cc; 310 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. IS F)."},
+        {"url": "https://www.cars.com/research/lexus-is_f/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LBX",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "M15A-FXE", "displacement_l": 1.5, "power_kw": 100, "fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://newsroom.lexus.eu/dynamic-press-launch-of-the-all-new-lexus-lbx/", "note": "European LBX 1.5 three-cylinder full hybrid, 136 DIN hp combined for FWD and optional E-Four AWD; not the petrol-engine rating; 1490 cc; 100 kW."}, {"url": "https://newsroom.lexus.eu/download/796dfc76-3999-4c22-b80c-9d0682ef4599/lbxdplcarspecifications.pdf", "note": "Lexus European technical specifications distinguish the 67 kW petrol engine, 69 kW front motor and 4.7 kW E-Four rear motor from the 100 kW system; 1490 cc; 100 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lbx/1generation/328966/", "note": "ADAC identifies the M15A-FXE engine in the European LBX e-CVT; 1490 cc; 100 kW."}, {"url": "https://www.lexus-polska.pl/discover-lexus/news/2025/limitowana-wersja-vibrant-edition-debiutuje-w-gamie-lexusa-lbx", "note": "Lexus Poland confirms the 136 DIN hp hybrid for the 2025 LBX Vibrant Edition; 1490 cc; 100 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lbx/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "LC",
+      "generation": "Z10",
+      "years": {"start": 2017, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "2UR-GSE", "displacement_l": 5.0, "power_kw": 351.0, "fuel": "petrol", "years": {"start": 2017, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lc/z10/269131/", "note": "ADAC technical data for Lexus LC Coupé 500 Automatik (06/17 - 08/18); 4969 cc; 351 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lc/z10/295205/", "note": "ADAC technical data for Lexus LC Coupé 500 Automatik (10/18 - 06/19); 4969 cc; 351 kW."}]},
+        {"code": "2UR-GSE", "displacement_l": 5.0, "power_kw": 341.0, "fuel": "petrol", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lc/z10/309058/", "note": "ADAC technical data for Lexus LC Coupé 500 Club Edition Automatik (11/19 - 07/20); 4969 cc; 341 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lc/z10/304767/", "note": "ADAC technical data for Lexus LC Coupé 500 Automatik (06/19 - 07/20); 4969 cc; 341 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lc/z10/313761/", "note": "ADAC technical data for Lexus LC Coupé 500 Automatik (07/20 - 05/23); 4969 cc; 341 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lc/z10/324787/", "note": "ADAC technical data for Lexus LC Coupé 500 Hokkaido Edition Automatik (04/22 - 05/23); 4969 cc; 341 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lc/z10/330798/", "note": "ADAC technical data for Lexus LC Coupé 500 Automatik (05/23 - 03/25); 4969 cc; 341 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lc/z10/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "LC",
+      "generation": "Z10",
+      "years": {"start": 2017, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "8GR-FXS", "displacement_l": 3.5, "power_kw": 264.0, "fuel": "petrol-hybrid", "years": {"start": 2017, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lc/z10/269130/", "note": "ADAC technical data for Lexus LC Coupé 500h Automatik (06/17 - 08/18); 3456 cc; 264 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lc/z10/294110/", "note": "ADAC technical data for Lexus LC Coupé 500h Automatik (10/18 - 06/19); 3456 cc; 264 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lc/z10/309057/", "note": "ADAC technical data for Lexus LC Coupé 500h Club Edition Automatik (11/19 - 07/20); 3456 cc; 264 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lc/z10/304763/", "note": "ADAC technical data for Lexus LC Coupé 500h Automatik (06/19 - 07/20); 3456 cc; 264 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lc/z10/330799/", "note": "ADAC technical data for Lexus LC Coupé 500h Automatik (05/23 - 03/25); 3456 cc; 264 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lc/z10/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "LC",
+      "generation": "First generation",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "2UR-GSE", "displacement_l": 5.0, "power_kw": 351, "fuel": "petrol", "years": {"start": 2018, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/bolstering-excellence-2025-lexus-lc-500-500h/", "note": "US LC 500 V8 (471 hp); 4969 cc; 351 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LC 500, LC 500 Convertible)."},
+        {"url": "https://www.cars.com/research/lexus-lc_500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LC",
+      "generation": "First generation",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "8GR-FXS", "displacement_l": 3.5, "power_kw": 264, "fuel": "petrol-hybrid", "years": {"start": 2018, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/bolstering-excellence-2025-lexus-lc-500-500h/", "note": "US LC 500h combined output (354 hp); 3456 cc; 264 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LC 500h)."},
+        {"url": "https://www.cars.com/research/lexus-lc_500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LFA",
+      "generation": "First generation",
+      "years": {"start": 2011, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "1LR-GUE", "displacement_l": 4.8, "power_kw": 412, "fuel": "petrol", "years": {"start": 2011, "end": 2013}, "source": [{"url": "https://newsroom.lexus.eu/2013-final-lexus-lfa-delivery-in-europe/", "note": "LFA V10; 4805 cc; 412 kW."}]},
+        {"code": "1LR-GUE", "displacement_l": 4.8, "power_kw": 420, "fuel": "petrol", "years": {"start": 2012, "end": 2013}, "source": [{"url": "https://media.lexus.co.uk/destination-uk-for-europes-first-lexus-lfa-with-nurburgring-package/", "note": "LFA Nürburgring Package V10, manufacturer kW rating; 4805 cc; 420 kW."}]}
+      ],
+      "source": [
+        {"url": "https://newsroom.lexus.eu/2013-final-lexus-lfa-delivery-in-europe/", "note": "Lexus records the final European delivery in 2013 and describes the earlier delivery run."}
+      ]
+    },
+    {
+      "model": "LFA",
+      "generation": "First generation",
+      "years": {"start": 2012, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "1LR-GUE", "displacement_l": 4.8, "power_kw": 412, "fuel": "petrol", "years": {"start": 2012, "end": 2012}, "source": [{"url": "https://pressroom.lexus.com/lexus-introduces-2012-lfa-nurburgring-package/", "note": "US Standard LFA V10 (552 hp); 4805 cc; 412 kW."}]},
+        {"code": "1LR-GUE", "displacement_l": 4.8, "power_kw": 419, "fuel": "petrol", "years": {"start": 2012, "end": 2012}, "source": [{"url": "https://pressroom.lexus.com/lexus-introduces-2012-lfa-nurburgring-package/", "note": "US LFA Nürburgring Package V10 (562 hp); 4805 cc; 419 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LFA)."},
+        {"url": "https://www.cars.com/research/lexus-lfa/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LM",
+      "generation": "2. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "A25A-FXS", "displacement_l": 2.5, "power_kw": 184.0, "fuel": "petrol-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lm/2generation/329858/", "note": "ADAC technical data for Lexus LM 350h Luxury E-FOUR Automatik (4-Sitzer) (10/23 - 08/25); 2487 cc; 184 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lm/2generation/329859/", "note": "ADAC technical data for Lexus LM 350h Executive E-FOUR Automatik (6+1-Sitzer) (10/23 - 08/25); 2487 cc; 184 kW."}]},
+        {"code": "A25A-FXS", "displacement_l": 2.5, "power_kw": 152.0, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lm/2generation/348997/", "note": "ADAC technical data for Lexus LM 350h Luxury E-FOUR Automatik (4-Sitzer) (ab 08/25); 2487 cc; 152 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lm/2generation/348996/", "note": "ADAC technical data for Lexus LM 350h Executive E-FOUR Automatik (6+1-Sitzer) (ab 08/25); 2487 cc; 152 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/lm/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "XF30",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "3UZ-FE", "displacement_l": 4.3, "power_kw": 207, "fuel": "petrol", "years": {"start": 2001, "end": 2006}, "source": [{"url": "https://media.lexus.co.uk/lexus-ls430-redefining-automotive-perfection/", "note": "LS 430 V8; 4293 cc; 207 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf30/992509/", "note": "ADAC technical data for Lexus LS 430 Automatik (11/00 - 11/03); 4293 cc; 207 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf30-facelift/997309/", "note": "ADAC technical data for Lexus LS 430 Automatik (11/03 - 11/06); 4293 cc; 207 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf30-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf30/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "XF40",
+      "years": {"start": 2007, "end": 2016},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "1UR-FSE", "displacement_l": 4.6, "power_kw": 285.0, "fuel": "petrol", "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40-facelift-2/235357/", "note": "ADAC technical data for Lexus LS 460 Luxury Automatik (02/13 - 09/15); 4608 cc; 285 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40-facelift-2/235356/", "note": "ADAC technical data for Lexus LS 460 F Sport Automatik (02/13 - 09/15); 4608 cc; 285 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40-facelift-2/235365/", "note": "ADAC technical data for Lexus LS 460 Automatik (02/13 - 09/15); 4608 cc; 285 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40-facelift-2/250736/", "note": "ADAC technical data for Lexus LS 460 Luxury Automatik (09/15 - 11/16); 4608 cc; 285 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40-facelift-2/250734/", "note": "ADAC technical data for Lexus LS 460 Automatik (09/15 - 11/16); 4608 cc; 285 kW."}]},
+        {"code": "1UR-FSE", "displacement_l": 4.6, "power_kw": 272.0, "fuel": "petrol", "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40-facelift-2/235362/", "note": "ADAC technical data for Lexus LS 460 Luxury AWD Automatik (02/13 - 09/15); 4608 cc; 272 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40-facelift-2/235358/", "note": "ADAC technical data for Lexus LS 460 AWD Automatik (02/13 - 09/15); 4608 cc; 272 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40-facelift-2/250733/", "note": "ADAC technical data for Lexus LS 460 Luxury AWD Automatik (09/15 - 11/16); 4608 cc; 272 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40-facelift-2/250732/", "note": "ADAC technical data for Lexus LS 460 AWD Automatik (09/15 - 11/16); 4608 cc; 272 kW."}]},
+        {"code": "1UR-FSE", "displacement_l": 4.6, "power_kw": 280.0, "fuel": "petrol", "years": {"start": 2007, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40/209812/", "note": "ADAC technical data for Lexus LS 460 Ambience & Impression Automatik (01/07 - 03/10); 4608 cc; 280 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40/208935/", "note": "ADAC technical data for Lexus LS 460 Ambience Automatik (01/07 - 03/10); 4608 cc; 280 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40/208934/", "note": "ADAC technical data for Lexus LS 460 Impression Automatik (01/07 - 03/10); 4608 cc; 280 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40/205667/", "note": "ADAC technical data for Lexus LS 460 Automatik (01/07 - 03/10); 4608 cc; 280 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40-facelift/222872/", "note": "ADAC technical data for Lexus LS 460 Automatik (03/10 - 10/12); 4608 cc; 280 kW."}]},
+        {"code": "1UR-FSE", "displacement_l": 4.6, "power_kw": 270.0, "fuel": "petrol", "years": {"start": 2008, "end": 2012}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40/215666/", "note": "ADAC technical data for Lexus LS 460 Ambience & Impression AWD Automatik (12/08 - 03/10); 4608 cc; 270 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40/215665/", "note": "ADAC technical data for Lexus LS 460 Ambience AWD Automatik (12/08 - 03/10); 4608 cc; 270 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40/215664/", "note": "ADAC technical data for Lexus LS 460 Impression AWD Automatik (12/08 - 03/10); 4608 cc; 270 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40/215663/", "note": "ADAC technical data for Lexus LS 460 AWD Automatik (12/08 - 03/10); 4608 cc; 270 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40-facelift/222873/", "note": "ADAC technical data for Lexus LS 460 AWD Automatik (03/10 - 10/12); 4608 cc; 270 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "XF40",
+      "years": {"start": 2007, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "2UR-FSE", "displacement_l": 5.0, "power_kw": 327.0, "fuel": "petrol-hybrid", "years": {"start": 2007, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40/211139/", "note": "ADAC technical data for Lexus LS L 600h Ambience & Wellness AWD Automatik (07/07 - 03/10); 4969 cc; 327 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40/211138/", "note": "ADAC technical data for Lexus LS L 600h Ambience AWD Automatik (07/07 - 03/10); 4969 cc; 327 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40/211137/", "note": "ADAC technical data for Lexus LS 600h Ambience AWD Automatik (07/07 - 03/10); 4969 cc; 327 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40/207666/", "note": "ADAC technical data for Lexus LS L 600h AWD Automatik (07/07 - 03/10); 4969 cc; 327 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40-facelift-2/250737/", "note": "ADAC technical data for Lexus LS 600h AWD Automatik (09/15 - 12/17); 4969 cc; 327 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf40/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "XF50",
+      "years": {"start": 2018, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "V35A-FTS", "displacement_l": 3.4, "power_kw": 307.0, "fuel": "petrol", "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf50/297304/", "note": "ADAC technical data for Lexus LS 500 Luxury AWD Automatik (11/18 - 08/19); 3445 cc; 307 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf50/285244/", "note": "ADAC technical data for Lexus LS 500 Luxury AWD Automatik (01/18 - 08/18); 3444 cc; 307 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf50/297303/", "note": "ADAC technical data for Lexus LS 500 F Sport AWD Automatik (11/18 - 08/19); 3445 cc; 307 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf50/285242/", "note": "ADAC technical data for Lexus LS 500 F Sport AWD Automatik (01/18 - 08/18); 3444 cc; 307 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf50/309067/", "note": "ADAC technical data for Lexus LS 500 AWD Automatik (11/19 - 12/20); 3445 cc; 307 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf50/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "XF50",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "8GR-FXS", "displacement_l": 3.5, "power_kw": 264.0, "fuel": "petrol-hybrid", "years": {"start": 2018, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf50/297312/", "note": "ADAC technical data for Lexus LS 500h Luxury AWD Automatik (11/18 - 08/19); 3456 cc; 264 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf50/285243/", "note": "ADAC technical data for Lexus LS 500h Luxury AWD Automatik (01/18 - 08/18); 3456 cc; 264 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf50/297311/", "note": "ADAC technical data for Lexus LS 500h Luxury Automatik (11/18 - 08/19); 3456 cc; 264 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf50/285236/", "note": "ADAC technical data for Lexus LS 500h Luxury Automatik (01/18 - 08/18); 3456 cc; 264 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf50-facelift/332009/", "note": "ADAC technical data for Lexus LS 500h F Sport AWD Automatik (12/23 - 12/25); 3456 cc; 264 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf50-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ls/usf50/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "Second generation",
+      "years": {"start": 1996, "end": 2000},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.0, "fuel": "petrol", "years": {"start": 1996, "end": 2000}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12834.shtml", "note": "EPA model year 1996 LS 400 lists 4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/15922.shtml", "note": "EPA model year 2000 LS 400 lists 4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LS 400)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "Third generation",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.3, "fuel": "petrol", "years": {"start": 2001, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/16858.shtml", "note": "EPA model year 2001 LS 430 lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22070.shtml", "note": "EPA model year 2006 LS 430 lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LS 430)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "Fourth generation",
+      "years": {"start": 2007, "end": 2017},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "1UR-FSE", "displacement_l": 4.6, "power_kw": 283, "fuel": "petrol", "years": {"start": 2007, "end": 2012}, "source": [{"url": "https://pressroom.lexus.com/lexus-debuts-revised-ls-460-with-new-styling-telematics/", "note": "US LS 460 RWD V8 (380 hp); 4608 cc; 283 kW."}]},
+        {"code": "1UR-FSE", "displacement_l": 4.6, "power_kw": 266, "fuel": "petrol", "years": {"start": 2009, "end": 2012}, "source": [{"url": "https://pressroom.lexus.com/lexus-debuts-revised-ls-460-with-new-styling-telematics/", "note": "US LS 460 AWD V8 (357 hp); 4608 cc; 266 kW."}]},
+        {"code": "1UR-FSE", "displacement_l": 4.6, "power_kw": 288, "fuel": "petrol", "years": {"start": 2013, "end": 2017}, "source": [{"url": "https://pressroom.lexus.com/2017-lexus-ls-460-v8-flagship-luxury/", "note": "US LS 460 RWD V8 (386 hp); 4608 cc; 288 kW."}]},
+        {"code": "1UR-FSE", "displacement_l": 4.6, "power_kw": 268, "fuel": "petrol", "years": {"start": 2013, "end": 2017}, "source": [{"url": "https://pressroom.lexus.com/2017-lexus-ls-460-v8-flagship-luxury/", "note": "US LS 460 AWD V8 (360 hp); 4608 cc; 268 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LS 460, LS 460 AWD, LS 460 L)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "Fourth generation",
+      "years": {"start": 2008, "end": 2016},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "2UR-FSE", "displacement_l": 5.0, "power_kw": 327, "fuel": "petrol-hybrid", "years": {"start": 2008, "end": 2016}, "source": [{"url": "https://pressroom.lexus.com/lexus-2016-ls-600h-l-product-specs/", "note": "US LS 600h L combined output (438 hp); 4969 cc; 327 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LS 600h L)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "Fifth generation",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "V35A-FTS", "displacement_l": 3.4, "power_kw": 310, "fuel": "petrol", "years": {"start": 2018, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/2025-lexus-ls-celebrating-35-years-of-excellence/", "note": "US LS 500 twin-turbo V6 (416 hp); 3445 cc; 310 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LS 500, LS 500 AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": "Fifth generation",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "8GR-FXS", "displacement_l": 3.5, "power_kw": 264, "fuel": "petrol-hybrid", "years": {"start": 2018, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/2025-lexus-ls-celebrating-35-years-of-excellence/", "note": "US LS 500h combined output (354 hp); 3456 cc; 264 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LS 500h, LS 500h AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LX",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1997},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.5, "fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13215.shtml", "note": "EPA model year 1996 LX 450 lists 4.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/13943.shtml", "note": "EPA model year 1997 LX 450 lists 4.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LX 450)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LX",
+      "generation": "Second generation",
+      "years": {"start": 1998, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.7, "fuel": "petrol", "years": {"start": 1998, "end": 2007}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/14757.shtml", "note": "EPA model year 1998 LX 470 lists 4.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23819.shtml", "note": "EPA model year 2007 LX 470 lists 4.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LX 470)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LX",
+      "generation": "Third generation",
+      "years": {"start": 2008, "end": 2011},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "3UR-FE", "displacement_l": 5.7, "power_kw": 286, "fuel": "petrol", "years": {"start": 2008, "end": 2011}, "source": [{"url": "https://pressroom.lexus.com/2009-lx-570-luxury-utility-vehicle-offers-new-luxury-package/", "note": "US LX 570 V8 (383 hp); 5663 cc; 286 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LX 570)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LX",
+      "generation": "Third generation",
+      "years": {"start": 2013, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "3UR-FE", "displacement_l": 5.7, "power_kw": 286, "fuel": "petrol", "years": {"start": 2013, "end": 2021}, "source": [{"url": "https://pressroom.lexus.com/2021-lexus-lx-570/", "note": "US LX 570 V8 (383 hp); 5663 cc; 286 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LX 570)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LX",
+      "generation": "Fourth generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "V35A-FTS", "displacement_l": 3.4, "power_kw": 305, "fuel": "petrol", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/a-flagship-suv-is-born-introducing-the-all-new-2022-lexus-lx-600/", "note": "US LX 600 twin-turbo V6 (409 hp); 3445 cc; 305 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LX 600)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "LX",
+      "generation": "Fourth generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "V35A-FTS", "displacement_l": 3.4, "power_kw": 341, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/incomparable-indulgence-on-and-off-road-2025-lexus-lx-700h/", "note": "US LX 700h combined output (457 hp); 3445 cc; 341 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. LX 700h)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "NX",
+      "generation": "AZ1",
+      "years": {"start": 2014, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "2AR-FXE", "displacement_l": 2.5, "power_kw": 145.0, "fuel": "petrol-hybrid", "years": {"start": 2014, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az1/243456/", "note": "ADAC technical data for Lexus NX 300h Luxury E-FOUR Automatik (10/14 - 11/17); 2494 cc; 145 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az1/243455/", "note": "ADAC technical data for Lexus NX 300h F-Sport E-FOUR Automatik (10/14 - 11/17); 2494 cc; 145 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az1/243454/", "note": "ADAC technical data for Lexus NX 300h Executive E-FOUR Automatik (10/14 - 11/17); 2494 cc; 145 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az1/243453/", "note": "ADAC technical data for Lexus NX 300h Executive Automatik (10/14 - 11/17); 2494 cc; 145 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az1-facelift/318652/", "note": "ADAC technical data for Lexus NX 300h Automatik (01/21 - 09/21); 2494 cc; 145 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az1-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "NX",
+      "generation": "AZ1",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "8AR-FTS", "displacement_l": 2.0, "power_kw": 175.0, "fuel": "petrol", "years": {"start": 2015, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az1/245397/", "note": "ADAC technical data for Lexus NX 200t Luxury 4WD Automatik (03/15 - 11/17); 1998 cc; 175 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az1/245398/", "note": "ADAC technical data for Lexus NX 200t F-Sport 4WD Automatik (03/15 - 11/17); 1998 cc; 175 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az1/245396/", "note": "ADAC technical data for Lexus NX 200t Executive 4WD Automatik (03/15 - 11/17); 1998 cc; 175 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az1/245395/", "note": "ADAC technical data for Lexus NX 200t Executive Automatik (03/15 - 11/17); 1998 cc; 175 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az1-facelift/304756/", "note": "ADAC technical data for Lexus NX 300 Automatik (05/19 - 12/20); 1998 cc; 175 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az1-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "NX",
+      "generation": "AZ2",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "A25A-FXS", "displacement_l": 2.5, "power_kw": 179.0, "fuel": "petrol-hybrid", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/321766/", "note": "ADAC technical data for Lexus NX 350h F SPORT E-FOUR Automatik (10/21 - 07/24); 2487 cc; 179 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/321765/", "note": "ADAC technical data for Lexus NX 350h Luxury E-FOUR Automatik (10/21 - 01/23); 2487 cc; 179 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/321764/", "note": "ADAC technical data for Lexus NX 350h Executive E-FOUR Automatik (10/21 - 07/24); 2487 cc; 179 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/321763/", "note": "ADAC technical data for Lexus NX 350h Executive Automatik (10/21 - 07/24); 2487 cc; 179 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/339417/", "note": "ADAC technical data for Lexus NX 350h Automatik (07/24 - 07/25); 2487 cc; 179 kW."}]},
+        {"code": "A25A-FXS", "displacement_l": 2.5, "power_kw": 147.0, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/342014/", "note": "ADAC technical data for Lexus NX 350h Overtrail E-FOUR Automatik (07/25 - 01/26); 2487 cc; 147 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/342015/", "note": "ADAC technical data for Lexus NX 350h F SPORT E-FOUR Automatik (ab 07/25); 2487 cc; 147 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/342013/", "note": "ADAC technical data for Lexus NX 350h Luxury E-FOUR Automatik (ab 07/25); 2487 cc; 147 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/342012/", "note": "ADAC technical data for Lexus NX 350h Luxury Automatik (ab 07/25); 2487 cc; 147 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/342007/", "note": "ADAC technical data for Lexus NX 350h Automatik (ab 07/25); 2487 cc; 147 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "NX",
+      "generation": "AZ2",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"code": "A25A-FXS", "displacement_l": 2.5, "power_kw": 227.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/321770/", "note": "ADAC technical data for Lexus NX 450h+ Luxury E-FOUR Automatik (10/21 - 07/24); 2487 cc; 227 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/321769/", "note": "ADAC technical data for Lexus NX 450h+ F SPORT E-FOUR Automatik (10/21 - 07/24); 2487 cc; 227 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/321767/", "note": "ADAC technical data for Lexus NX 450h+ Business E-FOUR Automatik (10/21 - 07/24); 2487 cc; 227 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/321768/", "note": "ADAC technical data for Lexus NX 450h+ Executive E-FOUR Automatik (10/21 - 07/24); 2487 cc; 227 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/339424/", "note": "ADAC technical data for Lexus NX 450h+ E-FOUR Automatik (07/24 - 07/25); 2487 cc; 227 kW."}]},
+        {"code": "A25A-FXS", "displacement_l": 2.5, "power_kw": 215.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/342019/", "note": "ADAC technical data for Lexus NX 450h+ Overtrail E-FOUR Automatik (07/25 - 01/26); 2487 cc; 215 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/342021/", "note": "ADAC technical data for Lexus NX 450h+ Luxury E-FOUR Automatik (ab 07/25); 2487 cc; 215 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/342020/", "note": "ADAC technical data for Lexus NX 450h+ F SPORT E-FOUR Automatik (ab 07/25); 2487 cc; 215 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/342018/", "note": "ADAC technical data for Lexus NX 450h+ Business E-FOUR Automatik (ab 07/25); 2487 cc; 215 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/342016/", "note": "ADAC technical data for Lexus NX 450h+ E-FOUR Automatik (ab 07/25); 2487 cc; 215 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/nx/az2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "NX",
+      "generation": "First generation",
+      "years": {"start": 2015, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "8AR-FTS", "displacement_l": 2.0, "power_kw": 175, "fuel": "petrol", "years": {"start": 2015, "end": 2021}, "source": [{"url": "https://pressroom.lexus.com/whats-new-2021-lexus-nx-300-nx-300h/", "note": "US NX 200t / NX 300 turbo (235 hp); 1998 cc; 175 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. NX 200t, NX 200t AWD, NX 200t AWD F Sport)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "NX",
+      "generation": "First generation",
+      "years": {"start": 2015, "end": 2021},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "2AR-FXE", "displacement_l": 2.5, "power_kw": 145, "fuel": "petrol-hybrid", "years": {"start": 2015, "end": 2021}, "source": [{"url": "https://pressroom.lexus.com/whats-new-2021-lexus-nx-300-nx-300h/", "note": "US NX 300h combined output (194 hp); 2494 cc; 145 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. NX 300h, NX 300h AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "NX",
+      "generation": "Second generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "A25A-FKS", "displacement_l": 2.5, "power_kw": 151, "fuel": "petrol", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/2025-lexus-nx-adds-color-convenience-and-connectivity/", "note": "US NX 250 naturally aspirated (203 hp); 2487 cc; 151 kW."}]},
+        {"code": "T24A-FTS", "displacement_l": 2.4, "power_kw": 205, "fuel": "petrol", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/2025-lexus-nx-adds-color-convenience-and-connectivity/", "note": "US NX 350 turbo (275 hp); 2393 cc; 205 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. NX 250, NX 250 AWD, NX 350 AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "NX",
+      "generation": "Second generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "A25A-FXS", "displacement_l": 2.5, "power_kw": 179, "fuel": "petrol-hybrid", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/lexus-charges-ahead-on-electrified-path-with-first-ever-plug-in-hybrid/", "note": "US NX 350h combined output (240 hp); 2487 cc; 179 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. NX 350h AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "NX",
+      "generation": "Second generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"code": "A25A-FXS", "displacement_l": 2.5, "power_kw": 227, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/2025-lexus-nx-adds-color-convenience-and-connectivity/", "note": "US NX 450h+ combined output (304 hp); 2487 cc; 227 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. NX 450h Plus AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RC",
+      "generation": "XC1",
+      "years": {"start": 2016, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "8AR-FTS", "displacement_l": 2.0, "power_kw": 180.0, "fuel": "petrol", "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rc/xc1/252101/", "note": "ADAC technical data for Lexus RC 200t F Sport Automatik (01/16 - 05/18); 1998 cc; 180 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rc/xc1/252102/", "note": "ADAC technical data for Lexus RC 200t Luxury Automatik (01/16 - 05/18); 1998 cc; 180 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rc/xc1/252103/", "note": "ADAC technical data for Lexus RC 200t Automatik (01/16 - 05/18); 1998 cc; 180 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rc/xc1/290817/", "note": "ADAC technical data for Lexus RC 300 F Sport Automatik (05/18 - 08/18); 1998 cc; 180 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rc/xc1/290815/", "note": "ADAC technical data for Lexus RC 300 Automatik (05/18 - 08/18); 1998 cc; 180 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rc/xc1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RC",
+      "generation": "XC1",
+      "years": {"start": 2016, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "2AR-FSE", "displacement_l": 2.5, "power_kw": 164.0, "fuel": "petrol-hybrid", "years": {"start": 2016, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rc/xc1/252106/", "note": "ADAC technical data for Lexus RC 300h F Sport Automatik (01/16 - 08/18); 2494 cc; 164 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rc/xc1/252105/", "note": "ADAC technical data for Lexus RC 300h Luxury Automatik (01/16 - 08/18); 2494 cc; 164 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rc/xc1/252104/", "note": "ADAC technical data for Lexus RC 300h Automatik (01/16 - 08/18); 2494 cc; 164 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rc/xc1/302958/", "note": "ADAC technical data for Lexus RC 300h F Sport Automatik (09/18 - 05/19); 2494 cc; 164 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rc/xc1/302953/", "note": "ADAC technical data for Lexus RC 300h Automatik (06/19 - 11/21); 2494 cc; 164 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rc/xc1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RC",
+      "generation": "First generation",
+      "years": {"start": 2015, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "8AR-FTS", "displacement_l": 2.0, "power_kw": 180, "fuel": "petrol", "years": {"start": 2016, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/2025-lexus-rc-and-rc-f-a-sonorous-swan-song/", "note": "US RC 200t / RC 300 RWD turbo (241 hp); 1998 cc; 180 kW."}]},
+        {"code": "2GR-FKS", "displacement_l": 3.5, "power_kw": 194, "fuel": "petrol", "years": {"start": 2018, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/2018-lexus-rc-product-info/", "note": "US RC 300 AWD V6 (260 hp); 3456 cc; 194 kW."}, {"url": "https://pressroom.lexus.com/2025-lexus-rc-and-rc-f-a-sonorous-swan-song/", "note": "US RC 300 AWD V6 (260 hp); 3456 cc; 194 kW."}]},
+        {"code": "2GR-FKS", "displacement_l": 3.5, "power_kw": 232, "fuel": "petrol", "years": {"start": 2018, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/2018-lexus-rc-product-info/", "note": "US RC 350 V6 (311 hp); 3456 cc; 232 kW."}, {"url": "https://pressroom.lexus.com/2025-lexus-rc-and-rc-f-a-sonorous-swan-song/", "note": "US RC 350 V6 (311 hp); 3456 cc; 232 kW."}]},
+        {"code": "2GR-FSE", "displacement_l": 3.5, "power_kw": 228, "fuel": "petrol", "years": {"start": 2015, "end": 2017}, "source": [{"url": "https://pressroom.lexus.com/2015-lexus-rc-350-unforgettable-luxury/", "note": "US RC 350 V6 (306 hp); 3456 cc; 228 kW."}]},
+        {"code": "2GR-FSE", "displacement_l": 3.5, "power_kw": 190, "fuel": "petrol", "years": {"start": 2016, "end": 2017}, "source": [{"url": "https://pressroom.lexus.com/2017-lexus-rc-coupe-excites-luxury-sport-category/", "note": "US RC 300 AWD V6 (255 hp); 3456 cc; 190 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RC 200t, RC 300, RC 300 AWD)."},
+        {"url": "https://www.cars.com/research/lexus-rc_350/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RC F",
+      "generation": "XC1",
+      "years": {"start": 2015, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "2UR-GSE", "displacement_l": 5.0, "power_kw": 351, "fuel": "petrol", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://newsroom.lexus.eu/lexus-focuses-on-greater-performance-and-style-for-the-rc-f-coupe-with-exclusive-track-edition/", "note": "Original European RC F V8; 4969 cc; 351 kW."}]},
+        {"code": "2UR-GSE", "displacement_l": 5.0, "power_kw": 341, "fuel": "petrol", "years": {"start": 2019, "end": 2019}, "source": [{"url": "https://newsroom.lexus.eu/lexus-focuses-on-greater-performance-and-style-for-the-rc-f-coupe-with-exclusive-track-edition/", "note": "Facelifted European RC F V8; 4969 cc; 341 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/lexus/rc/technische-daten/", "note": "Auto Motor und Sport dates the original RC F and its facelift."}
+      ]
+    },
+    {
+      "model": "RC F",
+      "generation": "XC1",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "2UR-GSE", "displacement_l": 5.0, "power_kw": 341, "fuel": "petrol", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.lexus.de/experience-amazing/performance/f-models", "note": "German RC F Advantage V8; 4969 cc; 341 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/lexus/rc/technische-daten/", "note": "Auto Motor und Sport documents the late German RC F variant."}
+      ]
+    },
+    {
+      "model": "RC F",
+      "generation": "First generation",
+      "years": {"start": 2015, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "2UR-GSE", "displacement_l": 5.0, "power_kw": 348, "fuel": "petrol", "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://pressroom.lexus.com/2015-lexus-rc-f-product-news/", "note": "US RC F V8 (467 hp); 4969 cc; 348 kW."}]},
+        {"code": "2UR-GSE", "displacement_l": 5.0, "power_kw": 352, "fuel": "petrol", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/the-pinnacle-of-f-2020-lexus-rcf-and-rcf-track-edition/", "note": "US RC F V8 (472 hp); 4969 cc; 352 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RC F)."},
+        {"url": "https://www.cars.com/research/lexus-rc_f/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "XU1",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "1MZ-FE", "displacement_l": 3.0, "power_kw": 148, "fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://media.lexus.co.uk/lexus-rx300-a-new-definition-for-lexus/", "note": "Original European RX 300 V6; 2995 cc; 148 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/xu1/991957/", "note": "ADAC technical data for Lexus RX 300 Automatik (12/00 - 05/03); 2995 cc; 148 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/xu1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "XU3",
+      "years": {"start": 2003, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "2GR-FE", "displacement_l": 3.5, "power_kw": 203.0, "fuel": "petrol", "years": {"start": 2006, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/xu3/206116/", "note": "ADAC technical data for Lexus RX 350 Executive Automatik (03/06 - 05/09); 3456 cc; 203 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/xu3/206009/", "note": "ADAC technical data for Lexus RX 350 Automatik (03/06 - 05/09); 3456 cc; 203 kW."}, {"url": "https://media.lexus.co.uk/vehicles/rx-350-archive-2006/", "note": "Second-generation RX 350 V6; 3456 cc; 203 kW."}]},
+        {"code": "1MZ-FE", "displacement_l": 3.0, "power_kw": 150, "fuel": "petrol", "years": {"start": 2003, "end": 2006}, "source": [{"url": "https://media.lexus.co.uk/the-new-lexus-rx300-changing-the-way-an-suv-should-be/", "note": "Second-generation RX 300 V6; 2995 cc; 150 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/xu3/995631/", "note": "ADAC technical data for Lexus RX 300 Luxury Automatik (05/03 - 03/06); 2995 cc; 150 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/xu3/995632/", "note": "ADAC technical data for Lexus RX 300 Executive Automatik (05/03 - 03/06); 2995 cc; 150 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/xu3/995468/", "note": "ADAC technical data for Lexus RX 300 Automatik (05/03 - 03/06); 2995 cc; 150 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/xu3/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "XU3",
+      "years": {"start": 2005, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "3MZ-FE", "displacement_l": 3.3, "power_kw": 200.0, "fuel": "petrol-hybrid", "years": {"start": 2005, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/xu3/202995/", "note": "ADAC technical data for Lexus RX 400h Luxury Automatik (06/05 - 07/06); 3311 cc; 200 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/xu3/202996/", "note": "ADAC technical data for Lexus RX 400h Executive Automatik (06/05 - 05/09); 3311 cc; 200 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/xu3/200668/", "note": "ADAC technical data for Lexus RX 400h Automatik (06/05 - 05/09); 3311 cc; 200 kW."}, {"url": "https://media.lexus.co.uk/the-new-lexus-rx400h/", "note": "RX 400h combined hybrid output; 3311 cc; 200 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/xu3/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "AL1",
+      "years": {"start": 2009, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "2GR-FE", "displacement_l": 3.5, "power_kw": 204.0, "fuel": "petrol", "years": {"start": 2009, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al1/219143/", "note": "ADAC technical data for Lexus RX 350 Ambience Automatik (05/09 - 11/10); 3456 cc; 204 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al1/219144/", "note": "ADAC technical data for Lexus RX 350 Executive Automatik (05/09 - 11/10); 3456 cc; 204 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al1/219142/", "note": "ADAC technical data for Lexus RX 350 Automatik (05/09 - 11/10); 3456 cc; 204 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al1/226232/", "note": "ADAC technical data for Lexus RX 350 Ambience Automatik (11/10 - 07/12); 3456 cc; 204 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al1-facelift/233489/", "note": "ADAC technical data for Lexus RX 350 Automatik (07/12 - 03/15); 3456 cc; 204 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al1-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "AL1",
+      "years": {"start": 2009, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "2GR-FXE", "displacement_l": 3.5, "power_kw": 220.0, "fuel": "petrol-hybrid", "years": {"start": 2009, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al1/219148/", "note": "ADAC technical data for Lexus RX 450h Impression Automatik (05/09 - 11/10); 3456 cc; 220 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al1/219147/", "note": "ADAC technical data for Lexus RX 450h Ambience Automatik (05/09 - 11/10); 3456 cc; 220 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al1/219146/", "note": "ADAC technical data for Lexus RX 450h Executive Automatik (05/09 - 11/10); 3456 cc; 220 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al1/219145/", "note": "ADAC technical data for Lexus RX 450h Automatik (05/09 - 11/10); 3456 cc; 220 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al1-facelift/233493/", "note": "ADAC technical data for Lexus RX 450h Automatik (07/12 - 11/15); 3456 cc; 220 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al1-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "AL2",
+      "years": {"start": 2016, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "8AR-FTS", "displacement_l": 2.0, "power_kw": 175.0, "fuel": "petrol", "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al2/251423/", "note": "ADAC technical data for Lexus RX 200t Luxury AWD Automatik (01/16 - 05/18); 1998 cc; 175 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al2/251424/", "note": "ADAC technical data for Lexus RX 200t F Sport AWD Automatik (01/16 - 05/18); 1998 cc; 175 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al2/251422/", "note": "ADAC technical data for Lexus RX 200t Executive AWD Automatik (01/16 - 05/18); 1998 cc; 175 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al2/251421/", "note": "ADAC technical data for Lexus RX 200t Executive Automatik (01/16 - 05/18); 1998 cc; 175 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al2-facelift/309071/", "note": "ADAC technical data for Lexus RX 300 AWD Automatik (11/19 - 12/20); 1998 cc; 175 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al2-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "AL2",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "2GR-FXS", "displacement_l": 3.5, "power_kw": 230.0, "fuel": "petrol-hybrid", "years": {"start": 2016, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al2/251427/", "note": "ADAC technical data for Lexus RX 450h Luxury AWD CVT (01/16 - 08/18); 3456 cc; 230 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al2/251419/", "note": "ADAC technical data for Lexus RX 450h F Sport AWD CVT (01/16 - 08/18); 3456 cc; 230 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al2/251426/", "note": "ADAC technical data for Lexus RX 450h Executive AWD CVT (01/16 - 08/18); 3456 cc; 230 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al2/251425/", "note": "ADAC technical data for Lexus RX 450h AWD CVT (01/16 - 08/18); 3456 cc; 230 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al2-facelift/318781/", "note": "ADAC technical data for Lexus RX 450h AWD CVT (01/21 - 11/22); 3456 cc; 230 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al2-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al2/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "AL3",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "T24A-FTS", "displacement_l": 2.4, "power_kw": 273.0, "fuel": "petrol-hybrid", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/325353/", "note": "ADAC technical data for Lexus RX 500h F Sport+ AWD Automatik (12/22 - 10/23); 2393 cc; 273 kW."}, {"url": "https://newsroom.lexus.eu/the-all-new-lexus-rx/", "note": "RX 500h combined output; 2393 cc; 273 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/339438/", "note": "ADAC technical data for Lexus RX 500h F Sport+ AWD Automatik (10/23 - 11/24); 2393 cc; 273 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/342022/", "note": "ADAC technical data for Lexus RX 500h F Sport+ AWD Automatik (ab 11/24); 2393 cc; 273 kW."}]},
+        {"code": "A25A-FXS", "displacement_l": 2.5, "power_kw": 184.0, "fuel": "petrol-hybrid", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/326787/", "note": "ADAC technical data for Lexus RX 350h Luxury Line AWD CVT (12/22 - 10/23); 2487 cc; 184 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/326786/", "note": "ADAC technical data for Lexus RX 350h Executive Line AWD CVT (12/22 - 10/23); 2487 cc; 184 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/326785/", "note": "ADAC technical data for Lexus RX 350h Business Line AWD CVT (12/22 - 10/23); 2487 cc; 184 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/325351/", "note": "ADAC technical data for Lexus RX 350h Eco AWD CVT (12/22 - 10/23); 2487 cc; 184 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/342023/", "note": "ADAC technical data for Lexus RX 350h Comfort AWD CVT (11/24 - 10/25); 2487 cc; 184 kW."}]},
+        {"code": "A25A-FXS", "displacement_l": 2.5, "power_kw": 152.0, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/347834/", "note": "ADAC technical data for Lexus RX 350h Luxury Line AWD CVT (ab 10/25); 2487 cc; 152 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/347833/", "note": "ADAC technical data for Lexus RX 350h F Sport Design AWD CVT (ab 10/25); 2487 cc; 152 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/347832/", "note": "ADAC technical data for Lexus RX 350h Executive Line AWD CVT (ab 10/25); 2487 cc; 152 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/347831/", "note": "ADAC technical data for Lexus RX 350h Business Line AWD CVT (ab 10/25); 2487 cc; 152 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/347830/", "note": "ADAC technical data for Lexus RX 350h Comfort AWD CVT (ab 10/25); 2487 cc; 152 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "AL3",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"code": "A25A-FXS", "displacement_l": 2.5, "power_kw": 227.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/326790/", "note": "ADAC technical data for Lexus RX 450h+ Luxury Line AWD CVT (12/22 - 10/23); 2487 cc; 227 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/326789/", "note": "ADAC technical data for Lexus RX 450h+ Executive Line AWD CVT (12/22 - 10/23); 2487 cc; 227 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/326788/", "note": "ADAC technical data for Lexus RX 450h+ Business Line AWD CVT (12/22 - 10/23); 2487 cc; 227 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/325352/", "note": "ADAC technical data for Lexus RX 450h+ Eco AWD CVT (12/22 - 10/23); 2487 cc; 227 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/342024/", "note": "ADAC technical data for Lexus RX 450h+ Comfort AWD CVT (11/24 - 10/25); 2487 cc; 227 kW."}]},
+        {"code": "A25A-FXS", "displacement_l": 2.5, "power_kw": 215.0, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/347839/", "note": "ADAC technical data for Lexus RX 450h+ Luxury Line AWD CVT (ab 10/25); 2487 cc; 215 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/347838/", "note": "ADAC technical data for Lexus RX 450h+ F Sport Design AWD CVT (ab 10/25); 2487 cc; 215 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/347837/", "note": "ADAC technical data for Lexus RX 450h+ Executive Line AWD CVT (ab 10/25); 2487 cc; 215 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/347836/", "note": "ADAC technical data for Lexus RX 450h+ Business Line AWD CVT (ab 10/25); 2487 cc; 215 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/347835/", "note": "ADAC technical data for Lexus RX 450h+ Comfort AWD CVT (ab 10/25); 2487 cc; 215 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rx/al3/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "First generation",
+      "years": {"start": 1999, "end": 2003},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "1MZ-FE", "displacement_l": 3.0, "power_kw": 164, "fuel": "petrol", "years": {"start": 1999, "end": 2003}, "source": [{"url": "https://pressroom.lexus.com/looking-back-the-evolution-of-the-lexus-rx/", "note": "US RX 300 V6 (220 hp); 2995 cc; 164 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX 300, RX 300 4WD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "Second generation",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "3MZ-FE", "displacement_l": 3.3, "power_kw": 172, "fuel": "petrol", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://pressroom.lexus.com/lexus-rx-icons-second-generation/", "note": "US RX 330 V6 (230 hp); 3311 cc; 172 kW."}]},
+        {"code": "3MZ-FE", "displacement_l": 3.3, "power_kw": 166, "fuel": "petrol", "years": {"start": 2006, "end": 2006}, "source": [{"url": "https://pressroom.lexus.com/lexus-rx-icons-second-generation/", "note": "US RX 330 V6 after revised SAE rating (223 hp); 3311 cc; 166 kW."}]},
+        {"code": "2GR-FE", "displacement_l": 3.5, "power_kw": 201, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://pressroom.lexus.com/lexus-rx-icons-second-generation/", "note": "US RX 350 V6 (270 hp); 3456 cc; 201 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX 330 2WD, RX 330 4WD, RX 350 2WD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "Second generation",
+      "years": {"start": 2006, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "3MZ-FE", "displacement_l": 3.3, "power_kw": 200, "fuel": "petrol-hybrid", "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://pressroom.lexus.com/lexus-rx-icons-second-generation/", "note": "US RX 400h combined output (268 hp); 3311 cc; 200 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX 400h 2WD, RX 400h 4WD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "Third generation",
+      "years": {"start": 2010, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "2GR-FE", "displacement_l": 3.5, "power_kw": 205, "fuel": "petrol", "years": {"start": 2010, "end": 2011}, "source": [{"url": "https://pressroom.lexus.com/lexus-rx-350-seamlessly-blends-luxury-and-utility/", "note": "US RX 350 V6 (275 hp); 3456 cc; 205 kW."}]},
+        {"code": "2GR-FE", "displacement_l": 3.5, "power_kw": 201, "fuel": "petrol", "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://pressroom.lexus.com/2012-lexus-rx350-drive-models/", "note": "Lexus USA quotes 270 hp SAE net (201 kW) for the MY2012 RX 350 in both FWD and AWD."}, {"url": "https://pressroom.lexus.com/lexus-2015-rx350-convenience-comes-standard/", "note": "US RX 350 V6 (270 hp); 3456 cc; 201 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX 350, RX 350 2WD, RX 350 AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "Third generation",
+      "years": {"start": 2010, "end": 2015},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "2GR-FXE", "displacement_l": 3.5, "power_kw": 220, "fuel": "petrol-hybrid", "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://pressroom.lexus.com/2015-lexus-rx-hybrid-product-specs/", "note": "US RX 450h combined output (295 hp); 3456 cc; 220 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX 450h, RX 450h AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "Fourth generation",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "2GR-FKS", "displacement_l": 3.5, "power_kw": 220, "fuel": "petrol", "years": {"start": 2016, "end": 2022}, "source": [{"url": "https://pressroom.lexus.com/2017-lexus-rx-350-450h-standard-safety-technology/", "note": "US RX 350 V6 (295 hp); 3456 cc; 220 kW."}]},
+        {"code": "2GR-FKS", "displacement_l": 3.5, "power_kw": 216, "fuel": "petrol", "years": {"start": 2018, "end": 2022}, "source": [{"url": "https://pressroom.lexus.com/lexus-rx-drivers-now-have-the-power-three-rows/", "note": "US RX 350L V6 (290 hp); 3456 cc; 216 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX 350, RX 350 AWD, RX 350 L)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "Fourth generation",
+      "years": {"start": 2016, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "2GR-FXS", "displacement_l": 3.5, "power_kw": 230, "fuel": "petrol-hybrid", "years": {"start": 2016, "end": 2022}, "source": [{"url": "https://pressroom.lexus.com/lexus-2016-rx-450h-product-specs/", "note": "US RX 450h combined output (308 hp); 3456 cc; 230 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX 450h, RX 450h AWD, RX 450h L AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "Fifth generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "T24A-FTS", "displacement_l": 2.4, "power_kw": 205, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/lexus-best-seller-returns-for-2025-with-a-black-line-special-edition/", "note": "US RX 350 turbo (275 hp); 2393 cc; 205 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX 350, RX 350 AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "Fifth generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "A25A-FXS", "displacement_l": 2.5, "power_kw": 183, "fuel": "petrol-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/lexus-best-seller-returns-for-2025-with-a-black-line-special-edition/", "note": "US RX 350h combined output (246 hp); 2487 cc; 183 kW."}]},
+        {"code": "T24A-FTS", "displacement_l": 2.4, "power_kw": 273, "fuel": "petrol-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/lexus-best-seller-returns-for-2025-with-a-black-line-special-edition/", "note": "US RX 500h combined output (366 hp); 2393 cc; 273 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX 350h AWD, RX 500h AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": "Fifth generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"code": "A25A-FXS", "displacement_l": 2.5, "power_kw": 227, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/electrifying-an-icon-the-2024-lexus-rx-450h/", "note": "US RX 450h+ combined output (304 hp); 2487 cc; 227 kW."}, {"url": "https://pressroom.lexus.com/electrifying-an-icon-the-2024-lexus-rx-450h/", "note": "Lexus documents US MY2024 customer availability; 2487 cc; 227 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RX 450h Plus AWD)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."},
+        {"url": "https://pressroom.lexus.com/electrifying-an-icon-the-2024-lexus-rx-450h/", "note": "Lexus announces its RX 450h+ for US model year 2024."}
+      ]
+    },
+    {
+      "model": "RZ",
+      "generation": "1. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "engines": [
+        {"power_kw": 230, "fuel": "electric", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://newsroom.lexus.eu/2024-lexus-rz-front-wheel-drive/", "note": "European RZ 450e AWD combined output; 230 kW."}]},
+        {"power_kw": 150, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://newsroom.lexus.eu/2024-lexus-rz-front-wheel-drive/", "note": "European RZ 300e FWD drive output; 150 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rz/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/rz/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "RZ",
+      "generation": "First generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["us"],
+      "fuel": "electric",
+      "engines": [
+        {"power_kw": 230, "fuel": "electric", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/the-next-chapter-of-electrified-the-all-new-2023-lexus-rz-450e/", "note": "US RZ 450e AWD combined output (308 hp); 230 kW."}]},
+        {"power_kw": 150, "fuel": "electric", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/2025-lexus-rz-expands-its-all-electric-lineup/", "note": "US RZ 300e FWD drive output (201 hp); 150 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. RZ 300e (18 inch wheels), RZ 300e (20 inch wheels), RZ 450e AWD (18 inch Wheels))."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "SC",
+      "generation": "Z4",
+      "years": {"start": 2001, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "3UZ-FE", "displacement_l": 4.3, "power_kw": 210.0, "fuel": "petrol", "years": {"start": 2001, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/sc/z4/107581/", "note": "ADAC technical data for Lexus SC 430 Automatik (10/01 - 11/05); 4293 cc; 210 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/sc/z4-facelift/204903/", "note": "ADAC technical data for Lexus SC 430 Automatik (11/05 - 09/08); 4293 cc; 210 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/sc/z4-facelift/215667/", "note": "ADAC technical data for Lexus SC 430 Automatik (09/08 - 11/10); 4293 cc; 210 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/sc/z4-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/sc/z4/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "SC",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 2000},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 1996, "end": 2000}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12618.shtml", "note": "EPA model year 1996 SC 300/SC 400 lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/15685.shtml", "note": "EPA model year 2000 SC lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 4.0, "fuel": "petrol", "years": {"start": 1996, "end": 2000}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12620.shtml", "note": "EPA model year 1996 SC 300/SC 400 lists 4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/15686.shtml", "note": "EPA model year 2000 SC lists 4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. SC, SC 300/SC 400)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "SC",
+      "generation": "Second generation",
+      "years": {"start": 2002, "end": 2010},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.3, "fuel": "petrol", "years": {"start": 2002, "end": 2010}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/17389.shtml", "note": "EPA model year 2002 SC 300/SC 430 lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/29479.shtml", "note": "EPA model year 2010 SC 430 lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. SC 300/SC 430, SC 430)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "TX",
+      "generation": "First generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "T24A-FTS", "displacement_l": 2.4, "power_kw": 205, "fuel": "petrol", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/stylish-spacious-and-sporty-2025-lexus-tx-adds-f-sport-handling/", "note": "US TX 350 turbo (275 hp); 2393 cc; 205 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. TX 350, TX 350 AWD)."},
+        {"url": "https://pressroom.lexus.com/three-rows-zero-compromise-the-first-ever-2024-lexus-tx/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "TX",
+      "generation": "First generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "T24A-FTS", "displacement_l": 2.4, "power_kw": 273, "fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/stylish-spacious-and-sporty-2025-lexus-tx-adds-f-sport-handling/", "note": "US TX 500h combined output (366 hp); 2393 cc; 273 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. TX 500h AWD)."},
+        {"url": "https://pressroom.lexus.com/three-rows-zero-compromise-the-first-ever-2024-lexus-tx/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "TX",
+      "generation": "First generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"code": "2GR-FXS", "displacement_l": 3.5, "power_kw": 301, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/stylish-spacious-and-sporty-2025-lexus-tx-adds-f-sport-handling/", "note": "US TX 550h+ combined output (404 hp); 3456 cc; 301 kW."}, {"url": "https://pressroom.lexus.com/vehicle/2024-lexus-tx-550h/", "note": "Lexus documents US MY2024 customer availability; 3456 cc; 301 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. TX 550h Plus AWD)."},
+        {"url": "https://pressroom.lexus.com/three-rows-zero-compromise-the-first-ever-2024-lexus-tx/", "note": "US nameplate and series history."},
+        {"url": "https://pressroom.lexus.com/vehicle/2024-lexus-tx-550h/", "note": "Lexus lists TX 550h+ in the US model-year 2024 product archive."}
+      ]
+    },
+    {
+      "model": "UX",
+      "generation": "ZA1",
+      "years": {"start": 2019, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "M20A-FKS", "displacement_l": 2.0, "power_kw": 126.0, "fuel": "petrol", "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ux/za1/304774/", "note": "ADAC technical data for Lexus UX 200 Luxury Line Automatik (09/19 - 12/20); 1987 cc; 126 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ux/za1/295385/", "note": "ADAC technical data for Lexus UX 200 Luxury Line Automatik (03/19 - 08/19); 1987 cc; 126 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ux/za1/304773/", "note": "ADAC technical data for Lexus UX 200 F Sport Automatik (09/19 - 12/20); 1987 cc; 126 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ux/za1/295376/", "note": "ADAC technical data for Lexus UX 200 F Sport Automatik (03/19 - 08/19); 1987 cc; 126 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ux/za1/295371/", "note": "ADAC technical data for Lexus UX 200 Automatik (03/19 - 08/19); 1987 cc; 126 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ux/za1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "UX",
+      "generation": "ZA1",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "M20A-FXS", "displacement_l": 2.0, "power_kw": 146.0, "fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ux/za1/335436/", "note": "ADAC technical data for Lexus UX 300h F Sport E-FOUR Automatik (05/24 - 07/25); 1987 cc; 146 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ux/za1/335439/", "note": "ADAC technical data for Lexus UX 300h Luxury Line E-FOUR Automatik (05/24 - 07/25); 1987 cc; 146 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ux/za1/335437/", "note": "ADAC technical data for Lexus UX 300h Executive Line Automatik (05/24 - 07/25); 1987 cc; 146 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ux/za1/335435/", "note": "ADAC technical data for Lexus UX 300h F Sport Design Automatik (05/24 - 07/25); 1987 cc; 146 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ux/za1/350738/", "note": "ADAC technical data for Lexus UX 300h Comfort Automatik (ab 12/25); 1987 cc; 146 kW."}]},
+        {"code": "M20A-FXS", "displacement_l": 2.0, "power_kw": 135.0, "fuel": "petrol-hybrid", "years": {"start": 2019, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ux/za1/309053/", "note": "ADAC technical data for Lexus UX 250h Luxury Line E-FOUR Automatik (09/19 - 12/20); 1987 cc; 135 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ux/za1/295384/", "note": "ADAC technical data for Lexus UX 250h Luxury Line E-FOUR Automatik (03/19 - 08/19); 1987 cc; 135 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ux/za1/309052/", "note": "ADAC technical data for Lexus UX 250h Luxury Line Automatik (09/19 - 12/20); 1987 cc; 135 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ux/za1/295383/", "note": "ADAC technical data for Lexus UX 250h Luxury Line Automatik (03/19 - 08/19); 1987 cc; 135 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ux/za1/330142/", "note": "ADAC technical data for Lexus UX 250h F Sport Design Automatik (10/23 - 05/24); 1987 cc; 135 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/lexus/ux/za1/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "UX",
+      "generation": "ZA1",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "engines": [
+        {"power_kw": 150, "fuel": "electric", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://newsroom.lexus.eu/all-electric-lexus-ux-300e-hits-europes-roads-with-a-distinctly-japanese-soul/", "note": "UX 300e drive output with original 54.3 kWh battery; 150 kW."}, {"url": "https://newsroom.lexus.eu/upgrades-improve-the-all-electric-lexus-ux-300e-compact-luxury-suv/", "note": "UX 300e drive output with updated 72.8 kWh battery; 150 kW."}]}
+      ],
+      "source": [
+        {"url": "https://newsroom.lexus.eu/all-electric-lexus-ux-300e-hits-europes-roads-with-a-distinctly-japanese-soul/", "note": "Lexus describes the European launch of the UX 300e in 2020."},
+        {"url": "https://newsroom.lexus.eu/lexus-consolidates-sales-and-market-share-in-europe-in-2021/", "note": "Lexus records European UX 300e sales for 2021."},
+        {"url": "https://newsroom.lexus.eu/upgrades-improve-the-all-electric-lexus-ux-300e-compact-luxury-suv/", "note": "Lexus describes the updated battery-electric UX 300e."},
+        {"url": "https://www.auto-preisliste.de/download-preislisten-aller-marken/44-lexus/1914-lexus-ux-2019/47258-2025-01-preisliste-lexus-ux-300e?tmpl=component", "note": "Archived January 2025 Lexus price list identifies the UX 300e."}
+      ]
+    },
+    {
+      "model": "UX",
+      "generation": "First generation",
+      "years": {"start": 2019, "end": 2022},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "M20A-FKS", "displacement_l": 2.0, "power_kw": 126, "fuel": "petrol", "years": {"start": 2019, "end": 2022}, "source": [{"url": "https://pressroom.lexus.com/whats-new-2022-lexus-ux-200-ux-250h/", "note": "US UX 200 naturally aspirated (169 hp); 1987 cc; 126 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. UX 200)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "UX",
+      "generation": "First generation",
+      "years": {"start": 2019, "end": 2025},
+      "markets": ["us"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "M20A-FXS", "displacement_l": 2.0, "power_kw": 135, "fuel": "petrol-hybrid", "years": {"start": 2019, "end": 2024}, "source": [{"url": "https://pressroom.lexus.com/whats-new-2024-lexus-ux-250h/", "note": "US UX 250h combined output (181 hp); 1987 cc; 135 kW."}]},
+        {"code": "M20A-FXS", "displacement_l": 2.0, "power_kw": 146, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://pressroom.lexus.com/2025-ux-300h-brings-more-power-to-the-streets/", "note": "US UX 300h combined output (196 hp); 1987 cc; 146 kW."}]}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. UX 250h, UX 250h AWD, UX 300h)."},
+        {"url": "https://pressroom.lexus.com/history-lexus/", "note": "US nameplate and series history."}
+      ]
+    }
+  ]
+}
