@@ -467,6 +467,29 @@ mod tests {
     use egui_kittest::{kittest::Queryable, Harness};
 
     #[test]
+    fn ioniq5_overlay_read_shows_decoded_charge_in_simulation() {
+        let mut adapter = Adapter::new(
+            cd_sim::Vehicle::default().transport(),
+            Duration::from_millis(250),
+        );
+        adapter.initialize().unwrap();
+        let (rows, result) = execute(
+            &mut adapter,
+            Action::Overlay {
+                selector: "hyundai-ioniq-5-2022".into(),
+                ecu: "bms".into(),
+                did: 0x0105,
+            },
+            true,
+        );
+        result.unwrap();
+        assert!(rows.iter().any(|row| row.contains("unverified")));
+        assert!(rows
+            .iter()
+            .any(|row| row == "Displayed state of charge: 72 %"));
+    }
+
+    #[test]
     fn named_recipe_shows_expected_signals_without_opening_advanced() {
         let (mut model, jobs, _) = crate::state::tests::fixture();
         model.oem.selector = "vw-golf-2015".into();

@@ -9,7 +9,10 @@ pub fn load_overlay(selector: &str, sim: bool) -> Result<Overlay> {
         Overlay::load(Path::new(selector))?
     };
     if overlay.simulator_only && !sim {
-        return Err("unverified simulator-only overlay: use simulator mode; it does not contain real OEM addresses or DIDs".into());
+        return Err(
+            "unverified simulator-only overlay: use simulator mode; not approved for real hardware"
+                .into(),
+        );
     }
     Ok(overlay)
 }

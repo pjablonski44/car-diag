@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "id": "hyundai-ioniq-5-2022",
+  "vehicle": {
+    "make": "Hyundai",
+    "model": "IONIQ 5",
+    "year": 2022,
+    "engine": "Battery electric (NE)"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb 2022 IONIQ 5 captured replies: https://github.com/OBDb/Hyundai-IONIQ-5/tree/ef34ff0c8558a6ace743638ddf12770b2528e0d2/tests/test_cases/2022. Model year is documented; market, battery variant, ECU revision and local hardware compatibility are unverified.",
+  "ecus": [
+    {
+      "id": "bms",
+      "name": "High-voltage battery management system",
+      "bus": "hs-can",
+      "request_id": 2020,
+      "response_id": 2028,
+      "dids": [
+        {
+          "did": 257,
+          "description": "Battery management state of charge, pack voltage and cell-voltage extrema",
+          "hints": [
+            "BMS state of charge is not the displayed state of charge from DID 0105.",
+            "Minimum and maximum cell voltage do not identify individual cells or diagnose battery health."
+          ],
+          "source": "OBDb MY2022 7E4.7EC.220101 capture and decoder: https://github.com/OBDb/Hyundai-IONIQ-5/blob/ef34ff0c8558a6ace743638ddf12770b2528e0d2/tests/test_cases/2022/commands/7E4.7EC.220101%7Cfc%3D1.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "BMS state of charge", "unit": "%", "offset": 4, "width": 1, "scale": 0.5, "bias": 0},
+            {"label": "Battery DC voltage", "unit": "V", "offset": 12, "width": 2, "scale": 0.1, "bias": 0},
+            {"label": "Maximum cell voltage", "unit": "V", "offset": 23, "width": 1, "scale": 0.02, "bias": 0},
+            {"label": "Minimum cell voltage", "unit": "V", "offset": 25, "width": 1, "scale": 0.02, "bias": 0}
+          ]
+        },
+        {
+          "did": 261,
+          "description": "Displayed high-voltage battery state of charge",
+          "hints": ["Displayed charge is distinct from the BMS state of charge in DID 0101."],
+          "source": "OBDb MY2022 7E4.7EC.220105 capture and decoder: https://github.com/OBDb/Hyundai-IONIQ-5/blob/ef34ff0c8558a6ace743638ddf12770b2528e0d2/tests/test_cases/2022/commands/7E4.7EC.220105%7Cfc%3D1.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Displayed state of charge", "unit": "%", "offset": 31, "width": 1, "scale": 0.5, "bias": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}
