@@ -15,6 +15,8 @@ const CORSA_BATTERY_ECU: u16 = 0x6b4;
 const CORSA_BATTERY_REPLY: u16 = 0x694;
 const LEAF_METER_ECU: u16 = 0x743;
 const LEAF_METER_REPLY: u16 = 0x763;
+const SIERRA_BCM: u16 = 0x241;
+const SIERRA_BCM_REPLY: u16 = 0x641;
 
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
 pub enum Personality {
@@ -237,6 +239,7 @@ impl Vehicle {
             let source = match id {
                 LEAF_METER_ECU => LEAF_METER_REPLY,
                 CORSA_BATTERY_ECU => CORSA_BATTERY_REPLY,
+                SIERRA_BCM => SIERRA_BCM_REPLY,
                 _ => id + 8,
             };
             if self.filter.is_some_and(|filter| filter != source) {
@@ -257,6 +260,15 @@ impl Vehicle {
     }
 
     fn ecu(&mut self, id: u16, command: &str) -> Option<Vec<u8>> {
+        if id == SIERRA_BCM && self.preset != 53 {
+            return match command {
+                "225005" => Some(vec![0x62, 0x50, 0x05, 0x0e, 0x10]),
+                "225006" => Some(vec![0x62, 0x50, 0x06, 0x0e, 0x20]),
+                "225007" => Some(vec![0x62, 0x50, 0x07, 0x0e, 0x30]),
+                "225008" => Some(vec![0x62, 0x50, 0x08, 0x0e, 0x40]),
+                _ => None,
+            };
+        }
         if id == CORSA_BATTERY_ECU && self.preset != 53 {
             return match command {
                 "22D410" => Some(vec![0x62, 0xd4, 0x10, 0x75, 0x00]),

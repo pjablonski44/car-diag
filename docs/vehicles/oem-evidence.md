@@ -185,6 +185,15 @@ The replay tests use four MY2020 replies. The source does not identify the marke
 - **CLI:** `car-diag-cli --sim uds read 012B --overlay jeep-wrangler-2020 --ecu engine`. Read `15D4` for pump speed.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `jeep-wrangler-2020`, `engine`, and `012B` or `15D4`.
 
+## Twelfth bundled overlay: 2022 GMC Sierra 1500
+
+The [2022 Sierra 1500 overlay](../../crates/cd-db/overlays/gmc-sierra-1500-2022.json) uses only UDS `0x22` reads from the body control module at physical 11-bit CAN `0x241 → 0x641`. DIDs `5005`, `5006`, `5007`, and `5008` report front left, front right, rear right, and rear left tire pressures, respectively. Each decoder divides the unsigned 16-bit big-endian count after the SID and DID echo by 16 to get kPa. The [pinned OBDb signalset](https://github.com/OBDb/gmc-Sierra-1500/blob/32b1ca10276c5569c649cad704be31eb324a1f30/signalsets/v3/default.json) supplies the layout, and the [MY2022 command support file](https://github.com/OBDb/gmc-Sierra-1500/blob/32b1ca10276c5569c649cad704be31eb324a1f30/tests/test_cases/2022/command_support.yaml) lists all four addressed requests.
+
+The replay tests use one pinned MY2022 reply per wheel. The source does not identify market, trim, engine variant, ECU software, or diagnostic-port access conditions. The overlay does not include sensor IDs, relearn, or other model years' addressing. It is blocked outside simulation; no hardware was tested by this project.
+
+- **CLI:** `car-diag-cli --sim uds read 5005 --overlay gmc-sierra-1500-2022 --ecu bcm`. Choose `5006`, `5007`, or `5008` for the other wheels.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `gmc-sierra-1500-2022`, `bcm`, and a DID from `5005` through `5008`.
+
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
 [gts]: https://www.techdoc-toyota.com/api/diagnostic-tools/resource/td4-assets/diagnostic-tools/software-file/7/GTS+%20Independent%20User%20Guide.pdf
