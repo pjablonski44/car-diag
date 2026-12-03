@@ -56,6 +56,7 @@ const CR_V_HYBRID: &str = "honda-cr-v-hybrid-2024";
 const FIAT_500E: &str = "fiat-500e-2022";
 const BMW_I3: &str = "bmw-i3-2021";
 const COROLLA_CROSS: &str = "toyota-corolla-cross-2025-hybrid-captures";
+const ID4: &str = "volkswagen-id4-2023";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -892,6 +893,37 @@ fn corolla_cross_decodes_pinned_2025_hybrid_temperature_replies() {
     }
 }
 
+#[test]
+fn id4_decodes_pinned_2023_climate_replies() {
+    let addresses = (0x746, 0x7b0);
+    for (response, speed) in [
+        (&b"7B00462260300\r>"[..], 0.0),
+        (&b"7B00462260360\r>"[..], 9600.0),
+    ] {
+        assert_capture(
+            ID4,
+            "climate",
+            addresses,
+            0x2603,
+            response,
+            &[("A/C compressor speed", speed, "rpm")],
+        );
+    }
+    for (response, temperature) in [
+        (&b"7B00462260A64\r>"[..], 0.0),
+        (&b"7B00462260A98\r>"[..], 26.0),
+    ] {
+        assert_capture(
+            ID4,
+            "climate",
+            addresses,
+            0x260a,
+            response,
+            &[("Outside temperature from cabin sensor", temperature, "°C")],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -953,6 +985,7 @@ fn capture_backed_overlays_reject_live_use_at_lookup_and_target_selection() {
         FIAT_500E,
         BMW_I3,
         COROLLA_CROSS,
+        ID4,
     ] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error

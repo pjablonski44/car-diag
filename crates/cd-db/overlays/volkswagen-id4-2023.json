@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "volkswagen-id4-2023",
+  "vehicle": {
+    "make": "Volkswagen",
+    "model": "ID.4",
+    "year": 2023,
+    "engine": "Electric powertrain variant unverified"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb MY2023 Volkswagen ID.4 command support: https://github.com/OBDb/Volkswagen-ID.4/blob/ebe939371debc1b20ee16d53c82893755fd4a37a/tests/test_cases/2023/command_support.yaml. Market, trim, powertrain variant and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "climate",
+      "name": "Climate control module",
+      "bus": "hs-can",
+      "request_id": 1862,
+      "response_id": 1968,
+      "dids": [
+        {
+          "did": 9731,
+          "description": "A/C compressor speed",
+          "hints": ["This reports compressor speed; it does not control the compressor."],
+          "source": "OBDb MY2023 capture: https://github.com/OBDb/Volkswagen-ID.4/blob/ebe939371debc1b20ee16d53c82893755fd4a37a/tests/test_cases/2023/commands/746.7B0.222603%7Cfc%3D1.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "A/C compressor speed", "unit": "rpm", "offset": 0, "width": 1, "scale": 100, "bias": 0}
+          ]
+        },
+        {
+          "did": 9738,
+          "description": "Outside temperature from cabin sensor",
+          "hints": ["This is the reported outside temperature, not the cabin temperature."],
+          "source": "OBDb MY2023 capture: https://github.com/OBDb/Volkswagen-ID.4/blob/ebe939371debc1b20ee16d53c82893755fd4a37a/tests/test_cases/2023/commands/746.7B0.22260A%7Cfc%3D1.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Outside temperature from cabin sensor", "unit": "°C", "offset": 0, "width": 1, "scale": 0.5, "bias": -50}
+          ]
+        }
+      ]
+    }
+  ]
+}

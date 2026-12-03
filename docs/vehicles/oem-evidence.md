@@ -58,7 +58,7 @@ Same order as the [catalog ranking](brands.md). **Definitions** means a public m
 | 1 | Toyota | Model-year captures: [2025 Corolla Cross hybrid temperatures](#2025-toyota-corolla-cross-hybrid--capture-backed-reads); simulator-only, with market and powertrain variant unverified. |
 | 2 | Ford | Definitions: [Mustang Mach-E](https://github.com/OBDb/Ford-Mustang-Mach-E); [FORScan](https://forscan.org/home.html) adds adapter/model context, not validation of every database entry. |
 | 3 | Chevrolet | Definitions: [Bolt EV](https://github.com/OBDb/Chevrolet-Bolt-EV); [GM service portal][gm] for exact build; no automatic carryover to Ultium vehicles. |
-| 4 | Volkswagen | Definitions: [ID.4](https://github.com/OBDb/Volkswagen-ID.4); [Ross-Tech measurements][ross] for tool context, not proof of cross-model MEB access. |
+| 4 | Volkswagen | Model-year captures: [2023 ID.4](#2023-volkswagen-id4); simulator-only. [Ross-Tech measurements][ross] provide tool context, not proof of cross-model MEB access. |
 | 5 | Honda | Model-year captures: [2024 CR-V Hybrid](#2024-honda-cr-v-hybrid); simulator-only, with market and exact powertrain variant unverified. |
 | 6 | Hyundai | Definitions: [IONIQ 5](https://github.com/OBDb/Hyundai-IONIQ-5); E-GMP battery telemetry is a follow-up candidate, not proof for facelift/CAN FD variants. |
 | 7 | Kia | Definitions: [EV6](https://github.com/OBDb/Kia-EV6); check build, battery revision and gateway independently of IONIQ 5. |
@@ -314,6 +314,15 @@ Tests replay all five single-frame replies for these two DIDs. The extended-addr
 
 - **CLI:** `car-diag-cli --sim uds read 1040 --overlay toyota-corolla-cross-2025-hybrid-captures --ecu hybrid`; use `10B2` for inverter coolant temperature.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `toyota-corolla-cross-2025-hybrid-captures`, `hybrid`, and `1040` or `10B2`.
+
+### 2023 Volkswagen ID.4
+
+The [2023 Volkswagen ID.4 overlay](../../crates/cd-db/overlays/volkswagen-id4-2023.json) uses only UDS `0x22` reads from the climate control module over 11-bit physical CAN `0x746 → 0x7B0`, with no separate ISO-TP address byte. The [pinned ID.4 signalset](https://github.com/OBDb/Volkswagen-ID.4/blob/ebe939371debc1b20ee16d53c82893755fd4a37a/signalsets/v3/default.json) defines DID `2603` as A/C compressor speed (one unsigned byte × 100 rpm) and DID `260A` as outside temperature from the cabin sensor (one unsigned byte × 0.5 − 50 °C), not cabin temperature.
+
+[MY2023 command support](https://github.com/OBDb/Volkswagen-ID.4/blob/ebe939371debc1b20ee16d53c82893755fd4a37a/tests/test_cases/2023/command_support.yaml) lists both reads. The tests replay two single-frame Volkswagen replies per DID; the simulator reuses the existing synthetic MEB climate replies, not captures from another model. The evidence does not establish market, trim, powertrain variant, ECU software, bitrate, diagnostic-port access, or support for other model years. Live use is blocked; no hardware was tested and no writes were added.
+
+- **CLI:** `car-diag-cli --sim uds read 2603 --overlay volkswagen-id4-2023 --ecu climate`; use `260A` for outside temperature.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `volkswagen-id4-2023`, `climate`, and `2603` or `260A`.
 
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
