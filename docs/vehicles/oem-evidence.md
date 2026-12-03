@@ -93,7 +93,16 @@ Public capture evidence is specific to the model and model year, but the [pinned
 - **CLI:** `car-diag-cli --sim uds read 0101 --overlay hyundai-ioniq-5-2022 --ecu bms`. Read `0105` for displayed charge.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then select `hyundai-ioniq-5-2022`, `bms`, and `0101` or `0105`.
 
-The [integration test](../../crates/cd-diag/tests/ioniq5_oem.rs) quotes two framesets from OBDb contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), pinned and cited per DID in the overlay. Only spacing and adapter line endings were normalized; the frame bytes are unchanged. OBDb asks projects building with its data to get in touch before shipping (email `support@clutch.engineering` and the [Pelican Discord](https://discord.gg/AdJNJqF5vC)).
+The [integration test](../../crates/cd-diag/tests/ev_oem.rs) quotes frames from OBDb contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), pinned and cited per DID in the overlays. Only spacing and adapter line endings were normalized; the frame bytes are unchanged. OBDb asks projects building with its data to get in touch before shipping (email `support@clutch.engineering` and the [Pelican Discord](https://discord.gg/AdJNJqF5vC)).
+
+## Second bundled overlay: 2017 Chevrolet Bolt EV
+
+The [2017 Bolt EV overlay](../../crates/cd-db/overlays/chevrolet-bolt-ev-2017.json) reuses the same 11-bit ISO-TP and UDS `0x22` read path. It addresses `0x7E4 → 0x7EC` and decodes raw pack state of charge from `43AF` (unsigned 16-bit big-endian × 100/65535) and displayed state of charge from `8334` (unsigned 8-bit × 100/255). The [pinned OBDb signalset](https://github.com/OBDb/Chevrolet-Bolt-EV/blob/7d11e737218526f39d0caabd587573f97255c645/signalsets/v3/default.json) and the public [Chevrolet Bolt PID list](https://github.com/mr23/ChevyBoltPIDs/blob/4cafb2bd8cd6ea2ed870289937da813eca6cfcf5/Chevrolet%20Bolt%20OBD2%20PIDs%2020231027%20-%20CSV.csv) agree on the request address and both formulas. The [OBDb 2017 command captures](https://github.com/OBDb/Chevrolet-Bolt-EV/tree/7d11e737218526f39d0caabd587573f97255c645/tests/test_cases/2017) provide the year-specific responses. Mach-E and EV6 also have model-year fixtures; Bolt EV adds two reads with a separate public decode reference and does not rely on shared Hyundai/Kia platform assumptions.
+
+Evidence is specific to the captured model and model year, but the captures do not establish market, pack revision, ECU calibration, or DLC access conditions. No hardware was tested by this project; the overlay is blocked outside simulation and does not imply support for other years or the Bolt EUV. The integration test replays four pinned single-frame replies, separately from the synthetic simulator readings.
+
+- **CLI:** `car-diag-cli --sim uds read 43AF --overlay chevrolet-bolt-ev-2017 --ecu hpcm2`. Read `8334` for displayed charge.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `chevrolet-bolt-ev-2017`, `hpcm2`, and `43AF` or `8334`.
 
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
