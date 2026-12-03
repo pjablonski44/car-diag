@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "audi-q4-e-tron-2024",
+  "vehicle": {
+    "make": "Audi",
+    "model": "Q4 e-tron",
+    "year": 2024,
+    "engine": "Electric powertrain variant unverified"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb MY2024 Audi Q4 e-tron command support: https://github.com/OBDb/audi-Q4-e-tron/blob/ead0a66f6457db18dd34ae500a6632c3f05e3ea1/tests/test_cases/2024/command_support.yaml. Market, trim, powertrain variant and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "climate",
+      "name": "Climate control module",
+      "bus": "hs-can",
+      "request_id": 1862,
+      "response_id": 1968,
+      "dids": [
+        {
+          "did": 9731,
+          "description": "A/C compressor speed",
+          "hints": ["Readback only; this does not control the compressor."],
+          "source": "OBDb MY2024 capture: https://github.com/OBDb/audi-Q4-e-tron/blob/ead0a66f6457db18dd34ae500a6632c3f05e3ea1/tests/test_cases/2024/commands/746.7B0.222603%7Cfc%3D1.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "A/C compressor speed", "unit": "rpm", "offset": 0, "width": 1, "scale": 100, "bias": 0}
+          ]
+        },
+        {
+          "did": 9738,
+          "description": "Outside temperature from cabin sensor",
+          "hints": ["This is the outside-temperature value reported by the climate controller, not cabin temperature."],
+          "source": "OBDb MY2024 capture: https://github.com/OBDb/audi-Q4-e-tron/blob/ead0a66f6457db18dd34ae500a6632c3f05e3ea1/tests/test_cases/2024/commands/746.7B0.22260A%7Cfc%3D1.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Outside temperature from cabin sensor", "unit": "°C", "offset": 0, "width": 1, "scale": 0.5, "bias": -50}
+          ]
+        }
+      ]
+    }
+  ]
+}

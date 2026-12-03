@@ -565,6 +565,14 @@ mod tests {
                 " °C",
                 26.0,
             ),
+            (
+                "audi-q4-e-tron-2024",
+                "climate",
+                0x2603,
+                "A/C compressor speed: ",
+                " rpm",
+                1200.0,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,
