@@ -1999,8 +1999,8 @@
       "markets": ["us"],
       "fuel": "petrol-hybrid",
       "engines": [
-        {"displacement_l": 2.0, "power_kw": 145, "fuel": "petrol-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.volvocars.com/us/media/press-releases/84A3C471292D5597/", "note": "Volvo US B4 mild-hybrid petrol engine rating; 194 hp, not an added motor rating; 1969 cc; 145 kW."}]},
-        {"displacement_l": 2.0, "power_kw": 184, "fuel": "petrol-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.volvocars.com/us/media/press-releases/84A3C471292D5597/", "note": "Volvo US B5 mild-hybrid petrol engine rating; 247 hp, not an added motor rating; 1969 cc; 184 kW."}]}
+        {"displacement_l": 2.0, "power_kw": 145, "fuel": "petrol-hybrid", "years": {"start": 2023, "end": 2023}, "source": [{"url": "https://www.volvocars.com/us/media/models/xc40/2023/specifications/", "note": "Volvo US MY2023 XC40 B4 mild-hybrid petrol engine rating; 194 hp, not an added motor rating; 1969 cc; 145 kW."}]},
+        {"displacement_l": 2.0, "power_kw": 184, "fuel": "petrol-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.volvocars.com/us/media/models/xc40/2023/specifications/", "note": "Volvo US MY2023 XC40 B5 mild-hybrid petrol engine rating; 247 hp, not an added motor rating; 1969 cc; 184 kW."}, {"url": "https://www.volvocars.com/us/media/press-releases/84A3C471292D5597/", "note": "Volvo US MY2024 pricing lists only B5 for the combustion XC40."}, {"url": "https://www.volvocars.com/us/media/press-releases/9DB757CF7B2C698C/", "note": "Volvo US MY2025 pricing lists only B5 for the combustion XC40."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. XC40 B4, XC40 B5 AWD)."},

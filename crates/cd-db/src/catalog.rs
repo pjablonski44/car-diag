@@ -3809,6 +3809,16 @@ mod tests {
             .any(|entry| { entry.markets.contains(&Market::Us) && entry.model == "EC40" }));
         assert!(powers(Market::Eu, "V60", Fuel::DieselPlugInHybrid, 2018).contains(&212.0));
         assert!(powers(Market::Us, "V60", Fuel::PetrolPlugInHybrid, 2024).contains(&339.0));
+        assert_eq!(
+            powers(Market::Us, "XC40", Fuel::PetrolHybrid, 2023),
+            [145.0, 184.0]
+        );
+        for year in 2024..=2025 {
+            assert_eq!(
+                powers(Market::Us, "XC40", Fuel::PetrolHybrid, year),
+                [184.0]
+            );
+        }
     }
 
     #[test]
