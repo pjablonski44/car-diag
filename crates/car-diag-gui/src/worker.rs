@@ -427,8 +427,17 @@ fn start_replay(
         next.next();
         let _ = adapter.voltage();
     }
+    let mut lookahead = next.clone();
+    let cli_bitrate = matches!(
+        (lookahead.next(), lookahead.next(), lookahead.next()),
+        (
+            Some(b"ATM0"),
+            Some(b"ATTP6" | b"ATTP8"),
+            Some(b"ATM0" | b"STP33" | b"STP53")
+        )
+    );
     let fixed_protocol = match next.peek().copied() {
-        Some(b"ATM0") if connection_test => match next.nth(1) {
+        Some(b"ATM0") if connection_test || cli_bitrate => match next.nth(1) {
             Some(b"ATTP1") => Some(Protocol::J1850Pwm),
             Some(b"ATTP2") => Some(Protocol::J1850Vpw),
             Some(b"ATTP3") => Some(Protocol::Iso9141),
@@ -1124,6 +1133,54 @@ mod tests {
         assert!(
             matches!(execute(&mut session, Job::Dtcs), Ok(Data::Dtcs(rows)) if rows.iter().any(|row| row.code.as_deref() == Some("P0171")))
         );
+    }
+
+    #[test]
+    fn replays_cli_oem_trace_with_and_without_explicit_bitrate() {
+        let selector = concat!(
+            env!("CARGO_MANIFEST_DIR"),
+            "/../cd-diag/tests/addressing-overlay.json"
+        );
+        let overlay = cd_diag::oem::load_overlay(selector, true).unwrap();
+        let (target, _) = cd_diag::oem::read_target(&overlay, "can29", 0xf1a0, true).unwrap();
+        for fixed in [
+            Some(Protocol::Can11Bit250),
+            Some(Protocol::Can11Bit500),
+            None,
+        ] {
+            let mut trace = Vec::new();
+            let mut recorded = Adapter::new(
+                RecordingTransport::new(cd_sim::Vehicle::default().transport(), &mut trace),
+                COMMAND_TIMEOUT,
+            );
+            recorded.initialize().unwrap();
+            if let Some(protocol) = fixed {
+                recorded.select_standard_protocol(protocol).unwrap();
+            }
+            assert_eq!(
+                recorded.uds(target).unwrap().read_did(0xf1a0).unwrap(),
+                [1, 2, 3, 4]
+            );
+            drop(recorded);
+
+            let (transport, commands) = replay_with_commands(trace.as_slice()).unwrap();
+            assert!(!commands
+                .iter()
+                .any(|command| command == b"ATRV" || command == b"0100"));
+            let mut session =
+                Some(start_replay(Box::new(transport), &commands, &mut Vec::new()).unwrap());
+            let action = crate::oem::Action::Overlay {
+                selector: selector.into(),
+                ecu: "can29".into(),
+                did: 0xf1a0,
+            };
+            let report = execute(&mut session, Job::Oem(action, true)).unwrap();
+            let Data::Oem { result, rows, .. } = report else {
+                panic!("Expected OEM report");
+            };
+            assert_eq!(result, Ok(()), "{fixed:?}");
+            assert!(rows.iter().any(|row| row == "Synthetic value: 772 V"));
+        }
     }
 
     #[test]
