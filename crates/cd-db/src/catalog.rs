@@ -4814,7 +4814,7 @@ mod tests {
         );
         assert_eq!(
             specs("Liana", Market::Eu, Petrol, 2001),
-            [(None, Some(1.6), Some(76.0))]
+            [(None, Some(1.3), Some(66.0)), (None, Some(1.6), Some(76.0))]
         );
         assert_eq!(
             specs("Liana", Market::Eu, Petrol, 2008),
