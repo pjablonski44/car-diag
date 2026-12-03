@@ -1,0 +1,124 @@
+# OEM read-only diagnostic evidence
+
+Research only. No vehicle was queried, no overlays were promoted, and catalog inclusion is not diagnostic support. Addresses below are hexadecimal request → response CAN identifiers, not passive broadcast IDs. Decoder offsets are zero-based bytes in the reconstructed application payload **after** the positive service and echoed identifier have been stripped.
+
+## Evidence ranking
+
+1. **OEM service information and standards.** Prefer VIN/build-specific wiring, bus checks and GTS+ Data Lists from [Toyota TechDoc][toyota-tech] or [Lexus TechDoc][lexus-tech]. The [OEM GTS+ independent-user guide][gts] documents licensed access and a supported VIM at DLC3; the portal landing pages are not ECU address or DID maps. [ISO 14229-1][uds] defines UDS services (including `0x22` ReadDataByIdentifier, positive `0x62`); [ISO 15765-2][isotp] defines CAN diagnostic transport; [ISO 14230-3][kwp] is the KWP2000 application standard. None assigns the proprietary decoders below.
+2. **Public definitions with real-vehicle replies.** A matching request, response, payload and decoder are useful when their year, market, powertrain and gateway path are known. An OEM manual can establish a feature without establishing its wire format; a capture can establish the format without identifying the market. OBDb and its Pelican presentation are one evidence chain, not independent corroboration. A checked-in decoder with no reply is only a lead.
+3. **Commercial coverage, equipment lists and platform analogies.** These can establish that a tool or feature is offered, not the request bytes or security requirements. Passive DBCs do not establish diagnostic endpoints. Unattributed forum guesses are not used.
+
+## 2025 Toyota Corolla Cross hybrid — EU
+
+Toyota's [GA-C launch][cross-launch] and [European 2025 update][cross-2025] identify the fifth-generation hybrid and 1.8/2.0 L variants. Production date matters: 2025 straddles a refresh. Do not assume the user's car is the 2.0, AWD-i, or facelift. Match the VIN/build date, engine, drivetrain and ECU software/part numbers before using a definition.
+
+**Bus and tool evidence.** A [2025 US Hybrid S service-manual mirror][cross-us] describes a GTS DLC3 CAN bus check. A [Corolla Cross HEV wiring mirror][cross-wiring] shows a central gateway at the diagnostic side, internal numbered CAN branches (battery ECU on Bus 2 and TPMS receiver on Bus 6 in that diagram), and a separate battery local bus. It also identifies the hybrid vehicle control and main body ECUs. This is a topology lead, not an exact EU wiring confirmation: a branch number does not imply a separate DLC pin pair, or the repo's Ford-style MS-CAN. [Ruptela's European XG10 facelift listing][cross-ruptela] independently lists OBD/CAN support for 2025+, but publishes neither ECU addressing nor decoders. The 11-bit pairs below are diagnostic targets in the community data, not an authoritative bus assignment or proof of access on the user's DLC.
+
+**Candidate wire evidence.** In the pinned [OBDb signal set][cross-signals] and [2025 command fixtures][cross-fixtures], replies and decoded examples are labelled by model/year. The inspected fixtures do not establish EU market, engine/pack, build date, adapter wiring or ECU revision. Values below describe those fixtures only.
+
+| Read | Wire evidence and decoder | What remains unverified |
+| --- | --- | --- |
+| Traction battery SOC | Hybrid control `0x7D2 → 0x7DA`, UDS `22 1F 5B`: byte 0 × 100/255 percent; fixture byte `44` gives 26.67%. Same pair, `22 10 6C`: bytes 1 and 2 ÷ 2 percent give the separately labelled maximum/minimum (50.5% / 26.5% in one response). | Do not substitute the min/max for pack SOC. The SOC fixture has a positive reply, but the 2025 support summary does not list that qualified route as supported; it lists the unqualified request. Reconcile per-variant support before release. |
+| HV battery cell voltage | Battery ECU `0x747 → 0x74F`, UDS `22 18 2E`: consecutive unsigned big-endian 16-bit values × 5/65535 V; first fixture field `B4FA` is 3.53475 V. Positive reply spans multiple ISO-TP frames. | The first captured `0x073`-byte application reply (including service/DID) carries 56 values, whereas the source schema defines up to 96. Do not assume count or map a short reply to missing/zero cells. The 2025 support summary lists an unqualified request, not confirmation of the qualified cell-voltage route. |
+| TPMS pressures | `0x750 → 0x758`, UDS `22 10 05`, with an extra ISO-TP address byte in the fixtures (not CAN ID extension). Unsigned bytes at offsets 1/3/5/7/9 yield slot pressures as raw ÷ 4.125 − 5.6969697 psi; example slot 4 raw `AB` gives 35.76 psi. All-zero replies are marked unavailable in the fixtures. | Do not infer corner assignment from slot order. OBDb also lists legacy `0x21` local ID `0x30` at that pair, with raw ÷ 58 − 0.5 bar, but its qualified route is **unsupported** in the 2025 summary. This is a KWP-style service, not UDS DID `0x0030`. |
+| Door-lock settings | A [service-manual mirror][cross-locks] documents GTS automatic lock/unlock and unlock behavior; its wiring companion identifies Main Body. | No credible exact-build physical pair, read service/identifier, or payload mapping found for these settings. Status, customization readback and actuator commands are different operations. |
+
+The [Corolla Hybrid signal set][corolla-hybrid] provides nearby TNGA-C comparisons, not Cross evidence. [comma.ai's vehicle notes][openpilot] explicitly scope published Corolla Cross entries by market/year; ADAS support or fingerprinting does not validate diagnostics. For the EU Cross, start with **SOC only** after checking an authorized, sanitized DLC3 capture against a same-vehicle GTS+ Data List value. Validate cell count/length next. Defer TPMS until address format and valid slot mapping are verified; defer door settings until a readback definition exists.
+
+## 2025 Lexus LBX — Europe
+
+[Lexus Spain's 2025 release][lbx-2025] identifies GA-B. The [Lexus UK press pack][lbx-pack] documents the LBX's hybrid/bipolar NiMH battery; the [April 2025 UK equipment list][lbx-equipment] confirms speed-sensitive auto-locking and tyre-pressure warning equipment for that market. Neither establishes a diagnostic bus or wire map. Match market, FWD/AWD and build before generalizing.
+
+| Read | Best evidence found | Missing wire evidence |
+| --- | --- | --- |
+| Bus / physical ECU addresses | [Lexus TechDoc][lexus-tech] lists repair manuals, wiring diagrams and diagnostic tools; no exact-build wiring or authorized diagnostic capture was inspected. | No credible LBX-specific DLC-side bus/rate/addressing, gateway route or ECU request/response pair found. |
+| HV SOC / cell voltages | The OEM pack confirms the hardware. [Carista's first-generation LBX page][lbx-carista] lists hybrid-battery health under service, not a published live SOC/cell decoder. | No LBX-specific UDS or KWP identifier, reply or decoder found. |
+| TPMS pressures | OEM equipment confirms warning hardware; Carista lists TPMS diagnostics and makes live pressure display conditional. | No LBX TPMS CAN pair, service, pressure offsets, scaling or sensor-slot mapping found. |
+| Door-lock settings | OEM confirms speed-sensitive locking, and Carista lists automatic-lock customization. | No public LBX readback pair, DID/local ID or bit/value mapping found; customization support is not permission to write. |
+
+[Pelican's LBX page][lbx-pelican] has no enhanced parameters. The [GA-B Yaris Cross][yaris-platform] has a [public OBDb signal set][yaris-obdb] with separate SOC definitions at the hybrid-control and battery targets. Even on the related Toyota model there is more than one candidate route; its variants, battery and ECU revisions need not match the LBX. Do not borrow either Yaris Cross or GA-C Corolla Cross addresses. First obtain the exact-build Lexus wiring and GTS+ read-only Data Lists; then seek a consented diagnostic request/reply capture. The LBX is not ready for a real overlay.
+
+## Fit with the existing repo
+
+- [`cd-db` overlays][overlay] store a vehicle key, bus, physical TX/RX pair, DID evidence, decoder fields and verification flags. The bundled [Cross 2.0][sim-cross20], [Cross 1.8][sim-cross18] and [LBX][sim-lbx] definitions are **explicitly synthetic, unverified and simulator-only**, not evidence. The vehicle key has no dedicated market/build/ECU-variant fields; any future real definition must constrain applicability rather than silently match both engines or markets.
+- [`cd-diag::oem`][oem] checks verification before live DID/recipe use; [`cd-diag::recipe`][recipe] maps the ECU to an addressed UDS target, reads the DID and decodes fields. Both CLI and GUI call this layer. [`Field::decode`][field] already supports unsigned, byte-aligned big-endian integers with scale/bias, enough for the candidate SOC and individual voltage fields; it does not implement bitfield/enumeration, variable pack length validation or invalid-pressure sentinel handling on its own.
+- [`cd-adapter` UDS][adapter] supports physical 11-bit CAN, filters by response ID, validates the echoed DID, and strips `0x62`/DID before decoding. The ELM/STN path needs header/filter and flow-control support (STN HS/MS presets are not arbitrary OEM bus selection). [Linux SocketCAN ISO-TP][socketcan] uses the selected interface and normal-addressed classical CAN. Serial, TCP and Linux RFCOMM are links to compatible adapters, not DoIP. Neither path currently models TPMS-style extra addressing in the overlay/UDS target; generic KWP initialization is not a KWP `0x21` OEM read path. DoIP, CAN FD, 29-bit UDS and OEM VIM/J2534 routing would require separate evidence and support if a verified vehicle needs them.
+- The first implementation candidate is default-session **UDS `0x22` SOC**, conditional on same-vehicle validation and a clean replay fixture. No scanning unknown addresses or switching sessions merely to try a request. Stop at gateway denial or unsupported service; do not bypass authorization. Settings readback only: no writes, actuator tests, resets, DTC clearing, sensor registration or coding. Redact VIN/sensor identifiers from any capture intended for publication. OBDb's repository declares CC BY-SA 4.0 and asks users building with its data to contact the maintainers before shipping; review attribution and redistribution before importing anything.
+
+## Top-30 make triage
+
+Same order as the [catalog ranking](brands.md). **Definitions** means a public model-specific address/service/decoder lead exists, not that its replies, variant, transport or gateway have been audited. **Limited** means the cited public material gives a narrower lead. [ACEA's EU RMI index][acea] and [NASTF's North American OEM directory][nastf] are starting points for official procedures; portal access is not a public decoder.
+
+| Rank | Make | Best public lead and limitation |
+| ---: | --- | --- |
+| 1 | Toyota | Definitions and 2025 replies: [Corolla Cross][cross-fixtures]; EU provenance unresolved, but best first candidate after an authorized capture. |
+| 2 | Ford | Definitions: [Mustang Mach-E](https://github.com/OBDb/Ford-Mustang-Mach-E); [FORScan](https://forscan.org/home.html) adds adapter/model context, not validation of every database entry. |
+| 3 | Chevrolet | Definitions: [Bolt EV](https://github.com/OBDb/Chevrolet-Bolt-EV); [GM service portal][gm] for exact build; no automatic carryover to Ultium vehicles. |
+| 4 | Volkswagen | Definitions: [ID.4](https://github.com/OBDb/Volkswagen-ID.4); [Ross-Tech measurements][ross] for tool context, not proof of cross-model MEB access. |
+| 5 | Honda | Definitions: [CR-V Hybrid](https://github.com/OBDb/Honda-CR-V-Hybrid); confirm powertrain generation and market against Honda service information. |
+| 6 | Hyundai | Definitions: [IONIQ 5](https://github.com/OBDb/Hyundai-IONIQ-5); E-GMP battery telemetry is a follow-up candidate, not proof for facelift/CAN FD variants. |
+| 7 | Kia | Definitions: [EV6](https://github.com/OBDb/Kia-EV6); check build, battery revision and gateway independently of IONIQ 5. |
+| 8 | Nissan | Definitions: [LEAF](https://github.com/OBDb/nissan-LEAF), with both `0x21` and `0x22` entries; identify service and pack generation before choosing a read. |
+| 9 | BMW | Definitions: [i3](https://github.com/OBDb/bmw-i3) plus [BMW AOS](https://aos.bmwgroup.com/); do not infer current-platform routing from i3. |
+| 10 | Mercedes-Benz | Definitions: [EQB](https://github.com/OBDb/Mercedes-Benz-EQB); use exact-build XENTRY information to check transport and access. |
+| 11 | Tesla | Limited: [Model 3 OEM manual](https://service.tesla.com/docs/Model3/ServiceManual/en-us/) and [opendbc](https://github.com/commaai/opendbc); passive messages and service screens are not a public UDS decoder. |
+| 12 | Audi | Definitions: [Q4 e-tron](https://github.com/OBDb/audi-Q4-e-tron); validate Audi ECU/revision even where signals match VW MEB. |
+| 13 | Jeep | Definitions: [Wrangler](https://github.com/OBDb/jeep-Wrangler); confirm model year and allowed read access through its gateway. |
+| 14 | Subaru | Definitions: [Outback](https://github.com/OBDb/subaru-Outback); [FreeSSM](https://github.com/Comer352L/FreeSSM) covers older systems, not modern UDS interchangeability. |
+| 15 | Škoda | Definitions: [Enyaq](https://github.com/OBDb/Skoda-Enyaq); verify MEB revision and variant separately. |
+| 16 | Renault | Definitions: [ZOE](https://github.com/OBDb/Renault-ZOE) and [DDT4All][ddt]; align pack generation and verify provenance/redistribution of any ECU definitions. |
+| 17 | GMC | Definitions: [Sierra 1500](https://github.com/OBDb/gmc-Sierra-1500) and [GM service portal][gm]; narrower public sample than Bolt EV, no cross-truck validation. |
+| 18 | Peugeot | Definitions: [208](https://github.com/OBDb/peugeot-208); check engine/EV generation against [Stellantis service info][stellantis]. |
+| 19 | Mazda | Definitions: [CX-5](https://github.com/OBDb/mazda-CX-5) plus [FORScan](https://forscan.org/home.html); check generation, bus and regional ECU variant. |
+| 20 | Dacia | Definitions: [Spring](https://github.com/OBDb/dacia-Spring) and [Duster](https://github.com/OBDb/Dacia-Duster); prefer a model-specific reply over Renault platform inference or a [DDT4All][ddt] label. |
+| 21 | Ram | Definitions: [1500](https://github.com/OBDb/Ram-1500) includes `0x21` and `0x22`; do not assume Jeep routing or unrestricted gateway access. |
+| 22 | Volvo | Limited: [Volvo TIS/VIDA](https://tis.volvocars.biz/) for procedures; the checked [EX30](https://github.com/OBDb/Volvo-EX30) enhanced signal set had no commands. |
+| 23 | Lexus | Limited for LBX: [TechDoc][lexus-tech] and equipment evidence, but no model-specific wire decoder found; GA-B is only a research lead. |
+| 24 | Opel | Definitions: [Corsa-e](https://github.com/OBDb/VauxhallOpel-Corsa-e); distinguish Stellantis EV evidence from older GM-era Opel. |
+| 25 | Citroën | Limited model definitions: [ë-C4 X](https://github.com/OBDb/Citroen-eC4-X) had one command in the inspected set; use [Stellantis service info][stellantis] rather than importing Peugeot coverage. |
+| 26 | Fiat | Definitions: [500e](https://github.com/OBDb/FIAT-500e) and [MultiECUScan's model/ECU matrix](https://www.multiecuscan.net/SupportedVehiclesList.aspx); check generation and market. |
+| 27 | SEAT | Definitions: [Leon](https://github.com/OBDb/Seat-Leon) and [Ross-Tech measurements][ross]; select a specific MQB generation rather than a shared address list. |
+| 28 | Cupra | Definitions: [Born](https://github.com/OBDb/Cupra-Born); check Cupra-specific revision and authorized route; shared MEB is not validation. |
+| 29 | Buick | Definitions: [Envision](https://github.com/OBDb/Buick-Envision) and [GM service portal][gm]; align market/build, not Chevrolet ECU names. |
+| 30 | Suzuki | Limited model definitions: [Swift](https://github.com/OBDb/Suzuki-Swift) has a small `0x21` set; [SZ Viewer](https://malykh.com/soft/sz-viewer/) documents tool support, not a modern UDS map. |
+
+If exact EU Cross evidence is delayed, prioritize an accessible **Bolt EV**, **Mustang Mach-E**, or **IONIQ 5/EV6** with matching public replies and owner consent rather than guessing LBX identifiers. Require a same-vehicle comparison and replay before marking any of them verified.
+
+[toyota-tech]: https://www.toyota-tech.eu/repair
+[lexus-tech]: https://www.lexus-tech.eu/repair
+[gts]: https://www.techdoc-toyota.com/api/diagnostic-tools/resource/td4-assets/diagnostic-tools/software-file/7/GTS+%20Independent%20User%20Guide.pdf
+[uds]: https://www.iso.org/standard/72439.html
+[isotp]: https://www.iso.org/standard/84211.html
+[kwp]: https://www.iso.org/standard/23921.html
+[cross-launch]: https://newsroom.toyota.eu/the-all-new-corolla-cross/
+[cross-2025]: https://newsroom.toyota.eu/new-corolla-cross-brings-refined-suv-style-and-distinctive-gr-sport-grade/
+[cross-us]: https://lemon-manuals.gy/Toyota/2025/Corolla%20Cross%20Hybrid%20S/Repair%20and%20Diagnosis/Accessories%20%26%20Equipment/Communication%20Devices/Can%20Communication%20System%20%28HEV%29%20-%20Circuit%20Tests%20%281%20Of%205%29%20%26%20Diagnostic%20Codes/CAN%20COMMUNICATION%20SYSTEM%20%28for%20HEV%20Model%29/Check%20CAN%20Communication%20Connection%20%5B11%2F2022%20-%20%5D/Procedure/
+[cross-wiring]: https://www.tcorollacross.com/system_diagram-6268.html
+[cross-ruptela]: https://vehicles.ruptela.com/vehicle/47708
+[cross-signals]: https://github.com/OBDb/Toyota-Corolla-Cross/blob/96c7cd12ae0225f37ef84769f3cf92ecfba55a71/signalsets/v3/default.json
+[cross-fixtures]: https://github.com/OBDb/Toyota-Corolla-Cross/tree/96c7cd12ae0225f37ef84769f3cf92ecfba55a71/tests/test_cases/2025
+[cross-locks]: https://www.tcorollacross.com/customize_parameters-7051.html
+[corolla-hybrid]: https://github.com/OBDb/Toyota-Corolla-Hybrid
+[openpilot]: https://github.com/commaai/openpilot/blob/master/docs/CARS.md
+[lbx-2025]: https://prensa.lexusauto.es/lexus-lbx-se-pone-al-dia-con-la-nueva-gama-2025/
+[lbx-pack]: https://media.lexus.co.uk/wp-content/uploads/sites/3/pdf/250918-LBX-Press-Pack.pdf
+[lbx-equipment]: https://media.lexus.co.uk/wp-content/uploads/sites/3/pdf/250403-LBX-Equip-List.pdf
+[lbx-carista]: https://carista.com/en-eu/apps/supported-cars/lexus/lbx/1st-gen
+[lbx-pelican]: https://pelican.clutch.engineering/cars/lexus/lbx
+[yaris-platform]: https://newsroom.toyota.eu/dynamic-press-launch---new-yaris-cross/
+[yaris-obdb]: https://github.com/OBDb/toyota-Yaris-Cross
+[overlay]: ../../crates/cd-db/src/overlay.rs
+[sim-cross20]: ../../crates/cd-db/overlays/toyota-corolla-cross-2025.json
+[sim-cross18]: ../../crates/cd-db/overlays/toyota-corolla-cross-2025-2zr-fxe.json
+[sim-lbx]: ../../crates/cd-db/overlays/lexus-lbx-2025.json
+[oem]: ../../crates/cd-diag/src/oem.rs
+[recipe]: ../../crates/cd-diag/src/recipe.rs
+[field]: ../../crates/cd-db/src/lib.rs
+[adapter]: ../../crates/cd-adapter/src/uds_client.rs
+[socketcan]: ../../crates/cd-transport/src/isotp.rs
+[acea]: https://www.acea.auto/fact/rmi-service-information/
+[nastf]: https://support.nastf.org/support/solutions/articles/43000761450-oem-support-information
+[gm]: https://www.acdelcotds.com/
+[ross]: https://www.ross-tech.com/vcds/tour/m-blocks.php
+[ddt]: https://github.com/cedricp/ddt4all
+[stellantis]: https://www.stellantisiop.com/iop/app/landing/standard_access
