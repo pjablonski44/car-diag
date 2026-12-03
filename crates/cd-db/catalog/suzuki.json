@@ -1,0 +1,976 @@
+{
+  "version": 1,
+  "make": "Suzuki",
+  "entries": [
+    {
+      "model": "Across",
+      "generation": "1. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"fuel": "petrol-plug-in-hybrid", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/across/1generation/315418/", "note": "ADAC technical data for Suzuki Across 2.5 Plug-in-Hybrid Comfort+ E-FOUR CVT (11/20 - 04/24): 2487 cc, 225 kW, A25A-FXS."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/across/1generation/334303/", "note": "ADAC technical data for Suzuki Across 2.5 Plug-in-Hybrid Comfort+ E-FOUR CVT (04/24 - 08/26): 2487 cc, 225 kW, A25A-FXS."}], "displacement_l": 2.5, "power_kw": 225, "code": "A25A-FXS"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/across/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Aerio",
+      "generation": "First generation",
+      "years": {"start": 2002, "end": 2007},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2002, "end": 2002}, "source": [{"url": "https://www.edmunds.com/suzuki/aerio/2002/features-specs/", "note": "US specification: 1995 cc, 141 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17623.shtml", "note": "EPA model year 2002 Aerio lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/18598.shtml", "note": "EPA model year 2003 Aerio lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.0, "power_kw": 105},
+        {"fuel": "petrol", "years": {"start": 2003, "end": 2003}, "source": [{"url": "https://www.auto-brochures.com/makes/Suzuki/Aerio/Suzuki_US%20Aerio_2003.pdf", "note": "US specification: 1995 cc, 145 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17623.shtml", "note": "EPA model year 2002 Aerio lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/18598.shtml", "note": "EPA model year 2003 Aerio lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.0, "power_kw": 108},
+        {"fuel": "petrol", "years": {"start": 2004, "end": 2007}, "source": [{"url": "https://xr793.com/wp-content/uploads/2022/01/2004-Suzuki-Aerio-SX-Specs.pdf", "note": "US specification: 2290 cc, 155 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/19665.shtml", "note": "EPA model year 2004 Aerio lists 2.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23545.shtml", "note": "EPA model year 2007 Aerio lists 2.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.3, "power_kw": 116, "code": "J23A"}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Aerio, Aerio 4WD, Aerio AWD)."},
+        {"url": "https://www.cars.com/research/suzuki-aerio/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Alto",
+      "generation": "4. Generation",
+      "years": {"start": 2002, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2002, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/alto/4generation/112049/", "note": "ADAC technical data for Suzuki Alto 1.1 Club (04/03 - 12/05): 1061 cc, 46 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/alto/4generation/110221/", "note": "ADAC technical data for Suzuki Alto 1.1 GL Automatik (06/02 - 04/03): 1061 cc, 46 kW."}], "displacement_l": 1.1, "power_kw": 46}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/alto/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Alto",
+      "generation": "5. Generation",
+      "years": {"start": 2009, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2009, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/alto/5generation/215478/", "note": "ADAC technical data for Suzuki Alto 1.0 (04/09 - 03/15): 996 cc, 50 kW, K10B."}], "displacement_l": 1.0, "power_kw": 50, "code": "K10B"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/alto/5generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Baleno",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/1generation-facelift/102920/", "note": "ADAC technical data for Suzuki Baleno 1.3 GS Special (02/01 - 08/02): 1298 cc, 63 kW."}], "displacement_l": 1.3, "power_kw": 63},
+        {"fuel": "petrol", "years": {"start": 2001, "end": 2001}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/1generation-facelift/983685/", "note": "ADAC technical data for Suzuki Baleno 1.6 GS (03/99 - 01/01): 1590 cc, 71 kW."}], "displacement_l": 1.6, "power_kw": 71}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Baleno",
+      "generation": "2. Generation",
+      "years": {"start": 2016, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/2generation/254790/", "note": "ADAC technical data for Suzuki Baleno 1.0 Boosterjet Comfort (06/16 - 08/18): 998 cc, 82 kW, K10C."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/2generation/294062/", "note": "ADAC technical data for Suzuki Baleno 1.0 Boosterjet Comfort (09/18 - 07/19): 998 cc, 82 kW, K10C."}], "displacement_l": 1.0, "power_kw": 82, "code": "K10C"},
+        {"fuel": "petrol", "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/2generation/254789/", "note": "ADAC technical data for Suzuki Baleno 1.2 Dualjet (06/16 - 08/18): 1242 cc, 66 kW, K12C."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/2generation/294059/", "note": "ADAC technical data for Suzuki Baleno 1.2 Dualjet (09/18 - 07/19): 1242 cc, 66 kW, K12C."}], "displacement_l": 1.2, "power_kw": 66, "code": "K12C"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Baleno",
+      "generation": "2. Generation",
+      "years": {"start": 2016, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"fuel": "petrol-hybrid", "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/2generation/254792/", "note": "ADAC technical data for Suzuki Baleno 1.2 Dualjet SHVS Comfort (06/16 - 08/18): 1242 cc, 66 kW, K12C."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/2generation/294061/", "note": "ADAC technical data for Suzuki Baleno 1.2 Dualjet SHVS Comfort (09/18 - 07/19): 1242 cc, 66 kW, K12C."}], "displacement_l": 1.2, "power_kw": 66, "code": "K12C"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/baleno/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Carry",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2002},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/carry/1generation/989638/", "note": "ADAC technical data for Suzuki Carry Kastenwagen (04/99 - 01/02): 1298 cc, 58 kW."}], "displacement_l": 1.3, "power_kw": 58}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/carry/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Celerio",
+      "generation": "1. Generation",
+      "years": {"start": 2014, "end": 2019},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2014, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/celerio/1generation/243509/", "note": "ADAC technical data for Suzuki Celerio 1.0 (11/14 - 08/18): 998 cc, 50 kW, K10C."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/celerio/1generation/297341/", "note": "ADAC technical data for Suzuki Celerio 1.0 Dualjet (01/19 - 07/19): 998 cc, 50 kW, K10C."}], "displacement_l": 1.0, "power_kw": 50, "code": "K10C"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/celerio/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "e Vitara",
+      "generation": "1. Generation",
+      "years": {"start": 2025, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.autouncle.at/de-at/d/14509027-gebraucht-2025-suzuki-e-vitara-144-ps", "note": "Austrian retail documents a 106 kW e Vitara first registered in November 2025."}, {"url": "https://www.globalsuzuki.com/globalnews/2024/1104.html", "note": "Suzuki quotes 106 kW peak system traction power."}], "power_kw": 106},
+        {"fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=variant%2Cuitvoering%2Cdatum_eerste_toelating&%24where=merk%3D%27SUZUKI%27+AND+handelsbenaming%3D%27E+VITARA%27+AND+datum_eerste_toelating+%3C+%2720260101%27", "note": "Dutch RDW records a 128 kW variant first admitted in November 2025."}, {"url": "https://www.globalsuzuki.com/globalnews/2024/1104.html", "note": "Suzuki quotes 128 kW peak system traction power."}], "power_kw": 128},
+        {"fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://opendata.rdw.nl/resource/m9d7-ebf2.json?%24select=variant%2Cuitvoering%2Cdatum_eerste_toelating&%24where=merk%3D%27SUZUKI%27+AND+handelsbenaming%3D%27E+VITARA%27+AND+datum_eerste_toelating+%3C+%2720260101%27", "note": "Dutch RDW records a 135 kW variant first admitted in November 2025."}, {"url": "https://www.globalsuzuki.com/globalnews/2024/1104.html", "note": "Suzuki quotes 135 kW peak system traction power."}], "power_kw": 135}
+      ],
+      "source": [
+        {"url": "https://www.globalsuzuki.com/globalnews/2024/1104.html", "note": "Suzuki introduces the European e Vitara and publishes the three drivetrain outputs."},
+        {"url": "https://www.autoblog.nl/nieuws/in-november-verschenen-13-gloednieuwe-modellen-op-nederlands-kenteken-7192946", "note": "Dutch period reporting documents the first e Vitara registered in November 2025."}
+      ]
+    },
+    {
+      "model": "Equator",
+      "generation": "First generation",
+      "years": {"start": 2009, "end": 2012},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2009, "end": 2012}, "source": [{"url": "https://importarchive.com/suzuki/equator", "note": "US specification: 2488 cc, 152 hp."}, {"url": "https://autocatalogarchive.com/wp-content/uploads/2017/06/Suzuki-Equator-2012-USA.pdf", "note": "Suzuki lists the four-cylinder and V6 output ratings."}, {"url": "https://www.fueleconomy.gov/feg/noframes/26275.shtml", "note": "EPA model year 2009 Equator 2WD lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/31841.shtml", "note": "EPA model year 2012 Equator 2WD lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.5, "power_kw": 113, "code": "QR25DE"},
+        {"fuel": "petrol", "years": {"start": 2009, "end": 2012}, "source": [{"url": "https://importarchive.com/suzuki/equator", "note": "US specification: 3954 cc, 261 hp."}, {"url": "https://autocatalogarchive.com/wp-content/uploads/2017/06/Suzuki-Equator-2012-USA.pdf", "note": "Suzuki lists the four-cylinder and V6 output ratings."}, {"url": "https://www.fueleconomy.gov/feg/noframes/26277.shtml", "note": "EPA model year 2009 Equator 2WD lists 4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/31843.shtml", "note": "EPA model year 2012 Equator 2WD lists 4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 4.0, "power_kw": 195, "code": "VQ40DE"}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Equator 2WD, Equator 4WD)."},
+        {"url": "https://www.cars.com/research/suzuki-equator/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Esteem",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 2002},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://consumerguide.com/used/1995-02-suzuki-esteem/", "note": "US specification: 1590 cc, initially rated at 98 hp."}, {"url": "https://www.edmunds.com/suzuki/esteem/1997/review/", "note": "Edmunds confirms the 98 hp 1.6 for MY1997."}, {"url": "https://www.fueleconomy.gov/feg/noframes/12659.shtml", "note": "EPA model year 1996 Esteem lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 1.6, "power_kw": 73},
+        {"fuel": "petrol", "years": {"start": 1998, "end": 2002}, "source": [{"url": "https://www.edmunds.com/suzuki/esteem/2000/review/", "note": "US specification: 1590 cc, 95 hp."}, {"url": "https://consumerguide.com/used/1995-02-suzuki-esteem/", "note": "Consumer Guide dates the change to the 95 hp 1.6 to MY1998."}, {"url": "https://www.kbb.com/suzuki/esteem/1998/", "note": "MY1998 specifications confirm the 95 hp rating."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17468.shtml", "note": "EPA model year 2002 Esteem lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 1.6, "power_kw": 71},
+        {"fuel": "petrol", "years": {"start": 1999, "end": 2002}, "source": [{"url": "https://www.theautochannel.com/news/press/date/19990330/press021094.html", "note": "US specification: 1839 cc, 122 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/29173.shtml", "note": "EPA model year 1999 Esteem lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17469.shtml", "note": "EPA model year 2002 Esteem lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 1.8, "power_kw": 91}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Esteem, Esteem Wagon)."},
+        {"url": "https://www.cars.com/research/suzuki-esteem/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Forenza",
+      "generation": "First generation",
+      "years": {"start": 2004, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2004, "end": 2004}, "source": [{"url": "https://www.kbb.com/suzuki/forenza/2004/", "note": "US specification: 1998 cc, 119 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/19668.shtml", "note": "EPA model year 2004 Forenza lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24312.shtml", "note": "EPA model year 2008 Forenza lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.0, "power_kw": 89},
+        {"fuel": "petrol", "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.kbb.com/suzuki/forenza/2005/", "note": "US specification: 1998 cc, 127 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/19668.shtml", "note": "EPA model year 2004 Forenza lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24312.shtml", "note": "EPA model year 2008 Forenza lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.0, "power_kw": 95}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Forenza, Forenza Wagon)."},
+        {"url": "https://www.cars.com/research/suzuki-forenza/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Grand Vitara",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/1generation-facelift/108112/", "note": "ADAC technical data for Suzuki Grand Vitara 1.6 (3-Türer) (10/01 - 03/03): 1590 cc, 69 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/1generation-facelift/112531/", "note": "ADAC technical data for Suzuki Grand Vitara 1.6 Club (3-Türer) (04/03 - 07/05): 1590 cc, 69 kW."}], "displacement_l": 1.6, "power_kw": 69},
+        {"fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/1generation-facelift/112538/", "note": "ADAC technical data for Suzuki Grand Vitara 2.0 Comfort (5-Türer) (07/02 - 07/05): 1995 cc, 94 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/1generation/988023/", "note": "ADAC technical data for Suzuki Grand Vitara 2.0 (3-Türer) (02/99 - 10/01): 1995 cc, 94 kW."}], "displacement_l": 2.0, "power_kw": 94},
+        {"fuel": "petrol", "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/1generation-facelift/102715/", "note": "ADAC technical data for Suzuki Grand Vitara 2.5 V6 Comfort (5-Türer) (09/01 - 08/02): 2493 cc, 106 kW."}], "displacement_l": 2.5, "power_kw": 106},
+        {"fuel": "petrol", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/1generation-facelift/200236/", "note": "ADAC technical data for Suzuki Grand Vitara 2.5 V6 Comfort Automatik (5-Türer) (08/04 - 07/05): 2493 cc, 116 kW."}], "displacement_l": 2.5, "power_kw": 116}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grand Vitara",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2005},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/1generation-facelift/112534/", "note": "ADAC technical data for Suzuki Grand Vitara 2.0 TD Club (5-Türer) (08/03 - 07/05): 1997 cc, 80 kW."}], "displacement_l": 2.0, "power_kw": 80}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grand Vitara",
+      "generation": "2. Generation",
+      "years": {"start": 2005, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"fuel": "diesel", "years": {"start": 2005, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation/205192/", "note": "ADAC technical data for Suzuki Grand Vitara 1.9 DDiS DPF Comfort (3-Türer) (12/05 - 09/08): 1870 cc, 95 kW, F9Q."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift-2/235373/", "note": "ADAC technical data for Suzuki Grand Vitara 1.9 DDiS Comfort (3-Türer) (01/13 - 08/15): 1870 cc, 95 kW, F9Q."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift/223882/", "note": "ADAC technical data for Suzuki Grand Vitara 1.9 DDiS Comfort (3-Türer) (05/10 - 12/12): 1870 cc, 95 kW, F9Q."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift/215740/", "note": "ADAC technical data for Suzuki Grand Vitara 1.9 DDiS Club (3-Türer) (09/08 - 05/10): 1870 cc, 95 kW, F9Q."}], "displacement_l": 1.9, "power_kw": 95, "code": "F9Q"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grand Vitara",
+      "generation": "2. Generation",
+      "years": {"start": 2005, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2005, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation/203772/", "note": "ADAC technical data for Suzuki Grand Vitara 1.6 Club (3-Türer) (10/05 - 09/08): 1586 cc, 78 kW, M16A."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift/215750/", "note": "ADAC technical data for Suzuki Grand Vitara 1.6 Club (3-Türer) (09/08 - 05/10): 1586 cc, 78 kW, M16A."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift/223879/", "note": "ADAC technical data for Suzuki Grand Vitara 1.6 Club (3-Türer) (05/10 - 09/11): 1586 cc, 78 kW, M16A."}], "displacement_l": 1.6, "power_kw": 78, "code": "M16A"},
+        {"fuel": "petrol", "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation/203774/", "note": "ADAC technical data for Suzuki Grand Vitara 2.0 Club (5-Türer) (10/05 - 09/08): 1995 cc, 103 kW, J20A."}], "displacement_l": 2.0, "power_kw": 103, "code": "J20A"},
+        {"fuel": "petrol", "years": {"start": 2008, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift-2/235372/", "note": "ADAC technical data for Suzuki Grand Vitara 2.4 Comfort (3-Türer) (01/13 - 08/15): 2393 cc, 122 kW, J24B."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift/215739/", "note": "ADAC technical data for Suzuki Grand Vitara 2.4 Club (3-Türer) (09/08 - 05/10): 2393 cc, 122 kW, J24B."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift/223880/", "note": "ADAC technical data for Suzuki Grand Vitara 2.4 Comfort (3-Türer) (05/10 - 12/12): 2393 cc, 122 kW, J24B."}], "displacement_l": 2.4, "power_kw": 122, "code": "J24B"},
+        {"fuel": "petrol", "years": {"start": 2008, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift-2/235374/", "note": "ADAC technical data for Suzuki Grand Vitara 2.4 Comfort (5-Türer) (01/13 - 08/15): 2393 cc, 124 kW, J24B."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift/215742/", "note": "ADAC technical data for Suzuki Grand Vitara 2.4 Club (5-Türer) (09/08 - 05/10): 2393 cc, 124 kW, J24B."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift/223883/", "note": "ADAC technical data for Suzuki Grand Vitara 2.4 Comfort (5-Türer) (05/10 - 12/12): 2393 cc, 124 kW, J24B."}], "displacement_l": 2.4, "power_kw": 124, "code": "J24B"},
+        {"fuel": "petrol", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift/215753/", "note": "ADAC technical data for Suzuki Grand Vitara 3.2 V6 \"20 Jahre\" Automatik (5-Türer) (09/08 - 05/10): 3195 cc, 171 kW, N32A."}], "displacement_l": 3.2, "power_kw": 171, "code": "N32A"},
+        {"fuel": "petrol", "years": {"start": 2013, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift-2/235371/", "note": "ADAC technical data for Suzuki Grand Vitara 1.6 Club (3-Türer) (01/13 - 08/15): 1586 cc, 78 kW, M16A."}], "displacement_l": 1.6, "power_kw": 78, "code": "M16A"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/grand-vitara/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Grand Vitara",
+      "generation": "First generation",
+      "years": {"start": 1999, "end": 2005},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 1999, "end": 2001}, "source": [{"url": "https://consumerguide.com/used/1999-05-suzuki-vitara/", "note": "US specification: 2493 cc, 155 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/15490.shtml", "note": "EPA model year 1999 Grand Vitara 4Door 2WD lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/21340.shtml", "note": "EPA model year 2005 Grand Vitara lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.5, "power_kw": 116},
+        {"fuel": "petrol", "years": {"start": 2002, "end": 2005}, "source": [{"url": "https://consumerguide.com/used/1999-05-suzuki-vitara/", "note": "US specification: 2493 cc, 165 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/15490.shtml", "note": "EPA model year 1999 Grand Vitara 4Door 2WD lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/21340.shtml", "note": "EPA model year 2005 Grand Vitara lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.5, "power_kw": 123}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Vitara, Grand Vitara 4Door 2WD, Grand Vitara 4Door 4WD)."},
+        {"url": "https://www.cars.com/research/suzuki-grand_vitara/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Grand Vitara",
+      "generation": "Second generation",
+      "years": {"start": 2006, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.edmunds.com/suzuki/grand-vitara/2006/features-specs/", "note": "US specification: 2736 cc, 185 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22451.shtml", "note": "EPA model year 2006 Grand Vitara lists 2.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24734.shtml", "note": "EPA model year 2008 Grand Vitara lists 2.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.7, "power_kw": 138},
+        {"fuel": "petrol", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.motortrend.com/reviews/129-0809-2009-suzuki-grand-vitara-and-equator-first-drive", "note": "US specification: 2393 cc, 166 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/26154.shtml", "note": "EPA model year 2009 Grand Vitara lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33127.shtml", "note": "EPA model year 2013 Grand Vitara lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.4, "power_kw": 124},
+        {"fuel": "petrol", "years": {"start": 2009, "end": 2010}, "source": [{"url": "https://www.motortrend.com/reviews/129-0809-2009-suzuki-grand-vitara-and-equator-first-drive", "note": "US specification: 3195 cc, 230 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/26156.shtml", "note": "EPA model year 2009 Grand Vitara lists 3.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/28781.shtml", "note": "EPA model year 2010 Grand Vitara lists 3.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 3.2, "power_kw": 172}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Vitara, Grand Vitara 4WD, Grand Vitara AWD)."},
+        {"url": "https://www.cars.com/research/suzuki-grand_vitara/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Grand Vitara XL-7",
+      "generation": "First generation",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2001, "end": 2006}, "source": [{"url": "https://www.autoweek.nl/auto/24730/suzuki-grand-vitara-xl-7-2-7-v6/", "note": "Dutch retail records October 2001–January 2004 deliveries at 127 kW."}, {"url": "https://www.autoweek.nl/auto/31288/suzuki-grand-vitara-xl-7-2-7-v6/", "note": "Dutch retail records January 2004–February 2006 deliveries of the 2736 cc, 127 kW V6."}, {"url": "https://www.autokosten.net/suzuki/grand-vitara-xl-7/grand-vitara-xl-7-2-7-v6", "note": "German variant table lists 2736 cc and 127 kW for the early 2.7 V6."}], "displacement_l": 2.7, "power_kw": 127},
+        {"fuel": "petrol", "years": {"start": 2003, "end": 2006}, "source": [{"url": "https://www.autokosten.net/suzuki/grand-vitara-xl-7/grand-vitara-xl-7-2-7-v6", "note": "German variant table lists the later 2736 cc, 135 kW 2.7 V6 for 2003–2006."}], "displacement_l": 2.7, "power_kw": 135}
+      ],
+      "source": [
+        {"url": "https://www.autokosten.net/suzuki/grand-vitara-xl-7/grand-vitara-xl-7-2-7-v6", "note": "German XL-7 lineup and V6 variant dates."},
+        {"url": "https://www.autoweek.nl/auto/24730/suzuki-grand-vitara-xl-7-2-7-v6/", "note": "Dutch retail dates for the early XL-7 petrol version."}
+      ]
+    },
+    {
+      "model": "Grand Vitara XL-7",
+      "generation": "First generation",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"fuel": "diesel", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.autokosten.net/suzuki/grand-vitara-xl-7/grand-vitara-xl-7-2-0-td/grand-vitara-xl-7-08-03-12-06/technische-daten", "note": "German 2.0 TD Comfort: January 2004–December 2006, 1997 cc and 80 kW."}], "displacement_l": 2.0, "power_kw": 80}
+      ],
+      "source": [
+        {"url": "https://www.autokosten.net/suzuki/grand-vitara-xl-7/grand-vitara-xl-7-2-0-td/grand-vitara-xl-7-08-03-12-06/technische-daten", "note": "German XL-7 2.0 TD Comfort dates and fuel."}
+      ]
+    },
+    {
+      "model": "Ignis",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/1generation/993224/", "note": "ADAC technical data for Suzuki Ignis 1.3 (3-Türer) (08/00 - 04/03): 1328 cc, 61 kW."}], "displacement_l": 1.3, "power_kw": 61},
+        {"fuel": "petrol", "years": {"start": 2003, "end": 2006}, "source": [{"url": "https://www.autoweek.nl/auto/30361/suzuki-ignis-1-5-sport/", "note": "Dutch retail dates the three-door Ignis Sport from September 2003 to February 2006 and lists 1490 cc, 80 kW."}, {"url": "https://presse.suzuki.de/collection/news/2023-copy-6423e04f61ff4/2021-08-11-suzuki-ignis-feiert-20-jhriges-jubilaum", "note": "Suzuki confirms the 80 kW road-going Ignis Sport, distinct from the 90 kW rally version."}], "displacement_l": 1.5, "power_kw": 80}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.autoweek.nl/auto/30361/suzuki-ignis-1-5-sport/", "note": "Dutch retail dates for the first-generation three-door Sport."}
+      ]
+    },
+    {
+      "model": "Ignis",
+      "generation": "2. Generation",
+      "years": {"start": 2003, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2003, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/2generation/997042/", "note": "ADAC technical data for Suzuki Ignis 1.3 Comfort (10/03 - 08/06): 1328 cc, 69 kW, M13A."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/2generation/207691/", "note": "ADAC technical data for Suzuki Ignis 1.3 X-45 Comfort (08/06 - 01/08): 1328 cc, 69 kW, M13A."}], "displacement_l": 1.3, "power_kw": 69, "code": "M13A"},
+        {"fuel": "petrol", "years": {"start": 2003, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/2generation/996420/", "note": "ADAC technical data for Suzuki Ignis 1.5 Comfort (10/03 - 10/06): 1490 cc, 73 kW, M15A."}], "displacement_l": 1.5, "power_kw": 73, "code": "M15A"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ignis",
+      "generation": "2. Generation",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"fuel": "diesel", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/2generation/996417/", "note": "ADAC technical data for Suzuki Ignis 1.3 DDiS Comfort (10/03 - 10/06): 1248 cc, 51 kW."}], "displacement_l": 1.2, "power_kw": 51}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ignis",
+      "generation": "3. Generation",
+      "years": {"start": 2017, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/3generation/268051/", "note": "ADAC technical data for Suzuki Ignis 1.2 Dualjet (01/17 - 08/18): 1242 cc, 66 kW, K12C."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/3generation/301863/", "note": "ADAC technical data for Suzuki Ignis 1.2 Dualjet (07/19 - 04/20): 1242 cc, 66 kW, K12C."}], "displacement_l": 1.2, "power_kw": 66, "code": "K12C"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Ignis",
+      "generation": "3. Generation",
+      "years": {"start": 2017, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"fuel": "petrol-hybrid", "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/3generation/268059/", "note": "ADAC technical data for Suzuki Ignis 1.2 Dualjet SHVS Comfort+ (01/17 - 08/18): 1242 cc, 66 kW, K12C."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/3generation/301865/", "note": "ADAC technical data for Suzuki Ignis 1.2 Dualjet Hybrid Club (07/19 - 04/20): 1242 cc, 66 kW, K12C."}], "displacement_l": 1.2, "power_kw": 66, "code": "K12C"},
+        {"fuel": "petrol-hybrid", "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/3generation-facelift/312328/", "note": "ADAC technical data for Suzuki Ignis 1.2 Dualjet Hybrid Club (04/20 - 08/24): 1197 cc, 61 kW, K12D."}], "displacement_l": 1.2, "power_kw": 61, "code": "K12D"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/3generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/ignis/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Jimny",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation/103691/", "note": "ADAC technical data for Suzuki Jimny 1.3 Suzuki-Ranger (01/01 - 04/02): 1298 cc, 59 kW."}], "displacement_l": 1.3, "power_kw": 59},
+        {"fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation/103688/", "note": "ADAC technical data for Suzuki Jimny 1.3 (02/01 - 04/03): 1328 cc, 60 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation/112064/", "note": "ADAC technical data for Suzuki Jimny 1.3 Club (04/03 - 03/05): 1328 cc, 60 kW."}], "displacement_l": 1.3, "power_kw": 60},
+        {"fuel": "petrol", "years": {"start": 2005, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation-facelift/205254/", "note": "ADAC technical data for Suzuki Jimny 1.3 Club (12/05 - 05/11): 1328 cc, 63 kW, M13A."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation-facelift-2/233829/", "note": "ADAC technical data for Suzuki Jimny 1.3 Club ALLGRIP PRO (10/12 - 08/15): 1328 cc, 63 kW, M13A."}], "displacement_l": 1.3, "power_kw": 63, "code": "M13A"},
+        {"fuel": "petrol", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation-facelift-2/250187/", "note": "ADAC technical data for Suzuki Jimny 1.3 Club ALLGRIP PRO (08/15 - 06/18): 1328 cc, 62 kW, M13A."}], "displacement_l": 1.3, "power_kw": 62, "code": "M13A"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Jimny",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2009},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"fuel": "diesel", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation/996426/", "note": "ADAC technical data for Suzuki Jimny 1.5 DDiS Club (06/04 - 12/05): 1461 cc, 48 kW."}], "displacement_l": 1.5, "power_kw": 48},
+        {"fuel": "diesel", "years": {"start": 2005, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation-facelift/205172/", "note": "ADAC technical data for Suzuki Jimny 1.5 DDiS Club (12/05 - 06/09): 1461 cc, 63 kW."}], "displacement_l": 1.5, "power_kw": 63}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Jimny",
+      "generation": "2. Generation",
+      "years": {"start": 2018, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/2generation/294320/", "note": "ADAC technical data for Suzuki Jimny 1.5 Comfort ALLGRIP (10/18 - 08/19): 1462 cc, 75 kW, K15B."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/2generation/302952/", "note": "ADAC technical data for Suzuki Jimny 1.5 Comfort+ ALLGRIP (08/19 - 09/20): 1462 cc, 75 kW, K15B."}], "displacement_l": 1.5, "power_kw": 75, "code": "K15B"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/jimny/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Jimny (light commercial)",
+      "generation": "2. Generation",
+      "years": {"start": 2021, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6165-suzuki-jimny-nfz-15-comfort-allgrip-pro/suzuki-jimny-nfz-15-comfort-allgrip-pro.pdf", "note": "ADAC road-tested the commercial Jimny Pro, with 1462 cc and 75 kW."}], "displacement_l": 1.5, "power_kw": 75},
+        {"fuel": "petrol", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6165-suzuki-jimny-nfz-15-comfort-allgrip-pro/suzuki-jimny-nfz-15-comfort-allgrip-pro.pdf", "note": "ADAC road-tested the commercial Jimny Pro, with 1462 cc and 75 kW."}], "displacement_l": 1.5, "power_kw": 75, "code": "K15B"}
+      ],
+      "source": [
+        {"url": "https://explorer-magazin.com/fahrzeuge/markstart-suzuki-jimny-2021/", "note": "German period reporting dates light-commercial orders and deliveries to 2021."},
+        {"url": "https://presse.suzuki.de/collection/news/2024/07-08-Limitiertes-Sondermodell-zum-Ende-einer-Aera-der-Suzuki-Jimny-Horizon", "note": "Suzuki Germany documents the final local light-commercial edition in 2024."},
+        {"url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6165-suzuki-jimny-nfz-15-comfort-allgrip-pro/suzuki-jimny-nfz-15-comfort-allgrip-pro.pdf", "note": "ADAC road-tested the commercial Jimny Pro, with 1462 cc and 75 kW."}
+      ]
+    },
+    {
+      "model": "Kizashi",
+      "generation": "1. Generation",
+      "years": {"start": 2010, "end": 2015},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/kizashi/1generation/224376/", "note": "ADAC technical data for Suzuki Kizashi 2.4 Sport (10/10 - 08/15): 2393 cc, 131 kW, J24B."}], "displacement_l": 2.4, "power_kw": 131, "code": "J24B"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/kizashi/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Kizashi",
+      "generation": "First generation",
+      "years": {"start": 2010, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.auto-brochures.com/makes/Suzuki/Kizashi/Suzuki_US%20Kizashi_2013.pdf", "note": "US specification: 2393 cc, 180 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/29912.shtml", "note": "EPA model year 2010 Kizashi S lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33066.shtml", "note": "EPA model year 2013 Kizashi lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.4, "power_kw": 134},
+        {"fuel": "petrol", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.auto-brochures.com/makes/Suzuki/Kizashi/Suzuki_US%20Kizashi_2013.pdf", "note": "US specification: 2393 cc, 185 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/29912.shtml", "note": "EPA model year 2010 Kizashi S lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33066.shtml", "note": "EPA model year 2013 Kizashi lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.4, "power_kw": 138}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Kizashi, Kizashi AWD, Kizashi S)."},
+        {"url": "https://www.cars.com/research/suzuki-kizashi/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Liana",
+      "generation": "1. Generation",
+      "years": {"start": 2001, "end": 2008},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.autoweek.nl/auto/23890/suzuki-liana-1-3-gls/", "note": "Dutch retail records May 2001–March 2002 deliveries of the Liana 1.3 GLS: 1328 cc, 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/liana/1generation-facelift/998228/", "note": "ADAC technical data for Suzuki Liana Limousine 1.3 Club (02/04 - 12/05): 1328 cc, 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/liana/1generation/109513/", "note": "ADAC technical data for Suzuki Liana Limousine 1.3 (03/02 - 04/03): 1328 cc, 66 kW."}], "displacement_l": 1.3, "power_kw": 66},
+        {"fuel": "petrol", "years": {"start": 2001, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/liana/1generation/109514/", "note": "ADAC technical data for Suzuki Liana Limousine 1.6 (03/02 - 04/03): 1586 cc, 76 kW."}, {"url": "https://www.km77.com/coches/suzuki/liana/2001/5-puertas/estandar/liana/datos", "note": "Spanish five-door Liana 2001–2004: 1586 cc, 76 kW."}, {"url": "https://www.km77.com/coches/suzuki/liana/2001/5-puertas/estandar/informacion", "note": "Spanish sales ran from September 2001 to January 2004."}], "displacement_l": 1.6, "power_kw": 76},
+        {"fuel": "petrol", "years": {"start": 2003, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/liana/1generation-facelift/998229/", "note": "ADAC technical data for Suzuki Liana Limousine 1.6 Comfort (02/04 - 12/05): 1586 cc, 78 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/liana/1generation/112071/", "note": "ADAC technical data for Suzuki Liana Limousine 1.6 Comfort (04/03 - 02/04): 1586 cc, 78 kW."}, {"url": "https://www.km77.com/coches/suzuki/liana/2004/5-puertas/estandar/liana-16-gasolina-4x2/datos", "note": "Spanish five-door 1.6 petrol 4x2, 2004–2007: 1586 cc, 78 kW."}], "displacement_l": 1.6, "power_kw": 78},
+        {"fuel": "petrol", "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.autokosten.net/suzuki/liana/liana-1-6", "note": "German five-door Comfort 4x4 lists 1586 cc and 79 kW."}, {"url": "https://www.auto-motor-und-sport.de/marken-modelle/suzuki/liana/technische-daten/", "note": "German series archive dates the late 1.6 4WD from 2005 to 2008."}], "displacement_l": 1.6, "power_kw": 79}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/liana/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/liana/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.km77.com/coches/suzuki/liana/2001/5-puertas/estandar/informacion", "note": "Spanish retail dates the five-door launch to 2001."},
+        {"url": "https://www.auto-motor-und-sport.de/marken-modelle/suzuki/liana/technische-daten/", "note": "German series archive dates the late five-door 1.6 4WD through 2008."}
+      ]
+    },
+    {
+      "model": "Liana",
+      "generation": "1. Generation",
+      "years": {"start": 2004, "end": 2007},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"fuel": "diesel", "years": {"start": 2004, "end": 2007}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/liana/1generation-facelift/996427/", "note": "ADAC technical data for Suzuki Liana Limousine 1.4 DDiS Comfort (06/04 - 12/05): 1398 cc, 66 kW."}, {"url": "https://www.km77.com/coches/suzuki/liana/2004/5-puertas/estandar/liana-14-diesel-4x2/datos", "note": "Spanish five-door diesel 4x2, 2004–2007: 1399 cc, 66 kW."}], "displacement_l": 1.4, "power_kw": 66}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/liana/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.km77.com/coches/suzuki/liana/2004/5-puertas/estandar/liana-14-diesel-4x2/datos", "note": "Spanish retail dates the five-door diesel through 2007."}
+      ]
+    },
+    {
+      "model": "Reno",
+      "generation": "First generation",
+      "years": {"start": 2005, "end": 2008},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.kbb.com/suzuki/reno/2005/", "note": "US specification: 1998 cc, 127 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20786.shtml", "note": "EPA model year 2005 Reno lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24314.shtml", "note": "EPA model year 2008 Reno lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.0, "power_kw": 95}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Reno)."},
+        {"url": "https://www.cars.com/research/suzuki-reno/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "S-Cross",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"fuel": "petrol-hybrid", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/s-cross/1generation/322577/", "note": "ADAC technical data for Suzuki S-Cross 1.4 Boosterjet Hybrid Comfort (01/22 - 10/24): 1373 cc, 95 kW, K14D."}, {"url": "https://presse.suzuki.de/collection/news/2023-copy-6423e04f61ff4/2021-11-25-suzuki-prsentiert-den-neuen-s-cross", "note": "Suzuki Germany describes the new 1.4 Boosterjet mild hybrid at its launch."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/s-cross/1generation/337351/", "note": "ADAC technical data for Suzuki S-Cross 1.4 Boosterjet Hybrid Comfort (10/24 - 08/25): 1373 cc, 95 kW, K14D."}], "displacement_l": 1.4, "power_kw": 95, "code": "K14D"},
+        {"fuel": "petrol-hybrid", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/s-cross/1generation/325970/", "note": "ADAC technical data for Suzuki S-Cross 1.5 Dualjet Hybrid Comfort AGS (10/22 - 10/24): 1462 cc, 85 kW, K15C."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/s-cross/1generation/337349/", "note": "ADAC technical data for Suzuki S-Cross 1.5 Dualjet Hybrid Comfort AGS (10/24 - 08/25): 1462 cc, 85 kW, K15C."}], "displacement_l": 1.5, "power_kw": 85, "code": "K15C"},
+        {"fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/s-cross/1generation/344991/", "note": "ADAC technical data for Suzuki S-Cross 1.4 Boosterjet Hybrid Comfort ALLGRIP (ab 08/25): 1373 cc, 81 kW, K14D."}], "displacement_l": 1.4, "power_kw": 81, "code": "K14D"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/s-cross/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.km77.com/coches/suzuki/s-cross/2022/estandar/informacion", "note": "Spanish retail dates the new 1373 cc, 95 kW S-Cross mild hybrid to December 2021."}
+      ]
+    },
+    {
+      "model": "Sidekick",
+      "generation": "ET/TA",
+      "years": {"start": 1996, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://samuraiparts.com/pages/suzuki-sidekick-info", "note": "US specification: 1590 cc, 80 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/13180.shtml", "note": "EPA model year 1996 Sidekick 2Door 2WD lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14691.shtml", "note": "EPA model year 1998 Sidekick 2Door RWD lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 1.6, "power_kw": 60},
+        {"fuel": "petrol", "years": {"start": 1996, "end": 1998}, "source": [{"url": "https://samuraiparts.com/pages/suzuki-sidekick-info", "note": "US specification: 1590 cc, 95 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/13180.shtml", "note": "EPA model year 1996 Sidekick 2Door 2WD lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14691.shtml", "note": "EPA model year 1998 Sidekick 2Door RWD lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 1.6, "power_kw": 71},
+        {"fuel": "petrol", "years": {"start": 1996, "end": 1998}, "source": [{"url": "https://samuraiparts.com/pages/suzuki-sidekick-info", "note": "US specification: 1839 cc, 120 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/13242.shtml", "note": "EPA model year 1996 Sidekick Sport 4WD lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14695.shtml", "note": "EPA model year 1998 Sidekick Sport RWD lists 1.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 1.8, "power_kw": 89}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sidekick 2Door 2WD, Sidekick 2Door 4WD, Sidekick 2Door RWD)."},
+        {"url": "https://www.cars.com/research/suzuki-sidekick/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Splash",
+      "generation": "1. Generation",
+      "years": {"start": 2008, "end": 2011},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"fuel": "diesel", "years": {"start": 2008, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/splash/1generation/211393/", "note": "ADAC technical data for Suzuki Splash 1.3 DDIS Club (04/08 - 02/11): 1248 cc, 55 kW, Z13DTJ."}], "displacement_l": 1.2, "power_kw": 55, "code": "Z13DTJ"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/splash/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Splash",
+      "generation": "1. Generation",
+      "years": {"start": 2008, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2008, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/splash/1generation/211391/", "note": "ADAC technical data for Suzuki Splash 1.0 (04/08 - 02/11): 996 cc, 48 kW, K10B."}], "displacement_l": 1.0, "power_kw": 48, "code": "K10B"},
+        {"fuel": "petrol", "years": {"start": 2008, "end": 2011}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/splash/1generation/211392/", "note": "ADAC technical data for Suzuki Splash 1.2 Club (04/08 - 02/11): 1242 cc, 63 kW, K12B."}], "displacement_l": 1.2, "power_kw": 63, "code": "K12B"},
+        {"fuel": "petrol", "years": {"start": 2011, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/splash/1generation-facelift/233531/", "note": "ADAC technical data for Suzuki Splash 1.0 (08/12 - 12/14): 996 cc, 50 kW, K10B."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/splash/1generation/229436/", "note": "ADAC technical data for Suzuki Splash 1.0 (08/11 - 05/12): 996 cc, 50 kW, K10B."}], "displacement_l": 1.0, "power_kw": 50, "code": "K10B"},
+        {"fuel": "petrol", "years": {"start": 2011, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/splash/1generation-facelift/233533/", "note": "ADAC technical data for Suzuki Splash 1.2 Club (08/12 - 12/14): 1242 cc, 69 kW, K12B."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/splash/1generation/227383/", "note": "ADAC technical data for Suzuki Splash 1.2 Club (02/11 - 05/12): 1242 cc, 69 kW, K12B."}], "displacement_l": 1.2, "power_kw": 69, "code": "K12B"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/splash/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/splash/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Swace",
+      "generation": "1. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"fuel": "petrol-hybrid", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swace/1generation/315417/", "note": "ADAC technical data for Suzuki Swace 1.8 Hybrid Comfort+ CVT (12/20 - 02/23): 1798 cc, 90 kW, 2ZR-FXE."}], "displacement_l": 1.8, "power_kw": 90, "code": "2ZR-FXE"},
+        {"fuel": "petrol-hybrid", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swace/1generation/327296/", "note": "ADAC technical data for Suzuki Swace 1.8 Hybrid Comfort+ CVT (02/23 - 04/24): 1798 cc, 103 kW, 2ZR-FXE."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swace/1generation/334302/", "note": "ADAC technical data for Suzuki Swace 1.8 Hybrid Comfort+ CVT (ab 04/24): 1798 cc, 103 kW, 2ZR-FXE."}], "displacement_l": 1.8, "power_kw": 103, "code": "2ZR-FXE"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swace/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": "3. Generation",
+      "years": {"start": 2001, "end": 2003},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/3generation/102926/", "note": "ADAC technical data for Suzuki Swift 1.0 GL Start (3-Türer) (02/01 - 04/03): 993 cc, 39 kW."}], "displacement_l": 1.0, "power_kw": 39}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/3generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": "4. Generation",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/4generation/200628/", "note": "ADAC technical data for Suzuki Swift 1300 Club (5-Türer) (05/05 - 01/08): 1328 cc, 68 kW, M13A."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/4generation-facelift/213127/", "note": "ADAC technical data for Suzuki Swift 1300 Club (3-Türer) (01/08 - 09/10): 1328 cc, 68 kW, M13A."}], "displacement_l": 1.3, "power_kw": 68, "code": "M13A"},
+        {"fuel": "petrol", "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/4generation/200626/", "note": "ADAC technical data for Suzuki Swift 1500 Comfort+ (5-Türer) (08/05 - 01/08): 1490 cc, 75 kW, M15A."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/4generation-facelift/213136/", "note": "ADAC technical data for Suzuki Swift 1500 Comfort (5-Türer) (01/08 - 09/10): 1490 cc, 75 kW, M15A."}], "displacement_l": 1.5, "power_kw": 75, "code": "M15A"},
+        {"fuel": "petrol", "years": {"start": 2006, "end": 2010}, "source": [{"url": "https://hsn-tsn.com/suzuki/swift/", "note": "German type and registration data identify the 1586 cc, 92 kW Swift Sport."}], "displacement_l": 1.6, "power_kw": 92}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/4generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://hsn-tsn.com/suzuki/swift/", "note": "German type and registration data identify the 1586 cc, 92 kW Swift Sport."}
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": "4. Generation",
+      "years": {"start": 2005, "end": 2010},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"fuel": "diesel", "years": {"start": 2005, "end": 2008}, "source": [{"url": "https://www.km77.com/coches/suzuki/swift/2005/5-puertas/glx/swift-5p-ddis-glx/datos", "note": "Spanish retail specifications date the 1248 cc 51 kW Swift DDiS to 2005–2008."}], "displacement_l": 1.2, "power_kw": 51},
+        {"fuel": "diesel", "years": {"start": 2008, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/4generation-facelift/213947/", "note": "ADAC technical data for Suzuki Swift 1300 DDiS Club (5-Türer) (04/08 - 09/10): 1248 cc, 55 kW, Z13DTJ."}], "displacement_l": 1.2, "power_kw": 55, "code": "Z13DTJ"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/4generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.km77.com/coches/suzuki/swift/2005/5-puertas/glx/swift-5p-ddis-glx/datos", "note": "Spanish retail specifications date the 1248 cc 51 kW Swift DDiS to 2005–2008."}
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": "5. Generation",
+      "years": {"start": 2010, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"fuel": "diesel", "years": {"start": 2010, "end": 2014}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/5generation/225242/", "note": "ADAC technical data for Suzuki Swift 1.3 DDiS Club (5-Türer) (09/10 - 10/13): 1248 cc, 55 kW, D13A."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/5generation-facelift/238633/", "note": "ADAC technical data for Suzuki Swift 1.3 DDiS Club (5-Türer) (10/13 - 05/14): 1248 cc, 55 kW, D13A."}], "displacement_l": 1.2, "power_kw": 55, "code": "D13A"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/5generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/5generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": "5. Generation",
+      "years": {"start": 2010, "end": 2017},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2010, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/5generation/225236/", "note": "ADAC technical data for Suzuki Swift 1.2 Club (3-Türer) (09/10 - 10/13): 1242 cc, 69 kW, K12B."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/5generation-facelift/250177/", "note": "ADAC technical data for Suzuki Swift 1.2 (3-Türer) (08/15 - 04/17): 1242 cc, 69 kW, K12B."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/5generation-facelift/238623/", "note": "ADAC technical data for Suzuki Swift 1.2 (3-Türer) (10/13 - 08/15): 1242 cc, 69 kW, K12B."}], "displacement_l": 1.2, "power_kw": 69, "code": "K12B"},
+        {"fuel": "petrol", "years": {"start": 2012, "end": 2017}, "source": [{"url": "https://media.suzuki.co.uk/models/swift-sport-2012-2017/", "note": "Suzuki identifies the 1586 cc Swift Sport M16A, rated at 100 kW."}], "displacement_l": 1.6, "power_kw": 100, "code": "M16A"},
+        {"fuel": "petrol", "years": {"start": 2014, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/5generation-facelift/250180/", "note": "ADAC technical data for Suzuki Swift 1.2 Eco+ Comfort (5-Türer) (08/15 - 04/17): 1242 cc, 66 kW, K12B."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/5generation-facelift/242784/", "note": "ADAC technical data for Suzuki Swift 1.2 Eco+ Comfort (3-Türer) (08/14 - 05/15): 1242 cc, 66 kW, K12B."}], "displacement_l": 1.2, "power_kw": 66, "code": "K12B"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/5generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/5generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://media.suzuki.co.uk/models/swift-sport-2012-2017/", "note": "Suzuki identifies the 1586 cc Swift Sport M16A, rated at 100 kW."}
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": "6. Generation",
+      "years": {"start": 2017, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation/273544/", "note": "ADAC technical data for Suzuki Swift 1.0 Boosterjet Comfort (04/17 - 08/18): 998 cc, 82 kW, K10C."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation/301874/", "note": "ADAC technical data for Suzuki Swift 1.0 Boosterjet Comfort (07/19 - 07/20): 998 cc, 82 kW, K10C."}], "displacement_l": 1.0, "power_kw": 82, "code": "K10C"},
+        {"fuel": "petrol", "years": {"start": 2017, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation/273543/", "note": "ADAC technical data for Suzuki Swift 1.2 Dualjet (04/17 - 08/18): 1242 cc, 66 kW, K12C."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation/294313/", "note": "ADAC technical data for Suzuki Swift 1.2 Dualjet (09/18 - 07/19): 1242 cc, 66 kW, K12C."}], "displacement_l": 1.2, "power_kw": 66, "code": "K12C"},
+        {"fuel": "petrol", "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation/288850/", "note": "ADAC specifies a 1373 cc, 103 kW Swift Sport and dates this Sport generation to April 2020 in its recall data."}], "displacement_l": 1.4, "power_kw": 103, "code": "K14C"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation/288850/", "note": "ADAC specifies a 1373 cc, 103 kW Swift Sport and dates this Sport generation to April 2020 in its recall data."}
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": "6. Generation",
+      "years": {"start": 2017, "end": 2024},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"fuel": "petrol-hybrid", "years": {"start": 2017, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation/273549/", "note": "ADAC technical data for Suzuki Swift 1.0 Boosterjet SHVS Comfort+ (04/17 - 08/18): 998 cc, 82 kW, K10C."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation/301876/", "note": "ADAC technical data for Suzuki Swift 1.0 Boosterjet Hybrid Comfort+ (07/19 - 07/20): 998 cc, 82 kW, K10C."}], "displacement_l": 1.0, "power_kw": 82, "code": "K10C"},
+        {"fuel": "petrol-hybrid", "years": {"start": 2019, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation/307971/", "note": "ADAC technical data for Suzuki Swift 1.2 Dualjet Hybrid Club (11/19 - 07/20): 1242 cc, 66 kW, K12C."}], "displacement_l": 1.2, "power_kw": 66, "code": "K12C"},
+        {"fuel": "petrol-hybrid", "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation-facelift/313692/", "note": "ADAC technical data for Suzuki Swift 1.2 Dualjet Hybrid Club (07/20 - 03/24): 1197 cc, 61 kW, K12D."}], "displacement_l": 1.2, "power_kw": 61, "code": "K12D"},
+        {"fuel": "petrol-hybrid", "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation-facelift/312158/", "note": "ADAC dates the 1373 cc, 95 kW Swift Sport mild hybrid from April 2020 to March 2024."}], "displacement_l": 1.4, "power_kw": 95, "code": "K14D"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/6generation-facelift/312158/", "note": "ADAC dates the 1373 cc, 95 kW Swift Sport mild hybrid from April 2020 to March 2024."}
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": "7. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/7generation/333671/", "note": "ADAC technical data for Suzuki Swift 1.2 Dualjet Hybrid Club (04/24 - 08/25): 1197 cc, 61 kW, Z12E."}], "displacement_l": 1.2, "power_kw": 61, "code": "Z12E"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/swift/7generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": "1995–2001 US series",
+      "years": {"start": 1996, "end": 2001},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 1996, "end": 1997}, "source": [{"url": "https://consumerguide.com/used/1995-01-suzuki-swift/", "note": "US specification: 1298 cc, 70 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/12661.shtml", "note": "EPA model year 1996 Swift lists 1.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/16554.shtml", "note": "EPA model year 2001 Swift lists 1.3 L displacement."}, {"url": "https://www.edmunds.com/suzuki/swift/1999/features-specs/", "note": "Edmunds confirms the US 1999 Swift's 1.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies the intervening US Swift records."}], "displacement_l": 1.3, "power_kw": 52},
+        {"fuel": "petrol", "years": {"start": 1998, "end": 2001}, "source": [{"url": "https://consumerguide.com/used/1995-01-suzuki-swift/", "note": "US specification: 1298 cc, 79 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/12661.shtml", "note": "EPA model year 1996 Swift lists 1.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/16554.shtml", "note": "EPA model year 2001 Swift lists 1.3 L displacement."}, {"url": "https://www.edmunds.com/suzuki/swift/1999/features-specs/", "note": "Edmunds confirms the US 1999 Swift's 1.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies the intervening US Swift records."}], "displacement_l": 1.3, "power_kw": 59}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Swift)."},
+        {"url": "https://www.cars.com/research/suzuki-swift/", "note": "US nameplate and series history."},
+        {"url": "https://www.edmunds.com/suzuki/swift/1999/features-specs/", "note": "Edmunds independently confirms the 1999 US Swift."}
+      ]
+    },
+    {
+      "model": "SX4",
+      "generation": "1. Generation",
+      "years": {"start": 2006, "end": 2014},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"fuel": "diesel", "years": {"start": 2006, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/1generation/205036/", "note": "ADAC technical data for Suzuki SX4 Streetline 1.9 DDiS Club (06/06 - 09/09): 1910 cc, 88 kW, D19AA."}], "displacement_l": 1.9, "power_kw": 88, "code": "D19AA"},
+        {"fuel": "diesel", "years": {"start": 2009, "end": 2014}, "source": [{"url": "https://www.autokosten.net/suzuki/sx4/sx4-2-0-ddis/sx4-10-09-02-13_7/technische-daten", "note": "German retail dates the 1956 cc, 99 kW SX4 2.0 DDiS from October 2009 to February 2013."}, {"url": "https://www.km77.com/coches/suzuki/sx4/2010/estandar/gl/sx4-20-ddis-4x4-gl5/datos", "note": "Spanish retail retains the first-generation 1956 cc, 99 kW SX4 2.0 DDiS through 2014."}], "displacement_l": 2.0, "power_kw": 99},
+        {"fuel": "diesel", "years": {"start": 2010, "end": 2011}, "source": [{"url": "https://www.km77.com/coches/suzuki/sx4/2010/estandar/gl/sx4-16-ddis-4x2-gl2/datos", "note": "Spanish retail documents the 1560 cc, 66 kW SX4 1.6 DDiS."}], "displacement_l": 1.6, "power_kw": 66}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.autokosten.net/suzuki/sx4/sx4-2-0-ddis/sx4-10-09-02-13_7/technische-daten", "note": "German retail dates the 1956 cc, 99 kW SX4 2.0 DDiS from October 2009 to February 2013."},
+        {"url": "https://www.km77.com/coches/suzuki/sx4/2010/estandar/gl/sx4-20-ddis-4x4-gl5/datos", "note": "Spanish retail retains the first-generation 1956 cc, 99 kW SX4 2.0 DDiS through 2014."},
+        {"url": "https://www.km77.com/coches/suzuki/sx4/2010/estandar/gl/sx4-16-ddis-4x2-gl2/datos", "note": "Spanish retail documents the 1560 cc, 66 kW SX4 1.6 DDiS."}
+      ]
+    },
+    {
+      "model": "SX4",
+      "generation": "1. Generation",
+      "years": {"start": 2006, "end": 2013},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/1generation/205034/", "note": "ADAC technical data for Suzuki SX4 Streetline 1.5 Classic (06/06 - 04/08): 1490 cc, 73 kW, M15A."}], "displacement_l": 1.5, "power_kw": 73, "code": "M15A"},
+        {"fuel": "petrol", "years": {"start": 2006, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/1generation/205035/", "note": "ADAC technical data for Suzuki SX4 Streetline 1.6 Club (06/06 - 09/09): 1586 cc, 79 kW, M16A."}], "displacement_l": 1.6, "power_kw": 79, "code": "M16A"},
+        {"fuel": "petrol", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/1generation-facelift/220129/", "note": "ADAC technical data for Suzuki SX4 Streetline 1.6 Club (10/09 - 02/13): 1586 cc, 88 kW, M16A."}], "displacement_l": 1.6, "power_kw": 88, "code": "M16A"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "SX4",
+      "generation": "2. Generation",
+      "years": {"start": 2013, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"fuel": "diesel", "years": {"start": 2013, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation-facelift/261906/", "note": "ADAC technical data for Suzuki SX4 S-Cross 1.6 DDiS Comfort ALLGRIP (10/16 - 08/18): 1598 cc, 88 kW, D16AA."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation/238135/", "note": "ADAC technical data for Suzuki SX4 S-Cross 1.6 DDiS Club 4x2 (10/13 - 10/15): 1598 cc, 88 kW, D16AA."}], "displacement_l": 1.6, "power_kw": 88, "code": "D16AA"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "SX4",
+      "generation": "2. Generation",
+      "years": {"start": 2013, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation/238133/", "note": "ADAC technical data for Suzuki SX4 S-Cross 1.6 Club 4x2 (10/13 - 08/15): 1586 cc, 88 kW, M16A."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation/250168/", "note": "ADAC technical data for Suzuki SX4 S-Cross 1.6 Club 4x2 (08/15 - 10/16): 1586 cc, 88 kW, M16A."}], "displacement_l": 1.6, "power_kw": 88, "code": "M16A"},
+        {"fuel": "petrol", "years": {"start": 2016, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation-facelift/261899/", "note": "ADAC technical data for Suzuki SX4 S-Cross 1.0 Boosterjet Club (10/16 - 08/18): 998 cc, 82 kW, K10C."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation-facelift/295723/", "note": "ADAC technical data for Suzuki SX4 S-Cross 1.0 Boosterjet Club (10/18 - 08/19): 998 cc, 82 kW, K10C."}], "displacement_l": 1.0, "power_kw": 82, "code": "K10C"},
+        {"fuel": "petrol", "years": {"start": 2016, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation-facelift/261903/", "note": "ADAC technical data for Suzuki SX4 S-Cross 1.4 Boosterjet Comfort (10/16 - 08/18): 1373 cc, 103 kW, K14C."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation-facelift/307962/", "note": "ADAC technical data for Suzuki SX4 S-Cross 1.4 Boosterjet Comfort (09/19 - 03/20): 1373 cc, 103 kW, K14C."}], "displacement_l": 1.4, "power_kw": 103, "code": "K14C"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "SX4",
+      "generation": "2. Generation",
+      "years": {"start": 2020, "end": 2021},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"fuel": "petrol-hybrid", "years": {"start": 2020, "end": 2021}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation-facelift/312159/", "note": "ADAC technical data for Suzuki SX4 S-Cross 1.4 Boosterjet Hybrid Club (03/20 - 12/21): 1373 cc, 95 kW, K14D."}], "displacement_l": 1.4, "power_kw": 95, "code": "K14D"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/sx4/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "SX4",
+      "generation": "First generation",
+      "years": {"start": 2007, "end": 2013},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://www.edmunds.com/suzuki/sx4/2007/features-specs/", "note": "US specification: 1995 cc, 143 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23318.shtml", "note": "EPA model year 2007 SX4 lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33048.shtml", "note": "EPA model year 2013 SX4 AWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.0, "power_kw": 107},
+        {"fuel": "petrol", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/06/Suzuki-SX4-2010-USA.pdf", "note": "US specification: 1995 cc, 148 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23318.shtml", "note": "EPA model year 2007 SX4 lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33048.shtml", "note": "EPA model year 2013 SX4 AWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.0, "power_kw": 110},
+        {"fuel": "petrol", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2017/06/Suzuki-SX4-2010-USA.pdf", "note": "US specification: 1995 cc, 150 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23318.shtml", "note": "EPA model year 2007 SX4 lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33048.shtml", "note": "EPA model year 2013 SX4 AWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.0, "power_kw": 112}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. SX4, SX4 AWD, SX4 Sedan)."},
+        {"url": "https://www.cars.com/research/suzuki-sx4/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Verona",
+      "generation": "First generation",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.centuryu.com/uploads/1/4/4/6/144698822/2006_verona.pdf", "note": "US specification: 2492 cc, 155 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/19808.shtml", "note": "EPA model year 2004 Verona lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22011.shtml", "note": "EPA model year 2006 Verona lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.5, "power_kw": 116}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Verona)."},
+        {"url": "https://www.cars.com/research/suzuki-verona/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Vitara",
+      "generation": "2. Generation",
+      "years": {"start": 2015, "end": 2018},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"fuel": "diesel", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation/245360/", "note": "ADAC technical data for Suzuki Vitara 1.6 DDiS Comfort ALLGRIP (04/15 - 08/18): 1598 cc, 88 kW, D16AA."}], "displacement_l": 1.6, "power_kw": 88, "code": "D16AA"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Vitara",
+      "generation": "2. Generation",
+      "years": {"start": 2015, "end": 2020},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2015, "end": 2020}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation/250881/", "note": "ADAC technical data for Suzuki Vitara 1.4 Boosterjet S ALLGRIP (10/15 - 08/18): 1373 cc, 103 kW, K14C."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation-facelift/307966/", "note": "ADAC technical data for Suzuki Vitara 1.4 Boosterjet Comfort (09/19 - 02/20): 1373 cc, 103 kW, K14C."}], "displacement_l": 1.4, "power_kw": 103, "code": "K14C"},
+        {"fuel": "petrol", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://media.suzuki.co.uk/assets/documents/original/50-Vitara+S+Technical+Spec.pdf", "note": "Suzuki specifies M16A for the 1586 cc, 88 kW Vitara 1.6."}], "displacement_l": 1.6, "power_kw": 88, "code": "M16A"},
+        {"fuel": "petrol", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation-facelift/295587/", "note": "ADAC technical data for Suzuki Vitara 1.0 Boosterjet Club (10/18 - 08/19): 998 cc, 82 kW, K10C."}], "displacement_l": 1.0, "power_kw": 82, "code": "K10C"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Vitara",
+      "generation": "2. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "engines": [
+        {"fuel": "petrol-hybrid", "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation-facelift/312154/", "note": "ADAC technical data for Suzuki Vitara 1.4 Boosterjet Hybrid Club (02/20 - 07/24): 1373 cc, 95 kW, K14D."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation-facelift-2/336251/", "note": "ADAC technical data for Suzuki Vitara 1.4 Boosterjet Hybrid Club (07/24 - 08/25): 1373 cc, 95 kW, K14D."}], "displacement_l": 1.4, "power_kw": 95, "code": "K14D"},
+        {"fuel": "petrol-hybrid", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation-facelift/322580/", "note": "ADAC technical data for Suzuki Vitara 1.5 Dualjet Hybrid Comfort AGS (03/22 - 07/24): 1462 cc, 85 kW, K15C."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation-facelift-2/336247/", "note": "ADAC technical data for Suzuki Vitara 1.5 Dualjet Hybrid Comfort AGS (07/24 - 08/25): 1462 cc, 85 kW, K15C."}], "displacement_l": 1.5, "power_kw": 85, "code": "K15C"},
+        {"fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation-facelift-2/344998/", "note": "ADAC technical data for Suzuki Vitara 1.4 Boosterjet Hybrid Comfort AT (ab 08/25): 1373 cc, 81 kW, K14D."}], "displacement_l": 1.4, "power_kw": 81, "code": "K14D"}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation-facelift-2/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Vitara",
+      "generation": "FT/GT",
+      "years": {"start": 1999, "end": 2004},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 1999, "end": 2001}, "source": [{"url": "https://consumerguide.com/used/1999-05-suzuki-vitara/", "note": "US specification: 1590 cc, 97 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/15492.shtml", "note": "EPA model year 1999 Vitara 2Door 2WD lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17179.shtml", "note": "EPA model year 2001 Vitara 2Door lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 1.6, "power_kw": 72},
+        {"fuel": "petrol", "years": {"start": 1999, "end": 2003}, "source": [{"url": "https://consumerguide.com/used/1999-05-suzuki-vitara/", "note": "US specification: 1995 cc, 127 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/15494.shtml", "note": "EPA model year 1999 Vitara 2Door 2WD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/19106.shtml", "note": "EPA model year 2003 Vitara 2 Door lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.0, "power_kw": 95},
+        {"fuel": "petrol", "years": {"start": 2004, "end": 2004}, "source": [{"url": "https://consumerguide.com/used/1999-05-suzuki-vitara/", "note": "US specification: 2493 cc, 165 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20233.shtml", "note": "EPA model year 2004 Vitara 4 Door lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.5, "power_kw": 123}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Vitara 2 Door, Vitara 2 Door 4WD, Vitara 2Door)."},
+        {"url": "https://www.cars.com/research/suzuki-vitara/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Wagon R+",
+      "generation": "2. Generation",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/wagon-rplus/2generation/108241/", "note": "ADAC technical data for Suzuki Wagon R+ 1.3 Intro Four Grip (11/01 - 04/02): 1298 cc, 56 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/wagon-rplus/2generation/111886/", "note": "ADAC technical data for Suzuki Wagon R+ 1.3 Classic (10/02 - 08/03): 1298 cc, 56 kW."}], "displacement_l": 1.3, "power_kw": 56},
+        {"fuel": "petrol", "years": {"start": 2003, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/wagon-rplus/2generation-facelift/206737/", "note": "ADAC technical data for Suzuki Wagon R+ 1.3 Club (09/03 - 03/06): 1328 cc, 69 kW."}], "displacement_l": 1.3, "power_kw": 69}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/wagon-rplus/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/wagon-rplus/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "Wagon R+",
+      "generation": "2. Generation",
+      "years": {"start": 2004, "end": 2006},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"fuel": "diesel", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/wagon-rplus/2generation-facelift/996424/", "note": "ADAC technical data for Suzuki Wagon R+ 1.3 DDiS Comfort (09/03 - 03/06): 1248 cc, 51 kW."}], "displacement_l": 1.2, "power_kw": 51}
+      ],
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/wagon-rplus/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ]
+    },
+    {
+      "model": "X-90",
+      "generation": "First generation",
+      "years": {"start": 1996, "end": 1998},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 1996, "end": 1998}, "source": [{"url": "https://www.edmunds.com/suzuki/x-90/1996/features-specs/", "note": "US specification: 1590 cc, 95 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/12530.shtml", "note": "EPA model year 1996 X-90 2WD lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14008.shtml", "note": "EPA model year 1998 X-90 4WD lists 1.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 1.6, "power_kw": 71}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. X-90 2WD, X-90 4WD, X-90 RWD)."},
+        {"url": "https://en.wikipedia.org/wiki/Suzuki_X-90", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "XL7",
+      "generation": "First generation",
+      "years": {"start": 2001, "end": 2006},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2001, "end": 2001}, "source": [{"url": "https://www.kbb.com/suzuki/xl-7/2001/", "note": "US specification: 2736 cc, 170 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17177.shtml", "note": "EPA model year 2001 Grand Vitara XL7 lists 2.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22453.shtml", "note": "EPA model year 2006 Grand Vitara XL7 lists 2.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.7, "power_kw": 127},
+        {"fuel": "petrol", "years": {"start": 2002, "end": 2003}, "source": [{"url": "https://www2.zukiworld.com/technical_spec_xl-7/", "note": "US specification: 2736 cc, 183 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17177.shtml", "note": "EPA model year 2001 Grand Vitara XL7 lists 2.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22453.shtml", "note": "EPA model year 2006 Grand Vitara XL7 lists 2.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.7, "power_kw": 136},
+        {"fuel": "petrol", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.auto123.com/en/car-reviews/2004-suzuki-xl-7-road-test/47763/", "note": "US specification: 2736 cc, 185 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17177.shtml", "note": "EPA model year 2001 Grand Vitara XL7 lists 2.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22453.shtml", "note": "EPA model year 2006 Grand Vitara XL7 lists 2.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 2.7, "power_kw": 138}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Grand Vitara XL7, Grand Vitara XL7 4WD)."},
+        {"url": "https://www.cars.com/research/suzuki-xl7/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "XL7",
+      "generation": "Second generation",
+      "years": {"start": 2007, "end": 2009},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://www2.zukiworld.com/technical_spec_xl-7_gen2/", "note": "US specification: 3564 cc, 252 hp."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23762.shtml", "note": "EPA model year 2007 XL7 FWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/25655.shtml", "note": "EPA model year 2009 XL7 FWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}], "displacement_l": 3.6, "power_kw": 188}
+      ],
+      "source": [
+        {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. XL7 AWD, XL7 FWD)."},
+        {"url": "https://www.cars.com/research/suzuki-xl7/", "note": "US nameplate and series history."}
+      ]
+    }
+  ]
+}
