@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "chevrolet-bolt-ev-2017",
+  "vehicle": {
+    "make": "Chevrolet",
+    "model": "Bolt EV",
+    "year": 2017,
+    "engine": "Battery electric"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb 2017 Chevrolet Bolt EV captured replies: https://github.com/OBDb/Chevrolet-Bolt-EV/tree/7d11e737218526f39d0caabd587573f97255c645/tests/test_cases/2017. Market, pack revision, ECU calibration and local hardware compatibility are unverified.",
+  "ecus": [
+    {
+      "id": "hpcm2",
+      "name": "Hybrid/EV powertrain control module 2",
+      "bus": "hs-can",
+      "request_id": 2020,
+      "response_id": 2028,
+      "dids": [
+        {
+          "did": 17327,
+          "description": "Raw high-resolution battery state of charge",
+          "hints": ["Raw pack state of charge is not the dashboard value from DID 8334."],
+          "source": "OBDb MY2017 capture: https://github.com/OBDb/Chevrolet-Bolt-EV/blob/7d11e737218526f39d0caabd587573f97255c645/tests/test_cases/2017/commands/7E4.7EC.2243AF.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Raw pack state of charge", "unit": "%", "offset": 0, "width": 2, "scale": 0.0015259021896696422, "bias": 0}
+          ]
+        },
+        {
+          "did": 33588,
+          "description": "Dashboard battery state of charge",
+          "hints": ["Displayed charge is distinct from raw pack state of charge in DID 43AF."],
+          "source": "OBDb MY2017 capture: https://github.com/OBDb/Chevrolet-Bolt-EV/blob/7d11e737218526f39d0caabd587573f97255c645/tests/test_cases/2017/commands/7E4.7EC.228334.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Displayed state of charge", "unit": "%", "offset": 0, "width": 1, "scale": 0.39215686274509803, "bias": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -9,7 +9,7 @@ pub const TCM: u16 = 0x7e1;
 pub const ABS: u16 = 0x7b0;
 const TPMS: u16 = 0x750;
 const MS_MODULE: u16 = 0x760;
-const IONIQ5_BMS: u16 = 0x7e4;
+const EV_BATTERY_ECU: u16 = 0x7e4;
 
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
 pub enum Personality {
@@ -247,7 +247,7 @@ impl Vehicle {
     }
 
     fn ecu(&mut self, id: u16, command: &str) -> Option<Vec<u8>> {
-        if id == IONIQ5_BMS && self.preset != 53 {
+        if id == EV_BATTERY_ECU && self.preset != 53 {
             return match command {
                 "220101" => {
                     let mut reply = vec![0; 62];
@@ -264,6 +264,8 @@ impl Vehicle {
                     reply[34] = 144;
                     Some(reply)
                 }
+                "2243AF" => Some(vec![0x62, 0x43, 0xaf, 0xbf, 0xff]),
+                "228334" => Some(vec![0x62, 0x83, 0x34, 0xcc]),
                 _ => None,
             };
         }

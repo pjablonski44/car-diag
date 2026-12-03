@@ -467,26 +467,36 @@ mod tests {
     use egui_kittest::{kittest::Queryable, Harness};
 
     #[test]
-    fn ioniq5_overlay_read_shows_decoded_charge_in_simulation() {
+    fn ev_overlays_show_decoded_charge_in_simulation() {
         let mut adapter = Adapter::new(
             cd_sim::Vehicle::default().transport(),
             Duration::from_millis(250),
         );
         adapter.initialize().unwrap();
-        let (rows, result) = execute(
-            &mut adapter,
-            Action::Overlay {
-                selector: "hyundai-ioniq-5-2022".into(),
-                ecu: "bms".into(),
-                did: 0x0105,
-            },
-            true,
-        );
-        result.unwrap();
-        assert!(rows.iter().any(|row| row.contains("unverified")));
-        assert!(rows
-            .iter()
-            .any(|row| row == "Displayed state of charge: 72 %"));
+        for (selector, ecu, did, expected) in [
+            ("hyundai-ioniq-5-2022", "bms", 0x0105, 72.0),
+            ("chevrolet-bolt-ev-2017", "hpcm2", 0x8334, 80.0),
+        ] {
+            let (rows, result) = execute(
+                &mut adapter,
+                Action::Overlay {
+                    selector: selector.into(),
+                    ecu: ecu.into(),
+                    did,
+                },
+                true,
+            );
+            result.unwrap();
+            assert!(rows.iter().any(|row| row.contains("unverified")));
+            let charge: f64 = rows
+                .iter()
+                .find_map(|row| row.strip_prefix("Displayed state of charge: "))
+                .and_then(|row| row.strip_suffix(" %"))
+                .unwrap()
+                .parse()
+                .unwrap();
+            assert!((charge - expected).abs() < 1e-9, "{rows:?}");
+        }
     }
 
     #[test]
