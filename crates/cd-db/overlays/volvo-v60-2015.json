@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "volvo-v60-2015",
+  "vehicle": {
+    "make": "Volvo",
+    "model": "V60",
+    "year": 2015,
+    "engine": "Engine variant unverified"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb MY2015 Volvo V60 command support: https://github.com/OBDb/Volvo-V60/blob/917f101a0408e1c5bf4aec026cbebd4d0396f40c/tests/test_cases/2015/command_support.yaml. Market, engine variant and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "cem",
+      "name": "Central electronic module",
+      "bus": "hs-can",
+      "request_id": 1830,
+      "response_id": 1838,
+      "dids": [
+        {
+          "did": 16425,
+          "description": "Battery temperature",
+          "hints": ["This is the battery temperature reported by the central electronic module."],
+          "source": "OBDb MY2015 capture: https://github.com/OBDb/Volvo-V60/blob/917f101a0408e1c5bf4aec026cbebd4d0396f40c/tests/test_cases/2015/commands/726.72E.224029.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Battery temperature", "unit": "°C", "offset": 0, "width": 1, "scale": 1, "bias": -40}
+          ]
+        },
+        {
+          "did": 16426,
+          "description": "Battery voltage",
+          "hints": ["This is the reported low-voltage battery reading, not a charging setpoint."],
+          "source": "OBDb MY2015 capture: https://github.com/OBDb/Volvo-V60/blob/917f101a0408e1c5bf4aec026cbebd4d0396f40c/tests/test_cases/2015/commands/726.72E.22402A.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Battery voltage", "unit": "V", "offset": 0, "width": 1, "scale": 0.05, "bias": 6}
+          ]
+        }
+      ]
+    }
+  ]
+}

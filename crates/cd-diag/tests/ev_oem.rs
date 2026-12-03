@@ -23,6 +23,7 @@ const LEON: &str = "seat-leon-2018";
 const DUSTER: &str = "dacia-duster-2018";
 const PEUGEOT_208: &str = "peugeot-208-2021";
 const ENCORE: &str = "buick-encore-2021";
+const V60: &str = "volvo-v60-2015";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -659,6 +660,36 @@ fn encore_decodes_pinned_2021_engine_replies() {
     }
 }
 
+#[test]
+fn v60_decodes_pinned_2015_cem_battery_replies() {
+    for (response, expected) in [
+        (&b"72E046240292F\r>"[..], 7.0),
+        (&b"72E0462402930\r>"[..], 8.0),
+    ] {
+        assert_capture(
+            V60,
+            "cem",
+            (0x726, 0x72e),
+            0x4029,
+            response,
+            &[("Battery temperature", expected, "°C")],
+        );
+    }
+    for (response, expected) in [
+        (&b"72E0462402A80\r>"[..], 12.4),
+        (&b"72E0462402AB4\r>"[..], 15.0),
+    ] {
+        assert_capture(
+            V60,
+            "cem",
+            (0x726, 0x72e),
+            0x402a,
+            response,
+            &[("Battery voltage", expected, "V")],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -715,6 +746,7 @@ fn capture_backed_overlays_reject_live_use_at_lookup_and_target_selection() {
         DUSTER,
         PEUGEOT_208,
         ENCORE,
+        V60,
     ] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error

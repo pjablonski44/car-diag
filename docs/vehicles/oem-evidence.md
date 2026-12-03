@@ -266,6 +266,15 @@ The replay tests use two MY2021 Encore replies per DID. The source does not iden
 - **CLI:** `car-diag-cli --sim uds read 1141 --overlay buick-encore-2021 --ecu engine`; use `1154` for calculated oil temperature.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `buick-encore-2021`, `engine`, and `1141` or `1154`.
 
+## Twenty-first bundled overlay: 2015 Volvo V60
+
+The [2015 Volvo V60 overlay](../../crates/cd-db/overlays/volvo-v60-2015.json) uses only UDS `0x22` reads from the central electronic module at physical CAN `0x726 → 0x72E`. DID `4029` reports battery temperature (unsigned byte − 40 °C); DID `402A` reports low-voltage battery voltage (unsigned byte ÷ 20 + 6 V), not traction-battery voltage. The [pinned V60 OBDb signalset](https://github.com/OBDb/Volvo-V60/blob/917f101a0408e1c5bf4aec026cbebd4d0396f40c/signalsets/v3/default.json) defines both decoders, and [MY2015 command support](https://github.com/OBDb/Volvo-V60/blob/917f101a0408e1c5bf4aec026cbebd4d0396f40c/tests/test_cases/2015/command_support.yaml) lists both addressed reads.
+
+The replay tests use two MY2015 V60 single-frame replies per DID. The source does not identify market, trim, engine or battery variant, ECU software, or diagnostic-port access. It does not establish compatibility with other V60 model years or with the V60 Cross Country. Live use is blocked, no hardware was tested, and no writes were added.
+
+- **CLI:** `car-diag-cli --sim uds read 402A --overlay volvo-v60-2015 --ecu cem`; use `4029` for battery temperature.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `volvo-v60-2015`, `cem`, and `4029` or `402A`.
+
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
 [gts]: https://www.techdoc-toyota.com/api/diagnostic-tools/resource/td4-assets/diagnostic-tools/software-file/7/GTS+%20Independent%20User%20Guide.pdf
