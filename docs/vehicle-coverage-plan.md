@@ -50,6 +50,7 @@ Keep distinct sourced power or displacement variants separate. Overlapping year 
 | 14 | Subaru | [JSON](../crates/cd-db/catalog/subaru.json) | [Gaps](vehicles/subaru-gaps.md) |
 | 15 | Škoda | [JSON](../crates/cd-db/catalog/skoda.json) | [Gaps](vehicles/skoda-gaps.md) |
 | 16 | Renault | [JSON](../crates/cd-db/catalog/renault.json) | [Gaps](vehicles/renault-gaps.md) |
+| 17 | GMC | [JSON](../crates/cd-db/catalog/gmc.json) | [Gaps](vehicles/gmc-gaps.md) |
 
 ## 3. Add and verify functions model by model
 
