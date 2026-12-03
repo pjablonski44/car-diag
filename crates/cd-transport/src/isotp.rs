@@ -1,6 +1,8 @@
-use crate::{CanDiagnostics, CanReply, Transport};
+use crate::{CanAddressing, CanDiagnostics, CanReply, Transport};
 use socket2::{Domain, Protocol, Socket, Type};
-use socketcan::{CanAddr, CanFrame, CanSocket, EmbeddedFrame, Socket as _, StandardId};
+use socketcan::{
+    CanAddr, CanFrame, CanSocket, EmbeddedFrame, ExtendedId, Id, Socket as _, StandardId,
+};
 use std::{
     io::{self, Read, Write},
     os::fd::AsRawFd,
@@ -13,6 +15,8 @@ const LAST_REPLY_ID: u32 = 0x7ef;
 const SOL_CAN_ISOTP: libc::c_int = libc::SOL_CAN_BASE + libc::CAN_ISOTP;
 const CAN_ISOTP_OPTS: libc::c_int = 1;
 const CAN_ISOTP_TX_PADDING: u32 = 0x0004;
+const CAN_ISOTP_EXTEND_ADDR: u32 = 0x0002;
+const CAN_ISOTP_RX_EXT_ADDR: u32 = 0x0200;
 
 #[repr(C)]
 struct IsoTpOptions {
@@ -22,6 +26,23 @@ struct IsoTpOptions {
     tx_padding: u8,
     rx_padding: u8,
     rx_ext_address: u8,
+}
+
+fn options(addressing: CanAddressing) -> IsoTpOptions {
+    let mut options = IsoTpOptions {
+        flags: CAN_ISOTP_TX_PADDING,
+        frame_txtime: 50_000,
+        ext_address: 0,
+        tx_padding: 0,
+        rx_padding: 0,
+        rx_ext_address: 0,
+    };
+    if let Some([tx, rx]) = addressing.extended_address {
+        options.flags |= CAN_ISOTP_EXTEND_ADDR | CAN_ISOTP_RX_EXT_ADDR;
+        options.ext_address = tx;
+        options.rx_ext_address = rx;
+    }
+    options
 }
 
 pub struct IsoTp {
@@ -41,22 +62,18 @@ impl IsoTp {
         })
     }
 
-    fn socket(&self, tx: u32, rx: u32) -> io::Result<Socket> {
-        let address =
-            CanAddr::from_iface_isotp(&self.interface, standard_id(rx)?, standard_id(tx)?)?;
+    fn socket(&self, tx: u32, rx: u32, addressing: CanAddressing) -> io::Result<Socket> {
+        let address = CanAddr::from_iface_isotp(
+            &self.interface,
+            can_id(rx, addressing.can_29bit)?,
+            can_id(tx, addressing.can_29bit)?,
+        )?;
         let socket = Socket::new(
             Domain::from(libc::AF_CAN),
             Type::DGRAM,
             Some(Protocol::from(libc::CAN_ISOTP)),
         )?;
-        let options = IsoTpOptions {
-            flags: CAN_ISOTP_TX_PADDING,
-            frame_txtime: 50_000,
-            ext_address: 0,
-            tx_padding: 0,
-            rx_padding: 0,
-            rx_ext_address: 0,
-        };
+        let options = options(addressing);
         // SAFETY: options matches the Linux can_isotp_options ABI and remains live until setsockopt returns.
         if unsafe {
             libc::setsockopt(
@@ -74,6 +91,16 @@ impl IsoTp {
         socket.set_write_timeout(Some(self.timeout))?;
         socket.set_nonblocking(true)?;
         Ok(socket)
+    }
+}
+
+fn can_id(id: u32, can_29bit: bool) -> io::Result<Id> {
+    if can_29bit {
+        ExtendedId::new(id)
+            .map(Id::Extended)
+            .ok_or_else(|| io::ErrorKind::InvalidInput.into())
+    } else {
+        standard_id(id).map(Id::Standard)
     }
 }
 
@@ -111,12 +138,37 @@ fn routes(tx: u32, rx: Option<u32>) -> io::Result<Vec<(u32, u32)>> {
 
 impl CanDiagnostics for IsoTp {
     fn query(&mut self, tx: u32, rx: Option<u32>, payload: &[u8]) -> io::Result<Vec<CanReply>> {
-        let routes = routes(tx, rx)?;
+        self.exchange(
+            routes(tx, rx)?,
+            tx == FUNCTIONAL_ID,
+            CanAddressing::default(),
+            payload,
+        )
+    }
+
+    fn query_addressed(
+        &mut self,
+        tx: u32,
+        rx: u32,
+        addressing: CanAddressing,
+        payload: &[u8],
+    ) -> io::Result<Vec<CanReply>> {
+        self.exchange(vec![(tx, rx)], false, addressing, payload)
+    }
+}
+
+impl IsoTp {
+    fn exchange(
+        &mut self,
+        routes: Vec<(u32, u32)>,
+        functional: bool,
+        addressing: CanAddressing,
+        payload: &[u8],
+    ) -> io::Result<Vec<CanReply>> {
         let sockets = routes
             .iter()
-            .map(|&(tx, rx)| self.socket(tx, rx))
+            .map(|&(tx, rx)| self.socket(tx, rx, addressing))
             .collect::<io::Result<Vec<_>>>()?;
-        let functional = tx == FUNCTIONAL_ID;
         if functional {
             self.raw.write_frame(&functional_frame(payload)?)?;
         } else {
@@ -235,12 +287,36 @@ mod tests {
     }
 
     #[test]
+    fn native_iso_tp_selects_extended_ids_and_separate_address_bytes() {
+        assert!(matches!(can_id(0x607, false), Ok(Id::Standard(_))));
+        assert!(matches!(can_id(0x607, true), Ok(Id::Extended(_))));
+        assert!(can_id(0x18da_f111, false).is_err());
+        assert!(can_id(0x2000_0000, true).is_err());
+        let normal = options(CanAddressing::default());
+        let extended = options(CanAddressing {
+            can_29bit: true,
+            extended_address: Some([0x08, 0xf2]),
+        });
+        assert_eq!(normal.flags, CAN_ISOTP_TX_PADDING);
+        assert_eq!(
+            extended.flags,
+            CAN_ISOTP_TX_PADDING | CAN_ISOTP_EXTEND_ADDR | CAN_ISOTP_RX_EXT_ADDR
+        );
+        assert_eq!(
+            (extended.ext_address, extended.rx_ext_address),
+            (0x08, 0xf2)
+        );
+    }
+
+    #[test]
     #[ignore = "requires an existing isolated vcan interface with CAN_ISOTP"]
     fn vcan_reassembles_multiframe_uds() {
         let interface = std::env::var("CARDIAG_VCAN").unwrap_or_else(|_| "vcan0".into());
         assert!(interface.starts_with("vcan"));
         let mut client = IsoTp::open(&interface, Duration::from_secs(2)).unwrap();
-        let mut server = client.socket(0x735, 0x720).unwrap();
+        let mut server = client
+            .socket(0x735, 0x720, CanAddressing::default())
+            .unwrap();
         server.set_nonblocking(false).unwrap();
         server
             .set_read_timeout(Some(Duration::from_secs(2)))

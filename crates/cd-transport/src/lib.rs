@@ -33,8 +33,27 @@ pub struct CanReply {
     pub data: Vec<u8>,
 }
 
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub struct CanAddressing {
+    pub can_29bit: bool,
+    pub extended_address: Option<[u8; 2]>,
+}
+
 pub trait CanDiagnostics: Send {
     fn query(&mut self, tx: u32, rx: Option<u32>, payload: &[u8]) -> io::Result<Vec<CanReply>>;
+
+    fn query_addressed(
+        &mut self,
+        tx: u32,
+        rx: u32,
+        addressing: CanAddressing,
+        payload: &[u8],
+    ) -> io::Result<Vec<CanReply>> {
+        if addressing != CanAddressing::default() {
+            return Err(io::ErrorKind::Unsupported.into());
+        }
+        self.query(tx, Some(rx), payload)
+    }
 }
 
 impl Transport for Box<dyn Transport> {

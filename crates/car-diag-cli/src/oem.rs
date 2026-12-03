@@ -98,6 +98,7 @@ impl Run {
                     response_id: u32::from(
                         response_id.ok_or("provide --response-id or select --overlay and --ecu")?,
                     ),
+                    addressing: Default::default(),
                 },
                 None,
             )

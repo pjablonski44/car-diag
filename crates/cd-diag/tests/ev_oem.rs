@@ -3,6 +3,34 @@ use cd_diag::oem::{load_overlay, read_target};
 use cd_transport::MemoryTransport;
 use std::time::Duration;
 
+#[test]
+fn addressed_overlay_reads_simulated_dids_and_switches_back_to_standard_framing() {
+    let overlay = cd_db::overlay::Overlay::parse(include_str!("addressing-overlay.json")).unwrap();
+    let mut adapter = Adapter::new(
+        cd_sim::Vehicle::default().transport(),
+        Duration::from_millis(250),
+    );
+    adapter.initialize().unwrap();
+    for (ecu, did) in [("can29", 0xf1a0), ("isotp", 0xf1a1), ("combined", 0xf1a2)] {
+        assert!(read_target(&overlay, ecu, did, false).is_err());
+        let (target, _) = read_target(&overlay, ecu, did, true).unwrap();
+        assert_eq!(
+            adapter.uds(target).unwrap().read_did(did).unwrap(),
+            [1, 2, 3, 4]
+        );
+    }
+    let (target, _) = read_target(&overlay, "can29", 0xf1a0, true).unwrap();
+    assert_eq!(
+        adapter.uds(target).unwrap().read_did(0xf1a0).unwrap(),
+        [1, 2, 3, 4]
+    );
+    let v60 = cd_db::overlay::Overlay::load_bundled("volvo-v60-2015").unwrap();
+    let (target, _) = read_target(&v60, "cem", 0x4029, true).unwrap();
+    assert_eq!(
+        adapter.uds(target).unwrap().read_did(0x4029).unwrap(),
+        [0x3c]
+    );
+}
 const IONIQ5: &str = "hyundai-ioniq-5-2022";
 const BOLT: &str = "chevrolet-bolt-ev-2017";
 const MACH_E: &str = "ford-mustang-mach-e-2021";

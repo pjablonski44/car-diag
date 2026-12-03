@@ -1,4 +1,4 @@
-use crate::{Adapter, Error, Protocol, Transport};
+use crate::{Adapter, CanAddressing, Error, Protocol, Response, Transport};
 use cd_protocol::{
     obd,
     uds::{self, Reply, Request, Session},
@@ -28,6 +28,7 @@ pub struct UdsTarget {
     pub bus: CanBus,
     pub request_id: u32,
     pub response_id: u32,
+    pub addressing: CanAddressing,
 }
 
 impl<T: Transport> Adapter<T> {
@@ -55,17 +56,17 @@ impl<T: Transport> Adapter<T> {
         Ok(())
     }
 
-    /// Switch to a physical 11-bit CAN diagnostic target. Reinitialize before
+    /// Switch to a physical CAN diagnostic target. Reinitialize before
     /// returning to functional OBD diagnostics.
     pub fn uds(&mut self, target: UdsTarget) -> Result<UdsSession<'_, T>, Error> {
-        if target.request_id > 0x7ff
-            || target.response_id > 0x7ff
-            || target.request_id == target.response_id
-            || target.request_id == 0x7df
+        let addressing = target.addressing;
+        if !cd_protocol::isotp::physical_ids_valid(
+            target.request_id,
+            target.response_id,
+            addressing.can_29bit,
+        ) || (addressing.can_29bit && target.bus == CanBus::MsCan)
         {
-            return Err(Error::Malformed(
-                "UDS requires distinct physical 11-bit CAN IDs".into(),
-            ));
+            return Err(Error::Malformed("invalid physical UDS CAN address".into()));
         }
         if self.identity.is_none() {
             return Err(Error::Rejected(
@@ -76,19 +77,34 @@ impl<T: Transport> Adapter<T> {
             return Err(Error::BusUnavailable(CanBus::MsCan));
         }
         if self.native_can {
-            self.set_header(target.request_id)?;
-            self.set_rx_filter(Some(target.response_id))?;
+            if addressing == CanAddressing::default() {
+                self.set_header(target.request_id)?;
+                self.set_rx_filter(Some(target.response_id))?;
+            }
             self.protocol = None;
             return Ok(UdsSession {
                 adapter: self,
                 target,
             });
         }
-        if self.uds_bus != Some(target.bus) {
-            let keep_hs_250 = target.bus == CanBus::HsCan
-                && self
-                    .protocol
-                    .is_some_and(|detected| detected.protocol == Protocol::Can11Bit250);
+        if self.elm_extended {
+            self.expect_ok("ATCEA")?;
+            self.expect_ok("ATNL")?;
+            self.elm_extended = false;
+        }
+        let keep_hs_250 = target.bus == CanBus::HsCan
+            && (self
+                .uds_bus
+                .is_some_and(|(bus, _, rate_250)| bus == CanBus::HsCan && rate_250)
+                || self.protocol.is_some_and(|detected| {
+                    matches!(
+                        detected.protocol,
+                        Protocol::Can11Bit250 | Protocol::Can29Bit250
+                    )
+                }));
+        let mode = (target.bus, addressing.can_29bit, keep_hs_250);
+        let width = if addressing.can_29bit { 8 } else { 3 };
+        if self.uds_bus != Some(mode) {
             // A fixed bus, filter and physical header cannot be reused by the
             // functional OBD clear service.
             self.protocol = None;
@@ -96,7 +112,13 @@ impl<T: Transport> Adapter<T> {
             self.uds_bus = None;
             self.capabilities.can_flow_control = false;
             self.capabilities.can_rx_filter = false;
-            if keep_hs_250 {
+            if addressing.can_29bit {
+                self.select_standard_protocol(if keep_hs_250 {
+                    Protocol::Can29Bit250
+                } else {
+                    Protocol::Can29Bit500
+                })?;
+            } else if keep_hs_250 {
                 self.select_standard_protocol(Protocol::Can11Bit250)?;
             } else if self.capabilities.reports_stn {
                 self.select_stn_bus(target.bus)?;
@@ -114,17 +136,25 @@ impl<T: Transport> Adapter<T> {
             if !self.probe_ok("ATCRA")? {
                 return Err(Error::Rejected("CAN receive filter unavailable".into()));
             }
-            self.header_width = Some(3);
+            self.header_width = Some(width);
             self.capabilities.can_flow_control = true;
             self.capabilities.can_rx_filter = true;
-            self.uds_bus = Some(target.bus);
+            self.uds_bus = Some(mode);
         }
         // The adapter sends flow control to the physical request ID, even
         // when the OEM's response ID is not request ID + 8.
         self.set_rx_filter(Some(target.response_id))?;
         self.set_header(target.request_id)?;
-        self.expect_ok(&format!("ATFCSH{:03X}", target.request_id))?;
-        self.expect_ok("ATFCSD300000")?;
+        self.expect_ok(&format!("ATFCSH{:0width$X}", target.request_id))?;
+        if let Some([tx, rx]) = addressing.extended_address {
+            self.expect_ok(&format!("ATFCSD{tx:02X}300000"))?;
+            self.elm_extended = true;
+            self.expect_ok("ATAL")?;
+            self.expect_ok(&format!("ATCEA{tx:02X}"))?;
+            self.expect_ok(&format!("ATCER{rx:02X}"))?;
+        } else {
+            self.expect_ok("ATFCSD300000")?;
+        }
         self.expect_ok("ATFCSM1")?;
         Ok(UdsSession {
             adapter: self,
@@ -154,7 +184,34 @@ pub struct UdsSession<'a, T> {
 
 impl<T: Transport> UdsSession<'_, T> {
     fn exchange(&mut self, request: Request) -> Result<Vec<u8>, Error> {
-        let responses = self.adapter.request(&request.bytes())?;
+        let addressing = self.target.addressing;
+        let responses = if addressing == CanAddressing::default() {
+            self.adapter.request(&request.bytes())?
+        } else {
+            if !matches!(request, Request::ReadDid(_)) {
+                return Err(Error::Rejected(
+                    "addressed UDS supports DID reads only".into(),
+                ));
+            }
+            let bytes = request.bytes();
+            if let Some(can) = self.adapter.link.transport.can_diagnostics() {
+                can.query_addressed(
+                    self.target.request_id,
+                    self.target.response_id,
+                    addressing,
+                    &bytes,
+                )?
+                .into_iter()
+                .map(|reply| Response {
+                    source: Some(reply.id),
+                    data: reply.data,
+                })
+                .collect()
+            } else {
+                self.adapter
+                    .elm_request(&bytes, addressing.extended_address.map(|[_, rx]| rx))?
+            }
+        };
         let mut pending = None;
         for response in responses {
             if response.source != Some(self.target.response_id) {
@@ -205,6 +262,11 @@ impl<T: Transport> UdsSession<'_, T> {
     }
 
     pub fn read_pid(&mut self, pid: u8) -> Result<Vec<u8>, Error> {
+        if self.target.addressing != CanAddressing::default() {
+            return Err(Error::Rejected(
+                "addressed UDS supports DID reads only".into(),
+            ));
+        }
         if self.target.bus != CanBus::HsCan {
             return Err(Error::Rejected("emissions PIDs require HS-CAN".into()));
         }
@@ -256,6 +318,7 @@ mod tests {
                     bus: CanBus::HsCan,
                     request_id: 0x7e0,
                     response_id: 0x7e8,
+                    addressing: Default::default(),
                 })
                 .unwrap();
             assert_eq!(target.read_pid(0).unwrap(), [0xbe, 0x1f, 0xa8, 0x13]);
@@ -299,6 +362,7 @@ mod tests {
                 bus: CanBus::MsCan,
                 request_id: 0x700,
                 response_id: 0x7e8,
+                addressing: Default::default(),
             })
             .unwrap();
         assert_eq!(session.read_did(0xf190).unwrap(), b"123456");
@@ -324,7 +388,8 @@ mod tests {
                 adapter.uds(UdsTarget {
                     bus: CanBus::MsCan,
                     request_id: 0x700,
-                    response_id: 0x708
+                    response_id: 0x708,
+                    addressing: Default::default(),
                 }),
                 Err(Error::BusUnavailable(CanBus::MsCan))
             ));
@@ -357,6 +422,7 @@ mod tests {
             bus: CanBus::HsCan,
             request_id: 0x7e0,
             response_id: 0x7e8,
+            addressing: Default::default(),
         });
         assert!(matches!(result, Err(Error::BusUnconfirmed(CanBus::HsCan))));
         assert_eq!(

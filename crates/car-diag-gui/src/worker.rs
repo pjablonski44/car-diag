@@ -973,6 +973,7 @@ mod tests {
                 bus: CanBus::HsCan,
                 request_id: 0x7e0,
                 response_id: 0x7e8,
+                addressing: Default::default(),
             },
             did: 0xf190,
         };

@@ -78,6 +78,11 @@ impl<'a> SimulatedCoding<'a> {
                 "an explicit coding confirmation is required".into(),
             ));
         }
+        if target.addressing != crate::CanAddressing::default() {
+            return Err(Error::Rejected(
+                "addressed UDS supports DID reads only".into(),
+            ));
+        }
         let mut session = self.0.uds(target)?;
         session.set_session(Session::Extended)?;
         Ok(WriteSession(session))

@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "addressing-test",
+  "vehicle": {
+    "make": "Simulator",
+    "model": "Addressing",
+    "year": 2026,
+    "engine": "Synthetic"
+  },
+  "simulator_only": true,
+  "source": "Synthetic test fixture",
+  "verified": false,
+  "ecus": [
+    {
+      "id": "can29",
+      "name": "can29",
+      "bus": "hs-can",
+      "request_id": 416944369,
+      "response_id": 417001744,
+      "can_29bit": true,
+      "dids": [
+        {
+          "did": 61856,
+          "description": "Example reading",
+          "hints": [
+            "Synthetic"
+          ],
+          "source": "Simulator",
+          "verified": false,
+          "fields": [
+            {
+              "label": "Synthetic value",
+              "unit": "V",
+              "offset": 2,
+              "width": 2,
+              "scale": 1,
+              "bias": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isotp",
+      "name": "isotp",
+      "bus": "hs-can",
+      "request_id": 1777,
+      "response_id": 1543,
+      "isotp_extended_address": {
+        "request": 7,
+        "response": 241
+      },
+      "dids": [
+        {
+          "did": 61857,
+          "description": "Example reading",
+          "hints": [
+            "Synthetic"
+          ],
+          "source": "Simulator",
+          "verified": false,
+          "fields": [
+            {
+              "label": "Synthetic value",
+              "unit": "V",
+              "offset": 2,
+              "width": 2,
+              "scale": 1,
+              "bias": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combined",
+      "name": "combined",
+      "bus": "hs-can",
+      "request_id": 416944625,
+      "response_id": 417001745,
+      "can_29bit": true,
+      "isotp_extended_address": {
+        "request": 8,
+        "response": 242
+      },
+      "dids": [
+        {
+          "did": 61858,
+          "description": "Example reading",
+          "hints": [
+            "Synthetic"
+          ],
+          "source": "Simulator",
+          "verified": false,
+          "fields": [
+            {
+              "label": "Synthetic value",
+              "unit": "V",
+              "offset": 2,
+              "width": 2,
+              "scale": 1,
+              "bias": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

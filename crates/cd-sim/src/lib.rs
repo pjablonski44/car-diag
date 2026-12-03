@@ -47,9 +47,15 @@ pub struct Vehicle {
     linefeeds: bool,
     spaces: bool,
     headers: bool,
-    header: u16,
+    header: u32,
     preset: u8,
-    filter: Option<u16>,
+    filter: Option<u32>,
+    can_29bit: bool,
+    request_address: Option<u8>,
+    response_address: Option<u8>,
+    flow_header: Option<u32>,
+    flow_data: String,
+    flow_custom: bool,
     connected: bool,
     cleared_ecus: BTreeSet<u16>,
     stationary: bool,
@@ -77,6 +83,12 @@ impl Vehicle {
             header: 0x7df,
             preset: 0,
             filter: None,
+            can_29bit: false,
+            request_address: None,
+            response_address: None,
+            flow_header: None,
+            flow_data: String::new(),
+            flow_custom: false,
             connected: false,
             cleared_ecus: BTreeSet::new(),
             stationary: false,
@@ -111,6 +123,12 @@ impl Vehicle {
                 self.header = 0x7df;
                 self.preset = 0;
                 self.filter = None;
+                self.can_29bit = false;
+                self.request_address = None;
+                self.response_address = None;
+                self.flow_header = None;
+                self.flow_data.clear();
+                self.flow_custom = false;
                 self.connected = false;
                 self.extended = None;
                 self.ati().into()
@@ -141,19 +159,23 @@ impl Vehicle {
             }
             "ATSP0" => {
                 self.preset = 0;
+                self.can_29bit = false;
                 self.connected = false;
                 "OK".into()
             }
-            "ATSP6" => {
+            "ATSP6" | "ATSP7" | "ATSP8" | "ATSP9" => {
                 self.preset = 33;
+                self.can_29bit = matches!(command.as_str(), "ATSP7" | "ATSP9");
                 "OK".into()
             }
             "STP33" if self.personality == Personality::Stn1170 => {
                 self.preset = 33;
+                self.can_29bit = false;
                 "OK".into()
             }
             "STP53" if self.personality == Personality::Stn1170 => {
                 self.preset = 53;
+                self.can_29bit = false;
                 "OK".into()
             }
             "STPR" if self.personality == Personality::Stn1170 => self.preset.to_string(),
@@ -164,16 +186,49 @@ impl Vehicle {
             "ATRV" => "12.6V".into(),
             "ATIGN" => if self.ignition { "ON" } else { "OFF" }.into(),
             "ATCAF1" => "OK".into(),
+            "ATCEA" => {
+                self.request_address = None;
+                self.response_address = None;
+                "OK".into()
+            }
+            s if s.starts_with("ATCEA") && s.len() == 7 => match u8::from_str_radix(&s[5..], 16) {
+                Ok(address) => {
+                    self.request_address = Some(address);
+                    "OK".into()
+                }
+                Err(_) => "?".into(),
+            },
+            s if s.starts_with("ATCER") && s.len() == 7 => match u8::from_str_radix(&s[5..], 16) {
+                Ok(address) => {
+                    self.response_address = Some(address);
+                    "OK".into()
+                }
+                Err(_) => "?".into(),
+            },
             "ATCFC1" if self.personality == Personality::Stn1170 => "OK".into(),
-            "ATAT0" | "ATSTFF" | "ATFCSD300000" | "ATFCSM1" => "OK".into(),
+            "ATAT0" | "ATSTFF" | "ATAL" | "ATNL" => "OK".into(),
+            "ATFCSM1" => {
+                self.flow_custom = true;
+                "OK".into()
+            }
+            s if s.starts_with("ATFCSD") => {
+                self.flow_data = s[6..].into();
+                "OK".into()
+            }
             "STPTO5000" if self.personality == Personality::Stn1170 => "OK".into(),
-            s if s.strip_prefix("ATFCSH").and_then(parse_id).is_some() => "OK".into(),
+            s if s.starts_with("ATFCSH") => match self.parse_id(&s[6..]) {
+                Some(id) => {
+                    self.flow_header = Some(id);
+                    "OK".into()
+                }
+                None => "?".into(),
+            },
             "ATCRA" if self.personality == Personality::Stn1170 => {
                 self.filter = None;
                 "OK".into()
             }
             s if s.starts_with("ATCRA") && self.personality == Personality::Stn1170 => {
-                if let Some(id) = parse_id(&s[5..]) {
+                if let Some(id) = self.parse_id(&s[5..]) {
                     self.filter = Some(id);
                     "OK".into()
                 } else {
@@ -181,14 +236,18 @@ impl Vehicle {
                 }
             }
             s if s.starts_with("ATSH") => {
-                if let Some(id) = parse_id(&s[4..]) {
+                if let Some(id) = self.parse_id(&s[4..]) {
                     self.header = id;
                     "OK".into()
                 } else {
                     "?".into()
                 }
             }
-            s if s.starts_with("STPXD:2E") && self.personality == Personality::Stn1170 => {
+            s if s.starts_with("STPXD:2E")
+                && self.personality == Personality::Stn1170
+                && !self.can_29bit
+                && self.request_address.is_none() =>
+            {
                 let (reply, interrupted) = self.coding_write(&s[6..]);
                 lost = interrupted;
                 reply
@@ -230,10 +289,13 @@ impl Vehicle {
         let search = !self.connected;
         self.connected = true;
         self.tick = self.tick.wrapping_add(1);
+        if self.can_29bit || self.request_address.is_some() {
+            return self.addressed_did(command);
+        }
         let targets = if self.header == 0x7df {
             vec![PCM, TCM]
         } else {
-            vec![self.header]
+            vec![self.header as u16]
         };
         let mut lines = Vec::new();
         if search {
@@ -249,7 +311,10 @@ impl Vehicle {
                 MEB_CLIMATE_ECU => MEB_CLIMATE_REPLY,
                 _ => id + 8,
             };
-            if self.filter.is_some_and(|filter| filter != source) {
+            if self
+                .filter
+                .is_some_and(|filter| filter != u32::from(source))
+            {
                 continue;
             }
             if let Some(data) = self.ecu(id, command) {
@@ -264,6 +329,48 @@ impl Vehicle {
             lines.push("NO DATA".into());
         }
         lines.join("\n")
+    }
+
+    fn addressed_did(&self, command: &str) -> String {
+        let (source, address, flow, did) =
+            match (self.can_29bit, self.request_address, self.header, command) {
+                (true, None, 0x18da_10f1, "22F1A0") => (0x18da_f110, None, "300000", 0xa0),
+                (false, Some(0x07), 0x6f1, "22F1A1") => (0x607, Some(0xf1), "07300000", 0xa1),
+                (true, Some(0x08), 0x18da_11f1, "22F1A2") => {
+                    (0x18da_f111, Some(0xf2), "08300000", 0xa2)
+                }
+                _ => return "NO DATA".into(),
+            };
+        if !self.headers
+            || self.filter != Some(source)
+            || self.flow_header != Some(self.header)
+            || self.flow_data != flow
+            || !self.flow_custom
+            || self.response_address != address
+        {
+            return "NO DATA".into();
+        }
+        let payload = [0x62, 0xf1, did, 1, 2, 3, 4];
+        let width = if self.can_29bit { 8 } else { 3 };
+        let joiner = if self.spaces { " " } else { "" };
+        cd_protocol::isotp::segment_addressed(&payload, address)
+            .expect("simulated DID fits classic CAN")
+            .into_iter()
+            .map(|frame| format!("{source:0width$X}{joiner}{}", hex(&frame, joiner)))
+            .collect::<Vec<_>>()
+            .join("\n")
+    }
+
+    fn parse_id(&self, value: &str) -> Option<u32> {
+        let (width, max) = if self.can_29bit {
+            (8, 0x1fff_ffff)
+        } else {
+            (3, 0x7ff)
+        };
+        (value.len() == width)
+            .then(|| u32::from_str_radix(value, 16).ok())
+            .flatten()
+            .filter(|&id| id <= max)
     }
 
     fn ecu(&mut self, id: u16, command: &str) -> Option<Vec<u8>> {
@@ -519,15 +626,6 @@ fn bitmap(pids: &[u8], base: u8) -> Vec<u8> {
         .fold(0u32, |bits, &pid| bits | (1 << (32 - (pid - base))))
         .to_be_bytes()
         .to_vec()
-}
-
-fn parse_id(value: &str) -> Option<u16> {
-    if value.len() != 3 {
-        return None;
-    }
-    u16::from_str_radix(value, 16)
-        .ok()
-        .filter(|&id| id <= 0x7ff)
 }
 
 fn hex(data: &[u8], joiner: &str) -> String {

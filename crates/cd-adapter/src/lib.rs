@@ -1,4 +1,5 @@
 use cd_protocol::{isotp::Reassembler, obd, positive_response, uds, Mode, ProtocolError};
+pub use cd_transport::CanAddressing;
 use cd_transport::Transport;
 use std::{
     collections::HashMap,
@@ -141,7 +142,8 @@ pub struct Adapter<T> {
     capabilities: Capabilities,
     protocol: Option<DetectedProtocol>,
     header_width: Option<usize>,
-    uds_bus: Option<CanBus>,
+    uds_bus: Option<(CanBus, bool, bool)>,
+    elm_extended: bool,
     native_can: bool,
     native_tx: u32,
     native_rx: Option<u32>,
@@ -167,6 +169,7 @@ impl<T: Transport> Adapter<T> {
             protocol: None,
             header_width: None,
             uds_bus: None,
+            elm_extended: false,
             native_can,
             native_tx: 0x7df,
             native_rx: None,
@@ -193,6 +196,7 @@ impl<T: Transport> Adapter<T> {
             return Ok(identity);
         }
         self.command("ATZ")?;
+        self.elm_extended = false;
         for command in ["ATE0", "ATL0", "ATS1", "ATH0", "ATSP0"] {
             self.expect_ok(command)?;
         }
@@ -349,7 +353,11 @@ impl<T: Transport> Adapter<T> {
     }
 
     fn request(&mut self, data: &[u8]) -> Result<Vec<Response>, Error> {
-        use std::fmt::Write;
+        if self.elm_extended || self.uds_bus.is_some_and(|(_, can_29bit, _)| can_29bit) {
+            return Err(Error::Rejected(
+                "reinitialize before non-overlay requests".into(),
+            ));
+        }
         if let Some(can) = self.link.transport.can_diagnostics() {
             let replies = can.query(self.native_tx, self.native_rx, data)?;
             if replies.is_empty() {
@@ -363,6 +371,11 @@ impl<T: Transport> Adapter<T> {
                 })
                 .collect());
         }
+        self.elm_request(data, None)
+    }
+
+    fn elm_request(&mut self, data: &[u8], address: Option<u8>) -> Result<Vec<Response>, Error> {
+        use std::fmt::Write;
         if !(1..=7).contains(&data.len()) {
             return Err(Error::Malformed(
                 "request must contain 1–7 bytes; adapter handles CAN framing".into(),
@@ -372,7 +385,7 @@ impl<T: Transport> Adapter<T> {
         for byte in data {
             write!(command, "{byte:02X}").expect("writing to String cannot fail");
         }
-        parse_response(&self.command(&command)?, self.header_width)
+        parse_addressed_response(&self.command(&command)?, self.header_width, address)
     }
 
     fn validate_can_id(&self, id: u32) -> Result<usize, Error> {
@@ -568,6 +581,14 @@ fn bytes(hex: &str) -> Result<Vec<u8>, Error> {
 }
 
 pub fn parse_response(reply: &str, can_id_width: Option<usize>) -> Result<Vec<Response>, Error> {
+    parse_addressed_response(reply, can_id_width, None)
+}
+
+fn parse_addressed_response(
+    reply: &str,
+    can_id_width: Option<usize>,
+    address: Option<u8>,
+) -> Result<Vec<Response>, Error> {
     let mut responses = Vec::new();
     let mut frames = HashMap::<u32, Reassembler>::new();
     let mut indexed: Option<(usize, usize, Vec<u8>)> = None;
@@ -588,7 +609,14 @@ pub fn parse_response(reply: &str, can_id_width: Option<usize>) -> Result<Vec<Re
                 return Err(Error::Malformed(line.into()));
             }
             let frame = bytes(&compact[width..])?;
-            if let Some(data) = frames.entry(id).or_default().push(&frame)? {
+            if address.is_some() && frame.first().copied() != address {
+                continue;
+            }
+            if let Some(data) = frames
+                .entry(id)
+                .or_default()
+                .push_addressed(&frame, address)?
+            {
                 responses.push(Response {
                     source: Some(id),
                     data,
@@ -628,8 +656,15 @@ pub fn parse_response(reply: &str, can_id_width: Option<usize>) -> Result<Vec<Re
             });
         }
     }
-    if indexed.is_some() || frames.values().any(Reassembler::is_pending) || responses.is_empty() {
+    if indexed.is_some() || frames.values().any(Reassembler::is_pending) {
         return Err(Error::Malformed(reply.into()));
+    }
+    if responses.is_empty() {
+        return Err(if address.is_some() {
+            Error::NoData
+        } else {
+            Error::Malformed(reply.into())
+        });
     }
     Ok(responses)
 }
@@ -683,6 +718,29 @@ mod tests {
     use super::*;
 
     #[test]
+    fn extended_replies_ignore_unrelated_address_bytes_and_require_matching_continuation() {
+        let first = "607 F1 10 07 62 F1 A1 01 02";
+        let wrong = "607 F2 21 05 06";
+        let right = "607 F1 21 03 04";
+        assert!(matches!(
+            parse_addressed_response(wrong, Some(3), Some(0xf1)),
+            Err(Error::NoData)
+        ));
+        assert!(matches!(
+            parse_addressed_response(&format!("{first}\n{wrong}"), Some(3), Some(0xf1)),
+            Err(Error::Malformed(_))
+        ));
+        assert_eq!(
+            parse_addressed_response(&format!("{first}\n{wrong}\n{right}"), Some(3), Some(0xf1))
+                .unwrap(),
+            [Response {
+                source: Some(0x607),
+                data: vec![0x62, 0xf1, 0xa1, 1, 2, 3, 4]
+            }]
+        );
+    }
+
+    #[test]
     fn native_can_routes_obd_and_physical_uds_without_elm_commands() {
         struct Native;
         impl io::Read for Native {
@@ -704,6 +762,28 @@ mod tests {
             }
         }
         impl cd_transport::CanDiagnostics for Native {
+            fn query_addressed(
+                &mut self,
+                tx: u32,
+                rx: u32,
+                addressing: CanAddressing,
+                request: &[u8],
+            ) -> io::Result<Vec<cd_transport::CanReply>> {
+                assert_eq!((tx, rx), (0x18da_11f1, 0x18da_f111));
+                assert_eq!(
+                    addressing,
+                    CanAddressing {
+                        can_29bit: true,
+                        extended_address: Some([0x08, 0xf2]),
+                    }
+                );
+                assert_eq!(request, [0x22, 0xf1, 0xa2]);
+                Ok(vec![cd_transport::CanReply {
+                    id: rx,
+                    data: vec![0x62, 0xf1, 0xa2, 42],
+                }])
+            }
+
             fn query(
                 &mut self,
                 tx: u32,
@@ -722,6 +802,25 @@ mod tests {
         }
         let mut adapter = Adapter::new(Native, Duration::ZERO);
         adapter.initialize().unwrap();
+        let mut session = adapter
+            .uds(UdsTarget {
+                bus: CanBus::HsCan,
+                request_id: 0x18da_11f1,
+                response_id: 0x18da_f111,
+                addressing: CanAddressing {
+                    can_29bit: true,
+                    extended_address: Some([0x08, 0xf2]),
+                },
+            })
+            .unwrap();
+        assert!(matches!(session.read_dtcs(8), Err(Error::Rejected(_))));
+        assert!(matches!(
+            session.set_session(uds::Session::Extended),
+            Err(Error::Rejected(_))
+        ));
+        assert!(matches!(session.tester_present(), Err(Error::Rejected(_))));
+        assert!(matches!(session.read_pid(0), Err(Error::Rejected(_))));
+        assert_eq!(session.read_did(0xf1a2).unwrap(), [42]);
         assert_eq!(
             adapter.detect_protocol().unwrap().protocol,
             Protocol::SocketCan11Bit
@@ -732,6 +831,7 @@ mod tests {
                 bus: CanBus::HsCan,
                 request_id: 0x720,
                 response_id: 0x735,
+                addressing: Default::default(),
             })
             .unwrap();
         assert_eq!(session.read_did(0xf190).unwrap(), b"MULTIFRAME");
