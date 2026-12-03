@@ -99,7 +99,7 @@
       "fuel": "petrol",
       "engines": [
         {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 75, "years": {"start": 2012, "end": 2017}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=12903", "note": "US Fiat specifications list the 1368 cc naturally aspirated MultiAir at 101 hp (75 kW)."}]},
-        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 101, "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://admin.media.stellantis.com/ie-en/fiat/press/fiat-500-turbo-debuts-at-pebble-beach", "note": "Fiat announces the US 1368 cc 500 Turbo at 135 hp (101 kW)."}]},
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 101, "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://www.caranddriver.com/reviews/a15117471/2013-fiat-500-turbo-test-review/", "note": "Car and Driver’s US MY2013 500 Turbo road test lists 1368 cc and a factory rating of 135 hp (101 kW)."}, {"url": "https://www.caranddriver.com/reviews/a15101497/2016-fiat-500-review/", "note": "Car and Driver documents the 135 hp 1.4-litre 500 Turbo still in the US lineup for MY2016."}]},
         {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 101, "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.prnewswire.com/news-releases/fiat-brand-introduces-all-turbo-500-lineup-for-2018-300595776.html", "note": "FIAT announces 135 hp (101 kW) for the 1368 cc Pop and Lounge in the all-turbo 2018 range."}]}
       ],
       "source": [
@@ -129,7 +129,7 @@
       "markets": ["eu"],
       "fuel": "electric",
       "engines": [
-        {"fuel": "electric", "power_kw": 70, "years": {"start": 2023, "end": 2024}, "source": [{"url": "https://www.media.stellantis.com/em-en/fiat/press/olivier-franois-president-of-fiat-brand-presents-the-world-premiere-of-the-new-500-3-1-and-the-entire-new-500-line-up-at", "note": "Fiat identifies the 23.8 kWh Action with a 70 kW traction motor."}]},
+        {"fuel": "electric", "power_kw": 70, "years": {"start": 2023, "end": 2024}, "source": [{"url": "https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6353-fiat-500e-238-kwh-red/fiat-500e-238-kwh-red.pdf", "note": "ADAC’s November 2023 German road test lists the 23.8 kWh 500e RED with 70 kW peak traction power."}, {"url": "https://www.vogl-auto.at/app/uploads/2024/05/500e-MJ24-2024-05-01.pdf", "note": "Fiat’s May 2024 Austrian price list gives 70 kW for the 23.8 kWh 500e variants."}]},
         {"code": "46348460", "fuel": "electric", "power_kw": 70, "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/f1a/316886/", "note": "ADAC technical data (11/20–05/22) for 500e list code 46348460, 70 kW system output."}]},
         {"code": "46348460", "fuel": "electric", "power_kw": 70, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/fiat/500/f1a/344970/", "note": "ADAC technical data (09/25–11/25) for 500e list code 46348460, 70 kW system output."}]},
         {"fuel": "electric", "power_kw": 87, "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.media.stellantis.com/it-it/fiat/press/esaurita-la-serie-speciale-la-prima-in-edizione-numerata-cabrio-oggi-debutta-la-nuova-500-la-prima-in-versione-berlina", "note": "Fiat lists the 42 kWh New 500’s 87 kW traction motor."}]},
