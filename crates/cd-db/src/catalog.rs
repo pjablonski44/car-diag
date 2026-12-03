@@ -1058,6 +1058,38 @@ mod tests {
     }
 
     #[test]
+    fn honda_us_prelude_sportshift_output_increases_in_1999() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/honda.json");
+        let catalog = Catalog::load(path).unwrap();
+        let prelude = catalog
+            .entries
+            .iter()
+            .find(|entry| {
+                entry.model == "Prelude"
+                    && entry.generation == "Fifth generation"
+                    && entry.markets == [Market::Us]
+                    && entry.fuel == Fuel::Petrol
+            })
+            .unwrap();
+        for year in 1997..=2001 {
+            let mut outputs: Vec<_> = prelude
+                .engines
+                .iter()
+                .flatten()
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .map(|engine| engine.power_kw.unwrap())
+                .collect();
+            outputs.sort_by(f64::total_cmp);
+            let expected = if year < 1999 {
+                [142.0, 145.0]
+            } else {
+                [145.0, 149.0]
+            };
+            assert_eq!(outputs, expected, "MY{year}");
+        }
+    }
+
+    #[test]
     fn honda_catalog_covers_eu_civic_hybrid_and_type_r() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/honda.json");
         let catalog = Catalog::load(path).unwrap();
