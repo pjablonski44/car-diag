@@ -1457,6 +1457,34 @@
       ]
     },
     {
+      "model": "Grand C4 SpaceTourer",
+      "generation": "1. Generation",
+      "years": {"start": 2018, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "diesel", "power_kw": 96, "years": {"start": 2018, "end": 2022}, "source": [{"url": "https://www.largus.fr/fiche-technique/Citroen/Grand+C4+Spacetourer/I/2018/Monospace+5+Portes/Bluehdi+130+Ss+Feel+E6d-T-1962903.html", "note": "L’argus lists the seven-seat 1499 cc BlueHDi 130 at 96 kW in 2018."}, {"url": "https://www.largus.fr/fiche-technique/Citroen/Grand+C4+Spacetourer/I/2022/Monospace+5+Portes/BlueHDi+130ch+S&S+Business+E6d-2287388.html", "note": "The 1499 cc, 96 kW Grand BlueHDi 130 remained on sale through March 2022 in France."}]},
+        {"displacement_l": 1.6, "fuel": "diesel", "power_kw": 88, "years": {"start": 2018, "end": 2018}, "source": [{"url": "https://www.largus.fr/fiche-technique/Citroen/Grand+C4+Spacetourer/I/2018/Monospace/BlueHDi+120ch+S&S+Feel+EAT6-1941007.html", "note": "L’argus lists the 1560 cc BlueHDi 120 EAT6 at 88 kW in 2018."}]},
+        {"displacement_l": 2.0, "fuel": "diesel", "power_kw": 120, "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://www.largus.fr/fiche-technique/Citroen/Grand+C4+Spacetourer/I/2018/Monospace/BlueHDi+160ch+S&S+Feel+EAT8+E6d-TEMP-1941015.html", "note": "L’argus lists the 1997 cc BlueHDi 160 at 120 kW from 2018."}, {"url": "https://www.largus.fr/fiche-technique/Citroen/Grand+C4+Spacetourer/I/2021/Monospace/BlueHDi+160ch+S&S+Shine+Pack+EAT8+E6d-2287402.html", "note": "L’argus lists the 1997 cc, 120 kW BlueHDi 160 Shine Pack through August 2021."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/c4-spacetourer/1generation/317575/", "note": "ADAC documents the Grand BlueHDi 160 from October 2020 to December 2021 in Germany."}]}
+      ],
+      "source": [
+        {"url": "https://www.largus.fr/Citroen_Grand-C4-Spacetourer_I.html", "note": "French retail catalog dates the separately named seven-seat Grand C4 SpaceTourer from April 2018 through March 2022."}
+      ]
+    },
+    {
+      "model": "Grand C4 SpaceTourer",
+      "generation": "1. Generation",
+      "years": {"start": 2018, "end": 2022},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.2, "fuel": "petrol", "power_kw": 96, "years": {"start": 2018, "end": 2022}, "source": [{"url": "https://www.largus.fr/fiche-technique/Citroen/Grand+C4+Spacetourer/I/2018/Monospace+5+Portes/Puretech+130+Ss+Live-1940062.html", "note": "L’argus lists the Grand PureTech 130 with 1199 cc and 96 kW in 2018."}, {"url": "https://www.largus.fr/fiche-technique/Citroen/Grand+C4+Spacetourer/I/2019/Monospace/PureTech+130ch+S&S+Feel+E6d-2139228.html", "note": "The 1199 cc, 96 kW Grand PureTech 130 remained on sale through March 2022 in France."}]}
+      ],
+      "source": [
+        {"url": "https://www.largus.fr/Citroen_Grand-C4-Spacetourer_I.html", "note": "French retail catalog dates the separately named seven-seat Grand C4 SpaceTourer from April 2018 through March 2022."}
+      ]
+    },
+    {
       "model": "Holidays",
       "generation": "1. Generation",
       "years": {"start": 2024, "end": 2025},
