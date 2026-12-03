@@ -84,6 +84,17 @@ Same order as the [catalog ranking](brands.md). **Definitions** means a public m
 
 If exact EU Cross evidence is delayed, prioritize an accessible **Bolt EV**, **Mustang Mach-E**, or **IONIQ 5/EV6** with matching public replies and owner consent rather than guessing LBX identifiers. Require a same-vehicle comparison and replay before marking any of them verified.
 
+## First bundled overlay: 2022 Hyundai IONIQ 5 (NE)
+
+The [2022 IONIQ 5 overlay](../../crates/cd-db/overlays/hyundai-ioniq-5-2022.json) uses BMS physical 11-bit CAN `0x7E4 → 0x7EC`, normal ISO-TP addressing and UDS `0x22` only. It exposes BMS state of charge, DC pack voltage and min/max cell voltage from `0101`, and displayed state of charge from `0105`. The [Torque definitions](https://github.com/Esprit1st/Hyundai-Ioniq-5-Torque-Pro-PIDs) independently distinguish BMS and displayed SOC, and [OBDb's 2022 owner report](https://github.com/OBDb/Hyundai-IONIQ-5/issues/418) corroborates `0105` replies for that model year.
+
+Public capture evidence is specific to the model and model year, but the [pinned capture set](https://github.com/OBDb/Hyundai-IONIQ-5/tree/ef34ff0c8558a6ace743638ddf12770b2528e0d2/tests/test_cases/2022) does not establish market, pack variant, ECU software or all DLC access conditions. No hardware was tested by this project. The overlay is available in simulation only; do not generalize it to later years, EV6, or another E-GMP variant. The simulator generates synthetic data. The integration test separately plays two captured multi-frame replies through the adapter and decoder.
+
+- **CLI:** `car-diag-cli --sim uds read 0101 --overlay hyundai-ioniq-5-2022 --ecu bms`. Read `0105` for displayed charge.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then select `hyundai-ioniq-5-2022`, `bms`, and `0101` or `0105`.
+
+The [integration test](../../crates/cd-diag/tests/ioniq5_oem.rs) quotes two framesets from OBDb contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), pinned and cited per DID in the overlay. Only spacing and adapter line endings were normalized; the frame bytes are unchanged. OBDb asks projects building with its data to get in touch before shipping (email `support@clutch.engineering` and the [Pelican Discord](https://discord.gg/AdJNJqF5vC)).
+
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
 [gts]: https://www.techdoc-toyota.com/api/diagnostic-tools/resource/td4-assets/diagnostic-tools/software-file/7/GTS+%20Independent%20User%20Guide.pdf
