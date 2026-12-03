@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "id": "ram-1500-2022",
+  "vehicle": {
+    "make": "Ram",
+    "model": "1500",
+    "year": 2022,
+    "engine": "Engine variant unverified"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb MY2022 Ram 1500 command support: https://github.com/OBDb/Ram-1500/blob/e9549f3740bbd1bc039edf2f172d2b8c24ce9ff9/tests/test_cases/2022/command_support.yaml. Market, trim, engine variant and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "engine",
+      "name": "Powertrain control module",
+      "bus": "hs-can",
+      "request_id": 2016,
+      "response_id": 2024,
+      "dids": [
+        {
+          "did": 1694,
+          "description": "Variable valve timing oil pressure",
+          "hints": [
+            "This is variable valve timing oil pressure, not a general engine oil pressure reading."
+          ],
+          "source": "OBDb MY2022 capture: https://github.com/OBDb/Ram-1500/blob/e9549f3740bbd1bc039edf2f172d2b8c24ce9ff9/tests/test_cases/2022/commands/7E0.7E8.22069E%7Cf%3D-2024.yaml",
+          "verified": false,
+          "fields": [
+            {
+              "label": "Variable valve timing oil pressure",
+              "unit": "kPa",
+              "offset": 0,
+              "width": 1,
+              "scale": 4,
+              "bias": 0
+            }
+          ]
+        },
+        {
+          "did": 5297,
+          "description": "Filtered throttle inlet air temperature",
+          "hints": [
+            "This is the filtered throttle inlet reading, not ambient air temperature."
+          ],
+          "source": "OBDb MY2022 capture: https://github.com/OBDb/Ram-1500/blob/e9549f3740bbd1bc039edf2f172d2b8c24ce9ff9/tests/test_cases/2022/commands/7E0.7E8.2214B1%7Cf%3D2019-2024.yaml",
+          "verified": false,
+          "fields": [
+            {
+              "label": "Filtered throttle inlet air temperature",
+              "unit": "°C",
+              "offset": 1,
+              "width": 1,
+              "scale": 1,
+              "bias": -64
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

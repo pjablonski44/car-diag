@@ -557,6 +557,14 @@ mod tests {
                 " kPa",
                 225.0,
             ),
+            (
+                "ram-1500-2022",
+                "engine",
+                0x14b1,
+                "Filtered throttle inlet air temperature: ",
+                " °C",
+                26.0,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,

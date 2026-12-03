@@ -15,6 +15,7 @@ const OUTBACK: &str = "subaru-outback-2013";
 const CX5: &str = "mazda-cx5-2022";
 const WRANGLER: &str = "jeep-wrangler-2020";
 const SIERRA: &str = "gmc-sierra-1500-2022";
+const RAM: &str = "ram-1500-2022";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -400,6 +401,36 @@ fn sierra_decodes_pinned_2022_tire_pressure_replies() {
     }
 }
 
+#[test]
+fn ram_decodes_pinned_2022_engine_replies() {
+    for (response, expected) in [
+        (&b"7E80462069E00\r>"[..], 0.0),
+        (&b"7E80462069E71\r>"[..], 452.0),
+    ] {
+        assert_capture(
+            RAM,
+            "engine",
+            (0x7e0, 0x7e8),
+            0x069e,
+            response,
+            &[("Variable valve timing oil pressure", expected, "kPa")],
+        );
+    }
+    for (response, expected) in [
+        (&b"7E8056214B1004D\r>"[..], 13.0),
+        (&b"7E8056214B10060\r>"[..], 32.0),
+    ] {
+        assert_capture(
+            RAM,
+            "engine",
+            (0x7e0, 0x7e8),
+            0x14b1,
+            response,
+            &[("Filtered throttle inlet air temperature", expected, "°C")],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -436,7 +467,7 @@ fn assert_capture(
 #[test]
 fn capture_backed_overlays_reject_live_use_at_lookup_and_target_selection() {
     for selector in [
-        IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF, ZOE, CORSA, OUTBACK, CX5, WRANGLER, SIERRA,
+        IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF, ZOE, CORSA, OUTBACK, CX5, WRANGLER, SIERRA, RAM,
     ] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error
