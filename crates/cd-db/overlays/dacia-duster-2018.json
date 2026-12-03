@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "dacia-duster-2018",
+  "vehicle": {
+    "make": "Dacia",
+    "model": "Duster",
+    "year": 2018,
+    "engine": "Engine variant unverified"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb MY2018 Dacia Duster command support: https://github.com/OBDb/Dacia-Duster/blob/3696cfacdd3490811f29e58bde9a38df4892f45e/tests/test_cases/2018/command_support.yaml. Market, generation, engine variant and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "engine",
+      "name": "Engine control module",
+      "bus": "hs-can",
+      "request_id": 2016,
+      "response_id": 2024,
+      "dids": [
+        {
+          "did": 8197,
+          "description": "ECU supply voltage",
+          "hints": ["This is the supply voltage reported by the engine control module."],
+          "source": "OBDb MY2018 capture: https://github.com/OBDb/Dacia-Duster/blob/3696cfacdd3490811f29e58bde9a38df4892f45e/tests/test_cases/2018/commands/7E0.222005.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "ECU supply voltage", "unit": "V", "offset": 0, "width": 2, "scale": 0.01, "bias": 0}
+          ]
+        },
+        {
+          "did": 8199,
+          "description": "Estimated engine oil temperature",
+          "hints": ["This is the control module's estimate, not a direct oil temperature measurement."],
+          "source": "OBDb MY2018 capture: https://github.com/OBDb/Dacia-Duster/blob/3696cfacdd3490811f29e58bde9a38df4892f45e/tests/test_cases/2018/commands/7E0.222007.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Estimated engine oil temperature", "unit": "°C", "offset": 0, "width": 2, "scale": 0.1, "bias": -273}
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -239,6 +239,15 @@ The tests replay two MY2018 León single-frame replies per sensor. The source do
 - **CLI:** `car-diag-cli --sim uds read 102A --overlay seat-leon-2018 --ecu engine`; use `102B` for sensor 2.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `seat-leon-2018`, `engine`, and `102A` or `102B`.
 
+## Eighteenth bundled overlay: 2018 Dacia Duster
+
+The [2018 Dacia Duster overlay](../../crates/cd-db/overlays/dacia-duster-2018.json) uses only UDS `0x22` reads from the engine control module at physical CAN `0x7E0 → 0x7E8`. The [pinned Duster OBDb signalset](https://github.com/OBDb/Dacia-Duster/blob/3696cfacdd3490811f29e58bde9a38df4892f45e/signalsets/v3/default.json) and [MY2018 command support](https://github.com/OBDb/Dacia-Duster/blob/3696cfacdd3490811f29e58bde9a38df4892f45e/tests/test_cases/2018/command_support.yaml) specify the request address; the captured single-frame replies identify `0x7E8` as the response address. DID `2005` reports ECU supply voltage (unsigned 16-bit big-endian count ÷ 100 V). DID `2007` reports estimated engine oil temperature (count ÷ 10 − 273 °C), not a direct sensor measurement.
+
+The tests replay two MY2018 replies per DID. The source does not identify market, generation, trim, engine variant, ECU software, or diagnostic-port access. It does not establish applicability to other Dusters or Renault-badged models. Live use is blocked, no hardware was tested, and no writes were added.
+
+- **CLI:** `car-diag-cli --sim uds read 2005 --overlay dacia-duster-2018 --ecu engine`; use `2007` for estimated oil temperature.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `dacia-duster-2018`, `engine`, and `2005` or `2007`.
+
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
 [gts]: https://www.techdoc-toyota.com/api/diagnostic-tools/resource/td4-assets/diagnostic-tools/software-file/7/GTS+%20Independent%20User%20Guide.pdf

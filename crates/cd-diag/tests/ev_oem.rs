@@ -20,6 +20,7 @@ const Q4: &str = "audi-q4-e-tron-2024";
 const ENYAQ: &str = "skoda-enyaq-2021";
 const BORN: &str = "cupra-born-2022";
 const LEON: &str = "seat-leon-2018";
+const DUSTER: &str = "dacia-duster-2018";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -566,6 +567,36 @@ fn leon_decodes_pinned_2018_pedal_sensor_replies() {
     }
 }
 
+#[test]
+fn duster_decodes_pinned_2018_engine_replies() {
+    for (response, expected) in [
+        (&b"7E80562200504CD\r>"[..], 12.29),
+        (&b"7E80562200504D7\r>"[..], 12.39),
+    ] {
+        assert_capture(
+            DUSTER,
+            "engine",
+            (0x7e0, 0x7e8),
+            0x2005,
+            response,
+            &[("ECU supply voltage", expected, "V")],
+        );
+    }
+    for (response, expected) in [
+        (&b"7E8056220070E28\r>"[..], 89.4),
+        (&b"7E8056220070E37\r>"[..], 90.9),
+    ] {
+        assert_capture(
+            DUSTER,
+            "engine",
+            (0x7e0, 0x7e8),
+            0x2007,
+            response,
+            &[("Estimated engine oil temperature", expected, "°C")],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -603,7 +634,7 @@ fn assert_capture(
 fn capture_backed_overlays_reject_live_use_at_lookup_and_target_selection() {
     for selector in [
         IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF, ZOE, CORSA, OUTBACK, CX5, WRANGLER, SIERRA, RAM, Q4,
-        ENYAQ, BORN, LEON,
+        ENYAQ, BORN, LEON, DUSTER,
     ] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error

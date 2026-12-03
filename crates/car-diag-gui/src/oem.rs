@@ -597,6 +597,14 @@ mod tests {
                 " mV",
                 750.0,
             ),
+            (
+                "dacia-duster-2018",
+                "engine",
+                0x2007,
+                "Estimated engine oil temperature: ",
+                " °C",
+                82.0,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,
