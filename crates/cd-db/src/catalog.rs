@@ -3716,6 +3716,11 @@ mod tests {
             [179.0]
         );
         assert_eq!(powers(us, "1500", "DT", Fuel::Diesel, 2020), [194.0]);
+        let hemi = engines(us, "1500", "DT", Fuel::Petrol, 2023);
+        assert_eq!(hemi.len(), 1);
+        assert_eq!(hemi[0].code.as_deref(), Some("EZH"));
+        assert_eq!(hemi[0].power_kw, Some(295.0));
+        assert!(engines(us, "1500", "DT", Fuel::Petrol, 2024).is_empty());
         assert_eq!(
             powers(Market::Eu, "1500", "DT", Fuel::Petrol, 2018),
             [295.0]

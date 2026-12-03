@@ -129,16 +129,16 @@
     {
       "model": "1500",
       "generation": "DT",
-      "years": {"start": 2019, "end": 2022},
+      "years": {"start": 2019, "end": 2023},
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "EZH", "displacement_l": 5.7, "power_kw": 295, "fuel": "petrol", "years": {"start": 2019, "end": 2022}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=18753", "note": "Conventional DT HEMI V8, without eTorque (395 hp); 5654 cc; 295 kW."}, {"url": "https://media.stellantisnorthamerica.com/pdf.do?id=22878", "note": "The MY2022 fact sheet identifies both versions of the V8."}]}
+        {"code": "EZH", "displacement_l": 5.7, "power_kw": 295, "fuel": "petrol", "years": {"start": 2019, "end": 2023}, "source": [{"url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=18753", "note": "Conventional DT HEMI V8, without eTorque (395 hp); 5654 cc; 295 kW."}, {"url": "https://media.stellantisnorthamerica.com/pdf.do?id=22878", "note": "The MY2022 fact sheet identifies both versions of the V8."}, {"url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10243252-9999.pdf", "note": "Ram identifies EZH on built MY2023 DT pickups."}, {"url": "https://www.teamdodgeramsc.com/2023-ram-1500-trim-levels.htm", "note": "A US Ram dealer lists the conventional and eTorque 395 hp V8s for MY2023."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 1500 2WD, 1500 4WD)."},
         {"url": "https://www.cars.com/research/ram-1500/", "note": "US nameplate and series history."},
-        {"url": "https://media.stellantisnorthamerica.com/pdf.do?id=22878", "note": "US MY2022 fact sheet still offers both HEMI calibrations; the MY2023 retail brochure lists the V8 with eTorque."}
+        {"url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=46565&id=46566", "note": "EPA lists non-hybrid 5.7 L MY2023 1500 2WD and 4WD separately from both Classic and eTorque."}
       ]
     },
     {
