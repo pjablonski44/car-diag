@@ -80,7 +80,7 @@ Same order as the [catalog ranking](brands.md). **Definitions** means a public m
 | 23 | Lexus | Limited for LBX: [TechDoc][lexus-tech] and equipment evidence, but no model-specific wire decoder found; GA-B is only a research lead. |
 | 24 | Opel | Definitions: [Corsa-e](https://github.com/OBDb/VauxhallOpel-Corsa-e); distinguish Stellantis EV evidence from older GM-era Opel. |
 | 25 | Citroën | Limited model definitions: [ë-C4 X](https://github.com/OBDb/Citroen-eC4-X) had one command in the inspected set; use [Stellantis service info][stellantis] rather than importing Peugeot coverage. |
-| 26 | Fiat | Definitions: [500e](https://github.com/OBDb/FIAT-500e) and [MultiECUScan's model/ECU matrix](https://www.multiecuscan.net/SupportedVehiclesList.aspx); check generation and market. |
+| 26 | Fiat | Model-year captures: [2022 500e](#2022-fiat-500e); simulator-only, with market and powertrain variant unverified. See also [MultiECUScan's model/ECU matrix](https://www.multiecuscan.net/SupportedVehiclesList.aspx). |
 | 27 | SEAT | Definitions: [Leon](https://github.com/OBDb/Seat-Leon) and [Ross-Tech measurements][ross]; select a specific MQB generation rather than a shared address list. |
 | 28 | Cupra | Definitions: [Born](https://github.com/OBDb/Cupra-Born); check Cupra-specific revision and authorized route; shared MEB is not validation. |
 | 29 | Buick | Definitions: [Envision](https://github.com/OBDb/Buick-Envision) and [GM service portal][gm]; align market/build, not Chevrolet ECU names. |
@@ -287,6 +287,15 @@ The [2024 Honda CR-V Hybrid overlay](../../crates/cd-db/overlays/honda-cr-v-hybr
 
 - **CLI:** `car-diag-cli --sim uds read 2660 --overlay honda-cr-v-hybrid-2024 --ecu engine`; use `2611` for air/gas ratio.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `honda-cr-v-hybrid-2024`, `engine`, and `2611` or `2660`.
+
+### 2022 Fiat 500e
+
+The [2022 Fiat 500e overlay](../../crates/cd-db/overlays/fiat-500e-2022.json) uses only UDS `0x22` DID `1004` over 29-bit physical CAN `0x18DA40F1 → 0x18DAF140`, with no separate ISO-TP address byte. The [pinned OBDb signalset](https://github.com/OBDb/FIAT-500e/blob/90f3842ed505130d4604e6437385956f72505a6b/signalsets/v3/default.json) identifies the `DA40` target and decodes the body control module's low-voltage battery reading as one unsigned data byte divided by 10 V. This is not traction-battery voltage.
+
+The [MY2022 command support](https://github.com/OBDb/FIAT-500e/blob/90f3842ed505130d4604e6437385956f72505a6b/tests/test_cases/2022/command_support.yaml) lists this as the only supported command in that capture set. The replay tests use all five [single-frame replies](https://github.com/OBDb/FIAT-500e/blob/90f3842ed505130d4604e6437385956f72505a6b/tests/test_cases/2022/commands/DA40.40.221004.yaml). The sources do not establish market, trim, motor or battery pack variant, ECU software, bitrate, or diagnostic-port access. Coverage does not extend to other model years or generations. Live use is blocked; no hardware was tested and no writes were added.
+
+- **CLI:** `car-diag-cli --sim uds read 1004 --overlay fiat-500e-2022 --ecu bcm`.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `fiat-500e-2022`, `bcm`, and `1004`.
 
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair

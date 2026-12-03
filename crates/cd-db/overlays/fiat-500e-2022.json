@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "fiat-500e-2022",
+  "vehicle": {
+    "make": "Fiat",
+    "model": "500e",
+    "year": 2022,
+    "engine": "Electric; powertrain variant unverified"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb MY2022 Fiat 500e command support: https://github.com/OBDb/FIAT-500e/blob/90f3842ed505130d4604e6437385956f72505a6b/tests/test_cases/2022/command_support.yaml. Market, motor and battery pack variants, and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "bcm",
+      "name": "Body control module",
+      "bus": "hs-can",
+      "request_id": 416956657,
+      "response_id": 417001792,
+      "can_29bit": true,
+      "dids": [
+        {
+          "did": 4100,
+          "description": "Low-voltage battery voltage",
+          "hints": ["This is the voltage reported by the body control module, not traction-battery voltage."],
+          "source": "OBDb MY2022 capture: https://github.com/OBDb/FIAT-500e/blob/90f3842ed505130d4604e6437385956f72505a6b/tests/test_cases/2022/commands/DA40.40.221004.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Low-voltage battery voltage", "unit": "V", "offset": 0, "width": 1, "scale": 0.1, "bias": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}
