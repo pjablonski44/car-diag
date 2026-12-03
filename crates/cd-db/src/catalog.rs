@@ -1111,6 +1111,38 @@ mod tests {
     }
 
     #[test]
+    fn honda_us_prelude_sportshift_output_increases_in_1999() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/honda.json");
+        let catalog = Catalog::load(path).unwrap();
+        let prelude = catalog
+            .entries
+            .iter()
+            .find(|entry| {
+                entry.model == "Prelude"
+                    && entry.generation == "Fifth generation"
+                    && entry.markets == [Market::Us]
+                    && entry.fuel == Fuel::Petrol
+            })
+            .unwrap();
+        for year in 1997..=2001 {
+            let mut outputs: Vec<_> = prelude
+                .engines
+                .iter()
+                .flatten()
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .map(|engine| engine.power_kw.unwrap())
+                .collect();
+            outputs.sort_by(f64::total_cmp);
+            let expected = if year < 1999 {
+                [142.0, 145.0]
+            } else {
+                [145.0, 149.0]
+            };
+            assert_eq!(outputs, expected, "MY{year}");
+        }
+    }
+
+    #[test]
     fn honda_catalog_covers_eu_civic_hybrid_and_type_r() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/honda.json");
         let catalog = Catalog::load(path).unwrap();
@@ -1174,7 +1206,7 @@ mod tests {
                 "2. Generation",
                 Fuel::Petrol,
                 1.3,
-                &[("L13A6", 61.0, 2004, 2008)][..],
+                &[("L13A1", 61.0, 2002, 2004), ("L13A6", 61.0, 2004, 2008)][..],
             ),
             (
                 "Jazz",
@@ -1222,6 +1254,48 @@ mod tests {
                 .collect::<Vec<_>>();
             variants.sort_by_key(|variant| variant.2);
             assert_eq!(variants, expected, "{model} {generation}");
+        }
+    }
+
+    #[test]
+    fn honda_powertrain_variants_cover_every_catalog_year() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/honda.json");
+        let catalog = Catalog::load(path).unwrap();
+        for entry in &catalog.entries {
+            for year in entry.years.start..=entry.years.end {
+                assert!(
+                    entry
+                        .engines
+                        .iter()
+                        .flatten()
+                        .any(|engine| (engine.years.start..=engine.years.end).contains(&year)),
+                    "{} {} {:?} {:?} {year}",
+                    entry.model,
+                    entry.generation,
+                    entry.markets,
+                    entry.fuel
+                );
+            }
+        }
+        for (model, fuel, year, power) in [
+            ("Civic", Fuel::PetrolHybrid, 2003, 69.0),
+            ("Civic", Fuel::PetrolHybrid, 2006, 85.0),
+            ("NSX", Fuel::PetrolHybrid, 2022, 427.0),
+            ("e", Fuel::Electric, 2020, 100.0),
+            ("e", Fuel::Electric, 2020, 113.0),
+        ] {
+            assert!(
+                catalog.entries.iter().any(|entry| {
+                    entry.model == model
+                        && entry.markets == [Market::Eu]
+                        && entry.fuel == fuel
+                        && entry.engines.iter().flatten().any(|engine| {
+                            engine.power_kw == Some(power)
+                                && (engine.years.start..=engine.years.end).contains(&year)
+                        })
+                }),
+                "{model} {year} {power} kW"
+            );
         }
     }
 

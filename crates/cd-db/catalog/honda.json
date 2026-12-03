@@ -8,6 +8,9 @@
       "years": {"start": 2001, "end": 2003},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.9, "fuel": "petrol", "power_kw": 100, "years": {"start": 2001, "end": 2003}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/6generation/994139/", "note": "ADAC dates Honda Accord 1.8i ES Automatik (01/01 - 01/03) and records 1850 cc and 100 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/6generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -19,8 +22,9 @@
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
-        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation-facelift/205815/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Accord 2.0 Comfort (02/06 - 01/08)."}]},
-        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation-facelift/205821/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Accord 2.4 Type S (02/06 - 01/08)."}]}
+        {"displacement_l": 2, "fuel": "petrol", "power_kw": 114, "years": {"start": 2003, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation/995394/", "note": "ADAC dates Honda Accord 2.0i Sport Automatik (01/03 - 02/06) and records 1998 cc and 114 kW."}]},
+        {"code": "K24A3", "displacement_l": 2.4, "fuel": "petrol", "power_kw": 140, "years": {"start": 2003, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation/995398/", "note": "ADAC dates Honda Accord 2.4i Executive Automatik (01/03 - 02/06) and records 2354 cc and 140 kW with identifier K24A3."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation-facelift/205824/", "note": "ADAC dates Honda Accord 2.4 Executive Automatik (02/06 - 01/08) and records 2354 cc and 140 kW with identifier K24A3."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation-facelift/205821/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Accord 2.4 Type S (02/06 - 01/08)."}]},
+        {"code": "K20Z2", "displacement_l": 2, "fuel": "petrol", "power_kw": 114, "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation-facelift/205820/", "note": "ADAC dates Honda Accord 2.0 Executive Automatik (02/06 - 01/08) and records 1998 cc and 114 kW with identifier K20Z2."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation-facelift/205815/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Accord 2.0 Comfort (02/06 - 01/08)."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -34,7 +38,7 @@
       "markets": ["eu"],
       "fuel": "diesel",
       "engines": [
-        {"displacement_l": 2.2, "fuel": "diesel", "years": {"start": 2006, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation-facelift/205825/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Accord 2.2 i-CTDi Sport (02/06 - 01/08)."}]}
+        {"code": "N22A1", "displacement_l": 2.2, "fuel": "diesel", "power_kw": 103, "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation/997094/", "note": "ADAC dates Honda Accord 2.2i-CTDi Executive (12/03 - 02/06) and records 2204 cc and 103 kW with identifier N22A1."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation-facelift/205826/", "note": "ADAC dates Honda Accord 2.2 i-CTDi Executive (02/06 - 01/08) and records 2204 cc and 103 kW with identifier N22A1."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation-facelift/205825/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Accord 2.2 i-CTDi Sport (02/06 - 01/08)."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/accord/7generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -291,6 +295,11 @@
       "years": {"start": 2001, "end": 2005},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.4, "fuel": "petrol", "power_kw": 66, "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/7generation/994147/", "note": "ADAC dates Honda Civic 1.4i LS Automatik (5-Türer) (08/01 - 07/03) and records 1396 cc and 66 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/7generation-facelift/201093/", "note": "ADAC dates Honda Civic 1.4i LS Automatik (5-Türer) (07/03 - 09/05) and records 1396 cc and 66 kW."}]},
+        {"displacement_l": 1.6, "fuel": "petrol", "power_kw": 81, "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/7generation/994143/", "note": "ADAC dates Honda Civic 1.6i ES Automatik (5-Türer) (08/01 - 07/03) and records 1590 cc and 81 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/7generation-facelift/201097/", "note": "ADAC dates Honda Civic 1.6i ES Automatik (5-Türer) (07/03 - 09/05) and records 1590 cc and 81 kW."}]},
+        {"displacement_l": 2, "fuel": "petrol", "power_kw": 118, "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/7generation-facelift/998635/", "note": "ADAC dates Honda Civic 2.0i Sport (5-Türer) (03/04 - 09/05) and records 1998 cc and 118 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/7generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/civic/7generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -302,6 +311,9 @@
       "years": {"start": 2003, "end": 2005},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "petrol-hybrid", "power_kw": 69, "years": {"start": 2003, "end": 2005}, "source": [{"url": "https://www.autoweek.nl/auto/30839/honda-civic-ima/", "note": "AutoWeek reports 1339 cc and 69 kW combined for Dutch deliveries from January 2004 to December 2005."}, {"url": "https://www.spiegel.de/auto/fahrberichte/honda-civic-ima-jaeger-und-sammler-a-273477.html", "note": "Contemporary German road test dates the Civic IMA to November 2003."}]}
+      ],
       "source": [
         {"url": "https://hondanews.eu/eu/en/cars/media/pressreleases/34290/civic-ima-03", "note": "Honda Europe's 2003 Civic IMA launch identifies the seventh-generation hybrid."},
         {"url": "https://hondanews.eu/eu/en/cars/media/pressreleases/481251/press-kit-25-years-of-honda-hybrids", "note": "Honda's European hybrid history describes the Civic IMA and its successor."}
@@ -356,6 +368,9 @@
       "years": {"start": 2006, "end": 2011},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "petrol-hybrid", "power_kw": 85, "years": {"start": 2006, "end": 2011}, "source": [{"url": "https://www.km77.com/coches/honda/civic/2006/4-puertas/hybrid/civic-hybrid/datos", "note": "Spanish technical sheet lists 1339 cc and 85 kW combined, distinct from the 70 kW combustion engine."}, {"url": "https://www.km77.com/coches/honda/civic/2009/4-puertas/hybrid/informacion", "note": "The updated Spanish Civic Hybrid continued the same IMA powertrain."}]}
+      ],
       "source": [
         {"url": "https://www.km77.com/coches/honda/civic/2006/4-puertas/hybrid/civic-hybrid/datos", "note": "km77 documents the original 2006–2008 Civic Hybrid sedan in Spain."},
         {"url": "https://www.km77.com/coches/honda/civic/2009/4-puertas/hybrid/informacion", "note": "km77 dates the facelifted IMA hybrid sedan to January 2009–January 2011 in Spain."}
@@ -697,6 +712,9 @@
       "years": {"start": 2001, "end": 2002},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2, "fuel": "petrol", "power_kw": 108, "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/1generation-facelift/990275/", "note": "ADAC dates Honda CR-V 2.0i ES Automatik (04/99 - 04/02) and records 1973 cc and 108 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -707,6 +725,9 @@
       "years": {"start": 2002, "end": 2006},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2, "fuel": "petrol", "power_kw": 110, "years": {"start": 2002, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/2generation/109412/", "note": "ADAC dates Honda CR-V 2.0i ES Automatik (04/02 - 11/04) and records 1998 cc and 110 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/2generation-facelift/200554/", "note": "ADAC dates Honda CR-V 2.0i Executive Automatik (11/04 - 12/06) and records 1998 cc and 110 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -718,6 +739,9 @@
       "years": {"start": 2005, "end": 2006},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "N22A2", "displacement_l": 2.2, "fuel": "diesel", "power_kw": 103, "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/2generation-facelift/200557/", "note": "ADAC dates Honda CR-V 2.2i-CTDi Executive (02/05 - 12/06) and records 2204 cc and 103 kW with identifier N22A2."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/cr-v/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1024,6 +1048,10 @@
       "years": {"start": 2020, "end": 2023},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"code": "MCF51", "fuel": "electric", "power_kw": 100, "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/e/1generation/301802/", "note": "ADAC dates Honda e (06/20 - 08/22) and records 100 kW with identifier MCF51."}]},
+        {"code": "MCF51", "fuel": "electric", "power_kw": 113, "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/e/1generation/313299/", "note": "ADAC dates Honda e Advance-Paket (17 Zoll Bereifung) (06/20 - 09/23) and records 113 kW with identifier MCF51."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/e/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1034,6 +1062,9 @@
       "years": {"start": 2023, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"code": "MCF62", "fuel": "electric", "power_kw": 150, "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/eny1/1generation/328876/", "note": "ADAC dates Honda e:Ny1 Advance Paket (10/23 - 04/26) and records 150 kW with identifier MCF62."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/eny1/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1059,7 +1090,8 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
-        {"code": "MCF11", "power_kw": 49, "fuel": "electric", "years": {"start": 1997, "end": 1998}, "source": [{"url": "https://global.honda/jp/technical-review/PDF/010/010_24.pdf", "note": "Honda's technical review identifies the MCF11 propulsion motor for the 1997 EV Plus and rates it at 49 kW."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30975.shtml", "note": "EPA documents the corresponding 49 kW motor in the 1998 US EV Plus."}]}
+        {"code": "MCF11", "power_kw": 49, "fuel": "electric", "years": {"start": 1997, "end": 1998}, "source": [{"url": "https://global.honda/jp/technical-review/PDF/010/010_24.pdf", "note": "Honda's technical review identifies the MCF11 propulsion motor for the 1997 EV Plus and rates it at 49 kW."}, {"url": "https://www.fueleconomy.gov/feg/noframes/30975.shtml", "note": "EPA documents the corresponding 49 kW motor in the 1998 US EV Plus."}]},
+        {"fuel": "electric", "power_kw": 49, "years": {"start": 1999, "end": 1999}, "source": [{"url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=30970", "note": "EPA lists a 49 kW brushless traction motor for the 1999 Honda EV Plus."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. EV Plus)."},
@@ -1156,7 +1188,7 @@
       "markets": ["eu"],
       "fuel": "diesel",
       "engines": [
-        {"displacement_l": 2.2, "fuel": "diesel", "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/fr-v/1generation-facelift/207724/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda FR-V 2.2 i-CTDi Comfort (01/07 - 03/10)."}]}
+        {"code": "N22A1", "displacement_l": 2.2, "fuel": "diesel", "power_kw": 103, "years": {"start": 2005, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/fr-v/1generation/200763/", "note": "ADAC dates Honda FR-V 2.2i-CTDi Executive (03/05 - 12/06) and records 2204 cc and 103 kW with identifier N22A1."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/fr-v/1generation-facelift/207725/", "note": "ADAC dates Honda FR-V 2.2 i-CTDi Executive (01/07 - 03/10) and records 2204 cc and 103 kW with identifier N22A1."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/fr-v/1generation-facelift/207724/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda FR-V 2.2 i-CTDi Comfort (01/07 - 03/10)."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/fr-v/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1170,7 +1202,9 @@
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
-        {"displacement_l": 1.8, "fuel": "petrol", "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/fr-v/1generation-facelift/207721/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda FR-V 1.8 Comfort (01/07 - 03/10)."}]}
+        {"code": "D17A2", "displacement_l": 1.7, "fuel": "petrol", "power_kw": 92, "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/fr-v/1generation/200761/", "note": "ADAC dates Honda FR-V 1.7i Comfort (01/05 - 12/06) and records 1668 cc and 92 kW with identifier D17A2."}]},
+        {"displacement_l": 2, "fuel": "petrol", "power_kw": 110, "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/fr-v/1generation/200762/", "note": "ADAC dates Honda FR-V 2.0i Executive (01/05 - 12/06) and records 1998 cc and 110 kW."}]},
+        {"code": "R18A1", "displacement_l": 1.8, "fuel": "petrol", "power_kw": 103, "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/fr-v/1generation-facelift/207728/", "note": "ADAC dates Honda FR-V 1.8 Executive Automatik (01/07 - 03/10) and records 1799 cc and 103 kW with identifier R18A1."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/fr-v/1generation-facelift/207721/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda FR-V 1.8 Comfort (01/07 - 03/10)."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/fr-v/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1183,6 +1217,10 @@
       "years": {"start": 2001, "end": 2005},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "petrol", "power_kw": 77, "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/hr-v/1generation-facelift/991232/", "note": "ADAC dates Honda HR-V 1.6i 4WD (5-Türer) (02/00 - 12/05) and records 1590 cc and 77 kW."}]},
+        {"displacement_l": 1.6, "fuel": "petrol", "power_kw": 91, "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/hr-v/1generation-facelift/102839/", "note": "ADAC dates Honda HR-V 1.6i VTEC 4WD (5-Türer) (05/01 - 12/05) and records 1590 cc and 91 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/hr-v/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1331,6 +1369,9 @@
       "years": {"start": 2001, "end": 2001},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.8, "fuel": "petrol", "power_kw": 140, "years": {"start": 2001, "end": 2001}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/integra/1generation/985475/", "note": "ADAC dates Honda Integra Type-R (01/98 - 05/01) and records 1797 cc and 140 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/integra/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1342,8 +1383,10 @@
       "markets": ["eu"],
       "fuel": "petrol",
       "engines": [
-        {"displacement_l": 1.2, "fuel": "petrol", "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/2generation-facelift/200558/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Jazz 1.2 (11/04 - 11/08)."}]},
-        {"code": "L13A6", "displacement_l": 1.3, "power_kw": 61, "fuel": "petrol", "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/2generation-facelift/200560/", "note": "ADAC technical data for Honda Jazz 1.4 LS (11/04 - 01/08); 1339 cc, L13A6, 61 kW system output."}]}
+        {"code": "L13A1", "displacement_l": 1.3, "fuel": "petrol", "power_kw": 61, "years": {"start": 2002, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/2generation/995131/", "note": "ADAC dates Honda Jazz 1.4i ES CVT-Automatik (01/02 - 11/04) and records 1339 cc and 61 kW with identifier L13A1."}]},
+        {"code": "L12A4", "displacement_l": 1.2, "fuel": "petrol", "power_kw": 57, "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/2generation-facelift/200559/", "note": "ADAC dates Honda Jazz 1.2 Cool (11/04 - 01/08) and records 1246 cc and 57 kW with identifier L12A4."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/2generation-facelift/200558/", "note": "ADAC dates the German variant and identifies its nominal displacement: Honda Jazz 1.2 (11/04 - 11/08)."}]},
+        {"code": "L12A1", "displacement_l": 1.2, "fuel": "petrol", "power_kw": 57, "years": {"start": 2004, "end": 2004}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/2generation/998169/", "note": "ADAC dates Honda Jazz 1.2i S (03/04 - 11/04) and records 1246 cc and 57 kW with identifier L12A1."}]},
+        {"code": "L13A6", "displacement_l": 1.3, "fuel": "petrol", "power_kw": 61, "years": {"start": 2004, "end": 2008}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/2generation-facelift/200565/", "note": "ADAC dates Honda Jazz 1.4 ES Sport CVT-Automatik (11/04 - 11/08) and records 1339 cc and 61 kW with identifier L13A6."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/2generation-facelift/200560/", "note": "ADAC technical data for Honda Jazz 1.4 LS (11/04 - 01/08); 1339 cc, L13A6, 61 kW system output."}]}
       ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/2generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
@@ -1442,6 +1485,9 @@
       "years": {"start": 2001, "end": 2001},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.3, "fuel": "petrol", "power_kw": 48, "years": {"start": 2001, "end": 2001}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/logo/1generation/988544/", "note": "ADAC dates Honda Logo 1.3i CVT-Automatik (01/99 - 12/01) and records 1343 cc and 48 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/logo/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1467,6 +1513,9 @@
       "years": {"start": 2016, "end": 2022},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "JNC1", "displacement_l": 3.5, "fuel": "petrol-hybrid", "power_kw": 427, "years": {"start": 2016, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/nsx/2generation/", "note": "ADAC lists 427 kW combined for each German NSX catalog interval through August 2022."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/nsx/2generation/309714/", "note": "The final German specification lists 3493 cc, JNC1 and 427 kW system output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/nsx/2generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1663,7 +1712,10 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"displacement_l": 2.2, "fuel": "petrol", "years": {"start": 1998, "end": 2001}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/14095.shtml", "note": "EPA model year 1998 Prelude lists 2.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/16515.shtml", "note": "EPA model year 2001 Prelude lists 2.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"displacement_l": 2.2, "fuel": "petrol", "power_kw": 142, "years": {"start": 1997, "end": 1998}, "source": [{"url": "https://consumerguide.com/used/1997-01-honda-prelude/", "note": "Consumer Guide lists the original 190 hp SportShift automatic specification."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14095.shtml", "note": "EPA model year 1998 Prelude lists 2.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.2, "fuel": "petrol", "power_kw": 145, "years": {"start": 1999, "end": 2001}, "source": [{"url": "https://hondanews.com/en-US/releases/release-ff82699f1c3527fa113578004c34c897-2001-honda-prelude-specifications", "note": "Honda's MY2001 specifications rate the 2157 cc Sequential SportShift automatic at 195 SAE net hp."}, {"url": "https://www.theautochannel.com/vehicles/new/1999info/honda.html", "note": "The 1999 model-year report dates the four-speed SportShift automatic's increase to 195 hp to MY1999."}, {"url": "https://www.edmunds.com/honda/prelude/2000/review/", "note": "Edmunds lists 195 hp with the automatic for MY2000."}, {"url": "https://www.fueleconomy.gov/feg/noframes/16515.shtml", "note": "EPA model year 2001 Prelude lists 2.2 L displacement."}]},
+        {"displacement_l": 2.2, "fuel": "petrol", "power_kw": 145, "years": {"start": 1997, "end": 1998}, "source": [{"url": "https://consumerguide.com/used/1997-01-honda-prelude/", "note": "Consumer Guide gives 195 hp with the manual transmission before the 1999 power increase."}]},
+        {"displacement_l": 2.2, "fuel": "petrol", "power_kw": 149, "years": {"start": 1999, "end": 2001}, "source": [{"url": "https://consumerguide.com/used/1997-01-honda-prelude/", "note": "Consumer Guide documents the manual rating rising to 200 hp for 1999."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Prelude)."},
@@ -1721,6 +1773,9 @@
       "years": {"start": 2001, "end": 2009},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "F20C2", "displacement_l": 2, "fuel": "petrol", "power_kw": 177, "years": {"start": 2001, "end": 2009}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/s2000/1generation/988333/", "note": "ADAC dates Honda S2000 (10/98 - 01/04) and records 1997 cc and 177 kW with identifier F20C2."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/s2000/1generation-facelift/997525/", "note": "ADAC dates Honda S2000 (01/04 - 01/08) and records 1997 cc and 177 kW with identifier F20C2."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/s2000/1generation-facelift/212736/", "note": "ADAC dates Honda S2000 (01/08 - 06/09) and records 1997 cc and 177 kW with identifier F20C2."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/s2000/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/s2000/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
@@ -1760,6 +1815,10 @@
       "years": {"start": 2001, "end": 2005},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.7, "fuel": "petrol", "power_kw": 92, "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/stream/1generation/994380/", "note": "ADAC dates Honda Stream 1.7i ES (04/01 - 02/04) and records 1668 cc and 92 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/stream/1generation-facelift/998172/", "note": "ADAC dates Honda Stream 1.7i ES (02/04 - 12/05) and records 1668 cc and 92 kW."}]},
+        {"displacement_l": 2, "fuel": "petrol", "power_kw": 115, "years": {"start": 2001, "end": 2005}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/stream/1generation/110085/", "note": "ADAC dates Honda Stream 2.0i ES Sport Automatik (04/01 - 02/04) and records 1998 cc and 115 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/stream/1generation-facelift/998174/", "note": "ADAC dates Honda Stream 2.0i Sport Automatik (02/04 - 12/05) and records 1998 cc and 115 kW."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/stream/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/stream/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
