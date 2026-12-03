@@ -3017,6 +3017,133 @@ mod tests {
     }
 
     #[test]
+    fn gmc_engine_variants_cover_every_catalog_year() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/gmc.json");
+        let catalog = Catalog::load(path).unwrap();
+        for entry in &catalog.entries {
+            let engines = entry.engines.as_ref().unwrap();
+            for year in entry.years.start..=entry.years.end {
+                assert!(
+                    engines
+                        .iter()
+                        .any(|engine| (engine.years.start..=engine.years.end).contains(&year)),
+                    "{} {} {:?} {year}",
+                    entry.model,
+                    entry.generation,
+                    entry.fuel
+                );
+            }
+        }
+
+        let engines = |model: &str, generation: &str, fuel, year| {
+            catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model
+                        && entry.generation == generation
+                        && entry.fuel == fuel
+                        && entry.markets.contains(&Market::Us)
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .collect::<Vec<_>>()
+        };
+
+        for (model, generation, year, code, litres) in [
+            ("Sierra 1500", "GMT400", 1997, "L56", 6.5),
+            ("Yukon", "GMT400", 1999, "L56", 6.5),
+            ("Canyon", "Second generation", 2016, "LWN", 2.8),
+            ("Canyon", "Second generation", 2022, "LWN", 2.8),
+            ("Terrain", "Second generation", 2018, "LH7", 1.6),
+            ("Terrain", "Second generation", 2019, "LH7", 1.6),
+            ("Sierra 1500", "T1XX", 2022, "LM2", 3.0),
+            ("Sierra 1500", "T1XX", 2023, "LZ0", 3.0),
+            ("Yukon", "T1XX", 2024, "LM2", 3.0),
+            ("Yukon", "T1XX", 2025, "LZ0", 3.0),
+            ("Yukon XL", "T1XX", 2024, "LM2", 3.0),
+            ("Yukon XL", "T1XX", 2025, "LZ0", 3.0),
+        ] {
+            let variants = engines(model, generation, Fuel::Diesel, year);
+            assert_eq!(variants.len(), 1, "{model} {year}");
+            assert_eq!(variants[0].code.as_deref(), Some(code));
+            assert_eq!(variants[0].displacement_l, Some(litres));
+        }
+        for (model, generation, year) in [
+            ("Canyon", "Second generation", 2015),
+            ("Canyon", "Third generation", 2023),
+            ("Terrain", "Second generation", 2020),
+            ("Sierra 1500", "T1XX", 2019),
+            ("Yukon", "GMT800", 2000),
+        ] {
+            assert!(engines(model, generation, Fuel::Diesel, year).is_empty());
+        }
+
+        for (model, generation, year, code) in [
+            ("Sierra 1500 Classic", "GMT400 carryover", 1999, "L30"),
+            ("Sierra 1500 Classic", "GMT400 carryover", 1999, "L31"),
+            ("Sierra 1500 Limited", "K2XX carryover", 2019, "L83"),
+            ("Sierra 1500", "T1XX", 2019, "L82"),
+            ("Sierra 1500", "T1XX", 2019, "L84"),
+            ("Yukon Denali", "GMT400 carryover", 2000, "L31"),
+            ("Canyon", "Second generation", 2016, "LFX"),
+            ("Canyon", "Second generation", 2017, "LGZ"),
+            ("Canyon", "Third generation", 2023, "L3B"),
+        ] {
+            assert!(
+                engines(model, generation, Fuel::Petrol, year)
+                    .iter()
+                    .any(|engine| engine.code.as_deref() == Some(code)),
+                "{model} {generation} {year} {code}"
+            );
+        }
+        let acadia = engines("Acadia", "Second generation", Fuel::Petrol, 2017);
+        assert!(acadia.iter().any(|engine| {
+            engine.code.as_deref() == Some("LGX") && engine.power_kw == Some(231.0)
+        }));
+        let limited = engines(
+            "Acadia Limited",
+            "First generation carryover",
+            Fuel::Petrol,
+            2017,
+        );
+        assert_eq!(limited[0].code.as_deref(), Some("LLT"));
+        assert_eq!(limited[0].power_kw, Some(210.0));
+        for (model, year) in [("Sierra 1500", 1999), ("Yukon", 2000), ("Yukon XL", 2000)] {
+            assert!(engines(model, "GMT800", Fuel::Petrol, year)
+                .iter()
+                .all(|engine| !matches!(engine.displacement_l, Some(5.0 | 5.7))));
+        }
+        assert_eq!(engines("Envoy XUV", "GMT305", Fuel::Petrol, 2004).len(), 2);
+
+        for (model, year, expected) in [
+            ("Hummer EV Pickup", 2022, &[746.0][..]),
+            ("Hummer EV Pickup", 2025, &[425.0, 746.0][..]),
+            ("Hummer EV SUV", 2024, &[425.0, 619.0, 619.0][..]),
+            ("Hummer EV SUV", 2025, &[425.0, 619.0][..]),
+            ("Sierra EV", 2024, &[562.0][..]),
+            ("Sierra EV", 2025, &[481.0, 567.0][..]),
+        ] {
+            let mut powers = engines(model, "First generation", Fuel::Electric, year)
+                .iter()
+                .map(|engine| {
+                    assert!(engine.displacement_l.is_none());
+                    engine.power_kw.unwrap()
+                })
+                .collect::<Vec<_>>();
+            powers.sort_by(f64::total_cmp);
+            assert_eq!(powers, expected, "{model} {year}");
+        }
+        assert_eq!(
+            engines("Yukon", "GMT900", Fuel::PetrolHybrid, 2013)[0].power_kw,
+            Some(248.0)
+        );
+        let eassist = engines("Sierra 1500", "K2XX", Fuel::PetrolHybrid, 2018);
+        assert_eq!(eassist[0].code.as_deref(), Some("L8B eAssist"));
+        assert_eq!(eassist[0].power_kw, None);
+    }
+
+    #[test]
     fn rejects_unknown_fields_at_every_level() {
         for path in ["", "/entries/0", "/entries/0/years", "/entries/0/source/0"] {
             let mut catalog = example();

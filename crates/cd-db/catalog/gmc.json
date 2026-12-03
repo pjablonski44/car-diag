@@ -8,6 +8,10 @@
       "years": {"start": 2007, "end": 2016},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "LY7", "displacement_l": 3.6, "power_kw": 205, "fuel": "petrol", "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://gmauthority.com/blog/gm/gmc/acadia/", "note": "US first-generation Acadia launch V6. 3564 cc. 275 hp."}]},
+        {"code": "LLT", "displacement_l": 3.6, "power_kw": 215, "fuel": "petrol", "years": {"start": 2009, "end": 2016}, "source": [{"url": "https://gmauthority.com/blog/gm/gmc/acadia/", "note": "US first-generation Acadia direct-injected V6 from MY2009. 3564 cc. 288 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Acadia AWD, Acadia FWD)."},
         {"url": "https://www.cars.com/research/gmc-acadia/", "note": "US nameplate and series history."}
@@ -19,6 +23,11 @@
       "years": {"start": 2017, "end": 2023},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "LSY", "displacement_l": 2.0, "power_kw": 170, "fuel": "petrol", "years": {"start": 2020, "end": 2023}, "source": [{"url": "https://gmauthority.com/blog/gm/gmc/acadia/", "note": "The 228 hp LSY arrived for the MY2020 refresh."}, {"url": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2023-models/02-pdf/GMTK23CT000FO_MY23_GMC_ACADIA_041323.pdf", "note": "GMC retains the 228 hp turbo in MY2023."}]},
+        {"code": "LCV", "displacement_l": 2.5, "power_kw": 144, "fuel": "petrol", "years": {"start": 2017, "end": 2021}, "source": [{"url": "https://gmauthority.com/blog/gm/gmc/acadia/", "note": "The redesigned Acadia launched with a 193 hp LCV, which was dropped for MY2022."}]},
+        {"code": "LGX", "displacement_l": 3.6, "power_kw": 231, "fuel": "petrol", "years": {"start": 2017, "end": 2023}, "source": [{"url": "https://gmauthority.com/blog/gm/gmc/acadia/", "note": "The redesigned Acadia replaced the outgoing LLT with a 310 hp LGX."}, {"url": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2023-models/02-pdf/GMTK23CT000FO_MY23_GMC_ACADIA_041323.pdf", "note": "GMC retains the 310 hp V6 in MY2023."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Acadia AWD, Acadia FWD)."},
         {"url": "https://www.cars.com/research/gmc-acadia/", "note": "US nameplate and series history."}
@@ -30,6 +39,9 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "LK0", "displacement_l": 2.5, "power_kw": 245, "fuel": "petrol", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2023/sep/0913-acadia.html", "note": "GMC introduces the third-generation Acadia with its 328 hp 2.5 turbo. 2494 cc. 328 hp."}, {"url": "https://mymotorlist.com/engines/gm/lk0/", "note": "LK0 specification lists 2494 cc."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Acadia AWD, Acadia FWD)."},
         {"url": "https://www.cars.com/research/gmc-acadia/", "note": "US nameplate and series history."}
@@ -41,6 +53,9 @@
       "years": {"start": 2017, "end": 2017},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "LLT", "displacement_l": 3.6, "power_kw": 210, "fuel": "petrol", "years": {"start": 2017, "end": 2017}, "source": [{"url": "https://autocatalogarchive.com/wp-content/uploads/2018/02/GMC-Acadia-Limited-2017-USA.pdf", "note": "GMC rates the carryover Acadia Limited at 281 hp, not the redesigned Acadia's 310 hp."}, {"url": "https://gmauthority.com/blog/gm/gmc/acadia/", "note": "The first-generation direct-injection V6 is the LLT."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Acadia Limited AWD, Acadia Limited FWD)."},
         {"url": "https://www.cars.com/research/gmc-acadia_limited/", "note": "US nameplate and series history."}
@@ -52,6 +67,13 @@
       "years": {"start": 2004, "end": 2012},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.8, "fuel": "petrol", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/19999.shtml", "note": "EPA model year 2004 Canyon 2WD lists 2.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22206.shtml", "note": "EPA model year 2006 Canyon 2WD lists 2.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.9, "fuel": "petrol", "years": {"start": 2007, "end": 2012}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23353.shtml", "note": "EPA model year 2007 Canyon 2WD lists 2.9 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/31257.shtml", "note": "EPA model year 2012 Canyon 2WD lists 2.9 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/20001.shtml", "note": "EPA model year 2004 Canyon 2WD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22208.shtml", "note": "EPA model year 2006 Canyon 2WD lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.7, "fuel": "petrol", "years": {"start": 2007, "end": 2012}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23355.shtml", "note": "EPA model year 2007 Canyon 2WD lists 3.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/31426.shtml", "note": "EPA model year 2012 Canyon 2WD lists 3.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 5.3, "fuel": "petrol", "years": {"start": 2009, "end": 2012}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/26045.shtml", "note": "EPA model year 2009 Canyon 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/31259.shtml", "note": "EPA model year 2012 Canyon 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Canyon 2WD, Canyon 4WD, Canyon Crew Cab 2WD)."},
         {"url": "https://www.cars.com/research/gmc-canyon/", "note": "US nameplate and series history."}
@@ -63,6 +85,11 @@
       "years": {"start": 2015, "end": 2022},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.5, "fuel": "petrol", "years": {"start": 2015, "end": 2022}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/35810.shtml", "note": "EPA model year 2015 Canyon 2WD lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/44353.shtml", "note": "EPA model year 2022 Canyon 2WD lists 2.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"code": "LFX", "displacement_l": 3.6, "power_kw": 227, "fuel": "petrol", "years": {"start": 2015, "end": 2016}, "source": [{"url": "https://xr793.com/wp-content/uploads/2017/07/2015-GMC-Canyon.pdf", "note": "GMC US launch brochure lists the 305 hp V6. 3564 cc. 305 hp."}, {"url": "https://gmauthority.com/blog/gm/gmc/canyon/2017-gmc-canyon/2017-gmc-canyon-changes-updates/", "note": "MY2017 changes identify the outgoing LFX."}]},
+        {"code": "LGZ", "displacement_l": 3.6, "power_kw": 230, "fuel": "petrol", "years": {"start": 2017, "end": 2022}, "source": [{"url": "https://gmauthority.com/blog/gm/gmc/canyon/2017-gmc-canyon/2017-gmc-canyon-changes-updates/", "note": "The redesigned LGZ replaces LFX from MY2017. 3649 cc. 308 hp."}, {"url": "https://pressroom.gmc.com/content/dam/Media/images/US/Vehicles/GMC/Canyon/2022/2022%20GMC%20Canyon%20011422.pdf", "note": "GMC's MY2022 US model sheet lists 308 hp for the 3.6 V6."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Canyon 2WD, Canyon 4WD)."},
         {"url": "https://www.cars.com/research/gmc-canyon/", "note": "US nameplate and series history."}
@@ -74,6 +101,9 @@
       "years": {"start": 2016, "end": 2022},
       "markets": ["us"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "LWN", "displacement_l": 2.8, "power_kw": 135, "fuel": "diesel", "years": {"start": 2016, "end": 2022}, "source": [{"url": "https://gmauthority.com/blog/gm/gm-engines/lwn/", "note": "Canyon application table dates the LWN to MY2016–2022. 2776 cc. 181 hp."}, {"url": "https://gmauthority.com/blog/2016/01/chevy-colorado-and-gmc-canyon-diesels-officially-shipping-to-dealers/", "note": "Period reporting confirms retail shipments of MY2016 Canyon diesels."}, {"url": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2022-models/02-pdf/GMTC22CT000_MY22_GMC_CANYON_DESKTOP_INTERACTIVE_3-29.pdf", "note": "The 2022 US Canyon brochure lists the available 2.8 Duramax."}, {"url": "https://pressroom.gmc.com/content/dam/Media/images/US/Vehicles/GMC/Canyon/2022/2022%20GMC%20Canyon%20011422.pdf", "note": "GMC lists 181 hp for the MY2022 2.8 turbo diesel."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Canyon 2WD, Canyon 4WD)."},
         {"url": "https://www.cars.com/research/gmc-canyon/", "note": "US nameplate and series history."}
@@ -85,6 +115,9 @@
       "years": {"start": 2023, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "L3B", "displacement_l": 2.7, "power_kw": 231, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2023-models/02-pdf/GMTC23CT000_MY23_GMC_CANYON_DESKTOP_111323_INTERACTIVE.pdf", "note": "GMC lists the 310 hp high-output 2.7 turbo for MY2023."}, {"url": "https://gmauthority.com/blog/gm/gmc/canyon/2025-gmc-canyon/", "note": "MY2025 Canyon retains the high-output L3B at 310 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Canyon 2WD, Canyon 4WD, Canyon AT4X 4WD)."},
         {"url": "https://www.cars.com/research/gmc-canyon/", "note": "US nameplate and series history."}
@@ -96,6 +129,10 @@
       "years": {"start": 2002, "end": 2009},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.2, "fuel": "petrol", "years": {"start": 2002, "end": 2009}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/18075.shtml", "note": "EPA model year 2002 Envoy 2WD lists 4.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/25628.shtml", "note": "EPA model year 2009 Envoy 2WD lists 4.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 5.3, "fuel": "petrol", "years": {"start": 2005, "end": 2009}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/21581.shtml", "note": "EPA model year 2005 Envoy 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/25629.shtml", "note": "EPA model year 2009 Envoy 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Envoy 2WD, Envoy 4WD)."},
         {"url": "https://www.cars.com/research/gmc-envoy/", "note": "US nameplate and series history."}
@@ -107,6 +144,10 @@
       "years": {"start": 2002, "end": 2006},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.2, "fuel": "petrol", "years": {"start": 2002, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/18076.shtml", "note": "EPA model year 2002 Envoy XL 2WD lists 4.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22398.shtml", "note": "EPA model year 2006 Envoy XL 2WD lists 4.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 5.3, "fuel": "petrol", "years": {"start": 2003, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/19053.shtml", "note": "EPA model year 2003 Envoy XL 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22399.shtml", "note": "EPA model year 2006 Envoy XL 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Envoy XL 2WD, Envoy XL 4WD)."},
         {"url": "https://www.cars.com/research/gmc-envoy_xl/", "note": "US nameplate and series history."}
@@ -118,6 +159,10 @@
       "years": {"start": 2004, "end": 2005},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.2, "fuel": "petrol", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2004/2k04envoyxuv.pdf", "note": "The US 2004 Envoy XUV owner's manual lists the 4.2 L petrol engine."}, {"url": "https://www.fueleconomy.gov/feg/noframes/21296.shtml", "note": "EPA model year 2005 Envoy XUV 2WD lists 4.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 5.3, "fuel": "petrol", "years": {"start": 2004, "end": 2005}, "source": [{"url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2004/2k04envoyxuv.pdf", "note": "The US 2004 Envoy XUV owner's manual lists the 5.3 L petrol engine."}, {"url": "https://www.fueleconomy.gov/feg/noframes/21297.shtml", "note": "EPA model year 2005 Envoy XUV 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Envoy XUV 2WD, Envoy XUV 4WD)."},
         {"url": "https://www.cars.com/research/gmc-envoy_xuv/", "note": "US nameplate and series history."},
@@ -130,6 +175,14 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"code": "Edition 1", "power_kw": 746, "fuel": "electric", "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2023/apr/0421-hummer.html", "note": "GMC lists 1000 hp combined for the Edition 1 pickup. 1000 hp."}, {"url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2021/dec/1217-hummer.html", "note": "GMC identifies the first Edition 1 customer deliveries at the outset of MY2022."}]},
+        {"code": "3X", "power_kw": 746, "fuel": "electric", "years": {"start": 2023, "end": 2023}, "source": [{"url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2023/apr/0421-hummer.html", "note": "GMC specification for MY2023 tri-motor pickup. 1000 hp."}]},
+        {"code": "2X", "power_kw": 425, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://www.kbb.com/gmc/hummer-ev-pickup/2024/specs/", "note": "US MY2024 specifications list the two-motor 2X power rating. 570 hp."}]},
+        {"code": "3X", "power_kw": 746, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2023/jul/0713-hummerev3x.html", "note": "GMC identifies the MY2024 tri-motor configuration. 1000 hp."}, {"url": "https://www.kbb.com/gmc/hummer-ev-pickup/2024/specs/", "note": "US trim specifications corroborate the system output."}]},
+        {"code": "2X", "power_kw": 425, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.gmc.com/electric/previous-year/hummer-ev/pickup-truck", "note": "GMC rates the MY2025 two-motor system at up to 570 hp. 570 hp."}]},
+        {"code": "3X", "power_kw": 746, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.gmc.com/electric/previous-year/hummer-ev/pickup-truck", "note": "GMC maximum MY2025 tri-motor system output. 1000 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Hummer EV Pickup, Hummer EV Pickup 2M20, Hummer EV Pickup 2X)."},
         {"url": "https://www.cars.com/research/gmc-hummer_ev_pickup/", "note": "US nameplate and series history."},
@@ -143,6 +196,13 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"code": "3X", "power_kw": 619, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2023/apr/0421-hummer.html", "note": "GMC identifies the MY2024 tri-motor configuration. 830 hp."}, {"url": "https://www.kbb.com/gmc/hummer-ev-suv/2024/specs/", "note": "US trim specifications corroborate the system output."}]},
+        {"code": "Edition 1", "power_kw": 619, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2023/apr/0421-hummer.html", "note": "GMC specification for MY2024 Edition 1 SUV. 830 hp."}]},
+        {"code": "2X", "power_kw": 425, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2024-models/GMTH23CT000-2024-HUMMER-EV-SUV-FO-031924.pdf", "note": "The MY2024 GMC brochure rates the 20-module dual-motor SUV at 570 hp."}]},
+        {"code": "2X", "power_kw": 425, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.gmc.com/electric/previous-year/hummer-ev/suv", "note": "GMC rates the MY2025 two-motor system at up to 570 hp. 570 hp."}]},
+        {"code": "3X", "power_kw": 619, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.gmc.com/electric/previous-year/hummer-ev/suv", "note": "GMC maximum MY2025 tri-motor system output. 830 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Hummer EV SUV, Hummer EV SUV 2M20, Hummer EV SUV 2X)."},
         {"url": "https://www.cars.com/research/gmc-hummer_ev_suv/", "note": "US nameplate and series history."}
@@ -154,6 +214,9 @@
       "years": {"start": 1996, "end": 2004},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.3, "fuel": "petrol", "years": {"start": 1996, "end": 2004}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13166.shtml", "note": "EPA model year 1996 Jimmy 2WD lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20182.shtml", "note": "EPA model year 2004 Jimmy 2WD lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Jimmy 2WD, Jimmy 4WD, Jimmy AWD)."},
         {"url": "https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer", "note": "US nameplate and series history."}
@@ -165,6 +228,9 @@
       "years": {"start": 1996, "end": 2005},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.3, "fuel": "petrol", "years": {"start": 1996, "end": 2005}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13105.shtml", "note": "EPA model year 1996 Safari AWD (cargo) lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/21207.shtml", "note": "EPA model year 2005 Safari 2WD (cargo) lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Safari 2WD (Passenger), Safari 2WD (cargo), Safari 2WD (passenger))."},
         {"url": "https://www.cars.com/research/gmc-safari/", "note": "US nameplate and series history."}
@@ -176,6 +242,11 @@
       "years": {"start": 1996, "end": 2002},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.3, "fuel": "petrol", "years": {"start": 1996, "end": 2002}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13102.shtml", "note": "EPA model year 1996 Savana 1500/2500 2WD (cargo) lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17997.shtml", "note": "EPA model year 2002 Savana 1500/2500 2WD (cargo) lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 5.0, "fuel": "petrol", "years": {"start": 1996, "end": 2002}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13103.shtml", "note": "EPA model year 1996 Savana 1500/2500 2WD (cargo) lists 5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17998.shtml", "note": "EPA model year 2002 Savana 1500/2500 2WD (cargo) lists 5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 5.7, "fuel": "petrol", "years": {"start": 1996, "end": 2002}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13104.shtml", "note": "EPA model year 1996 Savana 1500/2500 2WD (cargo) lists 5.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/17999.shtml", "note": "EPA model year 2002 Savana 1500/2500 2WD (cargo) lists 5.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Savana 1500/2500  2WD (Passenger), Savana 1500/2500 2WD (Passenger), Savana 1500/2500 2WD (cargo))."},
         {"url": "https://en.wikipedia.org/wiki/Chevrolet_Express", "note": "US nameplate and series history."}
@@ -187,6 +258,10 @@
       "years": {"start": 2003, "end": 2014},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.3, "fuel": "petrol", "years": {"start": 2003, "end": 2014}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/18977.shtml", "note": "EPA model year 2003 Savana 1500/2500 2WD (cargo) lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33697.shtml", "note": "EPA model year 2014 Savana 1500 2WD (cargo) lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 5.3, "fuel": "petrol", "years": {"start": 2003, "end": 2009}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/18978.shtml", "note": "EPA model year 2003 Savana 1500/2500 2WD (cargo) lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/26102.shtml", "note": "EPA model year 2009 Savana 1500 2WD (cargo) lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Savana 1500 2WD (Passenger), Savana 1500 2WD (cargo), Savana 1500 AWD (Passenger))."},
         {"url": "https://en.wikipedia.org/wiki/Chevrolet_Express", "note": "US nameplate and series history."}
@@ -198,6 +273,9 @@
       "years": {"start": 2004, "end": 2004},
       "markets": ["us"],
       "fuel": "cng",
+      "engines": [
+        {"displacement_l": 6.0, "fuel": "cng", "years": {"start": 2004, "end": 2004}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/20428.shtml", "note": "EPA model year 2004 Savana (cargo) (Bi-fuel) lists 6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}, {"url": "https://www.automotive-fleet.com/news/gm-to-limit-ngv-production", "note": "Period US fleet reporting confirms that model-year 2004 was the last for this GM CNG full-size van program."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Savana (cargo) (Bi-fuel), Savana Cargo (dedicated CNG), Savana Passenger (Bi-fuel))."},
         {"url": "https://en.wikipedia.org/wiki/Chevrolet_Express", "note": "US nameplate and series history."}
@@ -209,6 +287,10 @@
       "years": {"start": 2007, "end": 2014},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 4.8, "fuel": "flex-fuel", "years": {"start": 2011, "end": 2011}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/30172.shtml", "note": "EPA model year 2011 Savana 1500 2WD (Passenger) lists 4.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 5.3, "fuel": "flex-fuel", "years": {"start": 2007, "end": 2014}, "source": [{"url": "https://xr793.com/wp-content/uploads/2021/11/2007-GMC-Savana-Spec-Sheet.pdf", "note": "GMC's MY2007 US Savana sheet lists the 5.3 Vortec FlexFuel for the 1500 passenger model, corroborating the grouped EPA cargo row."}, {"url": "https://www.fueleconomy.gov/feg/noframes/23051.shtml", "note": "EPA model year 2007 Savana 1500/2500 2WD (cargo) lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33698.shtml", "note": "EPA model year 2014 Savana 1500 2WD (cargo) lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Savana 1500  AWD (cargo), Savana 1500 2WD (Passenger), Savana 1500 2WD (cargo))."},
         {"url": "https://en.wikipedia.org/wiki/Chevrolet_Express", "note": "US nameplate and series history."}
@@ -220,6 +302,9 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "L87", "displacement_l": 6.2, "fuel": "petrol", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://aecsv.com/wp-content/uploads/2024/11/2025-AECSV_GMC_Pricelist_EN-MSRP-Net_Nov24.pdf", "note": "AEC's European importer documentation identifies the 6.2 EcoTec3 V8 in the European Denali offering. 6162 cc."}]}
+      ],
       "source": [
         {"url": "https://aecsv.com/aecsv-announces-official-european-pricing-for-gm-vehicles-highlighting-new-corvette-models/", "note": "AEC documents the petrol MY2024 Sierra Denali already available in Europe in July 2024."},
         {"url": "https://aecsv.com/wp-content/uploads/2024/11/2025-AECSV_GMC_Pricelist_EN-MSRP-Net_Nov24.pdf", "note": "AEC's European price and specification list identifies the MY2025 6.2 L petrol Sierra 1500."}
@@ -231,6 +316,11 @@
       "years": {"start": 1996, "end": 1998},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.3, "fuel": "petrol", "years": {"start": 1996, "end": 1998}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13009.shtml", "note": "EPA model year 1996 Sierra 1500 2WD lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14511.shtml", "note": "EPA model year 1998 Sierra 1500 2WD lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 5.0, "fuel": "petrol", "years": {"start": 1996, "end": 1998}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13011.shtml", "note": "EPA model year 1996 Sierra 1500 2WD lists 5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14513.shtml", "note": "EPA model year 1998 Sierra 1500 2WD lists 5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 5.7, "fuel": "petrol", "years": {"start": 1996, "end": 1998}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13013.shtml", "note": "EPA model year 1996 Sierra 1500 2WD lists 5.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14515.shtml", "note": "EPA model year 1998 Sierra 1500 2WD lists 5.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 1500 2WD, Sierra 1500 4WD)."},
         {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
@@ -242,6 +332,10 @@
       "years": {"start": 1997, "end": 1998},
       "markets": ["us"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "L56", "displacement_l": 6.5, "fuel": "diesel", "years": {"start": 1997, "end": 1997}, "source": [{"url": "https://archive.org/details/1997-gmc-sierra-brochure", "note": "The MY1997 Sierra brochure lists the 6.5 turbo diesel below 8,600 lb GVWR."}, {"url": "https://bid.cars/en/lot/0-36242292/1997-GMC-Sierra-1GTEK19S3VE531875", "note": "US auction records identify this MY1997 Sierra 1500 as a factory 6.5 L diesel."}, {"url": "http://oemcats.com/gmc_trucks/1997/k1500_pickup_sierra_4wd_carryover_model_1997-1998/engine_v8_page_10.html", "note": "The MY1997 K1500 GMC parts catalog identifies L56 use on model K107 4WD pickups. 6467 cc."}]},
+        {"displacement_l": 6.5, "fuel": "diesel", "years": {"start": 1998, "end": 1998}, "source": [{"url": "https://www.icollector.com/1998-12-97-GMC-Sierra-1500-SLE-extended-cab-pickup-truck-6-5-liter-diesel-auto-transmission-4X4_i61165162", "note": "Retail auction archive documents an MY1998 Sierra 1500 SLE 4x4 diesel, not a 2500. 6467 cc."}, {"url": "https://xr793.com/wp-content/uploads/2022/07/1998-GMC-Sierra-CN.pdf", "note": "Canadian Sierra brochure corroborates availability on some light-duty configurations; not proof of US model-year availability."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 1500 4WD)."},
         {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
@@ -253,6 +347,12 @@
       "years": {"start": 1999, "end": 2006},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.3, "fuel": "petrol", "years": {"start": 1999, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/15300.shtml", "note": "EPA model year 1999 Sierra 1500 2WD lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22200.shtml", "note": "EPA model year 2006 Sierra 1500 2WD lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 4.8, "fuel": "petrol", "years": {"start": 1999, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/15302.shtml", "note": "EPA model year 1999 Sierra 1500 2WD lists 4.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22202.shtml", "note": "EPA model year 2006 Sierra 1500 2WD lists 4.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 5.3, "fuel": "petrol", "years": {"start": 1999, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/15305.shtml", "note": "EPA model year 1999 Sierra 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22204.shtml", "note": "EPA model year 2006 Sierra 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 6.0, "fuel": "petrol", "years": {"start": 2001, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/17028.shtml", "note": "EPA model year 2001 Sierra 1500 4WD lists 6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22205.shtml", "note": "EPA model year 2006 Sierra 1500 2WD lists 6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 1500 2WD, Sierra 1500 4WD, Sierra 1500 AWD)."},
         {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
@@ -264,6 +364,9 @@
       "years": {"start": 2003, "end": 2006},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 5.3, "fuel": "flex-fuel", "years": {"start": 2003, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/19268.shtml", "note": "EPA model year 2003 Sierra 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22624.shtml", "note": "EPA model year 2006 Sierra 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 1500 2WD, Sierra 1500 4WD)."},
         {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
@@ -275,6 +378,9 @@
       "years": {"start": 2004, "end": 2006},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "Parallel Hybrid Truck", "displacement_l": 5.3, "fuel": "petrol-hybrid", "years": {"start": 2004, "end": 2006}, "source": [{"url": "https://www.gmstc.com/wp-content/uploads/PDFs/GMC/Sierra/2004-07_Chev_Silverado_Sierra_PHT_FRG_v1.pdf", "note": "GM first-responder guide identifies the MY2004–2007 parallel hybrid truck, distinct from the later two-mode system. 5328 cc."}, {"url": "https://www.motortrend.com/reviews/gmc-sierra-hybrid", "note": "US MY2005 road test identifies the 5.3 V8."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 15 Hybrid 2WD, Sierra 15 Hybrid 4WD)."},
         {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
@@ -286,6 +392,11 @@
       "years": {"start": 2007, "end": 2013},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 4.8, "fuel": "flex-fuel", "years": {"start": 2010, "end": 2013}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/29766.shtml", "note": "EPA model year 2010 Sierra C15 2WD lists 4.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/32421.shtml", "note": "EPA model year 2013 Sierra C15 2WD lists 4.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 5.3, "fuel": "flex-fuel", "years": {"start": 2007, "end": 2013}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23846.shtml", "note": "EPA model year 2007 Sierra C15 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/32419.shtml", "note": "EPA model year 2013 Sierra C15 XFE 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 6.2, "fuel": "flex-fuel", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/25738.shtml", "note": "EPA model year 2009 Sierra C15 2WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/32422.shtml", "note": "EPA model year 2013 Sierra C15 2WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra C15 2WD, Sierra C15 XFE 2WD, Sierra K15 4WD)."},
         {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
@@ -297,6 +408,13 @@
       "years": {"start": 2007, "end": 2013},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.3, "fuel": "petrol", "years": {"start": 2007, "end": 2013}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23647.shtml", "note": "EPA model year 2007 Sierra C15 2WD lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/32418.shtml", "note": "EPA model year 2013 Sierra C15 2WD lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 4.8, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23648.shtml", "note": "EPA model year 2007 Sierra C15 2WD lists 4.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/26074.shtml", "note": "EPA model year 2009 Sierra C15 2WD lists 4.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 5.3, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23649.shtml", "note": "EPA model year 2007 Sierra C15 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/25579.shtml", "note": "EPA model year 2009 Sierra C15 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 6.0, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23650.shtml", "note": "EPA model year 2007 Sierra C15 2WD lists 6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/25581.shtml", "note": "EPA model year 2009 Sierra C15 2WD lists 6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 6.2, "fuel": "petrol", "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23968.shtml", "note": "EPA model year 2007 Sierra C15 2WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24525.shtml", "note": "EPA model year 2008 Sierra C15 2WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra C15 2WD, Sierra K15 4WD, Sierra K15 AWD)."},
         {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
@@ -308,6 +426,9 @@
       "years": {"start": 2009, "end": 2013},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "Two-mode Hybrid", "displacement_l": 6.0, "power_kw": 248, "fuel": "petrol-hybrid", "years": {"start": 2009, "end": 2013}, "source": [{"url": "https://www.centuryu.com/uploads/1/4/4/6/144698822/2009_sierra_hybrid.pdf", "note": "US Sierra Hybrid brochure specifies the 6.0 two-mode system rating. 5967 cc. 332 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 15 Hybrid 2WD, Sierra 15 Hybrid 4WD)."},
         {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
@@ -319,6 +440,10 @@
       "years": {"start": 2014, "end": 2018},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 4.3, "fuel": "flex-fuel", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/34107.shtml", "note": "EPA model year 2014 Sierra C15 2WD lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/38945.shtml", "note": "EPA model year 2018 Sierra C15 2WD lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 5.3, "fuel": "flex-fuel", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/33688.shtml", "note": "EPA model year 2014 Sierra C15 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/38987.shtml", "note": "EPA model year 2018 Sierra C15 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra C15 2WD, Sierra K15 4WD)."},
         {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
@@ -330,6 +455,10 @@
       "years": {"start": 2014, "end": 2018},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 5.3, "fuel": "petrol", "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/35571.shtml", "note": "EPA model year 2015 Sierra C15 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/38985.shtml", "note": "EPA model year 2018 Sierra C15 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 6.2, "fuel": "petrol", "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/34498.shtml", "note": "EPA model year 2014 Sierra C15 2WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/38988.shtml", "note": "EPA model year 2018 Sierra C15 2WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra C15 2WD, Sierra K15 4WD)."},
         {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
@@ -341,6 +470,9 @@
       "years": {"start": 2016, "end": 2018},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "L8B eAssist", "displacement_l": 5.3, "fuel": "petrol-hybrid", "years": {"start": 2016, "end": 2018}, "source": [{"url": "https://www.automotiveworld.com/news/gmc-introduces-2016-sierra-eassist/", "note": "GMC introduces the 5.3 eAssist; the combustion rating and separate motor boost are not added. 5328 cc."}, {"url": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2018-models/03_pdfs/2018-gmc-sierra-ld-brochure-revapr2018.pdf", "note": "The US MY2018 brochure lists eAssist."}, {"url": "https://gmauthority.com/blog/gm/gm-engines/l8b/", "note": "Engine specifications identify the 5328 cc L8B."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 15 Hybrid 2WD, Sierra 15 Hybrid 4WD)."},
         {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
@@ -352,6 +484,9 @@
       "years": {"start": 2019, "end": 2025},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 5.3, "fuel": "flex-fuel", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/40957.shtml", "note": "EPA model year 2019 Sierra K10 4WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48235.shtml", "note": "EPA model year 2025 Sierra 4WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 2WD, Sierra 4WD, Sierra C10 2WD)."},
         {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
@@ -363,6 +498,13 @@
       "years": {"start": 2019, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.7, "fuel": "petrol", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/40948.shtml", "note": "EPA model year 2019 Sierra C10 2WD lists 2.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48205.shtml", "note": "EPA model year 2025 Sierra 2WD lists 2.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 4.3, "fuel": "petrol", "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/41107.shtml", "note": "EPA model year 2019 Sierra C10 2WD lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/43115.shtml", "note": "EPA model year 2021 Sierra 4WD lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 6.2, "fuel": "petrol", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/40428.shtml", "note": "EPA model year 2019 Sierra K10 4WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48237.shtml", "note": "EPA model year 2025 Sierra 4WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"code": "L82", "displacement_l": 5.3, "power_kw": 265, "fuel": "petrol", "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10192042-9999.pdf", "note": "GM identifies the L82 separately from the L84 in the first T1XX Sierra model years. 5328 cc. 355 hp."}, {"url": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2019-models/2019-gmc-sierra-ld-brochure.pdf", "note": "The US brochure distinguishes the 5.3 AFM and DFM offerings."}]},
+        {"code": "L84", "displacement_l": 5.3, "power_kw": 265, "fuel": "petrol", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://gmauthority.com/blog/gm/gm-engines/l84/", "note": "The new-body Sierra uses the distinct DFM-capable 5.3 L84. 5328 cc. 355 hp."}, {"url": "https://poweredsolutions.gm.com/content/dam/gmpoweredsolutions/na/us/en/index/products/engines/l84-engine/02-pdfs/gm-powertrain-5.3-l-l84-engine-features-specifications.pdf", "note": "GM's L84 specification gives the displacement and output."}, {"url": "https://www.centuryu.com/uploads/1/4/4/6/144698822/2025_sierra.pdf", "note": "The MY2025 brochure lists the 355 hp 5.3 DFM engine."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 2WD, Sierra 4WD, Sierra 4WD AT4)."},
         {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
@@ -374,9 +516,27 @@
       "years": {"start": 2020, "end": 2025},
       "markets": ["us"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "LM2", "displacement_l": 3.0, "power_kw": 207, "fuel": "diesel", "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2020-models/updated-2020-pdfs/2020-gmc-sierra-1500-catalog.pdf", "note": "MY2020 GMC US Sierra brochure lists the 3.0 Duramax. 2993 cc. 277 hp."}, {"url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2023/apr/0405-sierra.html", "note": "GMC contrasts the MY2022 diesel with the updated engine introduced for MY2023."}]},
+        {"code": "LZ0", "displacement_l": 3.0, "power_kw": 227, "fuel": "diesel", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2023/apr/0405-sierra.html", "note": "GMC dates the updated 305 hp 3.0 Duramax to MY2023. 2993 cc. 305 hp."}, {"url": "https://www.centuryu.com/uploads/1/4/4/6/144698822/2025_sierra.pdf", "note": "The MY2025 Sierra brochure retains the 305 hp Duramax."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 2WD, Sierra 4WD, Sierra 4WD AT4)."},
         {"url": "https://www.cars.com/research/gmc-sierra_1500/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Sierra 1500 Classic",
+      "generation": "GMT400 carryover",
+      "years": {"start": 1999, "end": 1999},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "L30", "displacement_l": 5.0, "power_kw": 172, "fuel": "petrol", "years": {"start": 1999, "end": 1999}, "source": [{"url": "https://www.centuryu.com/uploads/1/4/4/6/144698822/1999_sierra_classic.pdf", "note": "US Classic 1500 brochure lists Vortec 5000. 5001 cc. 230 hp."}]},
+        {"code": "L31", "displacement_l": 5.7, "power_kw": 190, "fuel": "petrol", "years": {"start": 1999, "end": 1999}, "source": [{"url": "https://www.centuryu.com/uploads/1/4/4/6/144698822/1999_sierra_classic.pdf", "note": "US Classic 1500 brochure lists Vortec 5700. 5733 cc. 255 hp."}]}
+      ],
+      "source": [
+        {"url": "https://www.centuryu.com/uploads/1/4/4/6/144698822/1999_sierra_classic.pdf", "note": "GMC US brochure identifies the prior-body Sierra Classic 1500 alongside the new Sierra."}
       ]
     },
     {
@@ -385,6 +545,9 @@
       "years": {"start": 2007, "end": 2007},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 5.3, "fuel": "flex-fuel", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23038.shtml", "note": "EPA model year 2007 Sierra Classic 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra Classic 1500 2WD, Sierra Classic 1500 4WD)."},
         {"url": "https://www.cars.com/research/gmc-sierra_1500_classic/", "note": "US nameplate and series history."}
@@ -396,6 +559,12 @@
       "years": {"start": 2007, "end": 2007},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.3, "fuel": "petrol", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22892.shtml", "note": "EPA model year 2007 Sierra Classic 1500 2WD lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 4.8, "fuel": "petrol", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22894.shtml", "note": "EPA model year 2007 Sierra Classic 1500 2WD lists 4.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 5.3, "fuel": "petrol", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22895.shtml", "note": "EPA model year 2007 Sierra Classic 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 6.0, "fuel": "petrol", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22896.shtml", "note": "EPA model year 2007 Sierra Classic 1500 2WD lists 6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra Classic 1500 2WD, Sierra Classic 1500 4WD, Sierra Classic 1500 AWD)."},
         {"url": "https://www.cars.com/research/gmc-sierra_1500_classic/", "note": "US nameplate and series history."}
@@ -407,6 +576,9 @@
       "years": {"start": 2007, "end": 2007},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "Parallel Hybrid Truck", "displacement_l": 5.3, "fuel": "petrol-hybrid", "years": {"start": 2007, "end": 2007}, "source": [{"url": "https://www.gmstc.com/wp-content/uploads/PDFs/GMC/Sierra/2004-07_Chev_Silverado_Sierra_PHT_FRG_v1.pdf", "note": "GM first-responder guide identifies the MY2004–2007 parallel hybrid truck, distinct from the later two-mode system. 5328 cc."}, {"url": "https://www.motortrend.com/reviews/gmc-sierra-hybrid", "note": "US MY2005 road test identifies the 5.3 V8."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra Classic 15 Hybrid 2WD, Sierra Classic 15 Hybrid 4WD)."},
         {"url": "https://www.cars.com/research/gmc-sierra_1500_classic/", "note": "US nameplate and series history."}
@@ -418,6 +590,9 @@
       "years": {"start": 2019, "end": 2019},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "L83", "displacement_l": 5.3, "power_kw": 265, "fuel": "petrol", "years": {"start": 2019, "end": 2019}, "source": [{"url": "https://www.caranddriver.com/gmc/sierra-1500/specs/2019/gmc_sierra-1500_gmc-sierra-1500-limited_2019", "note": "The US Limited retains the outgoing 5.3 EcoTec3 with Active Fuel Management. 5328 cc. 355 hp."}, {"url": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/trailering-towing/02-pdfs/2019-gmc-trailering-and-towing-guide.pdf", "note": "GMC separates the 2019 Limited from the redesigned truck."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra LTD C15 2WD, Sierra LTD K15 4WD)."},
         {"url": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2019-models/2019-gmc-sierra-ld-brochure.pdf", "note": "US nameplate and series history."}
@@ -429,6 +604,10 @@
       "years": {"start": 1996, "end": 1998},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 5.0, "fuel": "petrol", "years": {"start": 1996, "end": 1998}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13016.shtml", "note": "EPA model year 1996 Sierra 2500 2WD lists 5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14517.shtml", "note": "EPA model year 1998 Sierra 2500 2WD lists 5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 5.7, "fuel": "petrol", "years": {"start": 1996, "end": 1998}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13018.shtml", "note": "EPA model year 1996 Sierra 2500 2WD lists 5.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/14519.shtml", "note": "EPA model year 1998 Sierra 2500 2WD lists 5.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 2500 2WD)."},
         {"url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado", "note": "US nameplate and series history."}
@@ -440,6 +619,10 @@
       "years": {"start": 1997, "end": 1998},
       "markets": ["us"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 6.5, "power_kw": 134, "fuel": "diesel", "years": {"start": 1997, "end": 1997}, "source": [{"url": "https://www.cars.com/research/gmc-sierra_2500-1997/specs/", "note": "US retail specifications list a 180 hp 6.5 diesel on the Sierra 2500; applicability is not generalized to HD or chassis-cab models. 6467 cc. 180 hp."}]},
+        {"displacement_l": 6.5, "power_kw": 134, "fuel": "diesel", "years": {"start": 1998, "end": 1998}, "source": [{"url": "https://www.cars.com/research/gmc-sierra_2500-1998/specs/", "note": "US retail specifications list a 180 hp 6.5 diesel on the Sierra 2500; applicability is not generalized to HD or chassis-cab models. 6467 cc. 180 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 2500 2WD)."},
         {"url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado", "note": "US nameplate and series history."}
@@ -451,6 +634,11 @@
       "years": {"start": 1999, "end": 2000},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "LM7", "displacement_l": 5.3, "power_kw": 201, "fuel": "petrol", "years": {"start": 1999, "end": 1999}, "source": [{"url": "https://gmtcentral.com/gmt800-gmc-sierra-2500-non-hd/", "note": "The new-body Sierra 2500 LD guide identifies the 5.3 as a separate offering. 5328 cc. 270 hp."}, {"url": "https://gmtcentral.com/library/1999-gmc-sierra-sales-brochure-us/", "note": "GMC's 1999 US brochure separates the new 2500 from the older-body trucks."}]},
+        {"code": "LM7", "displacement_l": 5.3, "power_kw": 213, "fuel": "petrol", "years": {"start": 2000, "end": 2000}, "source": [{"url": "https://gmtcentral.com/gmt800-gmc-sierra-2500-non-hd/", "note": "The new-body Sierra 2500 LD guide identifies the 5.3 as a separate offering. 5328 cc. 285 hp."}, {"url": "https://gmtcentral.com/library/1999-gmc-sierra-sales-brochure-us/", "note": "GMC's 1999 US brochure separates the new 2500 from the older-body trucks."}]},
+        {"code": "LQ4", "displacement_l": 6.0, "power_kw": 224, "fuel": "petrol", "years": {"start": 1999, "end": 2000}, "source": [{"url": "https://gmtcentral.com/gmt800-gmc-sierra-2500-non-hd/", "note": "The new-body Sierra 2500 LD uses the 6.0 Vortec. 5967 cc. 300 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra 2500 2WD)."},
         {"url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado", "note": "US nameplate and series history."}
@@ -462,6 +650,11 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"code": "Denali Edition 1", "power_kw": 562, "fuel": "electric", "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2024/apr/0416-sierra-ev.html", "note": "GMC's dual-motor system estimate in Max Power mode. 754 hp."}]},
+        {"code": "Denali Extended Range", "power_kw": 481, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://gmauthority.com/blog/2024/10/2025-gmc-sierra-ev-denali-now-available-pricing-and-range-announced/", "note": "The trim-specific GM figures reported at launch distinguish Extended Range from the 760 hp Max Range. 645 hp."}, {"url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2024/oct/1014-sierraev.html", "note": "GMC confirms both battery variants arrived at US dealers."}]},
+        {"code": "Denali Max Range", "power_kw": 567, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2024/oct/1014-sierraev.html", "note": "GMC launch specification for the dual-motor Max Range configuration in Max Power mode. 760 hp."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sierra EV)."},
         {"url": "https://www.cars.com/research/gmc-sierra_ev/", "note": "US nameplate and series history."},
@@ -474,6 +667,11 @@
       "years": {"start": 1996, "end": 2004},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.2, "fuel": "petrol", "years": {"start": 1996, "end": 2000}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12956.shtml", "note": "EPA model year 1996 Sonoma 2WD lists 2.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/16071.shtml", "note": "EPA model year 2000 Sonoma 2WD lists 2.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.2, "fuel": "petrol", "years": {"start": 2003, "end": 2003}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/18841.shtml", "note": "EPA model year 2003 Sonoma 2WD lists 2.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 4.3, "fuel": "petrol", "years": {"start": 1996, "end": 2004}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/12958.shtml", "note": "EPA model year 1996 Sonoma 2WD lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/29608.shtml", "note": "EPA model year 2004 Sonoma 4WD lists 4.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sonoma 2WD, Sonoma 4WD)."},
         {"url": "https://www.cars.com/research/gmc-sonoma/", "note": "US nameplate and series history."}
@@ -485,6 +683,9 @@
       "years": {"start": 2001, "end": 2002},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 2.2, "fuel": "flex-fuel", "years": {"start": 2001, "end": 2002}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/17308.shtml", "note": "EPA model year 2001 Sonoma 2WD (FFV) lists 2.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/18260.shtml", "note": "EPA model year 2002 Sonoma 2WD (FFV) lists 2.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Sonoma 2WD (FFV))."},
         {"url": "https://www.cars.com/research/gmc-sonoma/", "note": "US nameplate and series history."}
@@ -496,6 +697,9 @@
       "years": {"start": 1996, "end": 1999},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 5.7, "fuel": "petrol", "years": {"start": 1996, "end": 1999}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13164.shtml", "note": "EPA model year 1996 Suburban 1500 2WD lists 5.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/15460.shtml", "note": "EPA model year 1999 Suburban 1500 2WD lists 5.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Suburban 1500 2WD, Suburban 1500 4WD)."},
         {"url": "https://en.wikipedia.org/wiki/Chevrolet_Suburban", "note": "US nameplate and series history."}
@@ -507,6 +711,11 @@
       "years": {"start": 2010, "end": 2017},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 2.4, "fuel": "petrol", "years": {"start": 2010, "end": 2017}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/26469.shtml", "note": "EPA model year 2010 Terrain FWD lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37465.shtml", "note": "EPA model year 2017 Terrain AWD lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.0, "fuel": "petrol", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/28755.shtml", "note": "EPA model year 2010 Terrain FWD lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/31483.shtml", "note": "EPA model year 2012 Terrain FWD lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.6, "fuel": "petrol", "years": {"start": 2013, "end": 2017}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/32746.shtml", "note": "EPA model year 2013 Terrain FWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37503.shtml", "note": "EPA model year 2017 Terrain FWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Terrain AWD, Terrain FWD)."},
         {"url": "https://www.cars.com/research/gmc-terrain/", "note": "US nameplate and series history."}
@@ -518,6 +727,11 @@
       "years": {"start": 2011, "end": 2017},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 2.4, "fuel": "flex-fuel", "years": {"start": 2012, "end": 2017}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/31484.shtml", "note": "EPA model year 2012 Terrain FWD lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/37504.shtml", "note": "EPA model year 2017 Terrain FWD lists 2.4 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.0, "fuel": "flex-fuel", "years": {"start": 2011, "end": 2012}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/30741.shtml", "note": "EPA model year 2011 Terrain FWD lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/31485.shtml", "note": "EPA model year 2012 Terrain FWD lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.6, "fuel": "flex-fuel", "years": {"start": 2013, "end": 2014}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/33018.shtml", "note": "EPA model year 2013 Terrain FWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33868.shtml", "note": "EPA model year 2014 Terrain FWD lists 3.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Terrain AWD, Terrain FWD)."},
         {"url": "https://www.cars.com/research/gmc-terrain/", "note": "US nameplate and series history."}
@@ -529,6 +743,9 @@
       "years": {"start": 2018, "end": 2019},
       "markets": ["us"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "LH7", "displacement_l": 1.6, "power_kw": 102, "fuel": "diesel", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2019-models/2019-gmc-terrain-brochure.pdf", "note": "GMC US brochure lists the 1.6 turbo diesel. 1598 cc. 137 hp."}, {"url": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2018-models/03_pdfs/2018-gmc-terrain-brochure-revapr2018.pdf", "note": "MY2018 US GMC brochure lists the diesel at launch."}, {"url": "https://techlink.mynetworkcontent.com/wp-content/uploads/2017/10/GM_TechLink_16_Mid-August_2017.pdf", "note": "GM TechLink identifies this 137 hp diesel as LH7."}, {"url": "https://gmauthority.com/blog/2019/07/2020-gmc-terrain-tosses-out-1-6l-diesel-engine-as-well/", "note": "Contemporary US reporting confirms deletion for MY2020."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Terrain AWD, Terrain FWD)."},
         {"url": "https://www.cars.com/research/gmc-terrain/", "note": "US nameplate and series history."}
@@ -540,6 +757,10 @@
       "years": {"start": 2018, "end": 2024},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2018, "end": 2024}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/39091.shtml", "note": "EPA model year 2018 Terrain AWD lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/46592.shtml", "note": "EPA model year 2024 Terrain FWD lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 2.0, "fuel": "petrol", "years": {"start": 2018, "end": 2020}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/38686.shtml", "note": "EPA model year 2018 Terrain FWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/41507.shtml", "note": "EPA model year 2020 Terrain AWD lists 2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Terrain AWD, Terrain FWD)."},
         {"url": "https://www.cars.com/research/gmc-terrain/", "note": "US nameplate and series history."}
@@ -551,6 +772,9 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.5, "fuel": "petrol", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/48603.shtml", "note": "EPA model year 2025 Terrain FWD lists 1.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Terrain AWD, Terrain FWD)."},
         {"url": "https://www.cars.com/research/gmc-terrain/", "note": "US nameplate and series history."}
@@ -562,6 +786,9 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "L87", "displacement_l": 6.2, "fuel": "petrol", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://aecsv.com/aecsv-announces-official-european-pricing-for-gm-vehicles-highlighting-new-corvette-models/", "note": "AEC's European importer documentation identifies the 6.2 EcoTec3 V8 in the European Denali offering. 6162 cc."}]}
+      ],
       "source": [
         {"url": "https://www.aecsolutions.com/press/aec-adds-gmc-yukon-and-sierra-to-its-growing-general-motors-vehicle-lineup/", "note": "AEC announces the MY2025 Yukon for its European importer lineup."},
         {"url": "https://aecsv.com/aecsv-announces-official-european-pricing-for-gm-vehicles-highlighting-new-corvette-models/", "note": "AEC identifies the 6.2 L petrol Yukon Denali for Europe."},
@@ -574,6 +801,9 @@
       "years": {"start": 1996, "end": 1999},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 5.7, "fuel": "petrol", "years": {"start": 1996, "end": 1999}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13165.shtml", "note": "EPA model year 1996 Yukon 1500 2WD lists 5.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/15461.shtml", "note": "EPA model year 1999 Yukon 1500 2WD lists 5.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon 1500 2WD, Yukon 1500 4WD)."},
         {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
@@ -585,6 +815,9 @@
       "years": {"start": 1997, "end": 1999},
       "markets": ["us"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "L56", "displacement_l": 6.5, "power_kw": 134, "fuel": "diesel", "years": {"start": 1997, "end": 1999}, "source": [{"url": "https://gmauthority.com/blog/gm/gmc/yukon/gmc-yukon-diesel/", "note": "US diesel model history documents the factory turbo diesel through 1999 on the three-door 4WD GMT400 Yukon. 6467 cc. 180 hp."}, {"url": "https://gm.saturn.team/GMC_Truck/Yukon___4WD/1999/7/99/740/47882", "note": "GM service identification lists the L56 on the K105 three-door configuration in MY1999."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon 1500 4WD)."},
         {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
@@ -596,6 +829,11 @@
       "years": {"start": 2000, "end": 2006},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.8, "fuel": "petrol", "years": {"start": 2000, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/16262.shtml", "note": "EPA model year 2000 Yukon 1500 2WD lists 4.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22394.shtml", "note": "EPA model year 2006 Yukon 1500 2WD lists 4.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 5.3, "fuel": "petrol", "years": {"start": 2000, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/16337.shtml", "note": "EPA model year 2000 Yukon 1500 4WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22395.shtml", "note": "EPA model year 2006 Yukon 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 6.0, "fuel": "petrol", "years": {"start": 2001, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/17227.shtml", "note": "EPA model year 2001 Yukon 1500 4WD lists 6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22506.shtml", "note": "EPA model year 2006 Yukon 1500 AWD lists 6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon 1500 2WD, Yukon 1500 4WD, Yukon 1500 AWD)."},
         {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
@@ -607,6 +845,9 @@
       "years": {"start": 2002, "end": 2006},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 5.3, "fuel": "flex-fuel", "years": {"start": 2002, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/18274.shtml", "note": "EPA model year 2002 Yukon 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22628.shtml", "note": "EPA model year 2006 Yukon 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon 1500 2WD, Yukon 1500 4WD, Yukon 1500 AWD)."},
         {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
@@ -618,6 +859,10 @@
       "years": {"start": 2007, "end": 2014},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 5.3, "fuel": "flex-fuel", "years": {"start": 2007, "end": 2014}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23042.shtml", "note": "EPA model year 2007 Yukon 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33741.shtml", "note": "EPA model year 2014 Yukon C10 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 6.2, "fuel": "flex-fuel", "years": {"start": 2009, "end": 2014}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/25744.shtml", "note": "EPA model year 2009 Yukon 1500 2WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33888.shtml", "note": "EPA model year 2014 Yukon C10 2WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon 1500 2WD, Yukon 1500 4WD, Yukon 1500 XFE 2WD)."},
         {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
@@ -629,6 +874,11 @@
       "years": {"start": 2007, "end": 2009},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.8, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23727.shtml", "note": "EPA model year 2007 Yukon 1500 2WD lists 4.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/26131.shtml", "note": "EPA model year 2009 Yukon 1500 2WD lists 4.8 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 5.3, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22962.shtml", "note": "EPA model year 2007 Yukon 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/25624.shtml", "note": "EPA model year 2009 Yukon 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 6.2, "fuel": "petrol", "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23003.shtml", "note": "EPA model year 2007 Yukon Denali 1500 AWD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24652.shtml", "note": "EPA model year 2008 Yukon Denali 1500 AWD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon 1500 2WD, Yukon Denali 1500 AWD)."},
         {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
@@ -640,6 +890,9 @@
       "years": {"start": 2008, "end": 2013},
       "markets": ["us"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "Two-mode Hybrid", "displacement_l": 6.0, "power_kw": 248, "fuel": "petrol-hybrid", "years": {"start": 2008, "end": 2013}, "source": [{"url": "https://cdn.dealereprocess.org/cdn/brochures/gmc/2013-yukon.pdf", "note": "US Yukon brochure specifies the 6.0 two-mode system rating. 5967 cc. 332 hp."}, {"url": "https://www.auto-brochures.com/makes/GMC/Yukon/GMC_US%20Yukon_2009.pdf", "note": "Earlier US brochure documents the same two-mode powertrain."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon 1500 Hybrid 2WD, Yukon 1500 Hybrid 4WD, Yukon Denali 1500 Hybrid 4WD)."},
         {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
@@ -651,6 +904,9 @@
       "years": {"start": 2015, "end": 2020},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 5.3, "fuel": "flex-fuel", "years": {"start": 2015, "end": 2020}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/34685.shtml", "note": "EPA model year 2015 Yukon C1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/41577.shtml", "note": "EPA model year 2020 Yukon C1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon C1500 2WD, Yukon K1500 4WD)."},
         {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
@@ -662,6 +918,10 @@
       "years": {"start": 2015, "end": 2020},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 5.3, "fuel": "petrol", "years": {"start": 2015, "end": 2020}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/34965.shtml", "note": "EPA model year 2015 Yukon C1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/41579.shtml", "note": "EPA model year 2020 Yukon C1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 6.2, "fuel": "petrol", "years": {"start": 2015, "end": 2020}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/34683.shtml", "note": "EPA model year 2015 Yukon C1500 2WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/41581.shtml", "note": "EPA model year 2020 Yukon C1500 2WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon C1500 2WD, Yukon K1500 4WD)."},
         {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
@@ -673,6 +933,10 @@
       "years": {"start": 2021, "end": 2025},
       "markets": ["us"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "LM2", "displacement_l": 3.0, "power_kw": 207, "fuel": "diesel", "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.gmc.com/gmc-life/2021-yukon-duramax-turbo-diesel-engine", "note": "GMC confirms MY2021 availability in the Yukon and Yukon XL. 2993 cc. 277 hp."}, {"url": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2024-models/GMTY23CT200_2024_YUKON_FO_011024_FINAL.pdf", "note": "The US MY2024 Yukon brochure still lists the 277 hp diesel."}, {"url": "https://gmauthority.com/blog/gm/gmc/yukon/gmc-yukon-diesel/", "note": "US model history dates the LM2 to MY2021–2024."}]},
+        {"code": "LZ0", "displacement_l": 3.0, "power_kw": 227, "fuel": "diesel", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2024/aug/0819-yukon.html", "note": "GMC lists the updated diesel as a late-availability MY2025 offering. 2993 cc. 305 hp."}, {"url": "https://gmauthority.com/blog/2024/12/heres-when-2025-gmc-yukon-duramax-diesel-engine-ordering-will-begin/", "note": "US retail order timing identifies the 305 hp LZ0."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon 2WD, Yukon 4WD)."},
         {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
@@ -684,9 +948,26 @@
       "years": {"start": 2021, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 5.3, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/42623.shtml", "note": "EPA model year 2021 Yukon 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48627.shtml", "note": "EPA model year 2025 Yukon 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 6.2, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/42621.shtml", "note": "EPA model year 2021 Yukon 2WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48625.shtml", "note": "EPA model year 2025 Yukon 2WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon 2WD, Yukon 4WD)."},
         {"url": "https://www.cars.com/research/gmc-yukon/", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "Yukon Denali",
+      "generation": "GMT400 carryover",
+      "years": {"start": 2000, "end": 2000},
+      "markets": ["us"],
+      "fuel": "petrol",
+      "engines": [
+        {"code": "L31", "displacement_l": 5.7, "power_kw": 190, "fuel": "petrol", "years": {"start": 2000, "end": 2000}, "source": [{"url": "https://gmtcentral.com/gmt400-gmc-yukon-denali/", "note": "The outgoing GMT400 Denali uses the 5.7 Vortec. 5733 cc. 255 hp."}, {"url": "https://gmtcentral.com/library/2000-gmc-yukon-yukon-xl-sales-brochure-us/", "note": "GMC's US brochure identifies the redesigned Yukon and Yukon XL separately."}]}
+      ],
+      "source": [
+        {"url": "https://gmtcentral.com/gmt400-gmc-yukon-denali/", "note": "The first Yukon Denali retained GMT400 in 2000; the redesigned 2000 Yukon and Yukon XL were GMT800."}
       ]
     },
     {
@@ -695,6 +976,10 @@
       "years": {"start": 2000, "end": 2006},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 5.3, "fuel": "petrol", "years": {"start": 2000, "end": 2004}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/16339.shtml", "note": "EPA model year 2000 Yukon XL 1500 4WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/20178.shtml", "note": "EPA model year 2004 Yukon XL 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 6.0, "fuel": "petrol", "years": {"start": 2001, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/17229.shtml", "note": "EPA model year 2001 Yukon XL 1500 4WD lists 6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22507.shtml", "note": "EPA model year 2006 Yukon XL 1500 AWD lists 6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon Denali XL 1500 AWD, Yukon XL 1500 2WD, Yukon XL 1500 4WD)."},
         {"url": "https://www.cars.com/research/gmc-yukon_xl/", "note": "US nameplate and series history."}
@@ -706,6 +991,9 @@
       "years": {"start": 2002, "end": 2006},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 5.3, "fuel": "flex-fuel", "years": {"start": 2002, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/18275.shtml", "note": "EPA model year 2002 Yukon XL 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22629.shtml", "note": "EPA model year 2006 Yukon XL 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon XL 1500 2WD, Yukon XL 1500 4WD, Yukon XL 1500 AWD)."},
         {"url": "https://www.cars.com/research/gmc-yukon_xl/", "note": "US nameplate and series history."}
@@ -717,6 +1005,10 @@
       "years": {"start": 2007, "end": 2014},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 5.3, "fuel": "flex-fuel", "years": {"start": 2007, "end": 2014}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23043.shtml", "note": "EPA model year 2007 Yukon XL 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33742.shtml", "note": "EPA model year 2014 Yukon XL C10 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 6.2, "fuel": "flex-fuel", "years": {"start": 2009, "end": 2014}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/25746.shtml", "note": "EPA model year 2009 Yukon XL 1500 2WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/33889.shtml", "note": "EPA model year 2014 Yukon XL C10 2WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon XL 1500 2WD, Yukon XL 1500 4WD, Yukon XL 1500 AWD)."},
         {"url": "https://www.cars.com/research/gmc-yukon_xl/", "note": "US nameplate and series history."}
@@ -728,6 +1020,11 @@
       "years": {"start": 2007, "end": 2009},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 5.3, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/22935.shtml", "note": "EPA model year 2007 Yukon XL 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/25626.shtml", "note": "EPA model year 2009 Yukon XL 1500 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 6.0, "fuel": "petrol", "years": {"start": 2007, "end": 2009}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23728.shtml", "note": "EPA model year 2007 Yukon XL 1500 2WD lists 6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/25627.shtml", "note": "EPA model year 2009 Yukon XL 1500 2WD lists 6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 6.2, "fuel": "petrol", "years": {"start": 2008, "end": 2008}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/25128.shtml", "note": "EPA model year 2008 Yukon XL 1500 2WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon XL 1500 2WD, Yukon XL 1500 4WD)."},
         {"url": "https://www.cars.com/research/gmc-yukon_xl/", "note": "US nameplate and series history."}
@@ -739,6 +1036,9 @@
       "years": {"start": 2015, "end": 2020},
       "markets": ["us"],
       "fuel": "flex-fuel",
+      "engines": [
+        {"displacement_l": 5.3, "fuel": "flex-fuel", "years": {"start": 2015, "end": 2020}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/34686.shtml", "note": "EPA model year 2015 Yukon C1500 XL 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/41578.shtml", "note": "EPA model year 2020 Yukon C1500 XL 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon C1500 XL 2WD, Yukon K1500 XL 4WD)."},
         {"url": "https://www.cars.com/research/gmc-yukon_xl/", "note": "US nameplate and series history."}
@@ -750,6 +1050,10 @@
       "years": {"start": 2015, "end": 2020},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 5.3, "fuel": "petrol", "years": {"start": 2015, "end": 2020}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/34966.shtml", "note": "EPA model year 2015 Yukon C1500 XL 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/41580.shtml", "note": "EPA model year 2020 Yukon C1500 XL 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 6.2, "fuel": "petrol", "years": {"start": 2015, "end": 2020}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/34684.shtml", "note": "EPA model year 2015 Yukon C1500 XL 2WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/41582.shtml", "note": "EPA model year 2020 Yukon C1500 XL 2WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon C1500 XL 2WD, Yukon K1500 XL 4WD)."},
         {"url": "https://www.cars.com/research/gmc-yukon_xl/", "note": "US nameplate and series history."}
@@ -761,6 +1065,10 @@
       "years": {"start": 2021, "end": 2025},
       "markets": ["us"],
       "fuel": "diesel",
+      "engines": [
+        {"code": "LM2", "displacement_l": 3.0, "power_kw": 207, "fuel": "diesel", "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.gmc.com/gmc-life/2021-yukon-duramax-turbo-diesel-engine", "note": "GMC confirms MY2021 availability in the Yukon and Yukon XL. 2993 cc. 277 hp."}, {"url": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2024-models/GMTY23CT200_2024_YUKON_FO_011024_FINAL.pdf", "note": "The US MY2024 Yukon brochure still lists the 277 hp diesel."}, {"url": "https://gmauthority.com/blog/gm/gmc/yukon/gmc-yukon-diesel/", "note": "US model history dates the LM2 to MY2021–2024."}]},
+        {"code": "LZ0", "displacement_l": 3.0, "power_kw": 227, "fuel": "diesel", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2024/aug/0819-yukon.html", "note": "GMC lists the updated diesel as a late-availability MY2025 offering. 2993 cc. 305 hp."}, {"url": "https://gmauthority.com/blog/2024/12/heres-when-2025-gmc-yukon-duramax-diesel-engine-ordering-will-begin/", "note": "US retail order timing identifies the 305 hp LZ0."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon XL 2WD, Yukon XL 4WD)."},
         {"url": "https://www.cars.com/research/gmc-yukon_xl/", "note": "US nameplate and series history."}
@@ -772,6 +1080,10 @@
       "years": {"start": 2021, "end": 2025},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 5.3, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/42624.shtml", "note": "EPA model year 2021 Yukon XL 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48628.shtml", "note": "EPA model year 2025 Yukon XL 2WD lists 5.3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 6.2, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/42622.shtml", "note": "EPA model year 2021 Yukon XL 2WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/48626.shtml", "note": "EPA model year 2025 Yukon XL 2WD lists 6.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Yukon XL 2WD, Yukon XL 4WD)."},
         {"url": "https://www.cars.com/research/gmc-yukon_xl/", "note": "US nameplate and series history."}
