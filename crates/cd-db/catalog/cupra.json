@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "make": "Cupra",
+  "entries": [
+    {
+      "model": "Ateca",
+      "generation": "1. Generation",
+      "years": {"start": 2018, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/ateca/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/ateca/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"code": "DXD", "displacement_l": 1.5, "fuel": "petrol", "power_kw": 110, "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/ateca/1generation-facelift/334354/", "note": "ADAC German Ateca 1.5 TSI Tribe Edition DSG (04/24–11/25): 1498 cc, 110 kW engine output, code DXD."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/ateca/1generation-facelift/328895/", "note": "ADAC German Ateca 1.5 TSI DSG (06/23–04/24): 1498 cc, 110 kW engine output, code DXD."}]},
+        {"code": "DNN", "displacement_l": 2.0, "fuel": "petrol", "power_kw": 140, "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/ateca/1generation-facelift/337859/", "note": "ADAC German Ateca 2.0 TSI Tribe Edition 4Drive DSG (10/24–03/26): 1984 cc, 140 kW engine output, code DNN."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/ateca/1generation-facelift/328896/", "note": "ADAC German Ateca 2.0 TSI 4Drive DSG (06/23–04/24): 1984 cc, 140 kW engine output, code DNN."}]},
+        {"code": "DNF", "displacement_l": 2.0, "fuel": "petrol", "power_kw": 221, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/ateca/1generation-facelift/337861/", "note": "ADAC German Ateca 2.0 TSI VZ Tribe Edition 4Drive DSG (10/24–03/26): 1984 cc, 221 kW engine output, code DNF."}]},
+        {"code": "DNU", "displacement_l": 2.0, "fuel": "petrol", "power_kw": 221, "years": {"start": 2018, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/ateca/1generation-facelift/318176/", "note": "ADAC German Ateca 2.0 TSI VZ 4Drive DSG (11/20–04/24): 1984 cc, 221 kW engine output, code DNU."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/ateca/1generation/294943/", "note": "ADAC German Ateca 2.0 TSI 4Drive DSG (12/18–07/19): 1984 cc, 221 kW engine output, code DNU."}]}
+      ]
+    },
+    {
+      "model": "Born",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/born/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"code": "EBJ", "fuel": "electric", "power_kw": 150, "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/born/1generation/320819/", "note": "ADAC German Born (58 kWh) (11/21–05/24): 150 kW peak traction output, code EBJ."}]},
+        {"code": "ECW", "fuel": "electric", "power_kw": 150, "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/born/1generation/332730/", "note": "ADAC German Born (58 kWh) Edition Dynamic (02/24–05/24): 150 kW peak traction output, code ECW."}]},
+        {"code": "EDC", "fuel": "electric", "power_kw": 150, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/born/1generation/340310/", "note": "ADAC German Born (60 kWh) (05/25–04/26): 150 kW peak traction output, code EDC."}]},
+        {"code": "EBJ", "fuel": "electric", "power_kw": 170, "years": {"start": 2022, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/born/1generation/320822/", "note": "ADAC German Born e-Boost (77 kWh) (4-Sitzer) (02/22–05/24): 170 kW peak traction output, code EBJ."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/born/1generation/320821/", "note": "ADAC German Born e-Boost (58 kWh) (02/22–05/24): 170 kW peak traction output, code EBJ."}]},
+        {"code": "ECW", "fuel": "electric", "power_kw": 170, "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/born/1generation/325989/", "note": "ADAC German Born e-Boost (77 kWh) (5-Sitzer) (05/22–05/24): 170 kW peak traction output, code ECW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/born/1generation/335232/", "note": "ADAC German Born (77 kWh) Edition Dynamic (05/24–05/25): 170 kW peak traction output, code ECW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/born/1generation/335780/", "note": "ADAC German Born (58 kWh) Edition Dynamic (05/24–06/24): 170 kW peak traction output, code ECW."}]},
+        {"code": "EDC", "fuel": "electric", "power_kw": 170, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/born/1generation/336131/", "note": "ADAC German Born (60 kWh) Edition Dynamic (06/24–02/26): 170 kW peak traction output, code EDC."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/born/1generation/340309/", "note": "ADAC German Born (79 kWh) Edition Dynamic (05/25–04/26): 170 kW peak traction output, code EDC."}]},
+        {"code": "EEW", "fuel": "electric", "power_kw": 240, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/born/1generation/336129/", "note": "ADAC German Born (79 kWh) VZ (06/24–04/26): 240 kW peak traction output, code EEW."}]}
+      ]
+    },
+    {
+      "model": "Formentor",
+      "generation": "1. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"code": "DPC", "displacement_l": 1.5, "fuel": "petrol", "power_kw": 110, "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation/317662/", "note": "ADAC German Formentor 1.5 TSI DSG (11/20–07/24): 1498 cc, 110 kW engine output, code DPC."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation-facelift/336520/", "note": "ADAC German Formentor 1.5 TSI (08/24–04/25): 1498 cc, 110 kW engine output, code DPC."}]},
+        {"code": "DXD", "displacement_l": 1.5, "fuel": "petrol", "power_kw": 110, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation-facelift/346739/", "note": "ADAC German Formentor 1.5 TSI Tribe Edition (11/25–08/26): 1498 cc, 110 kW engine output, code DXD."}]},
+        {"code": "DNN", "displacement_l": 2.0, "fuel": "petrol", "power_kw": 140, "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation/319870/", "note": "ADAC German Formentor 2.0 TSI 4Drive DSG (03/21–12/23): 1984 cc, 140 kW engine output, code DNN."}]},
+        {"code": "DNN", "displacement_l": 2.0, "fuel": "petrol", "power_kw": 150, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation-facelift/346742/", "note": "ADAC German Formentor 2.0 TSI Tribe Edition 4Drive DSG (11/25–08/26): 1984 cc, 150 kW engine output, code DNN."}]},
+        {"code": "DNP", "displacement_l": 2.0, "fuel": "petrol", "power_kw": 180, "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation/319869/", "note": "ADAC German Formentor 2.0 TSI VZ DSG (03/21–12/23): 1984 cc, 180 kW engine output, code DNP."}]},
+        {"code": "DNP", "displacement_l": 2.0, "fuel": "petrol", "power_kw": 195, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation-facelift/337857/", "note": "ADAC German Formentor 2.0 TSI VZ Extreme DSG (11/24–): 1984 cc, 195 kW engine output, code DNP."}]},
+        {"code": "DNF", "displacement_l": 2.0, "fuel": "petrol", "power_kw": 228, "years": {"start": 2020, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation/314878/", "note": "ADAC German Formentor 2.0 TSI VZ 4Drive DSG (11/20–07/24): 1984 cc, 228 kW engine output, code DNF."}]},
+        {"code": "DNFF", "displacement_l": 2.0, "fuel": "petrol", "power_kw": 245, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation-facelift/336440/", "note": "ADAC German Formentor 2.0 TSI VZ Extreme 4Drive DSG (07/24–): 1984 cc, 245 kW engine output, code DNFF."}]},
+        {"code": "DNW", "displacement_l": 2.5, "fuel": "petrol", "power_kw": 287, "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation/322273/", "note": "ADAC German Formentor 2.5 TSI VZ5 4Drive DSG (11/21–12/23): 2480 cc, 287 kW engine output, code DNW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation/332969/", "note": "ADAC German Formentor 2.5 TSI VZ5 Limited Edition Century Bronze 4Drive DSG (02/24–07/24): 2480 cc, 287 kW engine output, code DNW."}]}
+      ]
+    },
+    {
+      "model": "Formentor",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"code": "DTT", "displacement_l": 2.0, "fuel": "diesel", "power_kw": 110, "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation/319872/", "note": "ADAC German Formentor 2.0 TDI 4Drive DSG (03/21–07/24): 1968 cc, 110 kW engine output, code DTT."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation-facelift/336522/", "note": "ADAC German Formentor 2.0 TDI DSG (08/24–06/25): 1968 cc, 110 kW engine output, code DTT."}]},
+        {"code": "DXR", "displacement_l": 2.0, "fuel": "diesel", "power_kw": 110, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation-facelift/346743/", "note": "ADAC German Formentor 2.0 TDI Tribe Edition DSG (11/25–08/26): 1968 cc, 110 kW engine output, code DXR."}]}
+      ]
+    },
+    {
+      "model": "Formentor",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"code": "DGE", "displacement_l": 1.4, "fuel": "petrol-plug-in-hybrid", "power_kw": 150, "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation/319583/", "note": "ADAC German Formentor 1.4 e-HYBRID DSG (02/21–07/24): 1395 cc, 150 kW combined system output, code DGE."}]},
+        {"code": "DGE", "displacement_l": 1.4, "fuel": "petrol-plug-in-hybrid", "power_kw": 180, "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation/319360/", "note": "ADAC German Formentor 1.4 e-HYBRID VZ DSG (02/21–07/24): 1395 cc, 180 kW combined system output, code DGE."}]},
+        {"code": "DUC", "displacement_l": 1.5, "fuel": "petrol-plug-in-hybrid", "power_kw": 150, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation-facelift/336521/", "note": "ADAC German Formentor 1.5 e-HYBRID DSG (08/24–10/25): 1498 cc, 150 kW combined system output, code DUC."}]},
+        {"code": "DUC", "displacement_l": 1.5, "fuel": "petrol-plug-in-hybrid", "power_kw": 200, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation-facelift/336439/", "note": "ADAC German Formentor 1.5 e-HYBRID VZ Extreme DSG (07/24–10/25): 1498 cc, 200 kW combined system output, code DUC."}]}
+      ]
+    },
+    {
+      "model": "Formentor",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"code": "DXD", "displacement_l": 1.5, "fuel": "petrol-hybrid", "power_kw": 110, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/formentor/1generation-facelift/335313/", "note": "ADAC German Formentor 1.5 eTSI DSG (07/24–04/25): 1498 cc, 110 kW combustion-engine output, code DXD."}]}
+      ]
+    },
+    {
+      "model": "Leon",
+      "generation": "1. Generation",
+      "years": {"start": 2020, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.seat-cupra-mediacenter.com/content/dam/seat-media-center/allnews/news/2020/12/2020-12-02c/Hollywood-actor-Daniel-Bruhl-joins-the-CUPRA-Tribe-for-the-launch-of-the-CUPRA-Leon-e-HYBRID.pdf", "note": "Cupra documents the December 2020 Leon e-HYBRID launch."},
+        {"url": "https://highmotor.com/en/cupra-leon-e-hybrid-compact-plug-in-hybrid-sports-car-price-spain.html", "note": "Spanish period reporting confirms the 2020 local sale launch and pricing."}
+      ],
+      "engines": [
+        {"code": "DGE", "displacement_l": 1.4, "fuel": "petrol-plug-in-hybrid", "power_kw": 150, "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation/319740/", "note": "ADAC German Leon 1.4 e-HYBRID DSG (03/21–07/24): 1395 cc, 150 kW combined system output, code DGE."}]},
+        {"code": "DGE", "displacement_l": 1.4, "fuel": "petrol-plug-in-hybrid", "power_kw": 180, "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation/316776/", "note": "ADAC German Leon 1.4 e-HYBRID VZ DSG (01/21–07/24): 1395 cc, 180 kW combined system output, code DGE."}]},
+        {"code": "DGEA", "displacement_l": 1.4, "fuel": "petrol-plug-in-hybrid", "power_kw": 180, "years": {"start": 2020, "end": 2020}, "source": [{"url": "https://www.cupra.com/content/dam/public/cupra-website/generic/pdf/new-cupra-leon-2020.pdf", "note": "Cupra’s 2020 brochure specifies 1395 cc and 180 kW combined output for the launch e-HYBRID."}, {"url": "https://www.auto-data.net/en/cupra-leon-1.4-tsi-245hp-e-hybrid-dsg-41496", "note": "Auto-Data’s 2020-onward 1395 cc, 180 kW Leon e-HYBRID specification identifies DGEA."}]},
+        {"code": "DUC", "displacement_l": 1.5, "fuel": "petrol-plug-in-hybrid", "power_kw": 150, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation-facelift/336523/", "note": "ADAC German Leon 1.5 e-HYBRID DSG (08/24–10/25): 1498 cc, 150 kW combined system output, code DUC."}]},
+        {"code": "DUC", "displacement_l": 1.5, "fuel": "petrol-plug-in-hybrid", "power_kw": 200, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation-facelift/336442/", "note": "ADAC German Leon 1.5 e-HYBRID VZ Extreme DSG (07/24–10/25): 1498 cc, 200 kW combined system output, code DUC."}]}
+      ]
+    },
+    {
+      "model": "Leon",
+      "generation": "1. Generation",
+      "years": {"start": 2021, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"code": "DPC", "displacement_l": 1.5, "fuel": "petrol", "power_kw": 110, "years": {"start": 2022, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation/326311/", "note": "ADAC German Leon 1.5 TSI (10/22–07/24): 1498 cc, 110 kW engine output, code DPC."}]},
+        {"code": "DXD", "displacement_l": 1.5, "fuel": "petrol", "power_kw": 110, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation-facelift/337436/", "note": "ADAC German Leon 1.5 TSI (10/24–02/25): 1498 cc, 110 kW engine output, code DXD."}]},
+        {"code": "DNN", "displacement_l": 2.0, "fuel": "petrol", "power_kw": 140, "years": {"start": 2022, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation/326505/", "note": "ADAC German Leon 2.0 TSI DSG (10/22–12/23): 1984 cc, 140 kW engine output, code DNN."}]},
+        {"displacement_l": 2.0, "fuel": "petrol", "power_kw": 150, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.cupraofficial.it/newsroom/nuovo-motore-formentor-e-leon-sp", "note": "Cupra Italy added the 150 kW 2.0 TSI Sportstourer 4Drive to the retail price list in April 2025."}, {"url": "https://www.km77.com/coches/cupra/leon/2024/sportstourer/estandar/leon-sportstourer-20-tsi-150-kw-204-cv-dsg-4drive/datos", "note": "Spanish 2025 Sportstourer 4Drive retail specification confirms 1984 cc and 150 kW."}]},
+        {"code": "DNP", "displacement_l": 2.0, "fuel": "petrol", "power_kw": 180, "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation/320871/", "note": "ADAC German Leon 2.0 TSI DSG (04/21–06/23): 1984 cc, 180 kW engine output, code DNP."}]},
+        {"code": "DNF", "displacement_l": 2.0, "fuel": "petrol", "power_kw": 221, "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation/319394/", "note": "ADAC German Leon 2.0 TSI VZ DSG (02/21–07/24): 1984 cc, 221 kW engine output, code DNF."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation-facelift/336443/", "note": "ADAC German Leon 2.0 TSI VZ Extreme DSG (07/24–02/26): 1984 cc, 221 kW engine output, code DNF."}]},
+        {"displacement_l": 2.0, "fuel": "petrol", "power_kw": 228, "years": {"start": 2021, "end": 2021}, "source": [{"url": "https://www.km77.com/coches/cupra/leon/2020/sportstourer/estandar/leon-tsi-310-cv-4drive-sportstourer/datos", "note": "Spanish retail specifications list the 1984 cc, 228 kW Leon Sportstourer VZ 4Drive from 2021; the cited German code listing starts in 2022."}]},
+        {"code": "DNF", "displacement_l": 2.0, "fuel": "petrol", "power_kw": 228, "years": {"start": 2022, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation/322776/", "note": "ADAC German Leon Sportstourer VZ 2.0 TSI 4Drive DSG (01/22–07/24): 1984 cc, 228 kW engine output, code DNF."}]},
+        {"code": "DNF", "displacement_l": 2.0, "fuel": "petrol", "power_kw": 245, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation-facelift/336446/", "note": "ADAC German Leon Sportstourer VZ 2.0 TSI 4Drive DSG (07/24–): 1984 cc, 245 kW engine output, code DNF."}]}
+      ]
+    },
+    {
+      "model": "Leon",
+      "generation": "1. Generation",
+      "years": {"start": 2022, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"code": "DFY", "displacement_l": 1.5, "fuel": "petrol-hybrid", "power_kw": 110, "years": {"start": 2022, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation/326312/", "note": "ADAC German Leon 1.5 eTSI DSG (10/22–07/24): 1498 cc, 110 kW combustion-engine output, code DFY."}]},
+        {"code": "DXD", "displacement_l": 1.5, "fuel": "petrol-hybrid", "power_kw": 110, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation-facelift/335314/", "note": "ADAC German Leon 1.5 eTSI DSG (07/24–02/25): 1498 cc, 110 kW combustion-engine output, code DXD."}]}
+      ]
+    },
+    {
+      "model": "Leon",
+      "generation": "1. Generation",
+      "years": {"start": 2023, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "diesel",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation-facelift/", "note": "ADAC German-market series and dated fuel-variant listings."},
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"code": "DTT", "displacement_l": 2.0, "fuel": "diesel", "power_kw": 110, "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation-facelift/335316/", "note": "ADAC German Leon 2.0 TDI DSG (07/24–06/25): 1968 cc, 110 kW engine output, code DTT."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation/327489/", "note": "ADAC German Leon 2.0 TDI DSG (03/23–07/24): 1968 cc, 110 kW engine output, code DTT."}]},
+        {"code": "DXR", "displacement_l": 2.0, "fuel": "diesel", "power_kw": 110, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/leon/1generation-facelift/341095/", "note": "ADAC German Leon 2.0 TDI DSG (06/25–): 1968 cc, 110 kW engine output, code DXR."}]}
+      ]
+    },
+    {
+      "model": "Tavascan",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "electric",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/tavascan/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"code": "EDF", "fuel": "electric", "power_kw": 210, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/tavascan/1generation/328192/", "note": "ADAC German Tavascan (77 kWh) Endurance (06/24–05/26): 210 kW peak traction output, code EDF."}, {"url": "https://www.seat-cupra-mediacenter.com/CUPRA-Brand/presskits/cupra-tavascan/powertrain", "note": "Cupra specifies 210 kW rear-drive and 250 kW combined dual-motor AWD peak traction outputs."}]},
+        {"fuel": "electric", "power_kw": 250, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/tavascan/1generation/328193/", "note": "ADAC German Tavascan (77 kWh) VZ 4Drive (06/24–05/26): 250 kW peak traction output; individual motor codes EDD, EDF."}, {"url": "https://www.seat-cupra-mediacenter.com/CUPRA-Brand/presskits/cupra-tavascan/powertrain", "note": "Cupra specifies 210 kW rear-drive and 250 kW combined dual-motor AWD peak traction outputs."}]}
+      ]
+    },
+    {
+      "model": "Terramar",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/terramar/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"code": "DNN", "displacement_l": 2.0, "fuel": "petrol", "power_kw": 150, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/terramar/1generation/338045/", "note": "ADAC German Terramar 2.0 TSI 4Drive DSG (12/24–): 1984 cc, 150 kW engine output, code DNN."}]},
+        {"code": "DNP", "displacement_l": 2.0, "fuel": "petrol", "power_kw": 195, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/terramar/1generation/336902/", "note": "ADAC German Terramar 2.0 TSI America´s Cup Limited Edition 4Drive DSG (12/24–06/25): 1984 cc, 195 kW engine output, code DNP."}]}
+      ]
+    },
+    {
+      "model": "Terramar",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/terramar/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"code": "DXD", "displacement_l": 1.5, "fuel": "petrol-hybrid", "power_kw": 110, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/terramar/1generation/336900/", "note": "ADAC German Terramar 1.5 eTSI DSG (12/24–11/26): 1498 cc, 110 kW combustion-engine output, code DXD."}]}
+      ]
+    },
+    {
+      "model": "Terramar",
+      "generation": "1. Generation",
+      "years": {"start": 2024, "end": 2025},
+      "markets": ["eu"],
+      "fuel": "petrol-plug-in-hybrid",
+      "source": [
+        {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/terramar/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
+      ],
+      "engines": [
+        {"code": "DUC", "displacement_l": 1.5, "fuel": "petrol-plug-in-hybrid", "power_kw": 150, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/terramar/1generation/337434/", "note": "ADAC German Terramar 1.5 e-HYBRID DSG (12/24–10/25): 1498 cc, 150 kW combined system output, code DUC."}]},
+        {"code": "DUC", "displacement_l": 1.5, "fuel": "petrol-plug-in-hybrid", "power_kw": 200, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/cupra/terramar/1generation/336904/", "note": "ADAC German Terramar 1.5 e-HYBRID America´s Cup Limited Edition DSG (12/24–06/25): 1498 cc, 200 kW combined system output, code DUC."}]}
+      ]
+    }
+  ]
+}
