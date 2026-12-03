@@ -239,8 +239,8 @@
       "engines": [
         {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 139, "fuel": "petrol", "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://news.mazdausa.com/2022-01-04-2022-Mazda-CX-30-Pricing-and-Packaging", "note": "Naturally aspirated CX-30 (186 hp); 2488 cc; 139 kW."}]},
         {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 142, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-10-18-2023-Mazda-CX-30-Pricing-and-Packaging", "note": "Revised naturally aspirated CX-30 output from MY2023 (191 hp); 2488 cc; 142 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo (93 AKI)", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://filecache.mediaroom.com/mr5mr_mazdausa2/219460/download/2021-Mazda-CX-30-2.5-Turbo-Press-Kit.pdf", "note": "Turbo CX-30 on premium gasoline (250 hp); 2488 cc; 186 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo (87 AKI)", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-08-12-2025-Mazda-CX-30-Pricing-and-Packaging", "note": "Turbo CX-30 on regular gasoline (227 hp); 2488 cc; 169 kW."}]}
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://filecache.mediaroom.com/mr5mr_mazdausa2/219460/download/2021-Mazda-CX-30-2.5-Turbo-Press-Kit.pdf", "note": "Turbo CX-30 on 93 AKI premium gasoline (250 hp); 2488 cc; 186 kW."}]},
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-08-12-2025-Mazda-CX-30-Pricing-and-Packaging", "note": "Turbo CX-30 on 87 AKI regular gasoline (227 hp); 2488 cc; 169 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-30 2WD, CX-30 4WD)."},
@@ -353,9 +353,9 @@
       "fuel": "petrol",
       "engines": [
         {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 139, "fuel": "petrol", "years": {"start": 2017, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/vehicles-2025-cx-5", "note": "Second-generation CX-5 naturally aspirated 2.5 (187 hp); 2488 cc; 139 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo (93 AKI)", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/download/2019-Mazda-CX-5-Press-Kit-Spec-Deck.pdf", "note": "KF turbo introduced for MY2019, premium fuel rating (250 hp); 2488 cc; 186 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo (93 AKI)", "displacement_l": 2.5, "power_kw": 191, "fuel": "petrol", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/vehicles-2025-cx-5", "note": "Revised premium fuel rating (256 hp); 2488 cc; 191 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo (87 AKI)", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/download/2019-Mazda-CX-5-Press-Kit-Spec-Deck.pdf", "note": "KF turbo regular fuel rating (227 hp); 2488 cc; 169 kW."}]}
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/download/2019-Mazda-CX-5-Press-Kit-Spec-Deck.pdf", "note": "KF turbo introduced for MY2019, 93 AKI premium fuel rating (250 hp); 2488 cc; 186 kW."}]},
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 191, "fuel": "petrol", "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/vehicles-2025-cx-5", "note": "Revised 93 AKI premium fuel rating (256 hp); 2488 cc; 191 kW."}]},
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2019, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/download/2019-Mazda-CX-5-Press-Kit-Spec-Deck.pdf", "note": "KF turbo 87 AKI regular fuel rating (227 hp); 2488 cc; 169 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-5 2WD, CX-5 4WD)."},
@@ -384,8 +384,8 @@
       "fuel": "petrol",
       "engines": [
         {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 139, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-02-22-Mazda-Announces-Pricing-and-Packaging-for-2023-CX-50", "note": "Naturally aspirated CX-50 (187 hp); 2488 cc; 139 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo (93 AKI)", "displacement_l": 2.5, "power_kw": 191, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-02-22-Mazda-Announces-Pricing-and-Packaging-for-2023-CX-50", "note": "CX-50 turbo on premium gasoline (256 hp); 2488 cc; 191 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo (87 AKI)", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-02-22-Mazda-Announces-Pricing-and-Packaging-for-2023-CX-50", "note": "CX-50 turbo on regular gasoline (227 hp); 2488 cc; 169 kW."}]}
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 191, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-02-22-Mazda-Announces-Pricing-and-Packaging-for-2023-CX-50", "note": "CX-50 turbo on 93 AKI premium gasoline (256 hp); 2488 cc; 191 kW."}]},
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-02-22-Mazda-Announces-Pricing-and-Packaging-for-2023-CX-50", "note": "CX-50 turbo on 87 AKI regular gasoline (227 hp); 2488 cc; 169 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-50 4WD)."},
@@ -482,8 +482,8 @@
       "markets": ["us"],
       "fuel": "petrol-hybrid",
       "engines": [
-        {"code": "e-Skyactiv G 3.3 Turbo (engine rating)", "displacement_l": 3.3, "power_kw": 209, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-02-21-Mazda-Announces-Pricing-and-Packaging-For-All-New-2025-Mazda-CX-70", "note": "Mazda rating for the 3.3 Turbo gasoline engine with 48 V assist; not inferred combined output (280 hp); 3283 cc; 209 kW."}]},
-        {"code": "e-Skyactiv G 3.3 Turbo S (93 AKI engine rating)", "displacement_l": 3.3, "power_kw": 254, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-02-21-Mazda-Announces-Pricing-and-Packaging-For-All-New-2025-Mazda-CX-70", "note": "Mazda premium-fuel rating for the high-output gasoline engine; not inferred combined output (340 hp); 3283 cc; 254 kW."}]}
+        {"code": "e-Skyactiv G 3.3 Turbo", "displacement_l": 3.3, "power_kw": 209, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-02-21-Mazda-Announces-Pricing-and-Packaging-For-All-New-2025-Mazda-CX-70", "note": "Mazda rating for the 3.3 Turbo gasoline engine with 48 V assist; not inferred combined output (280 hp); 3283 cc; 209 kW."}]},
+        {"code": "e-Skyactiv G 3.3 Turbo S", "displacement_l": 3.3, "power_kw": 254, "fuel": "petrol-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-02-21-Mazda-Announces-Pricing-and-Packaging-For-All-New-2025-Mazda-CX-70", "note": "Mazda premium-fuel rating for the high-output gasoline engine; not inferred combined output (340 hp); 3283 cc; 254 kW."}, {"url": "https://www.mazdausa.com/static/manuals/2025/cx-70/contents/65280300.html", "note": "Mazda specifies 91 AKI or higher for maximum output of the high-power engine."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-70 4WD)."},
@@ -497,7 +497,7 @@
       "markets": ["us"],
       "fuel": "petrol-plug-in-hybrid",
       "engines": [
-        {"code": "e-Skyactiv PHEV (91 AKI)", "displacement_l": 2.5, "power_kw": 241, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-02-21-Mazda-Announces-Pricing-and-Packaging-For-All-New-2025-Mazda-CX-70", "note": "Mazda combined plug-in hybrid output using 91 AKI fuel (323 hp); 2488 cc; 241 kW."}]}
+        {"code": "e-Skyactiv PHEV", "displacement_l": 2.5, "power_kw": 241, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-02-21-Mazda-Announces-Pricing-and-Packaging-For-All-New-2025-Mazda-CX-70", "note": "Mazda combined plug-in hybrid output using 91 AKI fuel (323 hp); 2488 cc; 241 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-70 4WD PHEV)."},
@@ -552,8 +552,8 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
-        {"code": "Skyactiv-G 2.5 Turbo (93 AKI)", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2016, "end": 2023}, "source": [{"url": "https://news.mazdausa.com/vehicles-2016-cx-9", "note": "Second generation changes to the 2.5 turbo; premium gasoline rating (250 hp); 2488 cc; 186 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo (87 AKI)", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2016, "end": 2023}, "source": [{"url": "https://news.mazdausa.com/vehicles-2016-cx-9", "note": "Second-generation CX-9 on regular gasoline (227 hp); 2488 cc; 169 kW."}]}
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2016, "end": 2023}, "source": [{"url": "https://news.mazdausa.com/vehicles-2016-cx-9", "note": "Second generation changes to the 2.5 turbo; 93 AKI premium gasoline rating (250 hp); 2488 cc; 186 kW."}]},
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2016, "end": 2023}, "source": [{"url": "https://news.mazdausa.com/vehicles-2016-cx-9", "note": "Second-generation CX-9 on 87 AKI regular gasoline (227 hp); 2488 cc; 169 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-9 2WD, CX-9 4WD)."},
@@ -567,8 +567,8 @@
       "markets": ["us"],
       "fuel": "petrol-hybrid",
       "engines": [
-        {"code": "e-Skyactiv G 3.3 Turbo (engine rating)", "displacement_l": 3.3, "power_kw": 209, "fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2023-02-07-Mazda-Announces-Pricing-and-Packaging-For-First-Ever-2024-Mazda-CX-90", "note": "Mazda rating for the 3.3 Turbo gasoline engine with 48 V assist; not inferred combined output (280 hp); 3283 cc; 209 kW."}, {"url": "https://news.mazdausa.com/2024-07-30-2025-Mazda-CX-90-Pricing-and-Packaging", "note": "Mazda rating for the 3.3 Turbo gasoline engine with 48 V assist; not inferred combined output (280 hp); 3283 cc; 209 kW."}]},
-        {"code": "e-Skyactiv G 3.3 Turbo S (93 AKI engine rating)", "displacement_l": 3.3, "power_kw": 254, "fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2023-02-07-Mazda-Announces-Pricing-and-Packaging-For-First-Ever-2024-Mazda-CX-90", "note": "Mazda premium-fuel rating for the high-output gasoline engine; not inferred combined output (340 hp); 3283 cc; 254 kW."}, {"url": "https://news.mazdausa.com/2024-07-30-2025-Mazda-CX-90-Pricing-and-Packaging", "note": "Mazda premium-fuel rating for the high-output gasoline engine; not inferred combined output (340 hp); 3283 cc; 254 kW."}]}
+        {"code": "e-Skyactiv G 3.3 Turbo", "displacement_l": 3.3, "power_kw": 209, "fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2023-02-07-Mazda-Announces-Pricing-and-Packaging-For-First-Ever-2024-Mazda-CX-90", "note": "Mazda rating for the 3.3 Turbo gasoline engine with 48 V assist; not inferred combined output (280 hp); 3283 cc; 209 kW."}, {"url": "https://news.mazdausa.com/2024-07-30-2025-Mazda-CX-90-Pricing-and-Packaging", "note": "Mazda rating for the 3.3 Turbo gasoline engine with 48 V assist; not inferred combined output (280 hp); 3283 cc; 209 kW."}]},
+        {"code": "e-Skyactiv G 3.3 Turbo S", "displacement_l": 3.3, "power_kw": 254, "fuel": "petrol-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2023-02-07-Mazda-Announces-Pricing-and-Packaging-For-First-Ever-2024-Mazda-CX-90", "note": "Mazda premium-fuel rating for the high-output gasoline engine; not inferred combined output (340 hp); 3283 cc; 254 kW."}, {"url": "https://news.mazdausa.com/2024-07-30-2025-Mazda-CX-90-Pricing-and-Packaging", "note": "Mazda 91 AKI premium-fuel rating for the high-output gasoline engine; not inferred combined output (340 hp); 3283 cc; 254 kW."}, {"url": "https://www.mazdausa.com/static/manuals/2024/cx-90/contents/65280300.html", "note": "Mazda specifies 91 AKI or higher for maximum output of the high-power engine."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-90 4WD)."},
@@ -582,7 +582,7 @@
       "markets": ["us"],
       "fuel": "petrol-plug-in-hybrid",
       "engines": [
-        {"code": "e-Skyactiv PHEV (91 AKI)", "displacement_l": 2.5, "power_kw": 241, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2023-02-07-Mazda-Announces-Pricing-and-Packaging-For-First-Ever-2024-Mazda-CX-90", "note": "Mazda combined plug-in hybrid output using 91 AKI fuel (323 hp); 2488 cc; 241 kW."}, {"url": "https://news.mazdausa.com/2024-07-30-2025-Mazda-CX-90-Pricing-and-Packaging", "note": "Mazda combined plug-in hybrid output using 91 AKI fuel (323 hp); 2488 cc; 241 kW."}]}
+        {"code": "e-Skyactiv PHEV", "displacement_l": 2.5, "power_kw": 241, "fuel": "petrol-plug-in-hybrid", "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2023-02-07-Mazda-Announces-Pricing-and-Packaging-For-First-Ever-2024-Mazda-CX-90", "note": "Mazda combined plug-in hybrid output using 91 AKI fuel (323 hp); 2488 cc; 241 kW."}, {"url": "https://news.mazdausa.com/2024-07-30-2025-Mazda-CX-90-Pricing-and-Packaging", "note": "Mazda combined plug-in hybrid output using 91 AKI fuel (323 hp); 2488 cc; 241 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. CX-90 4WD, CX-90 4WD PHEV)."},
@@ -930,8 +930,8 @@
         {"code": "Skyactiv-G 2.0", "displacement_l": 2.0, "power_kw": 116, "fuel": "petrol", "years": {"start": 2021, "end": 2022}, "source": [{"url": "https://news.mazdausa.com/vehicles-2021-mazda3", "note": "The base 2.0 returned in MY2021; Mazda dropped it for MY2023 (155 hp); 1998 cc; 116 kW."}, {"url": "https://news.mazdausa.com/2022-08-16-2023-Mazda3-Pricing-and-Packaging", "note": "Mazda confirms the base engine changes to 2.5 L for MY2023."}]},
         {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 139, "fuel": "petrol", "years": {"start": 2019, "end": 2022}, "source": [{"url": "https://news.mazdausa.com/vehicles-2021-mazda3", "note": "Early BP naturally aspirated 2.5 (186 hp); 2488 cc; 139 kW."}]},
         {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 142, "fuel": "petrol", "years": {"start": 2023, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2022-08-16-2023-Mazda3-Pricing-and-Packaging", "note": "Revised naturally aspirated output from MY2023 (191 hp); 2488 cc; 142 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo (93 AKI)", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-06-06-2025-Mazda3-Pricing-and-Packaging", "note": "BP turbo on premium gasoline (250 hp); 2488 cc; 186 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo (87 AKI)", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-06-06-2025-Mazda3-Pricing-and-Packaging", "note": "BP turbo on regular gasoline (227 hp); 2488 cc; 169 kW."}]}
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-06-06-2025-Mazda3-Pricing-and-Packaging", "note": "BP turbo on 93 AKI premium gasoline (250 hp); 2488 cc; 186 kW."}]},
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://news.mazdausa.com/2024-06-06-2025-Mazda3-Pricing-and-Packaging", "note": "BP turbo on 87 AKI regular gasoline (227 hp); 2488 cc; 169 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 3 4-Door 2WD, 3 4-Door 4WD, 3 5-Door 2WD)."},
@@ -1172,8 +1172,8 @@
       "engines": [
         {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 137, "fuel": "petrol", "years": {"start": 2014, "end": 2017}, "source": [{"url": "https://news.mazdausa.com/vehicles-2014-mazda6", "note": "Early third-generation Mazda6 naturally aspirated 2.5 (184 hp); 2488 cc; 137 kW."}]},
         {"code": "Skyactiv-G 2.5", "displacement_l": 2.5, "power_kw": 139, "fuel": "petrol", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/download/2018-Mazda6-Fact-Sheet.pdf", "note": "Refreshed Mazda6 naturally aspirated 2.5 (187 hp); 2488 cc; 139 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo (93 AKI)", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/download/2018-Mazda6-Fact-Sheet.pdf", "note": "MY2018 introduces the 2.5 turbo; premium rating (250 hp); 2488 cc; 186 kW."}]},
-        {"code": "Skyactiv-G 2.5 Turbo (87 AKI)", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/download/2018-Mazda6-Fact-Sheet.pdf", "note": "MY2018 Mazda6 turbo on regular gasoline (227 hp); 2488 cc; 169 kW."}]}
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 186, "fuel": "petrol", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/download/2018-Mazda6-Fact-Sheet.pdf", "note": "MY2018 introduces the 2.5 turbo; 93 AKI premium rating (250 hp); 2488 cc; 186 kW."}]},
+        {"code": "Skyactiv-G 2.5 Turbo", "displacement_l": 2.5, "power_kw": 169, "fuel": "petrol", "years": {"start": 2018, "end": 2021}, "source": [{"url": "https://news.mazdausa.com/download/2018-Mazda6-Fact-Sheet.pdf", "note": "MY2018 Mazda6 turbo on 87 AKI regular gasoline (227 hp); 2488 cc; 169 kW."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. 6)."},

@@ -3439,13 +3439,33 @@ mod tests {
         ] {
             assert_eq!(powers(market, model, generation, fuel, year), expected);
         }
-        let turbo = engines(Us, "CX-90", "First generation", PetrolHybrid, 2025);
-        assert_eq!(turbo.len(), 2);
-        assert!(turbo.iter().all(|engine| engine
-            .code
-            .as_deref()
-            .unwrap()
-            .contains("engine rating")));
+        for model in ["CX-70", "CX-90"] {
+            let turbo = engines(Us, model, "First generation", PetrolHybrid, 2025);
+            assert_eq!(
+                powers(Us, model, "First generation", PetrolHybrid, 2025),
+                [209.0, 254.0]
+            );
+            let high_output = turbo
+                .iter()
+                .find(|engine| engine.power_kw == Some(254.0))
+                .unwrap();
+            assert_eq!(
+                high_output.code.as_deref(),
+                Some("e-Skyactiv G 3.3 Turbo S")
+            );
+            assert!(high_output
+                .source
+                .iter()
+                .any(|source| source.note.contains("91 AKI")));
+        }
+        assert!(catalog
+            .entries
+            .iter()
+            .flat_map(|entry| entry.engines.iter().flatten())
+            .all(|engine| engine
+                .code
+                .as_deref()
+                .is_none_or(|code| !code.contains("AKI"))));
     }
 
     #[test]
