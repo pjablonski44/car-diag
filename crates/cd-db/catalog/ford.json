@@ -246,6 +246,9 @@
       "years": {"start": 2015, "end": 2017},
       "markets": ["eu"],
       "fuel": "petrol-plug-in-hybrid",
+      "engines": [
+        {"displacement_l": 2, "fuel": "petrol-plug-in-hybrid", "power_kw": 136, "years": {"start": 2015, "end": 2017}, "source": [{"url": "https://fordmediacenter.nl/ford-introduceert-nieuwe-c-max-plug-hybride-100-luxe-met-slechts-7-bijtelling/", "note": "Ford Netherlands identifies the 2015 2.0 L Atkinson plug-in launch."}, {"url": "https://www.autoweek.nl/auto/79816/ford-c-max-2-0-plug-in-hybrid-titanium-plus/", "note": "Dutch deliveries January 2015–December 2017; 1999 cc and 136 kW combined."}]}
+      ],
       "source": [
         {"url": "https://fordmediacenter.nl/ford-introduceert-nieuwe-c-max-plug-hybride-100-luxe-met-slechts-7-bijtelling/", "note": "Ford confirms the original plug-in C-Max launch in the Netherlands in 2015."},
         {"url": "https://www.autoweek.nl/auto/79816/ford-c-max-2-0-plug-in-hybrid-titanium-plus/", "note": "Dutch catalog dates the plug-in variant January 2015 to December 2017."}
@@ -271,6 +274,11 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"code": "EHDA", "fuel": "electric", "power_kw": 125, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/eur/en/library/2025/tech-specs/2025%20Go%20Electric%20Capri%20factsheet%20ENG.pdf", "note": "Ford Europe lists 170 PS standard-range RWD, 286 PS extended-range RWD and 340 PS extended-range AWD peak power."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/capri/4generation/336313/", "note": "Dated German standard-range RWD trim at 125 kW."}]},
+        {"code": "C1DA", "fuel": "electric", "power_kw": 210, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/eur/en/library/2025/tech-specs/2025%20Go%20Electric%20Capri%20factsheet%20ENG.pdf", "note": "Ford Europe lists 170 PS standard-range RWD, 286 PS extended-range RWD and 340 PS extended-range AWD peak power."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/capri/4generation/336316/", "note": "Dated German extended-range RWD trim at 210 kW. Motor code C1DA."}]},
+        {"code": "C2DA", "fuel": "electric", "power_kw": 250, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/eur/en/library/2025/tech-specs/2025%20Go%20Electric%20Capri%20factsheet%20ENG.pdf", "note": "Ford Europe lists 170 PS standard-range RWD, 286 PS extended-range RWD and 340 PS extended-range AWD peak power."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/capri/4generation/336318/", "note": "Dated German extended-range AWD trim at 250 kW. Motor code C2DA."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/capri/4generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -381,6 +389,9 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
+        {"displacement_l": 4.6, "fuel": "petrol", "power_kw": 168, "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.ford-trucks.com/specs/2007-2/2007-ford-e-series-specifications/", "note": "MY2007 Ford data list 225, 255 and 305 hp for the 4.6, 5.4 and 6.8 L gasoline engines."}, {"url": "https://www.auto-brochures.com/makes/Ford/E-Series/Ford_US%20E-Series_2008.pdf", "note": "Ford MY2008 brochure lists the three gasoline ratings."}, {"url": "https://archive.org/details/2009-e-series", "note": "Ford's MY2009 E-Series brochure."}, {"url": "https://www.auto-brochures.com/makes/Ford/E-Series/Ford_US%20E-Series_2010.pdf", "note": "Ford MY2010 lists 225, 255 and 305 hp for the three gasoline engines, excluding the separately listed diesel."}]},
+        {"displacement_l": 5.4, "fuel": "petrol", "power_kw": 190, "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.ford-trucks.com/specs/2007-2/2007-ford-e-series-specifications/", "note": "MY2007 Ford data list 225, 255 and 305 hp for the 4.6, 5.4 and 6.8 L gasoline engines."}, {"url": "https://www.auto-brochures.com/makes/Ford/E-Series/Ford_US%20E-Series_2008.pdf", "note": "Ford MY2008 brochure lists the three gasoline ratings."}, {"url": "https://archive.org/details/2009-e-series", "note": "Ford's MY2009 E-Series brochure."}, {"url": "https://www.auto-brochures.com/makes/Ford/E-Series/Ford_US%20E-Series_2010.pdf", "note": "Ford MY2010 lists 225, 255 and 305 hp for the three gasoline engines, excluding the separately listed diesel."}]},
+        {"displacement_l": 6.8, "fuel": "petrol", "power_kw": 227, "years": {"start": 2007, "end": 2010}, "source": [{"url": "https://www.ford-trucks.com/specs/2007-2/2007-ford-e-series-specifications/", "note": "MY2007 Ford data list 225, 255 and 305 hp for the 4.6, 5.4 and 6.8 L gasoline engines."}, {"url": "https://www.auto-brochures.com/makes/Ford/E-Series/Ford_US%20E-Series_2008.pdf", "note": "Ford MY2008 brochure lists the three gasoline ratings."}, {"url": "https://archive.org/details/2009-e-series", "note": "Ford's MY2009 E-Series brochure."}, {"url": "https://www.auto-brochures.com/makes/Ford/E-Series/Ford_US%20E-Series_2010.pdf", "note": "Ford MY2010 lists 225, 255 and 305 hp for the three gasoline engines, excluding the separately listed diesel."}]},
         {"displacement_l": 4.2, "fuel": "petrol", "years": {"start": 1997, "end": 2003}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13821.shtml", "note": "EPA model year 1997 E150 Econoline 2WD lists 4.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/18969.shtml", "note": "EPA model year 2003 E150 Econoline 2WD lists 4.2 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
         {"displacement_l": 4.6, "fuel": "petrol", "years": {"start": 1997, "end": 2006}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13822.shtml", "note": "EPA model year 1997 E150 Econoline 2WD lists 4.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/22303.shtml", "note": "EPA model year 2006 E150 Econoline 2WD lists 4.6 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
         {"displacement_l": 4.9, "fuel": "petrol", "years": {"start": 1996, "end": 1996}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/13095.shtml", "note": "EPA model year 1996 E150 Econoline 2WD lists 4.9 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
@@ -430,6 +441,9 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 100, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fromtheroad.ford.com/eur/en/articles/2025/ford-expands-european-electric-vehicle-lineup", "note": "Ford Europe documents the 2025 electric Courier range and 100 kW drive motor."}, {"url": "https://fordmedia.pl/2025/03/11/ford-e-tourneo-courier-polska-oferta/", "note": "Dated 2025 EU-market electric Courier documentation."}]}
+      ],
       "source": [
         {"url": "https://media.ford.com/content/fordmedia/feu/de/en/news/2025/03/14/ford-expands-european-electric-vehicle-lineup.html", "note": "Ford starts European production of the new electric Courier variants in 2025."},
         {"url": "https://fordmedia.pl/2025/03/11/ford-e-tourneo-courier-polska-oferta/", "note": "EU-market 2025 availability and electric powertrain."}
@@ -441,6 +455,9 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"code": "EKRA", "fuel": "electric", "power_kw": 160, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.presseportal.de/pm/6955/5785259", "note": "Ford Germany lists the 160 kW traction motor at launch."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-custom/2generation/331227/", "note": "Dated July 2024–December 2025; 160 kW and EKRA."}]}
+      ],
       "source": [
         {"url": "https://www.presseportal.de/pm/6955/5785259", "note": "Ford documents opening of European sales in 2024."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/tourneo-custom/2generation/331227/", "note": "German-market second-generation electric Tourneo Custom."}
@@ -452,6 +469,10 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"code": "C2RA", "fuel": "electric", "power_kw": 135, "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.presseportal.de/pm/6955/5207103", "note": "Ford Germany lists 135 and 198 kW electric drive outputs at its 2022 launch."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit/7generation-facelift/324154/", "note": "German E-Transit from May 2022; 135 kW traction output, C2RA."}]},
+        {"fuel": "electric", "power_kw": 198, "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.presseportal.de/pm/6955/5207103", "note": "Ford Germany lists 135 and 198 kW electric drive outputs at its 2022 launch."}, {"url": "https://www.ford.co.uk/content/dam/guxeu/uk/documents/feature-pdfs/FT-E_Transit.pdf", "note": "Ford technical specifications list 198 kW peak drive output."}]}
+      ],
       "source": [
         {"url": "https://www.presseportal.de/pm/6955/5207103", "note": "Ford's European E-Transit introduction."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit/7generation-facelift/324154/", "note": "ADAC dates the German-market electric van variant."}
@@ -463,6 +484,9 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 198, "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://www.flsheriffs.org/uploads/docs/E-Transit_Tech_Specs_FINAL.pdf", "note": "Ford's US launch specification targets 198 kW/266 hp motor output."}, {"url": "https://www.fromtheroad.ford.com/us/en/articles/2024/ford-pro-marks-10-years-of-u-s--transit-by-bolstering-e-transit", "note": "Ford confirms expanded US E-Transit availability for 2024."}, {"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025-Transit-Technical-Specs.pdf", "note": "Ford MY2025 technical data confirm 198 kW peak traction output."}]}
+      ],
       "source": [
         {"url": "https://media.ford.com/content/fordmedia/fna/us/en/products/evs/e-transit/2022-ford-e-transit.html", "note": "Ford US launch for model year 2022."},
         {"url": "https://www.cars.com/research/ford-e_transit/", "note": "US model-year overview for the original battery-electric van."}
@@ -474,6 +498,9 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 100, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fromtheroad.ford.com/eur/en/articles/2025/ford-expands-european-electric-vehicle-lineup", "note": "Ford Europe documents the 2025 electric Courier range and 100 kW drive motor."}, {"url": "https://www.largus.fr/actualite-automobile/essai-ford-e-transit-courier-2025-la-petite-fourgonnette-branchee-30040246.html", "note": "Dated 2025 EU-market electric Courier documentation."}]}
+      ],
       "source": [
         {"url": "https://media.ford.com/content/fordmedia/feu/de/en/news/2025/03/14/ford-expands-european-electric-vehicle-lineup.html", "note": "Ford starts European production of the new electric Courier variants in 2025."},
         {"url": "https://www.largus.fr/actualite-automobile/essai-ford-e-transit-courier-2025-la-petite-fourgonnette-branchee-30040246.html", "note": "EU-market 2025 availability and electric powertrain."}
@@ -485,6 +512,11 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"code": "ELRA", "fuel": "electric", "power_kw": 100, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.presseportal.de/pm/6955/5785439", "note": "Ford Germany publishes 100 kW and 160 kW launch traction outputs."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-custom/2generation/331237/", "note": "Dated July 2024–December 2025; 100 kW and ELRA."}]},
+        {"fuel": "electric", "power_kw": 160, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.presseportal.de/pm/6955/5785439", "note": "Ford Germany publishes 100 kW and 160 kW launch traction outputs."}, {"url": "https://weupreviewimagesprd.blob.core.windows.net/nl12/siteassets/prijslijst-ford-e-transit-custom-1-feb-2025.pdf", "note": "Ford Netherlands February 2025 model and motor price list."}]},
+        {"fuel": "electric", "power_kw": 210, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://fordmedia.pl/2025/06/10/ford-e-transit-custom-polska-oferta/", "note": "Ford Poland lists the 286 PS E-Transit Custom MS-RT as available in June 2025."}, {"url": "https://www.fromtheroad.ford.com/eur/en/articles/2025/whats-new-e-transit-custom", "note": "Ford Europe specifies 210 kW electric output for the high-output version."}]}
+      ],
       "source": [
         {"url": "https://www.presseportal.de/pm/6955/5785439", "note": "Ford describes the European market launch of the original electric Custom."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-custom/2generation/331237/", "note": "Dated German electric van variant."}
@@ -1038,6 +1070,11 @@
       "years": {"start": 2024, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"code": "EHDA", "fuel": "electric", "power_kw": 125, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/eur/en/library/2025/tech-specs/2025%20Go%20Electric%20Explorer%20factsheet%20ENG.pdf", "note": "Ford Europe lists 170 PS standard-range RWD, 286 PS extended-range RWD and 340 PS extended-range AWD peak power."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/explorer-ev/1generation/327512/", "note": "Dated German standard-range RWD trim at 125 kW."}]},
+        {"code": "C1DA", "fuel": "electric", "power_kw": 210, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/eur/en/library/2025/tech-specs/2025%20Go%20Electric%20Explorer%20factsheet%20ENG.pdf", "note": "Ford Europe lists 170 PS standard-range RWD, 286 PS extended-range RWD and 340 PS extended-range AWD peak power."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/explorer-ev/1generation/333817/", "note": "Dated German extended-range RWD trim at 210 kW. Motor code C1DA."}]},
+        {"code": "C2DA", "fuel": "electric", "power_kw": 250, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/eur/en/library/2025/tech-specs/2025%20Go%20Electric%20Explorer%20factsheet%20ENG.pdf", "note": "Ford Europe lists 170 PS standard-range RWD, 286 PS extended-range RWD and 340 PS extended-range AWD peak power."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/explorer-ev/1generation/333818/", "note": "Dated German extended-range AWD trim at 250 kW. Motor code C2DA."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/explorer-ev/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -1348,6 +1385,10 @@
       "years": {"start": 2004, "end": 2004},
       "markets": ["us"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 4.2, "fuel": "petrol", "power_kw": 151, "years": {"start": 2004, "end": 2004}, "source": [{"url": "https://xr793.com/wp-content/uploads/2024/02/2004-Ford-F-150-Heritage.pdf", "note": "Ford's 2004 Heritage brochure distinguishes the carryover gasoline lineup from the redesigned F-150."}, {"url": "https://www.kbb.com/ford/f150-heritage-regular-cab/2004/specs/", "note": "MY2004 Heritage regular-cab specifications distinguish the 202 hp 4.2 L V6 and 231 hp 4.6 L V8."}]},
+        {"displacement_l": 4.6, "fuel": "petrol", "power_kw": 172, "years": {"start": 2004, "end": 2004}, "source": [{"url": "https://xr793.com/wp-content/uploads/2024/02/2004-Ford-F-150-Heritage.pdf", "note": "Ford's 2004 Heritage brochure distinguishes the carryover gasoline lineup from the redesigned F-150."}, {"url": "https://www.kbb.com/ford/f150-heritage-regular-cab/2004/specs/", "note": "MY2004 Heritage regular-cab specifications distinguish the 202 hp 4.2 L V6 and 231 hp 4.6 L V8."}]}
+      ],
       "source": [
         {"url": "https://xr793.com/wp-content/uploads/2024/02/2004-Ford-F-150-Heritage.pdf", "note": "Ford's US 2004 Heritage brochure describes the carryover truck and its gasoline engines."},
         {"url": "https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/ford/modelyear/2004?format=json", "note": "NHTSA lists the 2004 Heritage separately from the redesigned F-150."}
@@ -1359,6 +1400,11 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 337, "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://media.ford.com/content/fordmedia/fna/ca/fr/news/2022/05/02/f-150-lightning-more-horsepower-more-payload.html", "note": "Ford confirms production 452 hp standard-range and 580 hp extended-range peak ratings in 2022."}, {"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2023/specs/2023-Ford-F-150-Lightning-Technical-Specifications.pdf", "note": "Ford MY2023 peak propulsion output ratings."}, {"url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/2024/04/16/2024_Lightning_Tech_Specs.pdf", "note": "Ford MY2024 peak propulsion output ratings."}, {"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025-Ford-F-150-Lightning-Technical-Specifications.pdf", "note": "Ford MY2025 publishes 337, 400 and 433 kW peak propulsion outputs."}]},
+        {"fuel": "electric", "power_kw": 433, "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://media.ford.com/content/fordmedia/fna/ca/fr/news/2022/05/02/f-150-lightning-more-horsepower-more-payload.html", "note": "Ford confirms production 452 hp standard-range and 580 hp extended-range peak ratings in 2022."}, {"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2023/specs/2023-Ford-F-150-Lightning-Technical-Specifications.pdf", "note": "Ford MY2023 peak propulsion output ratings."}, {"url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/2024/04/16/2024_Lightning_Tech_Specs.pdf", "note": "Ford MY2024 peak propulsion output ratings."}, {"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025-Ford-F-150-Lightning-Technical-Specifications.pdf", "note": "Ford MY2025 publishes 337, 400 and 433 kW peak propulsion outputs."}]},
+        {"fuel": "electric", "power_kw": 400, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025-Ford-F-150-Lightning-Technical-Specifications.pdf", "note": "Ford MY2025 publishes 337, 400 and 433 kW peak propulsion outputs."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. F-150 Lightning 4WD, F-150 Lightning 4WD ER1)."},
         {"url": "https://www.cars.com/research/ford-f_150_lightning/", "note": "Generation or nameplate history."}
@@ -1816,6 +1862,9 @@
       "years": {"start": 2013, "end": 2017},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"code": "KDDA", "fuel": "electric", "power_kw": 107, "years": {"start": 2013, "end": 2017}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iii-facelift/238074/", "note": "German Focus Electric from July 2013 to February 2017; 107 kW and KDDA."}, {"url": "https://www.presseportal.de/pm/6955/3553421", "note": "Ford's 2017 update retains 107 kW traction output with the new 33.5 kWh battery."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/focus/iii-facelift/238074/", "note": "German-market third-generation Focus Electric dated July 2013 to February 2017."},
         {"url": "https://media.ford.com/content/fordmedia/feu/en/news/2013/06/12/ford-focus-electric-production-begins-in-europe--first-european-.html", "note": "Ford documents 2013 launch in Germany and other European markets."}
@@ -1827,6 +1876,9 @@
       "years": {"start": 2012, "end": 2018},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 107, "years": {"start": 2012, "end": 2018}, "source": [{"url": "https://www.prnewswire.com/news-releases/ford-focus-electric-becomes-americas-most-fuel-efficient-five-passenger-vehicle-with-110-mpge-epa-rating-141140743.html", "note": "Ford announces the 2012 US customer launch."}, {"url": "https://www.new-cars.com/2012/ford/specs/focus-electric.html", "note": "Contemporary MY2012 technical specifications list 107 kW peak motor output."}, {"url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/2015_Specs/2015_FocusElectric_Specs.pdf", "note": "Ford's MY2015 technical sheet lists 107 kW peak traction output."}, {"url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/product/2016/2016-ford-focus-electric-tech-specs.pdf", "note": "Ford MY2016 publishes 107 kW peak drive output."}, {"url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/product/2018/focus-electric/18-focus-electric.pdf", "note": "Ford MY2018 confirms 107 kW output."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Focus Electric)."},
         {"url": "https://www.cars.com/research/ford-focus_electric/", "note": "Generation or nameplate history."}
@@ -2119,6 +2171,17 @@
       "years": {"start": 2010, "end": 2019},
       "markets": ["eu"],
       "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "diesel", "power_kw": 70, "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://www.fordpresse.be/content/old/news-2011_pdf_2010-10-13_c-max_press_pack_nl.pdf", "note": "Ford Belgium's Grand C-Max 2010 launch documentation."}, {"url": "https://www.autoweek.nl/auto/58962/ford-grand-c-max-1-6-tdci-95pk-titanium/", "note": "Dutch Grand C-Max delivery range and technical data: 1560 cc, 70 kW."}, {"url": "https://www.autoweek.nl/auto/61576/ford-grand-c-max-1-6-tdci-95pk-trend/", "note": "Dutch Grand C-Max delivery range and technical data: 1560 cc, 70 kW."}]},
+        {"displacement_l": 1.6, "fuel": "diesel", "power_kw": 84, "years": {"start": 2011, "end": 2015}, "source": [{"url": "https://www.fordpresse.be/content/old/news-2011_pdf_2010-10-13_c-max_press_pack_nl.pdf", "note": "Ford Belgium's Grand C-Max 2010 launch documentation."}, {"url": "https://www.autoweek.nl/auto/61579/ford-grand-c-max-1-6-tdci-115pk-titanium/", "note": "Dutch Grand C-Max delivery range and technical data: 1560 cc, 84 kW."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 85, "years": {"start": 2010, "end": 2011}, "source": [{"url": "https://www.fordpresse.be/content/old/news-2011_pdf_2010-10-13_c-max_press_pack_nl.pdf", "note": "Ford Belgium's Grand C-Max 2010 launch documentation."}, {"url": "https://www.autoweek.nl/auto/58965/ford-grand-c-max-2-0-tdci-115pk-trend/", "note": "Dutch Grand C-Max delivery range and technical data: 1997 cc, 85 kW."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 103, "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.fordpresse.be/content/old/news-2011_pdf_2010-10-13_c-max_press_pack_nl.pdf", "note": "Ford Belgium's Grand C-Max 2010 launch documentation."}, {"url": "https://www.autoweek.nl/auto/58971/ford-grand-c-max-2-0-tdci-140pk-titanium/", "note": "Dutch Grand C-Max delivery range and technical data: 1997 cc, 103 kW."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 120, "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.fordpresse.be/content/old/news-2011_pdf_2010-10-13_c-max_press_pack_nl.pdf", "note": "Ford Belgium's Grand C-Max 2010 launch documentation."}, {"url": "https://www.autoweek.nl/auto/58973/ford-grand-c-max-2-0-tdci-163pk-titanium/", "note": "Dutch Grand C-Max delivery range and technical data: 1997 cc, 120 kW."}]},
+        {"displacement_l": 1.5, "fuel": "diesel", "power_kw": 70, "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://fordmediacenter.nl/nieuwe-ford-c-max-en-grand-c-max-nu-nederland-te-bestellen-medio-juni-de-showroom/", "note": "Ford Netherlands introduces the 2015 facelift Grand C-Max lineup."}, {"url": "https://www.autoweek.nl/auto/82750/ford-grand-c-max-1-5-tdci-95pk-trend/", "note": "Dutch Grand C-Max delivery range and technical data: 1499 cc, 70 kW."}, {"url": "https://www.autoweek.nl/auto/94055/ford-grand-c-max-1-5-tdci-95pk-trend/", "note": "Dutch Grand C-Max delivery range and technical data: 1499 cc, 70 kW."}]},
+        {"displacement_l": 1.5, "fuel": "diesel", "power_kw": 88, "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://fordmediacenter.nl/nieuwe-ford-c-max-en-grand-c-max-nu-nederland-te-bestellen-medio-juni-de-showroom/", "note": "Ford Netherlands introduces the 2015 facelift Grand C-Max lineup."}, {"url": "https://www.autoweek.nl/auto/82752/ford-grand-c-max-1-5-tdci-120pk-titanium/", "note": "Dutch Grand C-Max delivery range and technical data: 1499 cc, 88 kW."}, {"url": "https://www.autoweek.nl/auto/94056/ford-grand-c-max-1-5-tdci-120pk-titanium/", "note": "Dutch Grand C-Max delivery range and technical data: 1499 cc, 88 kW."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 110, "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://fordmediacenter.nl/nieuwe-ford-c-max-en-grand-c-max-nu-nederland-te-bestellen-medio-juni-de-showroom/", "note": "Ford Netherlands introduces the 2015 facelift Grand C-Max lineup."}, {"url": "https://www.autoweek.nl/auto/82756/ford-grand-c-max-2-0-tdci-150pk-titanium/", "note": "Dutch Grand C-Max delivery range and technical data: 1997 cc, 110 kW."}]},
+        {"displacement_l": 2, "fuel": "diesel", "power_kw": 125, "years": {"start": 2015, "end": 2015}, "source": [{"url": "https://www.ford.at/content/dam/guxeu/at/de_at/documents/feature-pdfs/FT-CMAX.pdf", "note": "Ford Austria technical data list the 125 kW 2.0 TDCi automatic."}, {"url": "https://www.autoguru.at/2015/10/ford-grand-c-max-20-tdci-titanium-170-ps-aut-testbericht/", "note": "Austrian October 2015 road test documents the Grand C-Max 170 PS diesel."}]}
+      ],
       "source": [
         {"url": "https://www.fordpresse.be/content/old/news-2011_pdf_2010-10-13_c-max_press_pack_nl.pdf", "note": "Ford Belgium's 2010 press pack documents the Grand C-Max launch and engines."},
         {"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0273-ford-c-max-2010-2019-diesel-bericht.pdf", "note": "ADAC used-car report documents the model range and trims."}
@@ -2130,6 +2193,16 @@
       "years": {"start": 2010, "end": 2019},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 1.6, "fuel": "petrol", "power_kw": 77, "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.fordpresse.be/content/old/news-2011_pdf_2010-10-13_c-max_press_pack_nl.pdf", "note": "Ford Belgium's Grand C-Max 2010 launch documentation."}, {"url": "https://www.autoweek.nl/auto/58952/ford-grand-c-max-1-6-ti-vct-105pk-trend/", "note": "Dutch Grand C-Max delivery range and technical data: 1596 cc, 77 kW."}]},
+        {"displacement_l": 1.6, "fuel": "petrol", "power_kw": 92, "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.fordpresse.be/content/old/news-2011_pdf_2010-10-13_c-max_press_pack_nl.pdf", "note": "Ford Belgium's Grand C-Max 2010 launch documentation."}, {"url": "https://www.autoweek.nl/auto/58958/ford-grand-c-max-1-6-ti-vct-125pk-titanium/", "note": "Dutch Grand C-Max delivery range and technical data: 1596 cc, 92 kW."}]},
+        {"displacement_l": 1.6, "fuel": "petrol", "power_kw": 110, "years": {"start": 2010, "end": 2015}, "source": [{"url": "https://www.fordpresse.be/content/old/news-2011_pdf_2010-10-13_c-max_press_pack_nl.pdf", "note": "Ford Belgium's Grand C-Max 2010 launch documentation."}, {"url": "https://www.autoweek.nl/auto/58960/ford-grand-c-max-1-6-ecoboost-150pk-titanium/", "note": "Dutch Grand C-Max delivery range and technical data: 1596 cc, 110 kW."}, {"url": "https://www.autoweek.nl/auto/61573/ford-grand-c-max-1-6-ecoboost-150pk-titanium/", "note": "Dutch Grand C-Max delivery range and technical data: 1596 cc, 110 kW."}, {"url": "https://www.autoweek.nl/auto/77576/ford-grand-c-max-1-6-ecoboost-150pk-edition-plus/", "note": "Dutch Grand C-Max delivery range and technical data: 1596 cc, 110 kW."}]},
+        {"displacement_l": 1.6, "fuel": "petrol", "power_kw": 132, "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.fordpresse.be/content/old/news-2011_pdf_2010-10-13_c-max_press_pack_nl.pdf", "note": "Ford Belgium's Grand C-Max 2010 launch documentation."}, {"url": "https://www.autoweek.nl/auto/58959/ford-grand-c-max-1-6-ecoboost-180pk-titanium/", "note": "Dutch Grand C-Max delivery range and technical data: 1596 cc, 132 kW."}, {"url": "https://www.autoweek.nl/auto/61574/ford-grand-c-max-1-6-ecoboost-180pk-trend/", "note": "Dutch Grand C-Max delivery range and technical data: 1596 cc, 132 kW."}]},
+        {"displacement_l": 1, "fuel": "petrol", "power_kw": 74, "years": {"start": 2012, "end": 2017}, "source": [{"url": "https://fordmediacenter.nl/nieuwe-ford-c-max-en-grand-c-max-nu-nederland-te-bestellen-medio-juni-de-showroom/", "note": "Ford Netherlands introduces the 2015 facelift Grand C-Max lineup."}, {"url": "https://www.autoweek.nl/auto/70210/ford-grand-c-max-1-0-ecoboost-100pk-ambiente/", "note": "Dutch Grand C-Max delivery range and technical data: 999 cc, 74 kW."}, {"url": "https://www.autoweek.nl/auto/82740/ford-grand-c-max-1-0-ecoboost-100pk-ambiente/", "note": "Dutch Grand C-Max delivery range and technical data: 999 cc, 74 kW."}]},
+        {"displacement_l": 1, "fuel": "petrol", "power_kw": 92, "years": {"start": 2012, "end": 2019}, "source": [{"url": "https://fordmediacenter.nl/nieuwe-ford-c-max-en-grand-c-max-nu-nederland-te-bestellen-medio-juni-de-showroom/", "note": "Ford Netherlands introduces the 2015 facelift Grand C-Max lineup."}, {"url": "https://www.autoweek.nl/auto/70212/ford-grand-c-max-1-0-ecoboost-125pk-titanium/", "note": "Dutch Grand C-Max delivery range and technical data: 999 cc, 92 kW."}, {"url": "https://www.autoweek.nl/auto/82744/ford-grand-c-max-1-0-ecoboost-125pk-titanium/", "note": "Dutch Grand C-Max delivery range and technical data: 999 cc, 92 kW."}, {"url": "https://www.autoweek.nl/auto/94054/ford-grand-c-max-1-0-ecoboost-125pk-titanium/", "note": "Dutch Grand C-Max delivery range and technical data: 999 cc, 92 kW."}]},
+        {"displacement_l": 1.5, "fuel": "petrol", "power_kw": 110, "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://fordmediacenter.nl/nieuwe-ford-c-max-en-grand-c-max-nu-nederland-te-bestellen-medio-juni-de-showroom/", "note": "Ford Netherlands introduces the 2015 facelift Grand C-Max lineup."}, {"url": "https://www.autoweek.nl/auto/82748/ford-grand-c-max-1-5-ecoboost-150pk-titanium/", "note": "Dutch Grand C-Max delivery range and technical data: 1499 cc, 110 kW."}]},
+        {"displacement_l": 1.5, "fuel": "petrol", "power_kw": 134, "years": {"start": 2015, "end": 2018}, "source": [{"url": "https://fordmediacenter.nl/nieuwe-ford-c-max-en-grand-c-max-nu-nederland-te-bestellen-medio-juni-de-showroom/", "note": "Ford Netherlands introduces the 2015 facelift Grand C-Max lineup."}, {"url": "https://www.autoweek.nl/auto/84705/ford-grand-c-max-1-5-ecoboost-182pk-titanium/", "note": "Dutch Grand C-Max delivery range and technical data: 1499 cc, 134 kW."}]}
+      ],
       "source": [
         {"url": "https://www.fordpresse.be/content/old/news-2011_pdf_2010-10-13_c-max_press_pack_nl.pdf", "note": "Ford Belgium's 2010 press pack documents the Grand C-Max launch and engines."},
         {"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0183-ford-c-max-2010-2019-benziner-bericht.pdf", "note": "ADAC used-car report documents the model range and trims."}
@@ -2138,20 +2211,29 @@
     {
       "model": "GT",
       "generation": "I",
-      "years": {"start": 2004, "end": 2006},
+      "years": {"start": 2005, "end": 2006},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"displacement_l": 5.4, "fuel": "petrol", "power_kw": 404, "years": {"start": 2005, "end": 2006}, "source": [{"url": "https://www.classicdriver.com/en/article/ford-gt-deliveries-start-uk", "note": "Contemporary report quotes Ford at the first fully homologated official European import in May 2005."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/gt/i/260469/", "note": "German specifications list 5409 cc and 404 kW."}]}
+      ],
       "source": [
+        {"url": "https://www.classicdriver.com/en/article/ford-gt-deliveries-start-uk", "note": "Contemporary report quotes Ford at the first fully homologated official European import in May 2005."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/gt/i/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
     },
     {
       "model": "GT",
       "generation": "II",
-      "years": {"start": 2016, "end": 2022},
+      "years": {"start": 2018, "end": 2022},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "URWA", "displacement_l": 3.5, "fuel": "petrol", "power_kw": 483, "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.presseportal.de/en/pm/6955/3863225", "note": "Ford confirms the first European customer deliveries in February 2018, including Denmark."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/gt/ii/266340/", "note": "ADAC's original second-generation GT lists 3497 cc, 483 kW and URWA."}]},
+        {"displacement_l": 3.5, "fuel": "petrol", "power_kw": 492, "years": {"start": 2020, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/gt/ii/352073/", "note": "German January 2020–December 2022 GT lists 3497 cc and 492 kW."}]}
+      ],
       "source": [
+        {"url": "https://www.presseportal.de/en/pm/6955/3863225", "note": "Ford confirms the first European customer deliveries in February 2018, including Denmark."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/gt/ii/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
     },
@@ -2541,6 +2623,10 @@
       "years": {"start": 2014, "end": 2022},
       "markets": ["eu"],
       "fuel": "petrol-hybrid",
+      "engines": [
+        {"code": "UACC", "displacement_l": 2, "fuel": "petrol-hybrid", "power_kw": 140, "years": {"start": 2014, "end": 2018}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/v/242564/", "note": "German hybrid dated October 2014–June 2018, 1999 cc, UACC and 140 kW system output."}]},
+        {"code": "UACC", "displacement_l": 2, "fuel": "petrol-hybrid", "power_kw": 138, "years": {"start": 2019, "end": 2022}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/v-facelift/297642/", "note": "February 2019 facelift: UACC, 1999 cc and 138 kW system output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/v-facelift/304637/", "note": "Dated facelift lists 138 kW system output rather than the 103 kW combustion component."}, {"url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0410-ford-mondeo-2014-2022-benziner-bericht.pdf", "note": "ADAC charts the hybrid and final Mondeo production through 2022."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/v/242564/", "note": "German-market Mondeo V sedan hybrid begins in 2014."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mondeo/v-facelift/304637/", "note": "ADAC lists facelift Mondeo V hybrids."},
@@ -2651,6 +2737,16 @@
       "years": {"start": 2021, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 198, "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang-mach-e/1generation/308737/", "note": "Dated German specification lists 198 kW peak propulsion output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang-mach-e/1generation/308738/", "note": "Dated German specification lists 198 kW peak propulsion output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang-mach-e/1generation/330766/", "note": "Dated German specification lists 198 kW peak propulsion output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang-mach-e/1generation/330761/", "note": "Dated German specification lists 198 kW peak propulsion output."}]},
+        {"fuel": "electric", "power_kw": 216, "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang-mach-e/1generation/308740/", "note": "Dated German specification lists 216 kW peak propulsion output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang-mach-e/1generation/330768/", "note": "Dated German specification lists 216 kW peak propulsion output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang-mach-e/1generation/326194/", "note": "Dated German specification lists 216 kW peak propulsion output."}]},
+        {"fuel": "electric", "power_kw": 258, "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang-mach-e/1generation/308741/", "note": "Dated German specification lists 258 kW peak propulsion output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang-mach-e/1generation/330769/", "note": "Dated German specification lists 258 kW peak propulsion output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang-mach-e/1generation/326195/", "note": "Dated German specification lists 258 kW peak propulsion output."}]},
+        {"fuel": "electric", "power_kw": 358, "years": {"start": 2021, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang-mach-e/1generation/330765/", "note": "Dated German specification lists 358 kW peak propulsion output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang-mach-e/1generation/321279/", "note": "Dated German specification lists 358 kW peak propulsion output."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang-mach-e/1generation/340822/", "note": "Dated German specification lists 358 kW peak propulsion output."}]},
+        {"fuel": "electric", "power_kw": 272, "years": {"start": 2024, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang-mach-e/1generation/336575/", "note": "Dated German specification lists 272 kW peak propulsion output."}]},
+        {"fuel": "electric", "power_kw": 197, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang-mach-e/1generation/340819/", "note": "Dated German specification lists 197 kW peak propulsion output."}]},
+        {"fuel": "electric", "power_kw": 203, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang-mach-e/1generation/340820/", "note": "Dated German specification lists 203 kW peak propulsion output."}]},
+        {"fuel": "electric", "power_kw": 276, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang-mach-e/1generation/340821/", "note": "Dated German specification lists 276 kW peak propulsion output."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/mustang-mach-e/1generation/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ]
@@ -2662,6 +2758,14 @@
       "markets": ["us"],
       "fuel": "electric",
       "engines": [
+        {"fuel": "electric", "power_kw": 198, "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/product/2021/mach-e/Mach-E%20Tech%20Specs.pdf", "note": "Ford MY2021 technical sheet distinguishes single-motor and combined eAWD ratings."}, {"url": "https://autocatalogarchive.com/wp-content/uploads/2022/04/Ford-Mustang-Mach-E-2022-USA.pdf", "note": "Ford MY2022 brochure lists 266, 290, 346 and 480 hp propulsion configurations."}, {"url": "https://www.macheforum.com/site/attachments/2023-mustang-mach-e-tech-specs-pdf.99063/", "note": "Ford MY2023 technical sheet gives 198, 216, 232, 258 and 358 kW peak propulsion ratings."}]},
+        {"fuel": "electric", "power_kw": 258, "years": {"start": 2021, "end": 2023}, "source": [{"url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/product/2021/mach-e/Mach-E%20Tech%20Specs.pdf", "note": "Ford MY2021 technical sheet distinguishes single-motor and combined eAWD ratings."}, {"url": "https://autocatalogarchive.com/wp-content/uploads/2022/04/Ford-Mustang-Mach-E-2022-USA.pdf", "note": "Ford MY2022 brochure lists 266, 290, 346 and 480 hp propulsion configurations."}, {"url": "https://www.macheforum.com/site/attachments/2023-mustang-mach-e-tech-specs-pdf.99063/", "note": "Ford MY2023 technical sheet gives 198, 216, 232, 258 and 358 kW peak propulsion ratings."}]},
+        {"fuel": "electric", "power_kw": 216, "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/product/2021/mach-e/Mach-E%20Tech%20Specs.pdf", "note": "Ford MY2021 technical sheet distinguishes single-motor and combined eAWD ratings."}, {"url": "https://autocatalogarchive.com/wp-content/uploads/2022/04/Ford-Mustang-Mach-E-2022-USA.pdf", "note": "Ford MY2022 brochure lists 266, 290, 346 and 480 hp propulsion configurations."}, {"url": "https://www.macheforum.com/site/attachments/2023-mustang-mach-e-tech-specs-pdf.99063/", "note": "Ford MY2023 technical sheet gives 198, 216, 232, 258 and 358 kW peak propulsion ratings."}, {"url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/2024/04/09/2024%20Mustang%20Mach-E%20Tech%20Specs.pdf", "note": "Ford MY2024 technical sheet gives peak RWD and combined eAWD ratings, including GT and Rally."}]},
+        {"fuel": "electric", "power_kw": 358, "years": {"start": 2021, "end": 2024}, "source": [{"url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/product/2021/mach-e/Mach-E%20Tech%20Specs.pdf", "note": "Ford MY2021 technical sheet distinguishes single-motor and combined eAWD ratings."}, {"url": "https://autocatalogarchive.com/wp-content/uploads/2022/04/Ford-Mustang-Mach-E-2022-USA.pdf", "note": "Ford MY2022 brochure lists 266, 290, 346 and 480 hp propulsion configurations."}, {"url": "https://www.macheforum.com/site/attachments/2023-mustang-mach-e-tech-specs-pdf.99063/", "note": "Ford MY2023 technical sheet gives 198, 216, 232, 258 and 358 kW peak propulsion ratings."}, {"url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/2024/04/09/2024%20Mustang%20Mach-E%20Tech%20Specs.pdf", "note": "Ford MY2024 technical sheet gives peak RWD and combined eAWD ratings, including GT and Rally."}]},
+        {"fuel": "electric", "power_kw": 232, "years": {"start": 2023, "end": 2023}, "source": [{"url": "https://www.macheforum.com/site/attachments/2023-mustang-mach-e-tech-specs-pdf.99063/", "note": "Ford MY2023 technical sheet gives 198, 216, 232, 258 and 358 kW peak propulsion ratings."}]},
+        {"fuel": "electric", "power_kw": 197, "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/2024/04/09/2024%20Mustang%20Mach-E%20Tech%20Specs.pdf", "note": "Ford MY2024 technical sheet gives peak RWD and combined eAWD ratings, including GT and Rally."}]},
+        {"fuel": "electric", "power_kw": 242, "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/2024/04/09/2024%20Mustang%20Mach-E%20Tech%20Specs.pdf", "note": "Ford MY2024 technical sheet gives peak RWD and combined eAWD ratings, including GT and Rally."}]},
+        {"fuel": "electric", "power_kw": 272, "years": {"start": 2024, "end": 2024}, "source": [{"url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/2024/04/09/2024%20Mustang%20Mach-E%20Tech%20Specs.pdf", "note": "Ford MY2024 technical sheet gives peak RWD and combined eAWD ratings, including GT and Rally."}]},
         {"power_kw": 197, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025%20Ford-Mustang-Mach-E-Technical-Specifications.pdf", "note": "Ford rates the 2025 standard-range RWD motor at 197 kW."}]},
         {"power_kw": 203, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025%20Ford-Mustang-Mach-E-Technical-Specifications.pdf", "note": "Ford rates the 2025 extended-range RWD motor at 203 kW."}]},
         {"power_kw": 242, "fuel": "electric", "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025%20Ford-Mustang-Mach-E-Technical-Specifications.pdf", "note": "Ford rates the 2025 standard-range eAWD system at 242 kW."}]},
@@ -2802,6 +2906,9 @@
       "years": {"start": 2025, "end": 2025},
       "markets": ["eu"],
       "fuel": "electric",
+      "engines": [
+        {"code": "C0JA", "fuel": "electric", "power_kw": 124, "years": {"start": 2025, "end": 2025}, "source": [{"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/eur/en/library/2025/tech-specs/2025%20Go%20Electric%20Puma%20Gen-E%20factsheet%20ENG.pdf", "note": "Ford Europe lists a 168 PS traction motor."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/puma/ii-facelift/337837/", "note": "Dated January 2025 German vehicle: 124 kW system output and C0JA."}]}
+      ],
       "source": [
         {"url": "https://media.ford.com/content/fordmedia/feu/de/en/news/2025/03/14/ford-expands-european-electric-vehicle-lineup.html", "note": "Ford announces volume production of Puma Gen-E in Europe in 2025."},
         {"url": "https://www.ford.de/content/dam/guxeu/de/documents/brochures/cars/puma-gen-e/Preisliste_des_Puma_Gen_E.pdf", "note": "German Puma Gen-E sales specifications."}
@@ -2845,6 +2952,9 @@
       "years": {"start": 2022, "end": 2025},
       "markets": ["eu"],
       "fuel": "petrol",
+      "engines": [
+        {"code": "DD2X", "displacement_l": 3, "fuel": "petrol", "power_kw": 215, "years": {"start": 2022, "end": 2025}, "source": [{"url": "https://media.ford.com/content/fordmedia/feu/en/products/cvs/ranger-raptor.html", "note": "Ford Europe publishes the petrol Ranger Raptor specifications."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ranger/4generation/325166/", "note": "German 2956 cc Raptor from November 2022; 215 kW and DD2X."}]}
+      ],
       "source": [
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/ranger/4generation/325166/", "note": "ADAC dates the fourth-generation petrol Raptor from November 2022."},
         {"url": "https://media.ford.com/content/fordmedia/feu/en/products/cvs/ranger-raptor.html", "note": "Ford Europe's petrol Ranger Raptor specifications."}
@@ -2962,6 +3072,9 @@
       "years": {"start": 1998, "end": 2001},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 67, "years": {"start": 1998, "end": 2001}, "source": [{"url": "https://www.fordrangerev.com/REVolt/Flyer_1_Ranger_EV.html", "note": "Archived Ford Ranger EV flyer rates its traction motor at 90 hp."}, {"url": "https://www.theautochannel.com/news/press/date/19971215/press008637.html", "note": "Ford US documents the initial MY1998 fleet offering."}, {"url": "https://www.fueleconomy.gov/feg/pdfs/guides/FEG2001.pdf", "note": "Contemporary guide corroborates the US MY2001 nameplate, not the rating."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. Ranger Pickup 2WD)."},
         {"url": "https://en.wikipedia.org/wiki/Ford_Ranger_EV", "note": "Ford Ranger-based first-generation fleet EV history."},
@@ -3176,6 +3289,9 @@
       "years": {"start": 2001, "end": 2001},
       "markets": ["us"],
       "fuel": "electric",
+      "engines": [
+        {"fuel": "electric", "power_kw": 27, "years": {"start": 2001, "end": 2001}, "source": [{"url": "https://www.latimes.com/archives/la-xpm-2001-oct-17-hw-58070-story.html", "note": "Contemporary coverage reports a 36 hp drive motor for the Ford TH!NK City, equivalent to 27 kW."}, {"url": "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=17329", "note": "EPA identifies the US MY2001 highway-capable two-seat Th!nk, not the low-speed Neighbor."}]}
+      ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/bymodel/2001_Ford_Th!nk.shtml", "note": "EPA lists the electric vehicle as a 2001 Ford."},
         {"url": "https://www.fueleconomy.gov/feg/pdfs/guides/FEG2001.pdf", "note": "Contemporary EPA guide records the original US vehicle."}
@@ -3450,6 +3566,9 @@
       "markets": ["eu"],
       "fuel": "diesel",
       "engines": [
+        {"displacement_l": 2.2, "fuel": "diesel", "power_kw": 74, "years": {"start": 2014, "end": 2015}, "source": [{"url": "https://media.ford.com/content/fordmedia/feu/de/de/news/2014/02/07/der-neue-ford-transit--so-geraeumig-und-guenstig-wie-nie-zuvor--.html", "note": "Ford Germany publishes three launch 2.2 L Duratorq diesel outputs: 74, 92 and 114 kW."}, {"url": "https://xr793.com/wp-content/uploads/2022/09/2014-Ford-Transit-Van-UK.pdf", "note": "Ford technical brochure identifies the 2198 cc engine."}]},
+        {"displacement_l": 2.2, "fuel": "diesel", "power_kw": 92, "years": {"start": 2014, "end": 2015}, "source": [{"url": "https://media.ford.com/content/fordmedia/feu/de/de/news/2014/02/07/der-neue-ford-transit--so-geraeumig-und-guenstig-wie-nie-zuvor--.html", "note": "Ford Germany publishes three launch 2.2 L Duratorq diesel outputs: 74, 92 and 114 kW."}, {"url": "https://xr793.com/wp-content/uploads/2022/09/2014-Ford-Transit-Van-UK.pdf", "note": "Ford technical brochure identifies the 2198 cc engine."}]},
+        {"displacement_l": 2.2, "fuel": "diesel", "power_kw": 114, "years": {"start": 2014, "end": 2015}, "source": [{"url": "https://media.ford.com/content/fordmedia/feu/de/de/news/2014/02/07/der-neue-ford-transit--so-geraeumig-und-guenstig-wie-nie-zuvor--.html", "note": "Ford Germany publishes three launch 2.2 L Duratorq diesel outputs: 74, 92 and 114 kW."}, {"url": "https://xr793.com/wp-content/uploads/2022/09/2014-Ford-Transit-Van-UK.pdf", "note": "Ford technical brochure identifies the 2198 cc engine."}]},
         {"displacement_l": 2.0, "fuel": "diesel", "years": {"start": 2016, "end": 2025}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit/7generation-facelift/308106/", "note": "ADAC dates the German variant and identifies its nominal displacement: Ford Transit Kastenwagen 310 L2 2.0 EcoBlue (ab 06/19)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit/7generation/329041/", "note": "ADAC dates the German variant and identifies its nominal displacement: Ford Transit Kastenwagen 310 L2 2.0 TDCi FWD (06/16 - 06/19)."}]}
       ],
       "source": [
@@ -3493,6 +3612,8 @@
       "markets": ["us"],
       "fuel": "petrol",
       "engines": [
+        {"displacement_l": 3.5, "fuel": "petrol", "power_kw": 205, "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/product/2020/transit-passenger-van/20TRANSIT_Tech_Specs.pdf", "note": "Ford MY2020 lists the 275 hp 3.5 L PFDi V6 and 310 hp 3.5 L EcoBoost V6."}, {"url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/product/2021/transit/21Transit_TechSpecs.pdf", "note": "Ford MY2021 specifications list both 3.5 L gasoline engines."}, {"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/order-guides/2025_Ford_Transit_Order_Guide.pdf", "note": "Ford MY2025 order guide lists both gasoline engines."}, {"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025%20Ford%20Transit%20Technical%20Specifications.pdf", "note": "Ford MY2025 confirms 275 and 310 SAE hp for the naturally aspirated and turbocharged 3.5 L powertrains."}]},
+        {"displacement_l": 3.5, "fuel": "petrol", "power_kw": 231, "years": {"start": 2020, "end": 2025}, "source": [{"url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/product/2020/transit-passenger-van/20TRANSIT_Tech_Specs.pdf", "note": "Ford MY2020 lists the 275 hp 3.5 L PFDi V6 and 310 hp 3.5 L EcoBoost V6."}, {"url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/product/2021/transit/21Transit_TechSpecs.pdf", "note": "Ford MY2021 specifications list both 3.5 L gasoline engines."}, {"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/order-guides/2025_Ford_Transit_Order_Guide.pdf", "note": "Ford MY2025 order guide lists both gasoline engines."}, {"url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025%20Ford%20Transit%20Technical%20Specifications.pdf", "note": "Ford MY2025 confirms 275 and 310 SAE hp for the naturally aspirated and turbocharged 3.5 L powertrains."}]},
         {"displacement_l": 3.5, "fuel": "petrol", "years": {"start": 2015, "end": 2019}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/35037.shtml", "note": "EPA model year 2015 Transit T150 Wagon lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/40792.shtml", "note": "EPA model year 2019 Transit T150 Wagon lists 3.5 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
         {"displacement_l": 3.7, "fuel": "petrol", "years": {"start": 2018, "end": 2019}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/39454.shtml", "note": "EPA model year 2018 Transit T150 Wagon lists 3.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/40794.shtml", "note": "EPA model year 2019 Transit T150 Wagon lists 3.7 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
       ],
@@ -3688,6 +3809,9 @@
       "markets": ["eu"],
       "fuel": "diesel",
       "engines": [
+        {"displacement_l": 2.2, "fuel": "diesel", "power_kw": 74, "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.presseportal.de/pm/6955/2294312", "note": "Ford Germany publishes three launch 2.2 L Duratorq diesel outputs: 74, 92 and 114 kW."}, {"url": "https://vandimensions.com/media/pages/database/ford/transit-custom-2012/f17beb51df-1788466532/bro-ford-new-transit-custom.pdf", "note": "Ford technical brochure identifies the 2198 cc engine."}]},
+        {"displacement_l": 2.2, "fuel": "diesel", "power_kw": 92, "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.presseportal.de/pm/6955/2294312", "note": "Ford Germany publishes three launch 2.2 L Duratorq diesel outputs: 74, 92 and 114 kW."}, {"url": "https://vandimensions.com/media/pages/database/ford/transit-custom-2012/f17beb51df-1788466532/bro-ford-new-transit-custom.pdf", "note": "Ford technical brochure identifies the 2198 cc engine."}]},
+        {"displacement_l": 2.2, "fuel": "diesel", "power_kw": 114, "years": {"start": 2012, "end": 2015}, "source": [{"url": "https://www.presseportal.de/pm/6955/2294312", "note": "Ford Germany publishes three launch 2.2 L Duratorq diesel outputs: 74, 92 and 114 kW."}, {"url": "https://vandimensions.com/media/pages/database/ford/transit-custom-2012/f17beb51df-1788466532/bro-ford-new-transit-custom.pdf", "note": "Ford technical brochure identifies the 2198 cc engine."}]},
         {"displacement_l": 2.0, "fuel": "diesel", "years": {"start": 2016, "end": 2023}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-custom/1generation-facelift/307776/", "note": "ADAC dates the German variant and identifies its nominal displacement: Ford Transit Custom Kastenwagen 320 L1 2.0 TDCi (01/18 - 07/23)."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/ford/transit-custom/1generation/328991/", "note": "ADAC dates the German variant and identifies its nominal displacement: Ford Transit Custom Kastenwagen 270 L1 2.0 TDCi (06/16 - 01/18)."}]}
       ],
       "source": [

@@ -471,6 +471,80 @@ mod tests {
     }
 
     #[test]
+    fn ford_powertrain_variants_cover_every_catalog_year() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
+        let catalog = Catalog::load(path).unwrap();
+        for entry in &catalog.entries {
+            for year in entry.years.start..=entry.years.end {
+                assert!(
+                    entry
+                        .engines
+                        .iter()
+                        .flatten()
+                        .any(|engine| (engine.years.start..=engine.years.end).contains(&year)),
+                    "{} {} {:?} {:?} {year}",
+                    entry.model,
+                    entry.generation,
+                    entry.markets,
+                    entry.fuel
+                );
+            }
+        }
+
+        let powers = |model, market, fuel, year| {
+            let mut powers: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == model && entry.markets.contains(&market) && entry.fuel == fuel
+                })
+                .flat_map(|entry| entry.engines.iter().flatten())
+                .filter(|engine| (engine.years.start..=engine.years.end).contains(&year))
+                .filter_map(|engine| engine.power_kw)
+                .collect();
+            powers.sort_by(f64::total_cmp);
+            powers
+        };
+        assert_eq!(
+            powers("Capri", Market::Eu, Fuel::Electric, 2024),
+            [210.0, 250.0]
+        );
+        assert_eq!(
+            powers("Capri", Market::Eu, Fuel::Electric, 2025),
+            [125.0, 210.0, 250.0]
+        );
+        assert_eq!(
+            powers("E-Transit", Market::Eu, Fuel::Electric, 2025),
+            [135.0, 198.0]
+        );
+        assert_eq!(
+            powers("E-Transit", Market::Us, Fuel::Electric, 2025),
+            [198.0]
+        );
+        assert_eq!(
+            powers("C-Max Energi", Market::Eu, Fuel::PetrolPlugInHybrid, 2015),
+            [136.0]
+        );
+        assert_eq!(
+            powers("Mustang Mach-E", Market::Us, Fuel::Electric, 2024),
+            [197.0, 216.0, 242.0, 272.0, 358.0]
+        );
+        for (generation, start) in [("I", 2005), ("II", 2018)] {
+            let starts: Vec<_> = catalog
+                .entries
+                .iter()
+                .filter(|entry| {
+                    entry.model == "GT"
+                        && entry.generation == generation
+                        && entry.markets == [Market::Eu]
+                })
+                .map(|entry| entry.years.start)
+                .collect();
+            assert_eq!(starts, [start], "EU GT {generation}");
+        }
+    }
+
+    #[test]
     fn ford_freestar_2005_matches_the_owner_guide() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
         let catalog = Catalog::load(path).unwrap();
