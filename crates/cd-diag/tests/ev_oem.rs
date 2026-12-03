@@ -52,6 +52,7 @@ const DUSTER: &str = "dacia-duster-2018";
 const PEUGEOT_208: &str = "peugeot-208-2021";
 const ENCORE: &str = "buick-encore-2021";
 const V60: &str = "volvo-v60-2015";
+const CR_V_HYBRID: &str = "honda-cr-v-hybrid-2024";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -718,6 +719,69 @@ fn v60_decodes_pinned_2015_cem_battery_replies() {
     }
 }
 
+#[test]
+fn cr_v_hybrid_decodes_pinned_2024_29_bit_engine_replies() {
+    let addresses = (0x18da_10f1, 0x18da_f110);
+    let overlay = load_overlay(CR_V_HYBRID, true).unwrap();
+    let (target, _) = read_target(&overlay, "engine", 0x2611, true).unwrap();
+    assert!(target.addressing.can_29bit);
+    assert_eq!(target.addressing.extended_address, None);
+
+    for (response, expected) in [
+        (
+            &b"18DAF1101039622611FFF000\r18DAF11021000C007FEF7C0A\r\
+               18DAF11022807E79D5020300\r18DAF1102358000000000000\r\
+               18DAF1102400000000000000\r18DAF1102500000000000000\r\
+               18DAF1102600000000030300\r18DAF1102700000000000000\r18DAF1102800005555555555\r>"[..],
+            14.24533,
+        ),
+        (
+            &b"18DAF1101039622611FFF000\r18DAF11021000C007FF07C71\r\
+               18DAF11022877A79CC020400\r18DAF110234E000000000000\r\
+               18DAF1102400000000000000\r18DAF1102500000000000000\r\
+               18DAF1102600000000030300\r18DAF1102700000000000000\r18DAF1102800005555555555\r>"[..],
+            14.29154,
+        ),
+    ] {
+        assert_capture(
+            CR_V_HYBRID,
+            "engine",
+            addresses,
+            0x2611,
+            response,
+            &[("Air/gas ratio", expected, "ratio")],
+        );
+    }
+    for (response, seconds) in [
+        (
+            &b"18DAF1101039622660801F9F\r18DAF11021F3FFF000000000\r\
+               18DAF1102200000000000000\r18DAF1102300006882390000\r\
+               18DAF1102400040040408200\r18DAF1102501022D00000000\r\
+               18DAF1102600000010270067\r18DAF11027E2059601C40000\r18DAF1102800005555555555\r>"[..],
+            1430.0,
+        ),
+        (
+            &b"18DAF1101039622660801F9F\r18DAF11021F3FFF000000000\r\
+               18DAF1102200000000000000\r18DAF1102300006882390000\r\
+               18DAF1102400040040408200\r18DAF1102501022D00000000\r\
+               18DAF1102600000074280067\r18DAF11027E2051D01BF0000\r18DAF1102800005555555555\r>"[..],
+            1309.0,
+        ),
+    ] {
+        assert_capture(
+            CR_V_HYBRID,
+            "engine",
+            addresses,
+            0x2660,
+            response,
+            &[
+                ("Odometer", 26594.0, "km"),
+                ("Time since engine start", seconds, "s"),
+            ],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -775,6 +839,7 @@ fn capture_backed_overlays_reject_live_use_at_lookup_and_target_selection() {
         PEUGEOT_208,
         ENCORE,
         V60,
+        CR_V_HYBRID,
     ] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error

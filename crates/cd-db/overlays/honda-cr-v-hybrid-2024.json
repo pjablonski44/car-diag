@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "id": "honda-cr-v-hybrid-2024",
+  "vehicle": {
+    "make": "Honda",
+    "model": "CR-V Hybrid",
+    "year": 2024,
+    "engine": "Hybrid; engine variant unverified"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb MY2024 Honda CR-V Hybrid command support: https://github.com/OBDb/Honda-CR-V-Hybrid/blob/675b7b9875e63e6c1587a4272cc64eb3c060ec21/tests/test_cases/2024/command_support.yaml. Market, engine variant and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "engine",
+      "name": "Engine ECU",
+      "bus": "hs-can",
+      "request_id": 416944369,
+      "response_id": 417001744,
+      "can_29bit": true,
+      "dids": [
+        {
+          "did": 9745,
+          "description": "Air/gas ratio",
+          "hints": ["This is the reported air/gas ratio, not the commanded equivalence ratio."],
+          "source": "OBDb MY2024 capture: https://github.com/OBDb/Honda-CR-V-Hybrid/blob/675b7b9875e63e6c1587a4272cc64eb3c060ec21/tests/test_cases/2024/commands/DA10.10.222611.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Air/gas ratio", "unit": "ratio", "offset": 8, "width": 2, "scale": 0.00044861524376287477, "bias": 0}
+          ]
+        },
+        {
+          "did": 9824,
+          "description": "Odometer and time since engine start",
+          "hints": ["Time since engine start is not vehicle trip duration."],
+          "source": "OBDb MY2024 capture: https://github.com/OBDb/Honda-CR-V-Hybrid/blob/675b7b9875e63e6c1587a4272cc64eb3c060ec21/tests/test_cases/2024/commands/DA10.10.222660.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Odometer", "unit": "km", "offset": 43, "width": 3, "scale": 1, "bias": 0},
+            {"label": "Time since engine start", "unit": "s", "offset": 46, "width": 2, "scale": 1, "bias": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}
