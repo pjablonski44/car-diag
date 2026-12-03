@@ -498,6 +498,46 @@ mod tests {
     }
 
     #[test]
+    fn ford_eu_transit_diesels_overlap_in_2016() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (model, generation) in [
+            ("Transit", "7. Generation"),
+            ("Transit Custom", "1. Generation"),
+        ] {
+            let entry = catalog
+                .entries
+                .iter()
+                .find(|entry| {
+                    entry.model == model
+                        && entry.generation == generation
+                        && entry.markets == [Market::Eu]
+                        && entry.fuel == Fuel::Diesel
+                })
+                .unwrap();
+            let engines = entry.engines.as_ref().unwrap();
+            let mut outputs: Vec<_> = engines
+                .iter()
+                .filter(|engine| {
+                    engine.displacement_l == Some(2.2)
+                        && (engine.years.start..=engine.years.end).contains(&2016)
+                })
+                .map(|engine| engine.power_kw.unwrap())
+                .collect();
+            outputs.sort_by(f64::total_cmp);
+            assert_eq!(outputs, [74.0, 92.0, 114.0], "{model}");
+            assert!(engines.iter().any(|engine| {
+                engine.displacement_l == Some(2.0)
+                    && (engine.years.start..=engine.years.end).contains(&2016)
+            }));
+            assert!(engines
+                .iter()
+                .filter(|engine| engine.displacement_l == Some(2.2))
+                .all(|engine| engine.years.end == 2016));
+        }
+    }
+
+    #[test]
     fn ford_powertrain_variants_cover_every_catalog_year() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/ford.json");
         let catalog = Catalog::load(path).unwrap();
