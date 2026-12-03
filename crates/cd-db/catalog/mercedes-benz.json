@@ -2031,6 +2031,24 @@
     {
       "model": "E-Class",
       "generation": "212/207 series",
+      "years": {"start": 2011, "end": 2016},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 3.0, "fuel": "diesel", "years": {"start": 2011, "end": 2013}, "source": [{"url": "https://www.epa.gov/enforcement/daimler-ag-and-mercedes-benz-usa-llc-clean-air-act-civil-settlement", "note": "US settlement EMC 7 and 8 document the 2011–2013 E350 diesel."}, {"url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/brochures/2012-E-Class-Sedan-Wagon.pdf", "note": "Mercedes-Benz USA specifies a 3.0 L BlueTEC V6 for the E350 sedan."}]},
+        {"displacement_l": 2.1, "fuel": "diesel", "years": {"start": 2014, "end": 2016}, "source": [{"url": "https://www.epa.gov/enforcement/daimler-ag-and-mercedes-benz-usa-llc-clean-air-act-civil-settlement", "note": "The covered US four-cylinder E-Class diesels include 2014–2016."}, {"url": "https://media.mbusa.com/releases/release-96e66659f0364d36b57e76c3d7bac688-2014-e250-bluetec-sedan-gets-45-mpg-epa-highway-rating", "note": "Mercedes-Benz USA documents the 2014 E250 BlueTEC 2.1 L four-cylinder."}, {"url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/brochures/MY16_E_Sedan_Wagon.pdf", "note": "Mercedes-Benz USA still lists the 2.1 L E250 BlueTEC for 2016."}]}
+      ],
+      "source": [
+        {"url": "https://www.epa.gov/enforcement/daimler-ag-and-mercedes-benz-usa-llc-clean-air-act-civil-settlement", "note": "US settlement EMC 7 and 8 document the 2011–2013 E350 diesel."},
+        {"url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/brochures/2012-E-Class-Sedan-Wagon.pdf", "note": "Mercedes-Benz USA specifies a 3.0 L BlueTEC V6 for the E350 sedan."},
+        {"url": "https://www.epa.gov/enforcement/daimler-ag-and-mercedes-benz-usa-llc-clean-air-act-civil-settlement", "note": "The covered US four-cylinder E-Class diesels include 2014–2016."},
+        {"url": "https://media.mbusa.com/releases/release-96e66659f0364d36b57e76c3d7bac688-2014-e250-bluetec-sedan-gets-45-mpg-epa-highway-rating", "note": "Mercedes-Benz USA documents the 2014 E250 BlueTEC 2.1 L four-cylinder."},
+        {"url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/brochures/MY16_E_Sedan_Wagon.pdf", "note": "Mercedes-Benz USA still lists the 2.1 L E250 BlueTEC for 2016."}
+      ]
+    },
+    {
+      "model": "E-Class",
+      "generation": "212/207 series",
       "years": {"start": 2010, "end": 2017},
       "markets": ["us"],
       "fuel": "petrol",
@@ -2663,15 +2681,21 @@
     {
       "model": "GL-Class",
       "generation": "X164",
-      "years": {"start": 2007, "end": 2008},
+      "years": {"start": 2007, "end": 2012},
       "markets": ["us"],
       "fuel": "diesel",
       "engines": [
-        {"displacement_l": 3.0, "fuel": "diesel", "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23945.shtml", "note": "EPA model year 2007 GL320 CDI 4matic lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24673.shtml", "note": "EPA model year 2008 GL320 CDI 4matic lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"displacement_l": 3.0, "fuel": "diesel", "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23945.shtml", "note": "EPA model year 2007 GL320 CDI 4matic lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24673.shtml", "note": "EPA model year 2008 GL320 CDI 4matic lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.0, "fuel": "diesel", "years": {"start": 2009, "end": 2009}, "source": [{"url": "https://www.motortrend.com/reviews/2009-mercedes-benz-ml320-gl320-r320-bluetec-diesel", "note": "The contemporary US launch coverage documents all three 2009 320 BlueTEC models and their 3.0 L diesel V6."}, {"url": "https://www.epa.gov/enforcement/daimler-ag-and-mercedes-benz-usa-llc-clean-air-act-civil-settlement", "note": "The US settlement lists the 2009 320 BlueTEC diesel models."}]},
+        {"displacement_l": 3.0, "fuel": "diesel", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/brochures/2012_GL_SUV.pdf", "note": "Mercedes-Benz USA identifies the GL350 BlueTEC as the 3.0 L diesel V6."}, {"url": "https://www.epa.gov/enforcement/daimler-ag-and-mercedes-benz-usa-llc-clean-air-act-civil-settlement", "note": "US model-year evidence documents the GL350 BlueTEC for 2010–2012."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GL320 CDI 4matic)."},
-        {"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLS", "note": "US nameplate and series history."}
+        {"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLS", "note": "US nameplate and series history."},
+        {"url": "https://www.motortrend.com/reviews/2009-mercedes-benz-ml320-gl320-r320-bluetec-diesel", "note": "The contemporary US launch coverage documents all three 2009 320 BlueTEC models and their 3.0 L diesel V6."},
+        {"url": "https://www.epa.gov/enforcement/daimler-ag-and-mercedes-benz-usa-llc-clean-air-act-civil-settlement", "note": "The US settlement lists the 2009 320 BlueTEC diesel models."},
+        {"url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/brochures/2012_GL_SUV.pdf", "note": "Mercedes-Benz USA identifies the GL350 BlueTEC as the 3.0 L diesel V6."},
+        {"url": "https://www.epa.gov/enforcement/daimler-ag-and-mercedes-benz-usa-llc-clean-air-act-civil-settlement", "note": "US model-year evidence documents the GL350 BlueTEC for 2010–2012."}
       ]
     },
     {
@@ -2687,6 +2711,20 @@
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. GL450 4matic, GL550 4matic)."},
         {"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLS", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "GL-Class",
+      "generation": "X166",
+      "years": {"start": 2013, "end": 2016},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 3.0, "fuel": "diesel", "years": {"start": 2013, "end": 2016}, "source": [{"url": "https://www.epa.gov/enforcement/daimler-ag-and-mercedes-benz-usa-llc-clean-air-act-civil-settlement", "note": "US settlement EMC 4 documents 2013–2016 GL350 diesel vehicles."}, {"url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/brochures/15-GL-Class.pdf", "note": "The US GL350 BlueTEC brochure specifies a 3.0 L turbo diesel V6."}]}
+      ],
+      "source": [
+        {"url": "https://www.epa.gov/enforcement/daimler-ag-and-mercedes-benz-usa-llc-clean-air-act-civil-settlement", "note": "US settlement EMC 4 documents 2013–2016 GL350 diesel vehicles."},
+        {"url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/brochures/15-GL-Class.pdf", "note": "The US GL350 BlueTEC brochure specifies a 3.0 L turbo diesel V6."}
       ]
     },
     {
@@ -3601,15 +3639,21 @@
     {
       "model": "M-Class",
       "generation": "W164",
-      "years": {"start": 2007, "end": 2008},
+      "years": {"start": 2007, "end": 2011},
       "markets": ["us"],
       "fuel": "diesel",
       "engines": [
-        {"displacement_l": 3.0, "fuel": "diesel", "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23914.shtml", "note": "EPA model year 2007 ML320 CDI 4matic lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24675.shtml", "note": "EPA model year 2008 ML320 CDI 4matic lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"displacement_l": 3.0, "fuel": "diesel", "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23914.shtml", "note": "EPA model year 2007 ML320 CDI 4matic lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24675.shtml", "note": "EPA model year 2008 ML320 CDI 4matic lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.0, "fuel": "diesel", "years": {"start": 2009, "end": 2009}, "source": [{"url": "https://www.motortrend.com/reviews/2009-mercedes-benz-ml320-gl320-r320-bluetec-diesel", "note": "The contemporary US launch coverage documents all three 2009 320 BlueTEC models and their 3.0 L diesel V6."}, {"url": "https://www.epa.gov/enforcement/daimler-ag-and-mercedes-benz-usa-llc-clean-air-act-civil-settlement", "note": "The US settlement lists the 2009 320 BlueTEC diesel models."}]},
+        {"displacement_l": 3.0, "fuel": "diesel", "years": {"start": 2010, "end": 2011}, "source": [{"url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/brochures/2011-M-Class.pdf", "note": "Mercedes-Benz USA identifies the ML350 BlueTEC as the 3.0 L diesel V6."}, {"url": "https://www.auto-brochures.com/makes/Mercedes_Benz/M-Class/Mercedes%20Benz_US%20M-Class_2010.pdf", "note": "US model-year evidence documents the ML350 BlueTEC for 2010–2011."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ML320 CDI 4matic)."},
-        {"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLE", "note": "US nameplate and series history."}
+        {"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLE", "note": "US nameplate and series history."},
+        {"url": "https://www.motortrend.com/reviews/2009-mercedes-benz-ml320-gl320-r320-bluetec-diesel", "note": "The contemporary US launch coverage documents all three 2009 320 BlueTEC models and their 3.0 L diesel V6."},
+        {"url": "https://www.epa.gov/enforcement/daimler-ag-and-mercedes-benz-usa-llc-clean-air-act-civil-settlement", "note": "The US settlement lists the 2009 320 BlueTEC diesel models."},
+        {"url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/brochures/2011-M-Class.pdf", "note": "Mercedes-Benz USA identifies the ML350 BlueTEC as the 3.0 L diesel V6."},
+        {"url": "https://www.auto-brochures.com/makes/Mercedes_Benz/M-Class/Mercedes%20Benz_US%20M-Class_2010.pdf", "note": "US model-year evidence documents the ML350 BlueTEC for 2010–2011."}
       ]
     },
     {
@@ -3660,15 +3704,19 @@
     {
       "model": "M-Class",
       "generation": "W166",
-      "years": {"start": 2015, "end": 2015},
+      "years": {"start": 2012, "end": 2015},
       "markets": ["us"],
       "fuel": "diesel",
       "engines": [
+        {"displacement_l": 3.0, "power_kw": 179.0, "fuel": "diesel", "years": {"start": 2012, "end": 2014}, "source": [{"url": "https://www.epa.gov/enforcement/daimler-ag-and-mercedes-benz-usa-llc-clean-air-act-civil-settlement", "note": "US settlement EMC 4 documents the 2012–2014 ML350 diesel."}, {"url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/brochures/2012-M-Class.pdf", "note": "The US 2012 M-Class brochure specifies a 3.0 L 240 hp BlueTEC V6."}, {"url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/brochures/2014-M-Class.pdf", "note": "The US 2014 brochure still lists the 240 hp 3.0 L diesel."}]},
         {"displacement_l": 2.1, "fuel": "diesel", "years": {"start": 2015, "end": 2015}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/35894.shtml", "note": "EPA model year 2015 ML250 Bluetec 4matic lists 2.1 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. ML250 Bluetec 4matic)."},
-        {"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLE", "note": "US nameplate and series history."}
+        {"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLE", "note": "US nameplate and series history."},
+        {"url": "https://www.epa.gov/enforcement/daimler-ag-and-mercedes-benz-usa-llc-clean-air-act-civil-settlement", "note": "US settlement EMC 4 documents the 2012–2014 ML350 diesel."},
+        {"url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/brochures/2012-M-Class.pdf", "note": "The US 2012 M-Class brochure specifies a 3.0 L 240 hp BlueTEC V6."},
+        {"url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/brochures/2014-M-Class.pdf", "note": "The US 2014 brochure still lists the 240 hp 3.0 L diesel."}
       ]
     },
     {
@@ -3827,15 +3875,21 @@
     {
       "model": "R-Class",
       "generation": "251 series",
-      "years": {"start": 2007, "end": 2008},
+      "years": {"start": 2007, "end": 2012},
       "markets": ["us"],
       "fuel": "diesel",
       "engines": [
-        {"displacement_l": 3.0, "fuel": "diesel", "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23915.shtml", "note": "EPA model year 2007 R320 CDI 4matic lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24679.shtml", "note": "EPA model year 2008 R320 CDI 4matic lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]}
+        {"displacement_l": 3.0, "fuel": "diesel", "years": {"start": 2007, "end": 2008}, "source": [{"url": "https://www.fueleconomy.gov/feg/noframes/23915.shtml", "note": "EPA model year 2007 R320 CDI 4matic lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/noframes/24679.shtml", "note": "EPA model year 2008 R320 CDI 4matic lists 3 L displacement."}, {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA downloadable vehicle file supplies annual US model-year specifications across the range."}]},
+        {"displacement_l": 3.0, "fuel": "diesel", "years": {"start": 2009, "end": 2009}, "source": [{"url": "https://www.motortrend.com/reviews/2009-mercedes-benz-ml320-gl320-r320-bluetec-diesel", "note": "The contemporary US launch coverage documents all three 2009 320 BlueTEC models and their 3.0 L diesel V6."}, {"url": "https://www.epa.gov/enforcement/daimler-ag-and-mercedes-benz-usa-llc-clean-air-act-civil-settlement", "note": "The US settlement lists the 2009 320 BlueTEC diesel models."}]},
+        {"displacement_l": 3.0, "fuel": "diesel", "years": {"start": 2010, "end": 2012}, "source": [{"url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/brochures/2011-R-Class.pdf", "note": "Mercedes-Benz USA identifies the R350 BlueTEC as the 3.0 L diesel V6."}, {"url": "https://www.epa.gov/enforcement/daimler-ag-and-mercedes-benz-usa-llc-clean-air-act-civil-settlement", "note": "US model-year evidence documents the R350 BlueTEC for 2010–2012."}]}
       ],
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. R320 CDI 4matic)."},
-        {"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_R-Class", "note": "US nameplate and series history."}
+        {"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_R-Class", "note": "US nameplate and series history."},
+        {"url": "https://www.motortrend.com/reviews/2009-mercedes-benz-ml320-gl320-r320-bluetec-diesel", "note": "The contemporary US launch coverage documents all three 2009 320 BlueTEC models and their 3.0 L diesel V6."},
+        {"url": "https://www.epa.gov/enforcement/daimler-ag-and-mercedes-benz-usa-llc-clean-air-act-civil-settlement", "note": "The US settlement lists the 2009 320 BlueTEC diesel models."},
+        {"url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/brochures/2011-R-Class.pdf", "note": "Mercedes-Benz USA identifies the R350 BlueTEC as the 3.0 L diesel V6."},
+        {"url": "https://www.epa.gov/enforcement/daimler-ag-and-mercedes-benz-usa-llc-clean-air-act-civil-settlement", "note": "US model-year evidence documents the R350 BlueTEC for 2010–2012."}
       ]
     },
     {
@@ -4096,6 +4150,20 @@
       "source": [
         {"url": "https://www.fueleconomy.gov/feg/download.shtml", "note": "EPA US model-year and fuel records (e.g. S350, S430, S430 4matic)."},
         {"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class", "note": "US nameplate and series history."}
+      ]
+    },
+    {
+      "model": "S-Class",
+      "generation": "W221",
+      "years": {"start": 2012, "end": 2013},
+      "markets": ["us"],
+      "fuel": "diesel",
+      "engines": [
+        {"displacement_l": 3.0, "fuel": "diesel", "years": {"start": 2012, "end": 2013}, "source": [{"url": "https://www.epa.gov/enforcement/daimler-ag-and-mercedes-benz-usa-llc-clean-air-act-civil-settlement", "note": "US settlement EMC 6 identifies 2012–2013 S350 diesels."}, {"url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/brochures/2013-S-Class.pdf", "note": "Mercedes-Benz USA identifies the S350 BlueTEC as a 3.0 L turbodiesel V6."}]}
+      ],
+      "source": [
+        {"url": "https://www.epa.gov/enforcement/daimler-ag-and-mercedes-benz-usa-llc-clean-air-act-civil-settlement", "note": "US settlement EMC 6 identifies 2012–2013 S350 diesels."},
+        {"url": "https://www.mbusa.com/vcm/MB/DigitalAssets/pdfmb/brochures/2013-S-Class.pdf", "note": "Mercedes-Benz USA identifies the S350 BlueTEC as a 3.0 L turbodiesel V6."}
       ]
     },
     {

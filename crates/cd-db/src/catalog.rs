@@ -1657,6 +1657,43 @@ mod tests {
     }
 
     #[test]
+    fn mercedes_benz_us_diesel_ranges_follow_brochures_and_settlement() {
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/mercedes-benz.json");
+        let catalog = Catalog::load(path).unwrap();
+        for (model, generation, first, last, litres) in [
+            ("GL-Class", "X164", 2007, 2012, 3.0),
+            ("GL-Class", "X166", 2013, 2016, 3.0),
+            ("M-Class", "W164", 2007, 2011, 3.0),
+            ("M-Class", "W166", 2012, 2014, 3.0),
+            ("M-Class", "W166", 2015, 2015, 2.1),
+            ("R-Class", "251 series", 2007, 2012, 3.0),
+            ("E-Class", "212/207 series", 2011, 2013, 3.0),
+            ("E-Class", "212/207 series", 2014, 2016, 2.1),
+            ("S-Class", "W221", 2012, 2013, 3.0),
+        ] {
+            let entry = catalog
+                .entries
+                .iter()
+                .find(|entry| {
+                    entry.markets == [Market::Us]
+                        && entry.model == model
+                        && entry.generation == generation
+                        && entry.fuel == Fuel::Diesel
+                })
+                .unwrap();
+            for year in first..=last {
+                assert!(
+                    entry.engines.iter().flatten().any(|engine| {
+                        engine.displacement_l == Some(litres)
+                            && (engine.years.start..=engine.years.end).contains(&year)
+                    }),
+                    "{model} {generation} {year}"
+                );
+            }
+        }
+    }
+
+    #[test]
     fn mercedes_benz_engine_variants_preserve_sourced_years_and_outputs() {
         let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("catalog/mercedes-benz.json");
         let catalog = Catalog::load(path).unwrap();
