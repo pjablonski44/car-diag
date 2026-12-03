@@ -45,6 +45,7 @@ Keep distinct sourced power or displacement variants separate. Overlapping year 
 | 9 | BMW | [JSON](../crates/cd-db/catalog/bmw.json) | [Gaps](vehicles/bmw-gaps.md) |
 | 10 | Mercedes-Benz | [JSON](../crates/cd-db/catalog/mercedes-benz.json) | [Gaps](vehicles/mercedes-benz-gaps.md) |
 | 11 | Tesla | [JSON](../crates/cd-db/catalog/tesla.json) | [Gaps](vehicles/tesla-gaps.md) |
+| 12 | Audi | [JSON](../crates/cd-db/catalog/audi.json) | [Gaps](vehicles/audi-gaps.md) |
 
 ## 3. Add and verify functions model by model
 
