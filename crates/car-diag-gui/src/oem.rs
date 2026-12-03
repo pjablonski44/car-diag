@@ -681,6 +681,22 @@ mod tests {
                 " V",
                 13.5,
             ),
+            (
+                "bmw-i3-2021",
+                "battery",
+                0xdd68,
+                "High-voltage battery voltage: ",
+                " V",
+                360.0,
+            ),
+            (
+                "bmw-i3-2021",
+                "battery",
+                0xddbc,
+                "High-voltage battery state of charge: ",
+                " %",
+                65.0,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,

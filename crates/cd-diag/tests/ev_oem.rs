@@ -54,6 +54,7 @@ const ENCORE: &str = "buick-encore-2021";
 const V60: &str = "volvo-v60-2015";
 const CR_V_HYBRID: &str = "honda-cr-v-hybrid-2024";
 const FIAT_500E: &str = "fiat-500e-2022";
+const BMW_I3: &str = "bmw-i3-2021";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -808,6 +809,56 @@ fn fiat_500e_decodes_pinned_2022_29_bit_bcm_replies() {
     }
 }
 
+#[test]
+fn i3_decodes_pinned_2021_extended_address_battery_replies() {
+    let addresses = (0x6f1, 0x607);
+    let overlay = load_overlay(BMW_I3, true).unwrap();
+    let (target, _) = read_target(&overlay, "battery", 0xdd68, true).unwrap();
+    assert!(!target.addressing.can_29bit);
+    assert_eq!(target.addressing.extended_address, Some([0x07, 0xf1]));
+
+    for (response, volts) in [
+        (&b"607F10562DD6880E1\r>"[..], 329.93),
+        (&b"607F10562DD689D24\r>"[..], 402.28),
+    ] {
+        assert_capture(
+            BMW_I3,
+            "battery",
+            addresses,
+            0xdd68,
+            response,
+            &[("High-voltage battery voltage", volts, "V")],
+        );
+    }
+    for (response, soc, max, min) in [
+        (
+            &b"607F1100962DDBC00EE\r607F12103A20069FFFF\r>"[..],
+            23.8,
+            93.0,
+            10.5,
+        ),
+        (
+            &b"607F1100962DDBC011B\r607F1210385006EFFFF\r>"[..],
+            28.3,
+            90.1,
+            11.0,
+        ),
+    ] {
+        assert_capture(
+            BMW_I3,
+            "battery",
+            addresses,
+            0xddbc,
+            response,
+            &[
+                ("High-voltage battery state of charge", soc, "%"),
+                ("Reported maximum state of charge", max, "%"),
+                ("Reported minimum state of charge", min, "%"),
+            ],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -867,6 +918,7 @@ fn capture_backed_overlays_reject_live_use_at_lookup_and_target_selection() {
         V60,
         CR_V_HYBRID,
         FIAT_500E,
+        BMW_I3,
     ] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error

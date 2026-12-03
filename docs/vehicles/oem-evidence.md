@@ -63,7 +63,7 @@ Same order as the [catalog ranking](brands.md). **Definitions** means a public m
 | 6 | Hyundai | Definitions: [IONIQ 5](https://github.com/OBDb/Hyundai-IONIQ-5); E-GMP battery telemetry is a follow-up candidate, not proof for facelift/CAN FD variants. |
 | 7 | Kia | Definitions: [EV6](https://github.com/OBDb/Kia-EV6); check build, battery revision and gateway independently of IONIQ 5. |
 | 8 | Nissan | Definitions: [LEAF](https://github.com/OBDb/nissan-LEAF), with both `0x21` and `0x22` entries; identify service and pack generation before choosing a read. |
-| 9 | BMW | Definitions: [i3](https://github.com/OBDb/bmw-i3) plus [BMW AOS](https://aos.bmwgroup.com/); do not infer current-platform routing from i3. |
+| 9 | BMW | Model-year captures: [2021 i3](#2021-bmw-i3); simulator-only. Use [BMW AOS](https://aos.bmwgroup.com/) for exact-build service information; do not infer routing for other models. |
 | 10 | Mercedes-Benz | Definitions: [EQB](https://github.com/OBDb/Mercedes-Benz-EQB); use exact-build XENTRY information to check transport and access. |
 | 11 | Tesla | Limited: [Model 3 OEM manual](https://service.tesla.com/docs/Model3/ServiceManual/en-us/) and [opendbc](https://github.com/commaai/opendbc); passive messages and service screens are not a public UDS decoder. |
 | 12 | Audi | Definitions: [Q4 e-tron](https://github.com/OBDb/audi-Q4-e-tron); validate Audi ECU/revision even where signals match VW MEB. |
@@ -296,6 +296,15 @@ The [MY2022 command support](https://github.com/OBDb/FIAT-500e/blob/90f3842ed505
 
 - **CLI:** `car-diag-cli --sim uds read 1004 --overlay fiat-500e-2022 --ecu bcm`.
 - **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `fiat-500e-2022`, `bcm`, and `1004`.
+
+### 2021 BMW i3
+
+The [2021 BMW i3 overlay](../../crates/cd-db/overlays/bmw-i3-2021.json) uses only UDS `0x22` reads from the high-voltage battery ECU over 11-bit physical CAN `0x6F1 → 0x607` with ISO-TP extended addressing: target byte `0x07` on requests and flow control, `0xF1` on replies. The [pinned OBDb signalset](https://github.com/OBDb/BMW-i3/blob/90fabdb2792a26aa5d81743b61498950e79de891/signalsets/v3/default.json) supplies the target byte and field layouts; the captured replies show the response byte. DID `DD68` reports pack voltage (one unsigned big-endian word ÷ 100 V); DID `DDBC` reports state of charge and the ECU-reported maximum and minimum (three successive unsigned big-endian words ÷ 10 %). These values are not charge setpoints.
+
+[MY2021 command support](https://github.com/OBDb/BMW-i3/blob/90fabdb2792a26aa5d81743b61498950e79de891/tests/test_cases/2021/command_support.yaml) lists both reads. Tests replay single-frame voltage and multi-frame charge replies. The sources do not establish market, trim, exact battery or powertrain variant (including range-extender applicability), ECU software, bitrate, or diagnostic-port access. This does not establish compatibility with the i3s, the X5, or other model years. Live use is blocked, no hardware was tested, and no writes were added.
+
+- **CLI:** `car-diag-cli --sim uds read DD68 --overlay bmw-i3-2021 --ecu battery`; use `DDBC` for state of charge.
+- **GUI:** Connect in simulator mode, open **OEM diagnostics**, expand **Advanced: overlay, DID and direct address**, then choose `bmw-i3-2021`, `battery`, and `DD68` or `DDBC`.
 
 [toyota-tech]: https://www.toyota-tech.eu/repair
 [lexus-tech]: https://www.lexus-tech.eu/repair
