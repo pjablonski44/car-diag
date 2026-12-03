@@ -390,6 +390,8 @@ impl Vehicle {
             (PCM, "0902") => [b"\x49\x02\x01".as_slice(), self.vin().as_bytes()].concat(),
             (PCM, "22F190") if self.fault == Some(Fault::ResponsePending) => vec![0x7f, 0x22, 0x78],
             (PCM, "22F190") => [b"\x62\xf1\x90".as_slice(), self.vin().as_bytes()].concat(),
+            (PCM, "220005") => vec![0x62, 0, 5, 128 + (t / 8) as u8],
+            (PCM, "2210E7") => vec![0x62, 0x10, 0xe7, 133],
             (PCM, "22E100") => vec![0x62, 0xe1, 0x00, 128],
             (TCM, "22E110") => vec![0x62, 0xe1, 0x10, 0x04, 0xe2],
             (TCM, "22E111") => vec![0x62, 0xe1, 0x11, 0, 75],

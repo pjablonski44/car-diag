@@ -11,6 +11,7 @@ const EQB: &str = "mercedes-benz-eqb-2024";
 const LEAF: &str = "nissan-leaf-2022";
 const ZOE: &str = "renault-zoe-2017";
 const CORSA: &str = "opel-corsa-e-2020";
+const OUTBACK: &str = "subaru-outback-2013";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -294,6 +295,27 @@ fn corsa_e_decodes_pinned_2020_battery_replies() {
     }
 }
 
+#[test]
+fn outback_decodes_pinned_2013_engine_replies() {
+    let coolant = "Coolant temperature";
+    let oil = "Engine oil temperature";
+    for (did, response, label, value) in [
+        (0x0005, &b"7E8046200052C\r>"[..], coolant, 4.0),
+        (0x0005, &b"7E80462000580\r>"[..], coolant, 88.0),
+        (0x10e7, &b"7E8 04 62 10 E7 65 \r>"[..], oil, 61.0),
+        (0x10e7, &b"7E8046210E78A\r>"[..], oil, 98.0),
+    ] {
+        assert_capture(
+            OUTBACK,
+            "engine",
+            (0x7e0, 0x7e8),
+            did,
+            response,
+            &[(label, value, "°C")],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -328,8 +350,8 @@ fn assert_capture(
 }
 
 #[test]
-fn ev_overlays_reject_live_use_at_lookup_and_target_selection() {
-    for selector in [IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF, ZOE, CORSA] {
+fn capture_backed_overlays_reject_live_use_at_lookup_and_target_selection() {
+    for selector in [IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF, ZOE, CORSA, OUTBACK] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error
             .to_string()

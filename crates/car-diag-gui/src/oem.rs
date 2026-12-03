@@ -467,7 +467,7 @@ mod tests {
     use egui_kittest::{kittest::Queryable, Harness};
 
     #[test]
-    fn ev_overlays_show_decoded_readings_in_simulation() {
+    fn capture_backed_overlays_show_decoded_readings_in_simulation() {
         let mut adapter = Adapter::new(
             cd_sim::Vehicle::default().transport(),
             Duration::from_millis(250),
@@ -524,6 +524,14 @@ mod tests {
                 "Calibrated state of charge: ",
                 " %",
                 58.5,
+            ),
+            (
+                "subaru-outback-2013",
+                "engine",
+                0x10e7,
+                "Engine oil temperature: ",
+                " °C",
+                93.0,
             ),
         ] {
             let (rows, result) = execute(
