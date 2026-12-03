@@ -549,6 +549,14 @@ mod tests {
                 " rpm",
                 2400.0,
             ),
+            (
+                "gmc-sierra-1500-2022",
+                "bcm",
+                0x5005,
+                "Front left tire pressure: ",
+                " kPa",
+                225.0,
+            ),
         ] {
             let (rows, result) = execute(
                 &mut adapter,

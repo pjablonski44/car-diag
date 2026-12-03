@@ -14,6 +14,7 @@ const CORSA: &str = "opel-corsa-e-2020";
 const OUTBACK: &str = "subaru-outback-2013";
 const CX5: &str = "mazda-cx5-2022";
 const WRANGLER: &str = "jeep-wrangler-2020";
+const SIERRA: &str = "gmc-sierra-1500-2022";
 
 const PACK_CAPTURE: &[u8] = b"7EC103E620101EFFBE7\r\
 7EC21EF1A0000000000\r\
@@ -360,6 +361,45 @@ fn wrangler_decodes_pinned_2020_engine_replies() {
     }
 }
 
+#[test]
+fn sierra_decodes_pinned_2022_tire_pressure_replies() {
+    for (did, response, label, value) in [
+        (
+            0x5005,
+            &b"641056250050D3C\r>"[..],
+            "Front left tire pressure",
+            211.75,
+        ),
+        (
+            0x5006,
+            &b"641056250060D68\r>"[..],
+            "Front right tire pressure",
+            214.5,
+        ),
+        (
+            0x5007,
+            &b"641056250070DC0\r>"[..],
+            "Rear right tire pressure",
+            220.0,
+        ),
+        (
+            0x5008,
+            &b"641056250080D94\r>"[..],
+            "Rear left tire pressure",
+            217.25,
+        ),
+    ] {
+        assert_capture(
+            SIERRA,
+            "bcm",
+            (0x241, 0x641),
+            did,
+            response,
+            &[(label, value, "kPa")],
+        );
+    }
+}
+
 fn assert_capture(
     selector: &str,
     ecu: &str,
@@ -396,7 +436,7 @@ fn assert_capture(
 #[test]
 fn capture_backed_overlays_reject_live_use_at_lookup_and_target_selection() {
     for selector in [
-        IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF, ZOE, CORSA, OUTBACK, CX5, WRANGLER,
+        IONIQ5, BOLT, MACH_E, EV6, EQB, LEAF, ZOE, CORSA, OUTBACK, CX5, WRANGLER, SIERRA,
     ] {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error

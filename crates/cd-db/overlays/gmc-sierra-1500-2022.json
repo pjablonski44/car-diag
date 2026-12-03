@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "gmc-sierra-1500-2022",
+  "vehicle": {
+    "make": "GMC",
+    "model": "Sierra 1500",
+    "year": 2022,
+    "engine": "Engine variant unverified"
+  },
+  "simulator_only": true,
+  "verified": false,
+  "source": "OBDb MY2022 GMC Sierra 1500 captures: https://github.com/OBDb/gmc-Sierra-1500/tree/32b1ca10276c5569c649cad704be31eb324a1f30/tests/test_cases/2022. Market, trim, engine variant and ECU software are unverified.",
+  "ecus": [
+    {
+      "id": "bcm",
+      "name": "Body control module",
+      "bus": "hs-can",
+      "request_id": 577,
+      "response_id": 1601,
+      "dids": [
+        {
+          "did": 20485,
+          "description": "Front left tire pressure",
+          "hints": ["This is the body control module's reported pressure; follow the vehicle placard for target pressure."],
+          "source": "OBDb MY2022 capture: https://github.com/OBDb/gmc-Sierra-1500/blob/32b1ca10276c5569c649cad704be31eb324a1f30/tests/test_cases/2022/commands/241.641.225005.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Front left tire pressure", "unit": "kPa", "offset": 0, "width": 2, "scale": 0.0625, "bias": 0}
+          ]
+        },
+        {
+          "did": 20486,
+          "description": "Front right tire pressure",
+          "hints": ["This is the body control module's reported pressure; follow the vehicle placard for target pressure."],
+          "source": "OBDb MY2022 capture: https://github.com/OBDb/gmc-Sierra-1500/blob/32b1ca10276c5569c649cad704be31eb324a1f30/tests/test_cases/2022/commands/241.641.225006.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Front right tire pressure", "unit": "kPa", "offset": 0, "width": 2, "scale": 0.0625, "bias": 0}
+          ]
+        },
+        {
+          "did": 20487,
+          "description": "Rear right tire pressure",
+          "hints": ["This is the body control module's reported pressure; follow the vehicle placard for target pressure."],
+          "source": "OBDb MY2022 capture: https://github.com/OBDb/gmc-Sierra-1500/blob/32b1ca10276c5569c649cad704be31eb324a1f30/tests/test_cases/2022/commands/241.641.225007.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Rear right tire pressure", "unit": "kPa", "offset": 0, "width": 2, "scale": 0.0625, "bias": 0}
+          ]
+        },
+        {
+          "did": 20488,
+          "description": "Rear left tire pressure",
+          "hints": ["This is the body control module's reported pressure; follow the vehicle placard for target pressure."],
+          "source": "OBDb MY2022 capture: https://github.com/OBDb/gmc-Sierra-1500/blob/32b1ca10276c5569c649cad704be31eb324a1f30/tests/test_cases/2022/commands/241.641.225008.yaml",
+          "verified": false,
+          "fields": [
+            {"label": "Rear left tire pressure", "unit": "kPa", "offset": 0, "width": 2, "scale": 0.0625, "bias": 0}
+          ]
+        }
+      ]
+    }
+  ]
+}
