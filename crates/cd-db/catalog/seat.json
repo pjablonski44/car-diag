@@ -764,28 +764,32 @@
     {
       "model": "Mii",
       "generation": "AA",
-      "years": {"start": 2020, "end": 2021},
+      "years": {"start": 2019, "end": 2021},
       "markets": ["eu"],
       "fuel": "electric",
       "source": [
+        {"url": "https://observatorio.electrips.es/modelo/seat--mii-electric", "note": "ElecTrips reports 30 Spanish Mii electric registrations in 2019 from DGT microdata."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/mii-electric/", "note": "ADAC documents the German-market Mii electric at the start of 2020."},
         {"url": "https://www.goingelectric.de/zulassungszahlen/seat-mii-electric/2021/", "note": "GoingElectric records 2021 German Mii electric registrations."},
         {"url": "https://annualreport2021.volkswagenag.com/divisions/seat.html", "note": "Volkswagen Group reports Mii production in both 2020 and 2021."}
       ],
       "engines": [
-        {"fuel": "electric", "power_kw": 61, "years": {"start": 2020, "end": 2021}, "source": [{"url": "https://www.seat.com/company/news/cars/mii-electric-unveil", "note": "SEAT specifies 61 kW peak traction power for the Mii electric."}]}
+        {"fuel": "electric", "power_kw": 61, "years": {"start": 2019, "end": 2021}, "source": [{"url": "https://mundoseat.seat.com/mediacenter_netstor/seat-media-center/global_site/img/PressKits/Mii-Electric/SEAT-Mii-electric-making-electrification-affordable.pdf", "note": "SEAT’s November 2019 press kit specifies 61 kW peak traction power."}, {"url": "https://observatorio.electrips.es/modelo/seat--mii-electric", "note": "DGT-based registration data confirms Spanish availability in 2019, independently of the introduction announcement."}]}
       ]
     },
     {
       "model": "Mii",
       "generation": "AA",
-      "years": {"start": 2012, "end": 2019},
+      "years": {"start": 2011, "end": 2019},
       "markets": ["eu"],
       "fuel": "petrol",
       "source": [
+        {"url": "https://www.europapress.es/motor/coches-00640/noticia-seat-inicia-comercializacion-espana-nuevo-urbano-mii-20111116132713.html", "note": "Europa Press reported the start of Spanish retail sales in November 2011."},
         {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/mii/aa/", "note": "ADAC German-market series and dated fuel-variant listings."}
       ],
       "engines": [
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 44, "years": {"start": 2011, "end": 2011}, "source": [{"url": "https://www.km77.com/coches/seat/mii/2012/3-puertas/style/mii-10-12v-e-ecomotive-60-cv-style/datos", "note": "km77 lists the Spanish 2011 three-door Mii with 999 cc and 44 kW."}]},
+        {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 55, "years": {"start": 2011, "end": 2011}, "source": [{"url": "https://www.km77.com/coches/seat/mii/2012/3-puertas/style/mii-10-12v-75-cv/datos", "note": "km77 lists the Spanish 2011 three-door Mii with 999 cc and 55 kW."}]},
         {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 44, "years": {"start": 2012, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/mii/aa/233062/", "note": "ADAC technical data for SEAT Mii 1.0 Style ASG (5-Türer) (06/12–05/15): 999 cc, 44 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/mii/aa/250872/", "note": "ADAC technical data for SEAT Mii 1.0 FR-Line (5-Türer) (10/15–08/18): 999 cc, 44 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/mii/aa/293087/", "note": "ADAC technical data for SEAT Mii 1.0 Start&Stop FR-Line (5-Türer) (08/18–06/19): 999 cc, 44 kW."}]},
         {"fuel": "petrol", "displacement_l": 1.0, "power_kw": 55, "years": {"start": 2012, "end": 2019}, "source": [{"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/mii/aa/233064/", "note": "ADAC technical data for SEAT Mii 1.0 Style ASG (5-Türer) (06/12–05/15): 999 cc, 55 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/mii/aa/250876/", "note": "ADAC technical data for SEAT Mii 1.0 Start&Stop FR-Line (5-Türer) (10/15–08/18): 999 cc, 55 kW."}, {"url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/seat/mii/aa/293088/", "note": "ADAC technical data for SEAT Mii 1.0 Start&Stop FR-Line (5-Türer) (08/18–06/19): 999 cc, 55 kW."}]}
       ]

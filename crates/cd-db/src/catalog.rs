@@ -4419,7 +4419,12 @@ mod tests {
         };
 
         assert_eq!(specs("Mii", "AA", Fuel::Electric, 2021), [(None, 61.0)]);
-        assert!(specs("Mii", "AA", Fuel::Electric, 2019).is_empty());
+        assert_eq!(specs("Mii", "AA", Fuel::Electric, 2019), [(None, 61.0)]);
+        assert!(specs("Mii", "AA", Fuel::Electric, 2018).is_empty());
+        assert_eq!(
+            specs("Mii", "AA", Fuel::Petrol, 2011),
+            [(Some(1.0), 44.0), (Some(1.0), 55.0)]
+        );
         assert!(specs("Mii", "AA", Fuel::Petrol, 2021).is_empty());
         assert_eq!(specs("Mii", "AA", Fuel::Cng, 2019), [(Some(1.0), 50.0)]);
         assert_eq!(specs("León", "5F", Fuel::Cng, 2017), [(Some(1.4), 81.0)]);
