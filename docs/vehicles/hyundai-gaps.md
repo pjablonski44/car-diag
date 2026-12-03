@@ -12,9 +12,9 @@ Hyundai is [rank 6](brands.md). The [catalog](../../crates/cd-db/catalog/hyundai
 
 ## Engine variant coverage
 
-Engine records include the documented EU launches of the second-generation i20 and i30, the first-generation i40 estate, and the H350 Cargo. The H350's 110 kW rating is documented for 2015; its later availability is unresolved. The XG's 2004–2005 EU engine coverage still needs a dated specification.
+Engine records include the documented EU launches of the second-generation i20 and i30, the first-generation i40 estate, and the H350 Cargo. The H350's 110 kW rating is documented for 2015; its later availability is unresolved.
 
-The backfill records dated EPA US displacement and dated ADAC German combustion displacements where the model, generation, fuel and year match. 156 of 167 catalog entries have at least one sourced variant; this is not a count of all engines sold. Same-displacement variants without separately corroborated codes or outputs, country-specific EU availability, and gaps within populated entries still need dated manufacturer or homologation evidence. Unresolved examples include some EU IONIQ, Kona and Nexo powertrains. The EU TL Tucson 2.0 L diesel mild hybrid is documented from 2018; the 1.6 L variant starts in 2019.
+All 167 catalog entries have a sourced powertrain in every retained year. This is not an exhaustive count of engine variants or national trims. The EU TL Tucson 2.0 L diesel mild hybrid is documented from 2018; the 1.6 L variant starts in 2019. European IONIQ hybrids use combined output, and European ix35 Fuel Cell and Nexo ratings describe the traction motor rather than the stack.
 
 US electric and fuel-cell output uses Hyundai's traction motor or complete propulsion-system rating. The IONIQ 5 and IONIQ 6 AWD ratings use the 239 kW system output, not the EPA's 165 kW component figure. The 2025 IONIQ 5 N record uses its 448 kW non-boost output. Nexo and Tucson Fuel Cell records use traction motor output rather than fuel-cell or battery output.
 
