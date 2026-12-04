@@ -4,6 +4,8 @@ Research only. No vehicle was queried, no overlays were promoted, and catalog in
 
 Overlay ECU entries default to 11-bit CAN IDs and normal ISO-TP addressing. Set `"can_29bit": true` for a 29-bit HS-CAN physical pair; the IDs are still numeric JSON fields. For ISO-TP extended addressing, add `"isotp_extended_address": {"request": 7, "response": 241}` (decimal bytes, shown here as an example). These bytes precede the ISO-TP frame header, not the UDS payload. The two options are independent and only enable physical UDS `0x22` reads. Serial/TCP adapters must accept the relevant ELM protocol and addressing commands; adapters without that support reject the read. Linux SocketCAN uses the kernel ISO-TP options. Neither option changes overlay verification or permits live use of a simulator-only definition.
 
+A DID in a simulator-only overlay may add `"simulation": {"response": "00005a", "values": [50.0]}`: hex data after the `62 <DID>` echo and the value each field must decode to. `cd-db` rejects data that does not decode to those values or appears in a live-capable overlay. `cd-sim` answers the read from it, and the GUI simulation test checks every such DID, so adding a simulated overlay needs no Rust change.
+
 For a 250 kbit/s HS-CAN bus, pass `--can-bitrate 250000` to CLI `uds read` or `recipe run`. These commands do not probe functional OBD to choose a bitrate; the default is 500 kbit/s. In the GUI, select the 250 kbit/s CAN protocol in connection settings; that selection still applies to OEM reads if functional OBD detection fails. For SocketCAN, configure the bitrate in Linux.
 
 ## Evidence ranking

@@ -35,7 +35,8 @@
               "bias": -40,
               "offset": 0
             }
-          ]
+          ],
+          "simulation": {"response": "80", "values": [88.0]}
         }
       ]
     }

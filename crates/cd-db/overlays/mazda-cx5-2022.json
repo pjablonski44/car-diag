@@ -26,7 +26,8 @@
           "verified": false,
           "fields": [
             {"label": "Throttle position sensor 1 voltage", "unit": "V", "offset": 0, "width": 2, "scale": 0.001, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "0280", "values": [0.64]}
         },
         {
           "did": 2328,
@@ -36,7 +37,8 @@
           "verified": false,
           "fields": [
             {"label": "Throttle position sensor 2 voltage", "unit": "V", "offset": 0, "width": 2, "scale": 0.001, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "1040", "values": [4.16]}
         }
       ]
     }

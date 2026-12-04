@@ -26,7 +26,8 @@
           "verified": false,
           "fields": [
             {"label": "Front left tire pressure", "unit": "kPa", "offset": 0, "width": 2, "scale": 0.0625, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "0e10", "values": [225.0]}
         },
         {
           "did": 20486,
@@ -36,7 +37,8 @@
           "verified": false,
           "fields": [
             {"label": "Front right tire pressure", "unit": "kPa", "offset": 0, "width": 2, "scale": 0.0625, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "0e20", "values": [226.0]}
         },
         {
           "did": 20487,
@@ -46,7 +48,8 @@
           "verified": false,
           "fields": [
             {"label": "Rear right tire pressure", "unit": "kPa", "offset": 0, "width": 2, "scale": 0.0625, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "0e30", "values": [227.0]}
         },
         {
           "did": 20488,
@@ -56,7 +59,8 @@
           "verified": false,
           "fields": [
             {"label": "Rear left tire pressure", "unit": "kPa", "offset": 0, "width": 2, "scale": 0.0625, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "0e40", "values": [228.0]}
         }
       ]
     }

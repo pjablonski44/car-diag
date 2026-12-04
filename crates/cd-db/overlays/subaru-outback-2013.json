@@ -36,7 +36,8 @@
           "verified": false,
           "fields": [
             {"label": "Engine oil temperature", "unit": "°C", "offset": 0, "width": 1, "scale": 1, "bias": -40}
-          ]
+          ],
+          "simulation": {"response": "85", "values": [93.0]}
         }
       ]
     }

@@ -26,7 +26,8 @@
           "verified": false,
           "fields": [
             {"label": "A/C compressor speed", "unit": "rpm", "offset": 0, "width": 1, "scale": 100, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "0c", "values": [1200.0]}
         },
         {
           "did": 9738,
@@ -36,7 +37,8 @@
           "verified": false,
           "fields": [
             {"label": "Outside temperature from cabin sensor", "unit": "°C", "offset": 0, "width": 1, "scale": 0.5, "bias": -50}
-          ]
+          ],
+          "simulation": {"response": "90", "values": [22.0]}
         }
       ]
     }

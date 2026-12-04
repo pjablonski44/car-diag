@@ -26,7 +26,8 @@
           "verified": false,
           "fields": [
             {"label": "Modeled catalyst temperature", "unit": "°C", "offset": 0, "width": 2, "scale": 1, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "01f4", "values": [500.0]}
         },
         {
           "did": 5588,
@@ -36,7 +37,8 @@
           "verified": false,
           "fields": [
             {"label": "Charge-air coolant pump speed", "unit": "rpm", "offset": 0, "width": 2, "scale": 1, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "0960", "values": [2400.0]}
         }
       ]
     }

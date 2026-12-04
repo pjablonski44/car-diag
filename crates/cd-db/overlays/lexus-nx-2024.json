@@ -26,7 +26,8 @@
           "verified": false,
           "fields": [
             {"label": "Transaxle oil temperature", "unit": "°C", "offset": 2, "width": 1, "scale": 1, "bias": -40}
-          ]
+          ],
+          "simulation": {"response": "00005a", "values": [50.0]}
         },
         {
           "did": 4274,
@@ -36,7 +37,8 @@
           "verified": false,
           "fields": [
             {"label": "Inverter coolant temperature", "unit": "°C", "offset": 0, "width": 1, "scale": 1, "bias": -40}
-          ]
+          ],
+          "simulation": {"response": "50", "values": [40.0]}
         }
       ]
     }

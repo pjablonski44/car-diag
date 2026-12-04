@@ -26,7 +26,8 @@
           "verified": false,
           "fields": [
             {"label": "A/C pressure", "unit": "bar", "offset": 0, "width": 2, "scale": 0.001, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "1d4c", "values": [7.5]}
         },
         {
           "did": 55178,
@@ -36,7 +37,8 @@
           "verified": false,
           "fields": [
             {"label": "Service battery voltage", "unit": "V", "offset": 0, "width": 2, "scale": 0.0078125, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "06c0", "values": [13.5]}
         }
       ]
     }

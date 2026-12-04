@@ -27,7 +27,8 @@
           "verified": false,
           "fields": [
             {"label": "Air/gas ratio", "unit": "ratio", "offset": 8, "width": 2, "scale": 0.00044861524376287477, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "000000000000000080000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000", "values": [14.70022430762188]}
         },
         {
           "did": 9824,
@@ -38,7 +39,8 @@
           "fields": [
             {"label": "Odometer", "unit": "km", "offset": 43, "width": 3, "scale": 1, "bias": 0},
             {"label": "Time since engine start", "unit": "s", "offset": 46, "width": 2, "scale": 1, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000061a804b0000000000000", "values": [25000.0, 1200.0]}
         }
       ]
     }

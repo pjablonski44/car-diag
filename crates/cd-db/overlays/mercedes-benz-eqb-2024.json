@@ -26,7 +26,8 @@
           "verified": false,
           "fields": [
             {"label": "Pack state of charge", "unit": "%", "offset": 0, "width": 2, "scale": 0.01, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "1964", "values": [65.0]}
         },
         {
           "did": 24693,
@@ -36,7 +37,8 @@
           "verified": false,
           "fields": [
             {"label": "Battery DC voltage", "unit": "V", "offset": 0, "width": 2, "scale": 0.025, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "3750", "values": [354.0]}
         }
       ]
     }

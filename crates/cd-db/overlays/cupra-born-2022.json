@@ -26,7 +26,8 @@
           "verified": false,
           "fields": [
             {"label": "Radiator fan commanded duty", "unit": "%", "offset": 0, "width": 1, "scale": 0.4, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "7d", "values": [50.0]}
         },
         {
           "did": 10180,
@@ -37,7 +38,8 @@
           "fields": [
             {"label": "Windshield temperature", "unit": "°C", "offset": 0, "width": 1, "scale": 0.576, "bias": -38.8},
             {"label": "Interior humidity", "unit": "%", "offset": 4, "width": 1, "scale": 0.5, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "6e00000070", "values": [24.559999999999995, 56.0]}
         }
       ]
     }

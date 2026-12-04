@@ -26,7 +26,8 @@
           "verified": false,
           "fields": [
             {"label": "Front left deflector temperature", "unit": "°C", "offset": 0, "width": 1, "scale": 0.333, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "64", "values": [33.300000000000004]}
         },
         {
           "did": 9741,
@@ -36,7 +37,8 @@
           "verified": false,
           "fields": [
             {"label": "Front right deflector temperature", "unit": "°C", "offset": 0, "width": 1, "scale": 0.333, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "78", "values": [39.96]}
         }
       ]
     }

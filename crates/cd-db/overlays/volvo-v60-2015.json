@@ -26,7 +26,8 @@
           "verified": false,
           "fields": [
             {"label": "Battery temperature", "unit": "°C", "offset": 0, "width": 1, "scale": 1, "bias": -40}
-          ]
+          ],
+          "simulation": {"response": "3c", "values": [20.0]}
         },
         {
           "did": 16426,
@@ -36,7 +37,8 @@
           "verified": false,
           "fields": [
             {"label": "Battery voltage", "unit": "V", "offset": 0, "width": 1, "scale": 0.05, "bias": 6}
-          ]
+          ],
+          "simulation": {"response": "96", "values": [13.5]}
         }
       ]
     }

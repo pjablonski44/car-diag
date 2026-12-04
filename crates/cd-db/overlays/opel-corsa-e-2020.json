@@ -26,7 +26,8 @@
           "verified": false,
           "fields": [
             {"label": "Calibrated state of charge", "unit": "%", "offset": 0, "width": 2, "scale": 0.001953125, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "7500", "values": [58.5]}
         },
         {
           "did": 55317,
@@ -36,7 +37,8 @@
           "verified": false,
           "fields": [
             {"label": "High-voltage battery voltage", "unit": "V", "offset": 0, "width": 2, "scale": 0.0625, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "1800", "values": [384.0]}
         }
       ]
     }

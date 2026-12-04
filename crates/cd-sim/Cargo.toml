@@ -6,5 +6,6 @@ edition.workspace = true
 [dependencies]
 cd-transport.workspace = true
 cd-protocol.workspace = true
+cd-db.workspace = true
 serde.workspace = true
 serde_json.workspace = true

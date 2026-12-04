@@ -501,271 +501,39 @@ mod tests {
             Duration::from_millis(250),
         );
         adapter.initialize().unwrap();
-        let charge = "Displayed state of charge: ";
-        for (selector, ecu, did, prefix, suffix, expected) in [
-            ("hyundai-ioniq-5-2022", "bms", 0x0105, charge, " %", 72.0),
-            (
-                "chevrolet-bolt-ev-2017",
-                "hpcm2",
-                0x8334,
-                charge,
-                " %",
-                80.0,
-            ),
-            (
-                "ford-mustang-mach-e-2021",
-                "becm",
-                0x4845,
-                charge,
-                " %",
-                62.0,
-            ),
-            (
-                "kia-ev6-2022",
-                "bms",
-                0x0106,
-                "A/C compressor speed: ",
-                " rpm",
-                1200.0,
-            ),
-            (
-                "mercedes-benz-eqb-2024",
-                "hv-battery",
-                0x6050,
-                "Pack state of charge: ",
-                " %",
-                65.0,
-            ),
-            ("nissan-leaf-2022", "meter", 0x0e2d, charge, " %", 68.0),
-            (
-                "renault-zoe-2017",
-                "power-electronics",
-                0x3204,
-                "High-voltage battery current: ",
-                " A",
-                -10.0,
-            ),
-            (
-                "opel-corsa-e-2020",
-                "hv-battery",
-                0xd410,
-                "Calibrated state of charge: ",
-                " %",
-                58.5,
-            ),
-            (
-                "subaru-outback-2013",
-                "engine",
-                0x10e7,
-                "Engine oil temperature: ",
-                " °C",
-                93.0,
-            ),
-            (
-                "mazda-cx5-2022",
-                "engine",
-                0x0917,
-                "Throttle position sensor 1 voltage: ",
-                " V",
-                0.64,
-            ),
-            (
-                "jeep-wrangler-2020",
-                "engine",
-                0x15d4,
-                "Charge-air coolant pump speed: ",
-                " rpm",
-                2400.0,
-            ),
-            (
-                "gmc-sierra-1500-2022",
-                "bcm",
-                0x5005,
-                "Front left tire pressure: ",
-                " kPa",
-                225.0,
-            ),
-            (
-                "ram-1500-2022",
-                "engine",
-                0x14b1,
-                "Filtered throttle inlet air temperature: ",
-                " °C",
-                26.0,
-            ),
-            (
-                "audi-q4-e-tron-2024",
-                "climate",
-                0x2603,
-                "A/C compressor speed: ",
-                " rpm",
-                1200.0,
-            ),
-            (
-                "skoda-enyaq-2021",
-                "climate",
-                0x260c,
-                "Front left deflector temperature: ",
-                " °C",
-                33.3,
-            ),
-            (
-                "cupra-born-2022",
-                "climate",
-                0x27c4,
-                "Interior humidity: ",
-                " %",
-                56.0,
-            ),
-            (
-                "seat-leon-2018",
-                "engine",
-                0x102a,
-                "Accelerator pedal sensor 1 voltage: ",
-                " mV",
-                750.0,
-            ),
-            (
-                "dacia-duster-2018",
-                "engine",
-                0x2007,
-                "Estimated engine oil temperature: ",
-                " °C",
-                82.0,
-            ),
-            (
-                "peugeot-208-2021",
-                "engine",
-                0xd78a,
-                "Service battery voltage: ",
-                " V",
-                13.5,
-            ),
-            (
-                "buick-encore-2021",
-                "engine",
-                0x1154,
-                "Calculated engine oil temperature: ",
-                " °C",
-                90.0,
-            ),
-            (
-                "volvo-v60-2015",
-                "cem",
-                0x402a,
-                "Battery voltage: ",
-                " V",
-                13.5,
-            ),
-            (
-                "honda-cr-v-hybrid-2024",
-                "engine",
-                0x2611,
-                "Air/gas ratio: ",
-                " ratio",
-                32768.0 * 29.4 / 65535.0,
-            ),
-            (
-                "honda-cr-v-hybrid-2024",
-                "engine",
-                0x2660,
-                "Time since engine start: ",
-                " s",
-                1200.0,
-            ),
-            (
-                "fiat-500e-2022",
-                "bcm",
-                0x1004,
-                "Low-voltage battery voltage: ",
-                " V",
-                13.5,
-            ),
-            (
-                "bmw-i3-2021",
-                "battery",
-                0xdd68,
-                "High-voltage battery voltage: ",
-                " V",
-                360.0,
-            ),
-            (
-                "bmw-i3-2021",
-                "battery",
-                0xddbc,
-                "High-voltage battery state of charge: ",
-                " %",
-                65.0,
-            ),
-            (
-                "toyota-corolla-cross-2025-hybrid-captures",
-                "hybrid",
-                0x1040,
-                "Transaxle oil temperature: ",
-                " °C",
-                50.0,
-            ),
-            (
-                "toyota-corolla-cross-2025-hybrid-captures",
-                "hybrid",
-                0x10b2,
-                "Inverter coolant temperature: ",
-                " °C",
-                40.0,
-            ),
-            (
-                "volkswagen-id4-2023",
-                "climate",
-                0x2603,
-                "A/C compressor speed: ",
-                " rpm",
-                1200.0,
-            ),
-            (
-                "volkswagen-id4-2023",
-                "climate",
-                0x260a,
-                "Outside temperature from cabin sensor: ",
-                " °C",
-                22.0,
-            ),
-            (
-                "lexus-nx-2024",
-                "hybrid",
-                0x1040,
-                "Transaxle oil temperature: ",
-                " °C",
-                50.0,
-            ),
-            (
-                "lexus-nx-2024",
-                "hybrid",
-                0x10b2,
-                "Inverter coolant temperature: ",
-                " °C",
-                40.0,
-            ),
-        ] {
-            let (rows, result) = execute(
-                &mut adapter,
-                Action::Overlay {
-                    selector: selector.into(),
-                    ecu: ecu.into(),
-                    did,
-                },
-                true,
-            );
-            result.unwrap();
-            assert!(rows.iter().any(|row| row.contains("unverified")));
-            let reading: f64 = rows
-                .iter()
-                .find_map(|row| row.strip_prefix(prefix))
-                .and_then(|row| row.strip_suffix(suffix))
-                .unwrap()
-                .parse()
-                .unwrap();
-            assert!((reading - expected).abs() < 1e-9, "{rows:?}");
+        let mut checked = 0;
+        for overlay in cd_db::overlay::bundled() {
+            for ecu in &overlay.ecus {
+                for did in &ecu.dids {
+                    let Some(simulation) = &did.simulation else {
+                        continue;
+                    };
+                    let (rows, result) = execute(
+                        &mut adapter,
+                        Action::Overlay {
+                            selector: overlay.id.clone(),
+                            ecu: ecu.id.clone(),
+                            did: did.did,
+                        },
+                        true,
+                    );
+                    result.unwrap_or_else(|error| panic!("{} {}: {error}", overlay.id, ecu.id));
+                    assert!(rows.iter().any(|row| row.contains("unverified")));
+                    for (field, expected) in did.fields.iter().zip(&simulation.values) {
+                        let reading: f64 = rows
+                            .iter()
+                            .find_map(|row| row.strip_prefix(&format!("{}: ", field.label)))
+                            .and_then(|row| row.strip_suffix(&format!(" {}", field.unit)))
+                            .unwrap_or_else(|| panic!("{} {:04X}: {rows:?}", overlay.id, did.did))
+                            .parse()
+                            .unwrap();
+                        assert!((reading - expected).abs() < 1e-9, "{rows:?}");
+                        checked += 1;
+                    }
+                }
+            }
         }
+        assert!(checked >= 69);
     }
 
     #[test]
