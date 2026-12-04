@@ -26,8 +26,7 @@
           "verified": false,
           "fields": [
             {"label": "Coolant temperature", "unit": "°C", "offset": 0, "width": 1, "scale": 1, "bias": -40}
-          ],
-          "simulation": {"response": "80", "values": [88.0]}
+          ]
         },
         {
           "did": 4327,

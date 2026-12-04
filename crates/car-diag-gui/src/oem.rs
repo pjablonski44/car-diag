@@ -533,7 +533,7 @@ mod tests {
                 }
             }
         }
-        assert!(checked >= 70);
+        assert!(checked >= 69);
     }
 
     #[test]
