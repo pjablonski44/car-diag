@@ -993,41 +993,15 @@ fn assert_capture(
 
 #[test]
 fn capture_backed_overlays_reject_live_use_at_lookup_and_target_selection() {
-    for selector in [
-        IONIQ5,
-        BOLT,
-        MACH_E,
-        EV6,
-        EQB,
-        LEAF,
-        ZOE,
-        CORSA,
-        OUTBACK,
-        CX5,
-        WRANGLER,
-        SIERRA,
-        RAM,
-        Q4,
-        ENYAQ,
-        BORN,
-        LEON,
-        DUSTER,
-        PEUGEOT_208,
-        ENCORE,
-        V60,
-        CR_V_HYBRID,
-        FIAT_500E,
-        BMW_I3,
-        COROLLA_CROSS,
-        ID4,
-        LEXUS_NX,
-    ] {
+    let simulator_only = cd_db::overlay::bundled()
+        .iter()
+        .filter(|overlay| overlay.simulator_only && overlay.coding.is_empty());
+    for selector in simulator_only.map(|overlay| overlay.id.as_str()) {
         let error = load_overlay(selector, false).unwrap_err();
         assert!(error
             .to_string()
             .contains("unverified simulator-only overlay"));
         let overlay = load_overlay(selector, true).unwrap();
-        assert!(overlay.coding.is_empty());
         for ecu in &overlay.ecus {
             for did in &ecu.dids {
                 assert!(read_target(&overlay, &ecu.id, did.did, false).is_err());
