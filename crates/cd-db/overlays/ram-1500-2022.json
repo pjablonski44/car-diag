@@ -35,7 +35,8 @@
               "scale": 4,
               "bias": 0
             }
-          ]
+          ],
+          "simulation": {"response": "70", "values": [448.0]}
         },
         {
           "did": 5297,
@@ -54,7 +55,8 @@
               "scale": 1,
               "bias": -64
             }
-          ]
+          ],
+          "simulation": {"response": "005a", "values": [26.0]}
         }
       ]
     }

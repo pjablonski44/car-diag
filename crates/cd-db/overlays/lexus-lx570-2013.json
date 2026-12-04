@@ -43,7 +43,8 @@
               "bias": -40,
               "offset": 0
             }
-          ]
+          ],
+          "simulation": {"response": "80", "values": [88.0]}
         }
       ]
     },
@@ -71,7 +72,8 @@
               "bias": -40,
               "offset": 0
             }
-          ]
+          ],
+          "simulation": {"response": "04e2", "values": [85.0]}
         },
         {
           "did": 57617,
@@ -90,7 +92,8 @@
               "bias": 0,
               "offset": 0
             }
-          ]
+          ],
+          "simulation": {"response": "004b", "values": [75.0]}
         }
       ]
     },
@@ -142,7 +145,8 @@
               "bias": 0,
               "offset": 12
             }
-          ]
+          ],
+          "simulation": {"response": "00a1b20100a1b20200a1b20300a1b204", "values": [10596865.0, 10596866.0, 10596867.0, 10596868.0]}
         }
       ]
     }

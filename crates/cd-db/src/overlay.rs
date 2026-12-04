@@ -59,6 +59,39 @@ pub struct Did {
     pub source: String,
     pub verified: bool,
     pub fields: Vec<Field>,
+    #[serde(default)]
+    pub simulation: Option<Simulation>,
+}
+
+/// Simulator reply for a DID: hex data after the `62 <DID>` echo and the values it must decode to.
+#[derive(Debug, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Simulation {
+    pub response: String,
+    pub values: Vec<f64>,
+}
+
+impl Simulation {
+    pub fn data(&self) -> Option<Vec<u8>> {
+        let hex = self.response.as_bytes();
+        if hex.is_empty() || !hex.len().is_multiple_of(2) {
+            return None;
+        }
+        hex.chunks(2)
+            .map(|pair| u8::from_str_radix(std::str::from_utf8(pair).ok()?, 16).ok())
+            .collect()
+    }
+
+    fn matches(&self, fields: &[Field]) -> bool {
+        self.data().is_some_and(|data| {
+            fields.len() == self.values.len()
+                && fields.iter().zip(&self.values).all(|(field, expected)| {
+                    field
+                        .decode(&data)
+                        .is_some_and(|reading| (reading.value - expected).abs() < 1e-9)
+                })
+        })
+    }
 }
 
 #[derive(Debug, Deserialize)]
@@ -150,6 +183,9 @@ impl Overlay {
                         .iter()
                         .any(|f| !f.is_valid() || !nonempty(&[&f.label, &f.unit]))
                     || (overlay.simulator_only && did.verified)
+                    || did.simulation.as_ref().is_some_and(|simulation| {
+                        !overlay.simulator_only || !simulation.matches(&did.fields)
+                    })
                 {
                     return Err(invalid("invalid or duplicate overlay DID"));
                 }
@@ -326,6 +362,22 @@ mod tests {
             }
         }
         assert_eq!(ids.len(), bundled().len());
+    }
+
+    #[test]
+    fn rejects_simulation_data_that_does_not_decode_to_its_values() {
+        let json = include_str!("../overlays/lexus-nx-2024.json");
+        assert!(Overlay::parse(json).is_ok());
+        for (from, to) in [
+            ("\"values\": [50.0]", "\"values\": [51.0]"),
+            ("\"values\": [50.0]", "\"values\": []"),
+            ("\"response\": \"00005a\"", "\"response\": \"00005\""),
+            ("\"response\": \"00005a\"", "\"response\": \"00\""),
+            ("\"simulator_only\": true", "\"simulator_only\": false"),
+        ] {
+            assert!(json.contains(from), "{from}");
+            assert!(Overlay::parse(&json.replacen(from, to, 1)).is_err(), "{to}");
+        }
     }
 
     #[test]

@@ -26,7 +26,8 @@
           "verified": false,
           "fields": [
             {"label": "ECU supply voltage", "unit": "V", "offset": 0, "width": 2, "scale": 0.01, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "04ec", "values": [12.6]}
         },
         {
           "did": 8199,
@@ -36,7 +37,8 @@
           "verified": false,
           "fields": [
             {"label": "Estimated engine oil temperature", "unit": "°C", "offset": 0, "width": 2, "scale": 0.1, "bias": -273}
-          ]
+          ],
+          "simulation": {"response": "0dde", "values": [82.0]}
         }
       ]
     }

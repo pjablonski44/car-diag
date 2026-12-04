@@ -26,7 +26,8 @@
           "verified": false,
           "fields": [
             {"label": "High-voltage battery voltage", "unit": "V", "offset": 0, "width": 2, "scale": 0.5, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "02e4", "values": [370.0]}
         },
         {
           "did": 12804,
@@ -36,7 +37,8 @@
           "verified": false,
           "fields": [
             {"label": "High-voltage battery current", "unit": "A", "offset": 0, "width": 2, "scale": 0.25, "bias": -8192}
-          ]
+          ],
+          "simulation": {"response": "7fd8", "values": [-10.0]}
         }
       ]
     }

@@ -26,7 +26,8 @@
           "verified": false,
           "fields": [
             {"label": "Raw pack state of charge", "unit": "%", "offset": 0, "width": 2, "scale": 0.0015259021896696422, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "bfff", "values": [74.99961852445259]}
         },
         {
           "did": 33588,
@@ -36,7 +37,8 @@
           "verified": false,
           "fields": [
             {"label": "Displayed state of charge", "unit": "%", "offset": 0, "width": 1, "scale": 0.39215686274509803, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "cc", "values": [80.0]}
         }
       ]
     }

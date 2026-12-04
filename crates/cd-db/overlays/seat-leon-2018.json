@@ -26,7 +26,8 @@
           "verified": false,
           "fields": [
             {"label": "Accelerator pedal sensor 1 voltage", "unit": "mV", "offset": 0, "width": 2, "scale": 0.2, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "0ea6", "values": [750.0]}
         },
         {
           "did": 4139,
@@ -36,7 +37,8 @@
           "verified": false,
           "fields": [
             {"label": "Accelerator pedal sensor 2 voltage", "unit": "mV", "offset": 0, "width": 2, "scale": 0.2, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "073a", "values": [370.0]}
         }
       ]
     }

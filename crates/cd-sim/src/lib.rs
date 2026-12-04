@@ -1,3 +1,4 @@
+use cd_db::overlay;
 use cd_transport::{MemoryTransport, Transport};
 use std::{collections::BTreeSet, io};
 
@@ -9,20 +10,6 @@ pub const TCM: u16 = 0x7e1;
 pub const ABS: u16 = 0x7b0;
 const TPMS: u16 = 0x750;
 const MS_MODULE: u16 = 0x760;
-const EV_BATTERY_ECU: u16 = 0x7e4;
-const EQB_BATTERY_ECU: u16 = 0x7e5;
-const CORSA_BATTERY_ECU: u16 = 0x6b4;
-const CORSA_BATTERY_REPLY: u16 = 0x694;
-const PEUGEOT_208_ENGINE_ECU: u16 = 0x6a8;
-const PEUGEOT_208_ENGINE_REPLY: u16 = 0x688;
-const LEAF_METER_ECU: u16 = 0x743;
-const LEAF_METER_REPLY: u16 = 0x763;
-const SIERRA_BCM: u16 = 0x241;
-const SIERRA_BCM_REPLY: u16 = 0x641;
-const MEB_CLIMATE_ECU: u16 = 0x746;
-const MEB_CLIMATE_REPLY: u16 = 0x7b0;
-const V60_CEM: u16 = 0x726;
-const TOYOTA_LEXUS_HYBRID_ECU: u16 = 0x7d2;
 
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
 pub enum Personality {
@@ -305,14 +292,9 @@ impl Vehicle {
         }
         let count = lines.len();
         for id in targets {
-            let source = match id {
-                LEAF_METER_ECU => LEAF_METER_REPLY,
-                CORSA_BATTERY_ECU => CORSA_BATTERY_REPLY,
-                PEUGEOT_208_ENGINE_ECU => PEUGEOT_208_ENGINE_REPLY,
-                SIERRA_BCM => SIERRA_BCM_REPLY,
-                MEB_CLIMATE_ECU => MEB_CLIMATE_REPLY,
-                _ => id + 8,
-            };
+            let source = overlay_ecus(u32::from(id), false, None)
+                .next()
+                .map_or(id + 8, |ecu| ecu.response_id as u16);
             if self
                 .filter
                 .is_some_and(|filter| filter != u32::from(source))
@@ -334,56 +316,38 @@ impl Vehicle {
     }
 
     fn addressed_did(&self, command: &str) -> String {
-        let (source, address, flow, payload) =
+        let simulated = simulated_did(self.header, self.can_29bit, self.request_address, command)
+            .and_then(|payload| {
+                let ecu = overlay_ecus(self.header, self.can_29bit, self.request_address).next()?;
+                let address = ecu.isotp_extended_address.as_ref();
+                let flow = address.map_or("300000".into(), |a| format!("{:02X}300000", a.request));
+                Some((ecu.response_id, address.map(|a| a.response), flow, payload))
+            });
+        let (source, address, flow, payload) = if let Some(simulated) = simulated {
+            simulated
+        } else {
             match (self.can_29bit, self.request_address, self.header, command) {
                 (true, None, 0x18da_10f1, "22F1A0") => (
                     0x18da_f110,
                     None,
-                    "300000",
+                    "300000".into(),
                     vec![0x62, 0xf1, 0xa0, 1, 2, 3, 4],
                 ),
                 (false, Some(0x07), 0x6f1, "22F1A1") => (
                     0x607,
                     Some(0xf1),
-                    "07300000",
+                    "07300000".into(),
                     vec![0x62, 0xf1, 0xa1, 1, 2, 3, 4],
                 ),
                 (true, Some(0x08), 0x18da_11f1, "22F1A2") => (
                     0x18da_f111,
                     Some(0xf2),
-                    "08300000",
+                    "08300000".into(),
                     vec![0x62, 0xf1, 0xa2, 1, 2, 3, 4],
                 ),
-                (true, None, 0x18da_10f1, "222611") => {
-                    let mut payload = vec![0; 57];
-                    payload[..3].copy_from_slice(&[0x62, 0x26, 0x11]);
-                    payload[11..13].copy_from_slice(&0x8000u16.to_be_bytes());
-                    (0x18da_f110, None, "300000", payload)
-                }
-                (true, None, 0x18da_10f1, "222660") => {
-                    let mut payload = vec![0; 57];
-                    payload[..3].copy_from_slice(&[0x62, 0x26, 0x60]);
-                    payload[46..49].copy_from_slice(&25_000u32.to_be_bytes()[1..]);
-                    payload[49..51].copy_from_slice(&1200u16.to_be_bytes());
-                    (0x18da_f110, None, "300000", payload)
-                }
-                (true, None, 0x18da_40f1, "221004") => {
-                    (0x18da_f140, None, "300000", vec![0x62, 0x10, 0x04, 0x87])
-                }
-                (false, Some(0x07), 0x6f1, "22DD68") => (
-                    0x607,
-                    Some(0xf1),
-                    "07300000",
-                    vec![0x62, 0xdd, 0x68, 0x8c, 0xa0],
-                ),
-                (false, Some(0x07), 0x6f1, "22DDBC") => (
-                    0x607,
-                    Some(0xf1),
-                    "07300000",
-                    vec![0x62, 0xdd, 0xbc, 0x02, 0x8a, 0x03, 0x98, 0x00, 0x64],
-                ),
                 _ => return "NO DATA".into(),
-            };
+            }
+        };
         if !self.headers
             || self.filter != Some(source)
             || self.flow_header != Some(self.header)
@@ -416,104 +380,10 @@ impl Vehicle {
     }
 
     fn ecu(&mut self, id: u16, command: &str) -> Option<Vec<u8>> {
-        if id == TOYOTA_LEXUS_HYBRID_ECU && self.preset != 53 {
-            return match command {
-                "221040" => Some(vec![0x62, 0x10, 0x40, 0, 0, 0x5a]),
-                "2210B2" => Some(vec![0x62, 0x10, 0xb2, 0x50]),
-                _ => None,
-            };
-        }
-        if id == V60_CEM && self.preset != 53 {
-            return match command {
-                "224029" => Some(vec![0x62, 0x40, 0x29, 0x3c]),
-                "22402A" => Some(vec![0x62, 0x40, 0x2a, 0x96]),
-                _ => None,
-            };
-        }
-        if id == PEUGEOT_208_ENGINE_ECU && self.preset != 53 {
-            return match command {
-                "22D421" => Some(vec![0x62, 0xd4, 0x21, 0x1d, 0x4c]),
-                "22D78A" => Some(vec![0x62, 0xd7, 0x8a, 0x06, 0xc0]),
-                _ => None,
-            };
-        }
-        if id == MEB_CLIMATE_ECU && self.preset != 53 {
-            return match command {
-                "222603" => Some(vec![0x62, 0x26, 0x03, 0x0c]),
-                "22260A" => Some(vec![0x62, 0x26, 0x0a, 0x90]),
-                "22260C" => Some(vec![0x62, 0x26, 0x0c, 0x64]),
-                "22260D" => Some(vec![0x62, 0x26, 0x0d, 0x78]),
-                "222607" => Some(vec![0x62, 0x26, 0x07, 0x7d]),
-                "2227C4" => Some(vec![0x62, 0x27, 0xc4, 0x6e, 0, 0, 0, 0x70]),
-                _ => None,
-            };
-        }
-        if id == SIERRA_BCM && self.preset != 53 {
-            return match command {
-                "225005" => Some(vec![0x62, 0x50, 0x05, 0x0e, 0x10]),
-                "225006" => Some(vec![0x62, 0x50, 0x06, 0x0e, 0x20]),
-                "225007" => Some(vec![0x62, 0x50, 0x07, 0x0e, 0x30]),
-                "225008" => Some(vec![0x62, 0x50, 0x08, 0x0e, 0x40]),
-                _ => None,
-            };
-        }
-        if id == CORSA_BATTERY_ECU && self.preset != 53 {
-            return match command {
-                "22D410" => Some(vec![0x62, 0xd4, 0x10, 0x75, 0x00]),
-                "22D815" => Some(vec![0x62, 0xd8, 0x15, 0x18, 0x00]),
-                _ => None,
-            };
-        }
-        if id == LEAF_METER_ECU && self.preset != 53 {
-            return match command {
-                "220E01" => Some(vec![0x62, 0x0e, 0x01, 0x00, 0xd4, 0x31]),
-                "220E2D" => {
-                    let mut reply = vec![0; 22];
-                    reply[..3].copy_from_slice(&[0x62, 0x0e, 0x2d]);
-                    reply[17] = 68;
-                    Some(reply)
-                }
-                _ => None,
-            };
-        }
-        if id == EQB_BATTERY_ECU && self.preset != 53 {
-            return match command {
-                "226050" => Some(vec![0x62, 0x60, 0x50, 0x19, 0x64]),
-                "226075" => Some(vec![0x62, 0x60, 0x75, 0x37, 0x50]),
-                _ => None,
-            };
-        }
-        if id == EV_BATTERY_ECU && self.preset != 53 {
-            return match command {
-                "220101" => {
-                    let mut reply = vec![0; 62];
-                    reply[..3].copy_from_slice(&[0x62, 0x01, 0x01]);
-                    reply[7] = 140;
-                    reply[15..17].copy_from_slice(&6900u16.to_be_bytes());
-                    reply[26] = 185;
-                    reply[28] = 184;
-                    Some(reply)
-                }
-                "220105" => {
-                    let mut reply = vec![0; 46];
-                    reply[..3].copy_from_slice(&[0x62, 0x01, 0x05]);
-                    reply[34] = 144;
-                    Some(reply)
-                }
-                "2243AF" => Some(vec![0x62, 0x43, 0xaf, 0xbf, 0xff]),
-                "228334" => Some(vec![0x62, 0x83, 0x34, 0xcc]),
-                "224801" => Some(vec![0x62, 0x48, 0x01, 0x75, 0x30]),
-                "224845" => Some(vec![0x62, 0x48, 0x45, 0x7c]),
-                "223203" => Some(vec![0x62, 0x32, 0x03, 0x02, 0xe4]),
-                "223204" => Some(vec![0x62, 0x32, 0x04, 0x7f, 0xd8]),
-                "220106" => {
-                    let mut reply = vec![0; 38];
-                    reply[..3].copy_from_slice(&[0x62, 0x01, 0x06]);
-                    reply[15] = 60;
-                    Some(reply)
-                }
-                _ => None,
-            };
+        if self.preset != 53 {
+            if let Some(reply) = simulated_did(u32::from(id), false, None, command) {
+                return Some(reply);
+            }
         }
         if (self.preset == 53 && id != MS_MODULE)
             || (self.preset != 53 && !matches!(id, PCM | TCM | ABS | TPMS))
@@ -684,6 +554,39 @@ fn hex(data: &[u8], joiner: &str) -> String {
         .join(joiner)
 }
 
+fn overlay_ecus(
+    request_id: u32,
+    can_29bit: bool,
+    extended: Option<u8>,
+) -> impl Iterator<Item = &'static overlay::Ecu> {
+    overlay::bundled()
+        .iter()
+        .filter(|overlay| overlay.simulator_only)
+        .flat_map(|overlay| &overlay.ecus)
+        .filter(move |ecu| {
+            ecu.request_id == request_id
+                && ecu.can_29bit == can_29bit
+                && ecu.isotp_extended_address.as_ref().map(|a| a.request) == extended
+        })
+}
+
+/// Positive `22` reply built from the `simulation` data of a bundled simulator-only overlay.
+fn simulated_did(
+    request_id: u32,
+    can_29bit: bool,
+    extended: Option<u8>,
+    command: &str,
+) -> Option<Vec<u8>> {
+    let did = command
+        .strip_prefix("22")
+        .filter(|hex| hex.len() == 4)
+        .and_then(|hex| u16::from_str_radix(hex, 16).ok())?;
+    overlay_ecus(request_id, can_29bit, extended).find_map(|ecu| {
+        let data = ecu.did(did)?.simulation.as_ref()?.data()?;
+        Some([vec![0x62], did.to_be_bytes().to_vec(), data].concat())
+    })
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -700,5 +603,32 @@ mod tests {
             vehicle.ecu(PCM, "0101").unwrap(),
             [0x41, 1, 0, 0x77, 0xa1, 0xa1]
         );
+    }
+}
+
+#[cfg(test)]
+mod overlay_simulation {
+    use std::collections::HashMap;
+
+    #[test]
+    fn overlays_sharing_an_ecu_address_simulate_the_same_did_data() {
+        let mut seen = HashMap::new();
+        for overlay in super::overlay::bundled() {
+            for ecu in &overlay.ecus {
+                let extended = ecu.isotp_extended_address.as_ref().map(|a| a.request);
+                for did in &ecu.dids {
+                    if let Some(simulation) = &did.simulation {
+                        let key = (ecu.request_id, ecu.can_29bit, extended, did.did);
+                        let response = seen.entry(key).or_insert(&simulation.response);
+                        assert_eq!(
+                            *response, &simulation.response,
+                            "{} {:04X}",
+                            overlay.id, did.did
+                        );
+                    }
+                }
+            }
+        }
+        assert!(seen.len() >= 40);
     }
 }

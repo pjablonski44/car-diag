@@ -27,7 +27,8 @@
           "verified": false,
           "fields": [
             {"label": "High-voltage battery voltage", "unit": "V", "offset": 0, "width": 2, "scale": 0.01, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "8ca0", "values": [360.0]}
         },
         {
           "did": 56764,
@@ -39,7 +40,8 @@
             {"label": "High-voltage battery state of charge", "unit": "%", "offset": 0, "width": 2, "scale": 0.1, "bias": 0},
             {"label": "Reported maximum state of charge", "unit": "%", "offset": 2, "width": 2, "scale": 0.1, "bias": 0},
             {"label": "Reported minimum state of charge", "unit": "%", "offset": 4, "width": 2, "scale": 0.1, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "028a03980064", "values": [65.0, 92.0, 10.0]}
         }
       ]
     }

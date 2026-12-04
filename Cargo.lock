@@ -627,6 +627,7 @@ version = "0.1.0"
 name = "cd-sim"
 version = "0.1.0"
 dependencies = [
+ "cd-db",
  "cd-protocol",
  "cd-transport",
  "serde",

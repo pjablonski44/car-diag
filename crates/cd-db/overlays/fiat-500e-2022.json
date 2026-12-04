@@ -27,7 +27,8 @@
           "verified": false,
           "fields": [
             {"label": "Low-voltage battery voltage", "unit": "V", "offset": 0, "width": 1, "scale": 0.1, "bias": 0}
-          ]
+          ],
+          "simulation": {"response": "87", "values": [13.5]}
         }
       ]
     }
