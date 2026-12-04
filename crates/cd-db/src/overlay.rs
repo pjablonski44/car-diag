@@ -240,41 +240,7 @@ fn invalid(reason: &str) -> io::Error {
     io::Error::new(io::ErrorKind::InvalidData, reason)
 }
 
-const BUNDLED: &[&str] = &[
-    include_str!("../overlays/lexus-lx570-2013.json"),
-    include_str!("../overlays/toyota-land-cruiser-2013.json"),
-    include_str!("../overlays/vw-golf-2015.json"),
-    include_str!("../overlays/toyota-corolla-cross-2025.json"),
-    include_str!("../overlays/toyota-corolla-cross-2025-2zr-fxe.json"),
-    include_str!("../overlays/lexus-lbx-2025.json"),
-    include_str!("../overlays/hyundai-ioniq-5-2022.json"),
-    include_str!("../overlays/chevrolet-bolt-ev-2017.json"),
-    include_str!("../overlays/ford-mustang-mach-e-2021.json"),
-    include_str!("../overlays/kia-ev6-2022.json"),
-    include_str!("../overlays/mercedes-benz-eqb-2024.json"),
-    include_str!("../overlays/nissan-leaf-2022.json"),
-    include_str!("../overlays/renault-zoe-2017.json"),
-    include_str!("../overlays/opel-corsa-e-2020.json"),
-    include_str!("../overlays/subaru-outback-2013.json"),
-    include_str!("../overlays/mazda-cx5-2022.json"),
-    include_str!("../overlays/jeep-wrangler-2020.json"),
-    include_str!("../overlays/gmc-sierra-1500-2022.json"),
-    include_str!("../overlays/ram-1500-2022.json"),
-    include_str!("../overlays/audi-q4-e-tron-2024.json"),
-    include_str!("../overlays/skoda-enyaq-2021.json"),
-    include_str!("../overlays/cupra-born-2022.json"),
-    include_str!("../overlays/seat-leon-2018.json"),
-    include_str!("../overlays/dacia-duster-2018.json"),
-    include_str!("../overlays/peugeot-208-2021.json"),
-    include_str!("../overlays/buick-encore-2021.json"),
-    include_str!("../overlays/volvo-v60-2015.json"),
-    include_str!("../overlays/honda-cr-v-hybrid-2024.json"),
-    include_str!("../overlays/fiat-500e-2022.json"),
-    include_str!("../overlays/bmw-i3-2021.json"),
-    include_str!("../overlays/toyota-corolla-cross-2025-hybrid-captures.json"),
-    include_str!("../overlays/volkswagen-id4-2023.json"),
-    include_str!("../overlays/lexus-nx-2024.json"),
-];
+const BUNDLED: &[&str] = include!(concat!(env!("OUT_DIR"), "/bundled_overlays.rs"));
 
 pub fn bundled() -> &'static [Overlay] {
     static OVERLAYS: OnceLock<Vec<Overlay>> = OnceLock::new();
@@ -364,11 +330,13 @@ mod tests {
 
     #[test]
     fn rejects_unknown_recipe_dids_and_verified_simulator_metadata() {
-        let json = BUNDLED[0];
+        let json = include_str!("../overlays/lexus-lx570-2013.json");
         assert!(
             Overlay::parse(&json.replacen("\"verified\": false", "\"verified\": true", 1)).is_err()
         );
-        let mut parsed: serde_json::Value = serde_json::from_str(BUNDLED[1]).unwrap();
+        let mut parsed: serde_json::Value =
+            serde_json::from_str(include_str!("../overlays/toyota-land-cruiser-2013.json"))
+                .unwrap();
         parsed["recipes"][0]["watches"][0]["signal"]["id"] = 0.into();
         assert!(Overlay::parse(&parsed.to_string()).is_err());
     }
